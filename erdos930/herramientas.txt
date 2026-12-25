@@ -1,0 +1,1 @@
+Claude Fable 5.2 (Anthropic, en Claude Code) buscó los trabajos previos, escribió y ejecutó los programas de búsqueda (en C) y los dos verificadores exactos (en Python), comparó las búsquedas entre sí y con los certificados públicos, y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano. Claude Opus 5.5 comprobó los testigos por separado.

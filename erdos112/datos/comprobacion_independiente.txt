@@ -1,0 +1,51 @@
+# w112 (testigo N=78):
+N=78 |S|=10 arcs=780 oriented=yes (2-cycles 0) sum-free=yes transitive-triangles(literal)=0 alpha=10 (B&B nodes 2497) indep-set-check=ok: 0 75 72 60 49 42 30 23 52 12
+
+# c112 (búsqueda de circulantes):
+n=10 N=64: none  nodes=11708744
+n=10 N=65: EXISTS  nodes=329833  S= 1 10 54 50 46 26 38 30 32
+n=10 N=66: EXISTS  nodes=1189046  S= 1 8 56 20 45 23 42 26 38
+n=10 N=67: EXISTS  nodes=788429  S= 1 9 56 52 17 49 29 36 33
+n=10 N=68: none  nodes=19671140
+n=10 N=69: none  nodes=23743694
+n=10 N=70: none  nodes=24628207
+n=10 N=71: none  nodes=27668571
+n=10 N=72: none  nodes=31381802
+n=10 N=73: none  nodes=32709650
+n=10 N=74: none  nodes=34721504
+n=10 N=75: none  nodes=38701170
+n=10 N=76: none  nodes=39567201
+n=10 N=77: none  nodes=42123475
+n=10 N=78: none  nodes=46793930
+n=10 N=79: none  nodes=46099489
+n=10 N=80: none  nodes=47909305
+n=10 N=81: none  nodes=51650459
+n=10 N=82: none  nodes=51518221
+n=10 N=83: none  nodes=53037564
+n=10 N=84: none  nodes=58305446
+n=10 N=85: none  nodes=55750625
+n=10 N=86: none  nodes=57553907
+n=10 N=87: none  nodes=60284808
+n=10 N=88: none  nodes=60240992
+n=10 N=89: none  nodes=61241324
+n=10 N=90: none  nodes=66621340
+n=10 N=91: none  nodes=63477597
+n=10 N=92: none  nodes=64542588
+n=10 N=93: none  nodes=66577035
+n=10 N=94: none  nodes=66169485
+n=10 N=95: none  nodes=67056173
+n=10 N=96: none  nodes=69691814
+n=10 N=97: none  nodes=68471791
+n=10 N=98: none  nodes=69158121
+n=10 N=99: none  nodes=70441916
+n=11 N=75: none  nodes=126675564
+n=11 N=76: EXISTS  nodes=2345482  S= 1 11 16 20 24 26 49 30 34 39
+n=11 N=77: none  nodes=157236276
+n=11 N=78: EXISTS  nodes=16646829  S= 1 8 68 20 56 24 53 27 50 38
+n=11 N=79: none  nodes=198245336
+n=11 N=80: none  nodes=212194669
+n=11 N=81: none  nodes=252480869
+n=11 N=85: none  nodes=334293690
+n=11 N=86: none  nodes=355860587
+n=11 N=94: none  nodes=531086681
+n=11 N=104: none  nodes=690244427

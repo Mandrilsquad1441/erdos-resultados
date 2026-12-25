@@ -1,0 +1,35 @@
+SOL N=67 A=10 S = 1 4 7 10 23 36 49 62 65
+SOL N=67 A=10 S = 1 4 15 26 37 48 59 62 65
+RESULT N=67 A=10 solutions(up to the WLOG)=9 nodes=18199341
+RESULT N=68 A=10 solutions(up to the WLOG)=0 nodes=19671140
+RESULT N=69 A=10 solutions(up to the WLOG)=0 nodes=23743694
+RESULT N=70 A=10 solutions(up to the WLOG)=0 nodes=24628207
+RESULT N=71 A=10 solutions(up to the WLOG)=0 nodes=27668571
+RESULT N=72 A=10 solutions(up to the WLOG)=0 nodes=31381802
+RESULT N=73 A=10 solutions(up to the WLOG)=0 nodes=32709650
+RESULT N=74 A=10 solutions(up to the WLOG)=0 nodes=34721504
+RESULT N=75 A=10 solutions(up to the WLOG)=0 nodes=38701170
+RESULT N=76 A=10 solutions(up to the WLOG)=0 nodes=39567201
+RESULT N=77 A=10 solutions(up to the WLOG)=0 nodes=42123475
+RESULT N=78 A=10 solutions(up to the WLOG)=0 nodes=46793930
+RESULT N=79 A=10 solutions(up to the WLOG)=0 nodes=46099489
+RESULT N=80 A=10 solutions(up to the WLOG)=0 nodes=47909305
+RESULT N=81 A=10 solutions(up to the WLOG)=0 nodes=51650459
+RESULT N=82 A=10 solutions(up to the WLOG)=0 nodes=51518221
+RESULT N=83 A=10 solutions(up to the WLOG)=0 nodes=53037564
+RESULT N=84 A=10 solutions(up to the WLOG)=0 nodes=58305446
+RESULT N=85 A=10 solutions(up to the WLOG)=0 nodes=55750625
+RESULT N=86 A=10 solutions(up to the WLOG)=0 nodes=57553907
+RESULT N=87 A=10 solutions(up to the WLOG)=0 nodes=60284808
+RESULT N=88 A=10 solutions(up to the WLOG)=0 nodes=60240992
+RESULT N=89 A=10 solutions(up to the WLOG)=0 nodes=61241324
+RESULT N=90 A=10 solutions(up to the WLOG)=0 nodes=66621340
+RESULT N=91 A=10 solutions(up to the WLOG)=0 nodes=63477597
+RESULT N=92 A=10 solutions(up to the WLOG)=0 nodes=64542588
+RESULT N=93 A=10 solutions(up to the WLOG)=0 nodes=66577035
+RESULT N=94 A=10 solutions(up to the WLOG)=0 nodes=66169485
+RESULT N=95 A=10 solutions(up to the WLOG)=0 nodes=67056173
+RESULT N=96 A=10 solutions(up to the WLOG)=0 nodes=69691814
+RESULT N=97 A=10 solutions(up to the WLOG)=0 nodes=68471791
+RESULT N=98 A=10 solutions(up to the WLOG)=0 nodes=69158121
+RESULT N=99 A=10 solutions(up to the WLOG)=0 nodes=70441916

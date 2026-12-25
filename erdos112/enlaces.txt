@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos112
+https://erdosproblemaday.com/report/112
+https://erdosproblemaday.com/submission/8wtzk6
+https://arxiv.org/abs/1707.09556
+https://oeis.org/A403296
+https://github.com/rolottr/erdos-112-oriented-ramsey-bounds
+https://github.com/jsanchezs/erdos-112
+https://github.com/rsvaultpudgy-create/erdos-112-lower-bounds
+https://github.com/Tyorden/erdos-112-lean
+https://gitlab.com/faridunislom/math.erdos112
+https://doi.org/10.5281/zenodo.25228578

@@ -1,0 +1,11 @@
+Ficheros de datos (Erdős #112, circulantes sin triángulo transitivo)
+
+w_k113_N78.txt   testigo de k(11,3) >= 79: primera línea "N n m", luego un arco "u v" por línea (u -> v)
+w_k103_N67.txt   circulante de 67 vértices para n=10 (misma clase que el de rolottr)
+w_k33_N8.txt, w_k53_N22.txt, w_k63_N28.txt   circulantes pequeños usados con brute.py
+control_negativo_1.txt, control_negativo_2.txt   grafos que NO son testigos (los verificadores deben decir FAIL)
+
+prog1_*.log   salidas de bt3   (líneas RESULT N=.. A=n solutions(up to the WLOG)=.. nodes=..)
+prog1s_*.log  salidas de bt3s  (igual, con rechazo por orden: una solución por clase cuando g=1)
+prog2_*.log   salidas de bt3b  (líneas RESULT2 N=.. A=n wlog=.. solutions=..)
+En los nombres, nX es el tamaño n del conjunto independiente prohibido y NaaB el rango de N.

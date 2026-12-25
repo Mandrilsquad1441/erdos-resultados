@@ -1,0 +1,8 @@
+RESULT N=77 A=11 solutions(up to the WLOG)=0 nodes=157236276
+SOL N=78 A=11 S = 1 4 16 24 27 34 46 53 64 76
+SOL N=78 A=11 S = 1 8 20 24 27 38 50 53 56 68
+RESULT N=78 A=11 solutions(up to the WLOG)=2 nodes=181555588
+RESULT N=79 A=11 solutions(up to the WLOG)=0 nodes=198245336
+RESULT N=80 A=11 solutions(up to the WLOG)=0 nodes=212194669
+RESULT N=81 A=11 solutions(up to the WLOG)=0 nodes=252480869
+RESULT N=82 A=11 solutions(up to the WLOG)=0 nodes=259402384

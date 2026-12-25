@@ -1,0 +1,8 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos930
+https://erdosproblemaday.com/problem/930
+https://erdosproblemaday.com/submission/f7h9dp
+https://github.com/rolottr/erdos-930-interval-squares
+https://github.com/rolottr/erdos-930-interval-squares/blob/main/certificates.json
+https://github.com/jaredwilder/erdos930-consecutive-block-square
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/930.lean
+https://github.com/davidbp87-droid/erdos-930-interval-squares-k16

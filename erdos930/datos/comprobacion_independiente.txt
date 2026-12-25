@@ -1,0 +1,18 @@
+r=8 d=14 intervals=8 minlen=14 max=1354 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=9 d=15 intervals=9 minlen=15 max=1656 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=10 d=15 intervals=10 minlen=15 max=1656 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=11 d=15 intervals=11 minlen=15 max=1656 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=12 d=15 intervals=12 minlen=15 max=1656 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=13 d=15 intervals=13 minlen=15 max=1656 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=14 d=15 intervals=14 minlen=15 max=1652 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=15 d=15 intervals=15 minlen=15 max=1653 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=16 d=15 intervals=16 minlen=15 max=1652 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=17 d=15 intervals=17 minlen=15 max=1652 contiguous_pairs=1 structure=ok odd_primes=0 isqrt_square=True -> OK
+r=18 d=15 intervals=18 minlen=15 max=1652 contiguous_pairs=2 structure=ok odd_primes=0 isqrt_square=True -> OK
+negative control: 11/11 perturbed families are not squares
+ALL OK
+
+# Testigo de Balsa (davidbp87-droid/erdos-930-interval-squares-k16):
+r=16 d=15 intervals=16 minlen=15 max=2329 contiguous_pairs=0 structure=ok odd_primes=0 isqrt_square=True -> OK
+negative control: 1/1 perturbed families are not squares
+ALL OK

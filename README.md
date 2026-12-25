@@ -17,9 +17,10 @@ Author: Juan Beltran.
 | [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | queued | $a(28)=258$ exacto, es decir $q(N)$ exacto hasta $N=259$ (la tabla exacta pública llega a $N=258$) |
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
 | [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
+| [#112](https://erdosproblemaday.com/problem/112) | [`erdos112/`](erdos112/) | queued | $k(11,3)\ge 79$ y los máximos exactos de los circulantes para $n=10$ y $n=11$ (67 y 78) |
 | [#129](https://erdosproblemaday.com/problem/129) | [`erdos129/`](erdos129/) | queued | familias infinitas de valores exactos de $R(n;3,r)$ (definición literal) y las filas $n=10,11,12$ para $r$ grande |
 | [#153](https://erdosproblemaday.com/problem/153) | [`erdos153/`](erdos153/) | [5qn3nd](https://erdosproblemaday.com/submission/5qn3nd) | valor exacto para conjuntos de Sidon de 14 elementos, $S_{\min}(14)=1014$ y $f(14)=338/35$ |
-| [#155](https://erdosproblemaday.com/problem/155) | [`erdos155/`](erdos155/) | queued | $F(N+k)-F(N)\le 8$ para $k\le 94$ y $\le 9$ para $k\le 122$, con las tablas de conjuntos de triángulos de diferencias |
+| [#155](https://erdosproblemaday.com/problem/155) | [`erdos155/`](erdos155/) | [avu9n6](https://erdosproblemaday.com/submission/avu9n6) | $F(N+k)-F(N)\le 8$ para $k\le 94$ y $\le 9$ para $k\le 122$, con las tablas de conjuntos de triángulos de diferencias |
 | [#158](https://erdosproblemaday.com/problem/158) | [`erdos158/`](erdos158/) | [sx2k5f](https://erdosproblemaday.com/submission/sx2k5f) | $L_{2,2}(18)=75$ exacto (conjuntos $B_2[2]$ de 18 puntos), sus 3 óptimos canónicos y $77\le L_{2,2}(19)\le 88$ |
 | [#159](https://erdosproblemaday.com/problem/159) | [`erdos159/`](erdos159/) | queued | primeras cotas inferiores explícitas de $R(C_4,K_m)$ para $19\le m\le 30$ |
 | [#160](https://erdosproblemaday.com/problem/160) | [`erdos160/`](erdos160/) | [uyqwtm](https://erdosproblemaday.com/submission/uyqwtm) | $h(102)\le 8$, $h(130)\le 9$ y $h(155)\le 10$, es decir $M(8)\ge 102$, $M(9)\ge 130$ y $M(10)\ge155$, con coloraciones explícitas |
@@ -79,6 +80,7 @@ Author: Juan Beltran.
 | [#891](https://erdosproblemaday.com/problem/891) | [`erdos891/`](erdos891/) | queued | todos los comienzos malos hasta $10^{30}$ para $k=5,\dots,10$ (primeros datos para $k=9,10$; $k=8$ de $10^{18}$ a $10^{30}$) |
 | [#902](https://erdosproblemaday.com/problem/902) | [`erdos902/`](erdos902/) | queued | ningún torneo con $S_4$ y a lo sumo 66 vértices tiene un automorfismo formado por dos ciclos iguales, con o sin un punto fijo |
 | [#913](https://erdosproblemaday.com/problem/913) | [`erdos913/`](erdos913/) | queued | censo exacto hasta $10^{18}$ de los $n$ con todos los exponentes de $n(n+1)$ distintos |
+| [#930](https://erdosproblemaday.com/problem/930) | [`erdos930/`](erdos930/) | queued | familias de $r$ intervalos disjuntos largos con producto cuadrado; $k(8)\ge 15$, y $k(r)\ge 16$ para $9\le r\le 15$ y $r=17,18$ |
 | [#934](https://erdosproblemaday.com/problem/934) | [`erdos934/`](erdos934/) | queued | cotas inferiores nuevas cuando $\Delta-1$ no es potencia de primo: $h_3(7)\ge 287$, $h_4(7)\ge 1117$, $h_3(11)\ge 1067$ |
 | [#940](https://erdosproblemaday.com/problem/940) | [`erdos940/`](erdos940/) | queued | los enteros que no son suma de a lo sumo $r$ números $r$-llenos, completos hasta $4\cdot10^{10}$ para $r=5$ y $r=6$ |
 | [#959](https://erdosproblemaday.com/problem/959) | [`erdos959/`](erdos959/) | queued | valores exactos del salto máximo $M(n)$ entre las dos multiplicidades mayores, para $4\le n\le 12$ |
