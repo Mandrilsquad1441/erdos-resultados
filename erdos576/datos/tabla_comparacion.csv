@@ -1,0 +1,52 @@
+n,tabulado_publico,fuente_tabulado,mejor_derivable,fuente_derivable,mio,diferencia,reclamado
+20,83,HaogeBob,83,HaogeBob,83,0,no
+21,90,HaogeBob,90,HaogeBob,90,0,no
+22,96,HaogeBob,96,HaogeBob,96,0,no
+23,102,HaogeBob,102,HaogeBob,102,0,no
+24,109,HaogeBob,109,HaogeBob,109,0,no
+25,116,HaogeBob,116,HaogeBob,116,0,no
+26,125,HaogeBob,125,HaogeBob,125,0,no
+27,131,HaogeBob,131,HaogeBob,131,0,no
+28,138,HaogeBob,138,HaogeBob,138,0,no
+29,144,HaogeBob,144,HaogeBob,144,0,no
+30,152,HaogeBob,152,HaogeBob,152,0,no
+31,161,HaogeBob,161,HaogeBob,161,0,no
+32,168,HaogeBob,168,HaogeBob,168,0,no
+33,177,HaogeBob,177,HaogeBob,177,0,no
+34,183,HaogeBob,183,HaogeBob,183,0,no
+35,190,HaogeBob,190,HaogeBob,190,0,no
+36,198,HaogeBob,198,HaogeBob,198,0,no
+37,205,HaogeBob,205,HaogeBob,205,0,no
+38,212,HaogeBob,212,HaogeBob,212,0,no
+39,219,HaogeBob,219,HaogeBob,219,0,no
+40,225,HaogeBob,225,HaogeBob,225,0,no
+41,234,HaogeBob,234,HaogeBob,234,0,no
+42,242,HaogeBob,242,HaogeBob,242,0,no
+43,249,rolottr,249,rolottr,250,1,si
+44,256,rolottr,256,rolottr,257,1,si
+45,264,HaogeBob,264,HaogeBob,265,1,si
+46,272,HaogeBob,272,HaogeBob,272,0,no
+47,280,HaogeBob,280,HaogeBob,281,1,si
+48,288,HaogeBob,288,HaogeBob,289,1,si
+49,296,rolottr,296,rolottr minus 2 vertices,297,1,si
+50,305,HaogeBob,305,HaogeBob,306,1,si
+51,314,rolottr,314,rolottr,315,1,si
+52,322,rolottr,322,rolottr minus 1 vertices,323,1,si
+53,331,rolottr,331,rolottr,331,0,no
+54,339,rolottr,339,rolottr minus 1 vertices,340,1,si
+55,347,rolottr,347,rolottr,349,2,si
+56,355,rolottr,355,rolottr minus 1 vertices,359,4,si
+57,364,rolottr,364,rolottr,367,3,si
+58,373,rolottr,373,rolottr minus 1 vertices,376,3,si
+59,382,rolottr,383,Prop.C famC_ER5m1 minus 2 vertices,387,4,si
+60,392,rolottr,394,Prop.C famC_ER5m1 minus 1 vertices,395,1,si
+61,None,-,405,Prop.C famC_ER5m1,405,0,no
+62,None,-,416,Prop.C famC_q5 minus 1 vertices,416,0,no
+63,None,-,428,Prop.C famC_q5,428,0,no
+64,None,-,432,Prop.C famC_ER5ext_N32 minus 1 vertices,433,1,no
+65,None,-,437,Prop.C famC_ER5ext_N33 minus 2 vertices,437,0,no
+66,None,-,443,Prop.C famC_ER5ext_N34 minus 3 vertices,447,4,no
+67,None,-,450,Prop.B ex(33;C4),455,5,no
+68,None,-,458,Prop.C famC_ER5ext_N34 minus 1 vertices,464,6,no
+69,None,-,476,Prop.B ex(34;C4),474,-2,no
+70,None,-,478,(Prop.B ex(34;C4)) + vertex of degree 2,484,6,no

@@ -35,6 +35,7 @@ Author: Juan Beltran.
 | [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |
 | [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | queued | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
 | [#539](https://erdosproblemaday.com/problem/539) | [`erdos539/`](erdos539/) | queued | $h(14)=11$ por búsqueda exhaustiva exacta, y los dos tipos de conjuntos de 13 elementos con 10 cocientes |
+| [#576](https://erdosproblemaday.com/problem/576) | [`erdos576/`](erdos576/) | queued | cotas inferiores explícitas nuevas para $\mathrm{ex}(n;Q_3)$ en 16 valores de $n$ entre 43 y 60 |
 | [#589](https://erdosproblemaday.com/problem/589) | [`erdos589/`](erdos589/) | queued | $g(n)\ge g(\lfloor (n-1)/2\rfloor)+2$; por tanto $g(29)\ge 9$ y $g(41)\ge 10$ |
 | [#600](https://erdosproblemaday.com/problem/600) | [`erdos600/`](erdos600/) | queued | $e(13,3)=40$, con los cinco grafos extremales (uno es el grafo de Paley de orden 13) |
 | [#629](https://erdosproblemaday.com/problem/629) | [`erdos629/`](erdos629/) | queued | $n(19)\le 118\,060\,850$ por una recomposición de bloques ya publicados, y 16 pares $(a,b)$ explícitos nuevos que no bajan ninguna otra cota |

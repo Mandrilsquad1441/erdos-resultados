@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos576
+https://erdosproblemaday.com/problem/576
+https://erdosproblemaday.com/report/576
+https://erdosproblemaday.com/submission/1utu5k
+https://erdosproblemaday.com/submission/89b7rd
+https://oeis.org/A402951
+https://oeis.org/A006855
+https://github.com/HaogeBob/erdos576-cube
+https://github.com/rolottr/erdos-576-cube-turan-lower-bounds
+https://github.com/Aleznox/erdos-576
+https://github.com/davidbp87-droid/erdos-576-cube-exact-small

@@ -1,0 +1,90 @@
+Fri Dec 25 01:58:26 CET 2026
+== testigos (detector B, detector C, control G+e)
+n43_m250 | verB: PASS n=43 m=250 Q3-free (4-sets checked: 123410) | verC: PASS n=43 m=250 Q3-free | control added non-edge (12, 29): verB=Q3 FOUND verC=Q3 FOUND
+n44_m257 | verB: PASS n=44 m=257 Q3-free (4-sets checked: 135751) | verC: PASS n=44 m=257 Q3-free | control added non-edge (12, 22): verB=Q3 FOUND verC=Q3 FOUND
+n45_m265 | verB: PASS n=45 m=265 Q3-free (4-sets checked: 148995) | verC: PASS n=45 m=265 Q3-free | control added non-edge (11, 35): verB=Q3 FOUND verC=Q3 FOUND
+n47_m281 | verB: PASS n=47 m=281 Q3-free (4-sets checked: 178365) | verC: PASS n=47 m=281 Q3-free | control added non-edge (10, 43): verB=Q3 FOUND verC=Q3 FOUND
+n48_m289 | verB: PASS n=48 m=289 Q3-free (4-sets checked: 194580) | verC: PASS n=48 m=289 Q3-free | control added non-edge (10, 39): verB=Q3 FOUND verC=Q3 FOUND
+n49_m297 | verB: PASS n=49 m=297 Q3-free (4-sets checked: 211876) | verC: PASS n=49 m=297 Q3-free | control added non-edge (10, 35): verB=Q3 FOUND verC=Q3 FOUND
+n50_m306 | verB: PASS n=50 m=306 Q3-free (4-sets checked: 230300) | verC: PASS n=50 m=306 Q3-free | control added non-edge (9, 40): verB=Q3 FOUND verC=Q3 FOUND
+n51_m315 | verB: PASS n=51 m=315 Q3-free (4-sets checked: 249900) | verC: PASS n=51 m=315 Q3-free | control added non-edge (9, 31): verB=Q3 FOUND verC=Q3 FOUND
+n52_m323 | verB: PASS n=52 m=323 Q3-free (4-sets checked: 270725) | verC: PASS n=52 m=323 Q3-free | control added non-edge (9, 37): verB=Q3 FOUND verC=Q3 FOUND
+n54_m340 | verB: PASS n=54 m=340 Q3-free (4-sets checked: 316251) | verC: PASS n=54 m=340 Q3-free | control added non-edge (19, 50): verB=Q3 FOUND verC=Q3 FOUND
+n55_m349 | verB: PASS n=55 m=349 Q3-free (4-sets checked: 341055) | verC: PASS n=55 m=349 Q3-free | control added non-edge (19, 29): verB=Q3 FOUND verC=Q3 FOUND
+n56_m359 | verB: PASS n=56 m=359 Q3-free (4-sets checked: 367290) | verC: PASS n=56 m=359 Q3-free | control added non-edge (18, 46): verB=Q3 FOUND verC=Q3 FOUND
+n57_m367 | verB: PASS n=57 m=367 Q3-free (4-sets checked: 395010) | verC: PASS n=57 m=367 Q3-free | control added non-edge (18, 24): verB=Q3 FOUND verC=Q3 FOUND
+n58_m376 | verB: PASS n=58 m=376 Q3-free (4-sets checked: 424270) | verC: PASS n=58 m=376 Q3-free | control added non-edge (17, 57): verB=Q3 FOUND verC=Q3 FOUND
+n59_m387 | verB: PASS n=59 m=387 Q3-free (4-sets checked: 455126) | verC: PASS n=59 m=387 Q3-free | control added non-edge (17, 37): verB=Q3 FOUND verC=Q3 FOUND
+n60_m395 | verB: PASS n=60 m=395 Q3-free (4-sets checked: 487635) | verC: PASS n=60 m=395 Q3-free | control added non-edge (16, 53): verB=Q3 FOUND verC=Q3 FOUND
+ALL_OK=1
+
+== controles
+-- k2_join_2k5.txt
+PASS n=12 m=41 Q3-free (4-sets checked: 495)
+n=12 m=41 embeddings=0 copies=0.0
+-- k44.txt
+Q3 FOUND: X = 0 1 2 3 ; Y = 4 5 6 7 (y_i not matched to x_i)
+n=8 m=16 embeddings=1152 copies=24.0
+-- k44minus2.txt
+PASS n=8 m=11 Q3-free (4-sets checked: 70)
+n=8 m=11 embeddings=0 copies=0.0
+-- k7.txt
+PASS n=7 m=21 Q3-free (4-sets checked: 35)
+n=7 m=21 embeddings=0 copies=0.0
+-- k8.txt
+Q3 FOUND: X = 0 1 2 3 ; Y = 4 5 6 7 (y_i not matched to x_i)
+n=8 m=28 embeddings=40320 copies=840.0
+-- q3.txt
+Q3 FOUND: X = 0 3 5 6 ; Y = 7 4 2 1 (y_i not matched to x_i)
+n=8 m=12 embeddings=48 copies=1.0
+-- q3_planted30.txt
+Q3 FOUND: X = 5 8 20 23 ; Y = 11 27 19 22 (y_i not matched to x_i)
+n=30 m=60 embeddings=96 copies=2.0
+
+== grafos derivados de lo publicado (familia C, para la comparacion)
+PASS n=65 m=437 Q3-free (4-sets checked: 677040)
+PASS n=67 m=450 Q3-free (4-sets checked: 766480)
+PASS n=69 m=467 Q3-free (4-sets checked: 864501)
+PASS n=71 m=480 Q3-free (4-sets checked: 971635)
+PASS n=63 m=428 Q3-free (4-sets checked: 595665)
+PASS n=61 m=405 Q3-free (4-sets checked: 521855)
+PASS n=59 m=383 Q3-free (4-sets checked: 455126)
+PASS n=57 m=364 Q3-free (4-sets checked: 395010)
+PASS n=55 m=342 Q3-free (4-sets checked: 341055)
+PASS n=53 m=324 Q3-free (4-sets checked: 292825)
+PASS n=15 m=54 Q3-free (4-sets checked: 1365)
+PASS n=27 m=126 Q3-free (4-sets checked: 17550)
+PASS n=63 m=428 Q3-free (4-sets checked: 595665)
+PASS n=115 m=1018 Q3-free (4-sets checked: 6913340)
+
+== detector de la busqueda (anclado en aristas): comprobacion completa de cada testigo como semilla
+n=43 m=250 exit=0 (n=43 start m=250)
+n=44 m=257 exit=0 (n=44 start m=257)
+n=45 m=265 exit=0 (n=45 start m=265)
+n=47 m=281 exit=0 (n=47 start m=281)
+n=48 m=289 exit=0 (n=48 start m=289)
+n=49 m=297 exit=0 (n=49 start m=297)
+n=50 m=306 exit=0 (n=50 start m=306)
+n=51 m=315 exit=0 (n=51 start m=315)
+n=52 m=323 exit=0 (n=52 start m=323)
+n=54 m=340 exit=0 (n=54 start m=340)
+n=55 m=349 exit=0 (n=55 start m=349)
+n=56 m=359 exit=0 (n=56 start m=359)
+n=57 m=367 exit=0 (n=57 start m=367)
+n=58 m=376 exit=0 (n=58 start m=376)
+n=59 m=387 exit=0 (n=59 start m=387)
+n=60 m=395 exit=0 (n=60 start m=395)
+
+== coherencia: busqueda desde cero (q3ls3, 6 s por n) contra los valores exactos de A402951
+salida "n m ok":
+12 41 1
+13 45 1
+14 50 1
+15 55 1
+16 60 1
+17 65 1
+18 71 1
+19 76 1
+(A402951: 41 45 50 55 60 65 71 76)
+
+== grafos publicados (HaogeBob 36 + rolottr 13) con el detector B: 49 de 49 PASS
