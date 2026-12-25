@@ -1,0 +1,3 @@
+k=4: agreement with the public values (n<=43 and 47<=n<=49)
+witnesses recounted: file1 n<=62, file2 n<=64; both programs agree for n<=62
+35:1 36:2 37:3 38:4 39:5 40:6 41:7 42:8 43:9 44:9 45:9 46:9 47:10 48:11 49:12 50:13 51:15 52:15 53:16 54:16 55:18 56:19 57:19 58:20 59:20 60:21 61:21 62:22 63:23 64:24

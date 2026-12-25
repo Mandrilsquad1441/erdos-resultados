@@ -1,0 +1,64 @@
+1 0 monotone+witness
+2 0 monotone+witness
+3 0 monotone+witness
+4 0 monotone+witness
+5 0 monotone+witness
+6 0 monotone+witness
+7 0 monotone+witness
+8 0 monotone+witness
+9 0 monotone+witness
+10 0 monotone+witness
+11 0 monotone+witness
+12 0 monotone+witness
+13 0 monotone+witness
+14 0 monotone+witness
+15 0 monotone+witness
+16 0 monotone+witness
+17 0 monotone+witness
+18 0 monotone+witness
+19 0 monotone+witness
+20 0 monotone+witness
+21 0 monotone+witness
+22 0 monotone+witness
+23 0 monotone+witness
+24 0 monotone+witness
+25 0 monotone+witness
+26 0 monotone+witness
+27 0 monotone+witness
+28 0 monotone+witness
+29 0 monotone+witness
+30 0 monotone+witness
+31 0 monotone+witness
+32 0 monotone+witness
+33 0 monotone+witness
+34 0 monotone+witness
+35 1 excluded<=0 nodes=3521 sec=0.0
+36 2 excluded<=1 nodes=15508 sec=0.0
+37 3 excluded<=2 nodes=48552 sec=0.0
+38 4 excluded<=3 nodes=131282 sec=0.0
+39 5 excluded<=4 nodes=318170 sec=0.0
+40 6 excluded<=5 nodes=712399 sec=0.1
+41 7 excluded<=6 nodes=1491906 sec=0.1
+42 8 excluded<=7 nodes=2950929 sec=0.3
+43 9 excluded<=8 nodes=5559943 sec=0.7
+44 9 monotone+witness
+45 9 monotone+witness
+46 9 monotone+witness
+47 10 excluded<=9 nodes=1560060 sec=0.2
+48 11 excluded<=10 nodes=5775142 sec=0.7
+49 12 excluded<=11 nodes=14532084 sec=1.8
+50 13 excluded<=12 nodes=30014371 sec=4.1
+51 15 excluded<=14 nodes=220566202 sec=31.3
+52 15 monotone+witness
+53 16 excluded<=15 nodes=91911557 sec=12.8
+54 16 monotone+witness
+55 18 excluded<=17 nodes=470563287 sec=69.2
+56 19 excluded<=18 nodes=557350928 sec=82.5
+57 19 monotone+witness
+58 20 excluded<=19 nodes=293563956 sec=42.5
+59 20 monotone+witness
+60 21 excluded<=20 nodes=209508790 sec=30.0
+61 21 monotone+witness
+62 22 excluded<=21 nodes=168394910 sec=23.6
+63 23 excluded<=22 nodes=424336649 sec=61.5
+64 24 excluded<=23 nodes=824433949 sec=121.6

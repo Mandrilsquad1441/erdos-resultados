@@ -1,0 +1,4 @@
+census n=47 T=12: cost10:4 cost11:20 cost12:162
+census n=48 T=12: cost11:4 cost12:20
+census n=49 T=12: cost12:4
+census n=50 T=12:

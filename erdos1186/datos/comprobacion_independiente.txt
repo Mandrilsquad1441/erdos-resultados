@@ -1,0 +1,30 @@
+n=35 claimed=1 witness_count=1 exclusion(t=0)=none nodes=3521 -> OK
+n=36 claimed=2 witness_count=2 exclusion(t=1)=none nodes=17431 -> OK
+n=37 claimed=3 witness_count=3 exclusion(t=2)=none nodes=60324 -> OK
+n=38 claimed=4 witness_count=4 exclusion(t=3)=none nodes=176944 -> OK
+n=39 claimed=5 witness_count=5 exclusion(t=4)=none nodes=460064 -> OK
+n=40 claimed=6 witness_count=6 exclusion(t=5)=none nodes=1101487 -> OK
+n=41 claimed=7 witness_count=7 exclusion(t=6)=none nodes=2475488 -> OK
+n=42 claimed=8 witness_count=8 exclusion(t=7)=none nodes=5266008 -> OK
+n=43 claimed=9 witness_count=9 exclusion(t=8)=none nodes=10699646 -> OK
+n=44 claimed=9 witness_count=9 exclusion(t=-1)=by monotonicity nodes=0 -> OK
+n=45 claimed=9 witness_count=9 exclusion(t=-1)=by monotonicity nodes=0 -> OK
+n=46 claimed=9 witness_count=9 exclusion(t=-1)=by monotonicity nodes=0 -> OK
+n=47 claimed=10 witness_count=10 exclusion(t=9)=none nodes=19712418 -> OK
+n=48 claimed=11 witness_count=11 exclusion(t=10)=none nodes=38949679 -> OK
+n=49 claimed=12 witness_count=12 exclusion(t=11)=none nodes=72258645 -> OK
+n=50 claimed=13 witness_count=13 exclusion(t=12)=none nodes=129738021 -> OK
+n=51 claimed=15 witness_count=15 exclusion(t=14)=none nodes=390150756 -> OK
+n=52 claimed=15 witness_count=15 exclusion(t=-1)=by monotonicity nodes=0 -> OK
+n=53 claimed=16 witness_count=16 exclusion(t=15)=none nodes=657630312 -> OK
+n=54 claimed=16 witness_count=16 exclusion(t=-1)=by monotonicity nodes=0 -> OK
+n=55 claimed=18 witness_count=18 exclusion(t=17)=none nodes=1784524986 -> OK
+n=56 claimed=19 witness_count=19 exclusion(t=18)=none nodes=2878253992 -> OK
+n=57 claimed=19 witness_count=19 exclusion(t=-1)=by monotonicity nodes=0 -> OK
+n=58 claimed=20 witness_count=20 exclusion(t=19)=none nodes=4577668949 -> OK
+n=59 claimed=20 witness_count=20 exclusion(t=-1)=by monotonicity nodes=0 -> OK
+n=60 claimed=21 witness_count=21 exclusion(t=20)=none nodes=7200295555 -> OK
+n=61 claimed=21 witness_count=21 exclusion(t=-1)=by monotonicity nodes=0 -> OK
+n=62 claimed=22 witness_count=22 exclusion(t=21)=none nodes=11128267216 -> OK
+n=63 claimed=23 witness_count=23 exclusion(t=22)=none nodes=17241935778 -> OK
+n=64 claimed=24 witness_count=24 exclusion(t=23)=none nodes=26310889812 -> OK
