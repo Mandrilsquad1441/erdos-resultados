@@ -1,0 +1,30 @@
+segB n=32 N=88 rules=3 tasks=1652 top_nodes=58 mod=59 k=41
+task 49 52 4100 0 none
+task 44 48 48485 0 none
+task 40 51 7128 0 none
+task 37 49 20174 0 none
+task 34 56 8 0 none
+task 32 46 73822 0 none
+task 30 40 661923 0 none
+task 28 38 1207981 0 none
+task 26 40 637667 0 none
+task 24 46 72792 0 none
+task 22 56 3 0 none
+task 21 33 4129887 0 none
+task 19 49 9363 0 none
+task 18 29 9502294 0 none
+task 16 51 1752 0 none
+task 15 34 2457353 0 none
+task 14 18 70686639 0 none
+task 12 48 16816 0 none
+task 11 35 2165396 0 none
+task 10 23 30789255 0 none
+task 9 12 209155868 0 none
+task 7 52 357 0 none
+task 6 44 434129 0 none
+task 5 37 1636894 0 none
+task 4 31 8928360 0 none
+task 3 26 21452540 0 none
+task 2 22 31839004 0 none
+task 1 19 49779111 0 none
+RESULT none 32 88 nodes=445719159 sols=0 (PARTIAL: one residue class of tasks)

@@ -1,0 +1,8 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos357
+https://erdosproblemaday.com/problem/357
+https://erdosproblemaday.com/submission/2dvngq
+https://erdosproblemaday.com/submission/47dhm2
+https://oeis.org/A364132
+https://github.com/jartox11/erdos-mining/tree/main/problems/357
+https://github.com/techno-optimist/erdos-frontier-atlas/tree/main/certificates/erdos-357
+https://github.com/grigiq/erdos-357-upper-bound

@@ -22,9 +22,10 @@ Author: Juan Beltran.
 | [#236](https://erdosproblemaday.com/problem/236) | [`erdos236/`](erdos236/) | [bjmgbf](https://erdosproblemaday.com/submission/bjmgbf) | $f(n)$ para todo $n\le10^{12}$: máximo 25, y los menores $n$ con $f(n)=23,24,25$ |
 | [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | queued | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
 | [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
-| [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | queued | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
+| [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
 | [#338](https://erdosproblemaday.com/problem/338) | [`erdos338/`](erdos338/) | queued | una base de orden 3 con orden restringido 8, y bases periódicas de órdenes 4, 5 y 6 con órdenes restringidos 26, 39 y 47 |
 | [#354](https://erdosproblemaday.com/problem/354) | [`erdos354/`](erdos354/) | queued | el mayor entero no representable $G(\alpha,\beta)$ en todo el cuadrado $[14,15)\times[17,18)$, y el mínimo exacto de $G$ en 91 clases de partes enteras |
+| [#357](https://erdosproblemaday.com/problem/357) | [`erdos357/`](erdos357/) | queued | $A364132(32)=89$, es decir $f(87)=f(88)=31$ y $f(89)=32$ |
 | [#376](https://erdosproblemaday.com/problem/376) | [`erdos376/`](erdos376/) | queued | mapa exacto de décadas y de desiertos hasta $10^{2000}$, un desierto récord de 31 órdenes de magnitud y la menor solución por encima de $10^{10000}$ |
 | [#377](https://erdosproblemaday.com/problem/377) | [`erdos377/`](erdos377/) | queued | máximo exacto de $f(n)$ para $n\le 10^{11}$; nuevo maximizador $n=45\,775\,397\,187$ con $f(n)=1{,}19833\ldots$ |
 | [#386](https://erdosproblemaday.com/problem/386) | [`erdos386/`](erdos386/) | [qvasut](https://erdosproblemaday.com/submission/qvasut) | ninguna solución nueva con $3\le k\le 32$ y $n\le 10^{10}$ |
@@ -34,8 +35,6 @@ Author: Juan Beltran.
 | [#454](https://erdosproblemaday.com/problem/454) | [`erdos454/`](erdos454/) | [f7m54h](https://erdosproblemaday.com/submission/f7m54h) | récords exactos de $M_n=f(n)-2p_n$ para todo $n\le 2\cdot10^{10}$ (tres récords nuevos: 298, 314 y 388) |
 | [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |
 | [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | queued | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
-| [#539](https://erdosproblemaday.com/problem/539) | [`erdos539/`](erdos539/) | queued | $h(14)=11$ por búsqueda exhaustiva exacta, y los dos tipos de conjuntos de 13 elementos con 10 cocientes |
-| [#576](https://erdosproblemaday.com/problem/576) | [`erdos576/`](erdos576/) | queued | cotas inferiores explícitas nuevas para $\mathrm{ex}(n;Q_3)$ en 16 valores de $n$ entre 43 y 60 |
 | [#589](https://erdosproblemaday.com/problem/589) | [`erdos589/`](erdos589/) | queued | $g(n)\ge g(\lfloor (n-1)/2\rfloor)+2$; por tanto $g(29)\ge 9$ y $g(41)\ge 10$ |
 | [#600](https://erdosproblemaday.com/problem/600) | [`erdos600/`](erdos600/) | queued | $e(13,3)=40$, con los cinco grafos extremales (uno es el grafo de Paley de orden 13) |
 | [#629](https://erdosproblemaday.com/problem/629) | [`erdos629/`](erdos629/) | queued | $n(19)\le 118\,060\,850$ por una recomposición de bloques ya publicados, y 16 pares $(a,b)$ explícitos nuevos que no bajan ninguna otra cota |

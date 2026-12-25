@@ -1,0 +1,10 @@
+n 10 N<= 21 total solutions 107
+n 11 N<= 24 total solutions 265
+n 12 N<= 27 total solutions 428
+n 13 N<= 28 total solutions 68
+n 14 N<= 32 total solutions 324
+n 15 N<= 33 total solutions 25
+n 16 N<= 36 total solutions 35
+n 17 N<= 39 total solutions 48
+n 18 N<= 41 total solutions 10
+cases 155 bad 0

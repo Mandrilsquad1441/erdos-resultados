@@ -1,0 +1,7 @@
+22:01:32 start 32 87
+22:09:06 switched to segQ2L (same rules, table sharing); resuming 87
+22:09:06 start 32 87
+22:40:09 end 32 87: RESULT none 32 87 nodes=29398045857 sols=0
+22:40:09 start 32 88
+23:50:06 end 32 88: RESULT none 32 88 nodes=49853389572 sols=0
+23:50:06 start 32 89
