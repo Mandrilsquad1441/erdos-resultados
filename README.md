@@ -14,7 +14,7 @@ Author: Juan Beltran.
 | problem | folder | submission | result (title of the write-up, in Spanish) |
 |---|---|---|---|
 | [#23](https://erdosproblemaday.com/problem/23) | [`erdos23/`](erdos23/) | queued | una familia explícita con $a(5m+2)\ge m^2+1$; los blow-ups de $C_5$ no son extremales para ningún $n\equiv 2 \pmod 5$, $n\ge 12$ |
-| [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | [b8n53t](https://erdosproblemaday.com/submission/b8n53t) | $a(28)=258$ exacto, es decir $q(N)$ exacto hasta $N=259$ (la tabla exacta pública llega a $N=258$) |
+| [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | [b8n53t](https://erdosproblemaday.com/submission/b8n53t) | $a(28)=258$ y $a(29)=280$ exactos, es decir $q(N)$ exacto hasta $N=281$ (la tabla exacta pública llega a $N=258$) |
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
 | [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
 | [#112](https://erdosproblemaday.com/problem/112) | [`erdos112/`](erdos112/) | queued | $k(11,3)\ge 79$ y los máximos exactos de los circulantes para $n=10$ y $n=11$ (67 y 78) |
@@ -67,7 +67,7 @@ Author: Juan Beltran.
 | [#665](https://erdosproblemaday.com/problem/665) | [`erdos665/`](erdos665/) | queued | $f(n)$ en las ventanas sin plano proyectivo: exacto en $32\le n\le 41$ y en 13 de los 18 valores de $92\le n\le 109$ |
 | [#675](https://erdosproblemaday.com/problem/675) | [`erdos675/`](erdos675/) | [map8e6](https://erdosproblemaday.com/submission/map8e6) | Erdős #675 (pregunta sobre los libres de cuadrados): el menor desplazamiento $T(N)$ exacto para $289\le N\le 960$ (OEIS A401757) |
 | [#681](https://erdosproblemaday.com/problem/681) | [`erdos681/`](erdos681/) | [74swvv](https://erdosproblemaday.com/submission/74swvv) | ocho excepciones nuevas entre $2\cdot10^{13}$ y $4{,}14\cdot10^{13}$, con certificado completo, y recuentos exhaustivos en tres ventanas nuevas |
-| [#684](https://erdosproblemaday.com/problem/684) | [`erdos684/`](erdos684/) | queued | $f(n)\le(3{,}6952+o(1))(\log n)^2$, mejorando la constante $24/(\pi^2-6)\approx6{,}2022$ |
+| [#684](https://erdosproblemaday.com/problem/684) | [`erdos684/`](erdos684/) | [s5b3wv](https://erdosproblemaday.com/submission/s5b3wv) | $f(n)\le(3{,}6952+o(1))(\log n)^2$, mejorando la constante $24/(\pi^2-6)\approx6{,}2022$ |
 | [#688](https://erdosproblemaday.com/problem/688) | [`erdos688/`](erdos688/) | [33p8j8](https://erdosproblemaday.com/submission/33p8j8) | $L(n)$ exacto para $230\le n\le 300$; el primer $n$ con $L(n)\ge 5$ es $n=239$ |
 | [#693](https://erdosproblemaday.com/problem/693) | [`erdos693/`](erdos693/) | queued | huecos máximos exactos $a_k(n)$ con una criba incremental — $k=2$ hasta $n=400\,000$, $k=3$ hasta $5000$, $k=4$ hasta $600$, $k=5$ hasta $160$ |
 | [#695](https://erdosproblemaday.com/problem/695) | [`erdos695/`](erdos695/) | [gzjtp3](https://erdosproblemaday.com/submission/gzjtp3) | cadenas de primos que bajan las cotas superiores de $M_{24}$, $M_{26}$, $M_{27}$ y $M_{28}$, y primeras cotas para $M_{29}$ y $M_{30}$ |
