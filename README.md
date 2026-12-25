@@ -28,7 +28,6 @@ Author: Juan Beltran.
 | [#376](https://erdosproblemaday.com/problem/376) | [`erdos376/`](erdos376/) | queued | mapa exacto de décadas y de desiertos hasta $10^{2000}$, un desierto récord de 31 órdenes de magnitud y la menor solución por encima de $10^{10000}$ |
 | [#377](https://erdosproblemaday.com/problem/377) | [`erdos377/`](erdos377/) | queued | máximo exacto de $f(n)$ para $n\le 10^{11}$; nuevo maximizador $n=45\,775\,397\,187$ con $f(n)=1{,}19833\ldots$ |
 | [#386](https://erdosproblemaday.com/problem/386) | [`erdos386/`](erdos386/) | [qvasut](https://erdosproblemaday.com/submission/qvasut) | ninguna solución nueva con $3\le k\le 32$ y $n\le 10^{10}$ |
-| [#417](https://erdosproblemaday.com/problem/417) | [`erdos417/`](erdos417/) | [wbnzj7](https://erdosproblemaday.com/submission/wbnzj7) | $V'(x)$ exacto hasta $10^{10}$ y extremos exactos de $V(x)/V'(x)$ en cada década hasta $10^{10}$ |
 | [#423](https://erdosproblemaday.com/problem/423) | [`erdos423/`](erdos423/) | queued | los enteros omitidos por la sucesión de Hofstadter, lista exacta de $2^{42}$ a $2^{44}$ |
 | [#428](https://erdosproblemaday.com/problem/428) | [`erdos428/`](erdos428/) | queued | el cociente de dos testigos $R(H)$ del informe, exacto hasta $H=10^7$, y una cota inferior $R(H)\ge(e^\gamma-o(1))\log\log H/\log H$ |
 | [#454](https://erdosproblemaday.com/problem/454) | [`erdos454/`](erdos454/) | [f7m54h](https://erdosproblemaday.com/submission/f7m54h) | récords exactos de $M_n=f(n)-2p_n$ para todo $n\le 2\cdot10^{10}$ (tres récords nuevos: 298, 314 y 388) |
