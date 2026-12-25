@@ -14,6 +14,7 @@ Abajo $x=m_1+1$, $y=m_2+1$, y siempre $k_1>k_2\ge4$ (lema 1).
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026)
 
+- **Envío `pe4p8w` de este sitio** (backlands420, 25-12-2026, PARTIAL; revisado después de escribir esto): es la búsqueda hasta $10^{55}$ del repositorio de backlands420 citado abajo; el árbitro la reprodujo hasta $10^{38}$. Mis igualdades coinciden con las suyas hasta $10^{55}$; lo nuevo de este envío es el tramo $(10^{55},10^{80}]$.
 - **Página y análisis del sitio** (/problem/388 y /day/388-consecutive-product-equality): finitud para cada par fijo de longitudes distintas (Bilu–Tichy, Beukers–Shorey–Tijdeman, Kulkarni–Sury) y para cada razón fija $k_1/k_2$; búsqueda exacta con longitudes 4–20 y términos hasta $10^7$, y longitudes 4–100 con términos hasta $10^5$.
 - **Envío by69ks** (N. F. Martini, repositorio `rolottr/erdos-388-consecutive-products`): teoremas en Lean (entre ellos $k_1>k_2$ y diez pares resueltos) y una búsqueda en C de todos los bloques con $k_1\ge5$ y producto $\le10^{36}$.
 - **`backlands420/erdos-388-equal-block-products-1e55`** (GitHub, 24-12-2026; no figura entre los envíos del sitio): búsqueda completa de todos los pares de bloques de longitudes $k_1>k_2\ge4$ con producto común $\le10^{55}$, por mezcla ordenada de los productos con GMP; un segundo programa la repite hasta $10^{50}$. **Es la cota pública más alta que encontré.** Su lista de igualdades hasta $10^{55}$ (50 líneas, 1 disjunta) coincide exactamente con la mía en ese tramo.

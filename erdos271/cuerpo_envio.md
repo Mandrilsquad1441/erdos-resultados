@@ -14,6 +14,7 @@ de modo que $y$ acotado equivale a $a=\Theta(n^2/\log n)$.
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envíos `dqkrq4` (thealex9817) y `dt5vlz` (D. Balsa) de este sitio** (24-12-2026, VERIFIED el 25-12-2026; revisados después de escribir esto): $a_0,\dots,a_{200000}$ de $S(0,4)$, con $a_{200000}=1\,333\,042\,839$. Coinciden con mis términos; lo nuevo de este envío empieza por encima de los $2\,068\,909$ términos de Kok.
 - **OEIS A005487**: b-file $a_0,\dots,a_{10000}$.
 - **Sothanaphan**, arXiv:2512.11983 (12-12-2025): 20 000 términos. Conjetura que $\Theta(k^2/\log k)$ vale como cota superior pero falla por abajo: los valles bajarían como $\Omega(k^{2-\delta})$ con $\delta\approx0{,}1$, y los picos encajarían con $k^2/\log k$.
 - **Informe del sitio** (/report/271, 28-07-2026): $a_0,\dots,a_{20000}$ certificados en los dos sentidos, con SHA-256 `845d8b86…7923`.

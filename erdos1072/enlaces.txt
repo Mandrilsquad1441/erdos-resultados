@@ -7,3 +7,4 @@ https://github.com/backlands420/erdos-1072-f-values-1e7
 https://arxiv.org/abs/1310.2691
 https://oeis.org/A073944
 https://oeis.org/A154554
+https://erdosproblemaday.com/submission/zn4yx6

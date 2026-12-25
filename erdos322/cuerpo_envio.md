@@ -15,6 +15,7 @@ Siempre $u(n)\le r(n)\le 24\,u(n)$. Escribo $M_u(X)=\max_{n\le X}u(n)$, $M_r(X)=
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026)
 
+- **Envío `zbiwts` de este sitio** (D. Balsa, 24-12-2026, VERIFIED el 25-12-2026; revisado después de escribir esto): es el censo hasta $10^{10}$ del repositorio de Balsa citado abajo. Mis valores coinciden en ese tramo; lo nuevo de este envío empieza por encima de $10^{10}$.
 - **Este sitio:** un solo envío sobre #322 (qb4529, F. L. Villarreal Villón, PARTIAL), sobre ternas polinómicas para $k=3$; el informe /report/322 está marcado SKIPPED. MathMining solo tiene esa fila.
 - **Resultados teóricos:** para $k=3$, Mahler (1936) da $\gg n^{1/12}$ representaciones para infinitos $n$; para todo $k\ge3$, Erdős y Chowla dan $1_A^{(k)}(n)>\exp(c_k\log n/\log\log n)$ para infinitos $n$. Para $k\ge4$ las dos preguntas siguen abiertas (wiki de plasma-ai/erdos, E0322).
 - **David Balsa**, repositorio `davidbp87-droid/erdos-322-r4-census-1e10` (24-12-2026): censo exacto de $u$ y $r$ para $n\le10^{10}$, con totales, histograma de $u$, $f(m)$ para $m\le15$ (ningún $n\le10^{10}$ con $u(n)=14$), $M_u(10^{10})=15$, $M_r(10^{10})=360$ en $n=9\,237\,977\,154$ y la lista de todos los $n\le10^{10}$ con $u(n)\ge8$. Lo reproduzco entero (comprobación 2).

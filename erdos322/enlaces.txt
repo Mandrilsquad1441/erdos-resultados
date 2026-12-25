@@ -11,3 +11,4 @@ https://oeis.org/A374696
 https://oeis.org/A025456
 https://github.com/flost21/erdos-322-review
 https://github.com/plasma-ai/erdos/blob/main/wiki/problems/diophantine_problems/E0322/_index.md
+https://erdosproblemaday.com/submission/zbiwts

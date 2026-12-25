@@ -6,3 +6,4 @@ https://github.com/davidbp87-droid/erdos-913-distinct-exponents-census
 https://github.com/rolottr/erdos-913-distinct-exponents-1e16
 https://oeis.org/A359747
 https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/913.lean
+https://erdosproblemaday.com/submission/v78rxe

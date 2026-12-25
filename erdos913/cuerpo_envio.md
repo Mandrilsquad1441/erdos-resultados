@@ -16,6 +16,7 @@ $\omega(n(n+1))$ es el número de primos distintos de $n(n+1)$. Un número es *p
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envío `v78rxe` de este sitio** (Aleznox, 24-12-2026, VERIFIED el 25-12-2026; revisado después de escribir esto): $C(10^{12})=46\,992$, el mismo valor que gaa9jo. Mis valores coinciden; lo nuevo de este envío empieza por encima de $10^{16}$.
 - **Envío `zfxxc6` de este sitio** (N. F. Martini, 24-12-2026, VERIFIED el 25-12-2026; revisado después de escribir esto): es el censo de rolottr hasta $10^{16}$ citado abajo, con $C(10^{16})=2\,099\,547$. Mis valores coinciden; lo nuevo de este envío empieza por encima de $10^{16}$.
 - **Informe del sitio** (/report/913, 28-07-2026):
   - $C(10^8)=1469$, con el reparto por $\omega$;

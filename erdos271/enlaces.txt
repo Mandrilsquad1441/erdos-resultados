@@ -10,3 +10,5 @@ https://github.com/davidbp87-droid/erdos-271-stanley-s04-a200000
 https://github.com/przchojecki/agentic-erdos/blob/main/notes/ep271.md
 https://arxiv.org/abs/1408.1940
 https://arxiv.org/abs/1101.0022
+https://erdosproblemaday.com/submission/dqkrq4
+https://erdosproblemaday.com/submission/dt5vlz

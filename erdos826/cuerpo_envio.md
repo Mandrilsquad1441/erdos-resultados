@@ -12,6 +12,7 @@ y $D(M)=\max_{m\le M}\tau(m)$. La pregunta es si $A_C$ es infinito para algún $
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envíos `guamma` y `qyr765` de este sitio** (backlands420, 24-12-2026, PARTIAL; revisados después de escribir esto): son los dos censos de backlands420 citados abajo (constante $2$ hasta $10^{12}$ y constante $3$ hasta $10^{11}$). **Envío `u5md8s`** (Aleznox, VERIFIED): constante $2$ hasta $10^{11}$, los mismos diez números. Mis valores coinciden con todos ellos; lo nuevo de este envío es la constante $3$ por encima de $10^{11}$.
 - **Envío `h2bhyp` de este sitio** (Javi Lopez, 25-12-2026, PARTIAL; revisado después de escribir esto): resultados de criba sobre cuántos $n$ cumplen $\tau(n+h)\le C|h|^{e\log2}\cdots$ para todo $h$. Es teórico y no da listas finitas, así que no se solapa con la lista exacta de este envío.
 - **Informe del sitio** (/report/826, 28-07-2026): $A_2\cap[1,10^9]=\{1,2,4,6,12,36,60,72,420,4062240\}$, un criterio de corte para «todo $k$» y la obstrucción de los pares de primos $(q,2q-1)$.
 - **backlands420/erdos-826-sharp-census-1e12** (GitHub, 24-12-2026): $A_2\cap[1,10^{12}]$ son los mismos diez números, con tablas de supervivientes por cuartos. **Ya público.**

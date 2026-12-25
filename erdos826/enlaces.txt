@@ -5,3 +5,6 @@ https://github.com/backlands420/erdos-826-sharp-census-1e12
 https://oeis.org/A002182
 https://oeis.org/A002183
 https://arxiv.org/abs/2604.15042
+https://erdosproblemaday.com/submission/guamma
+https://erdosproblemaday.com/submission/qyr765
+https://erdosproblemaday.com/submission/u5md8s

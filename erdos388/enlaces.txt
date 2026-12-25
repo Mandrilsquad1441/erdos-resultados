@@ -9,3 +9,4 @@ https://arxiv.org/abs/2612.14525
 https://zenodo.org/records/25108161
 https://oeis.org/A163263
 https://oeis.org/A064224
+https://erdosproblemaday.com/submission/pe4p8w

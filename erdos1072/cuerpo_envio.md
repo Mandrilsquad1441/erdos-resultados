@@ -10,6 +10,7 @@ Para un primo $p$, $f(p)=\min\{n\ge1:\ p\mid n!+1\}$. Por el teorema de Wilson, 
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envío `zn4yx6` de este sitio** (backlands420, 24-12-2026, PARTIAL; revisado después de escribir esto): es la tabla hasta $10^7$ del repositorio de backlands420 citado abajo. Lo nuevo de este envío empieza por encima de $10^7$.
 - **Informe del sitio** (/report/1072): $f(p)$ para todo $p\le5\cdot10^5$, con el SHA-256 de la tabla «p,f» y una tabla de recuentos; la reflexión de Wilson (lema 1) y la separación del extremo, $f(p)=p-1$ o $p-f(p)\ge L(p)+1\sim\log p/\log\log p$.
 - **Bitmatico** (envío hs8nb3, VERIFIED; Zenodo 25578344): tabla hasta $10^6$ con su SHA-256, y una cota inferior para $\#\{p\le Y: f(p)<cp\}$ si $c>1/(1+9\log2)$.
 - **Yi Yu** (Zenodo 25015701, 09-12-2026): $f(p)$ para todo $p\le10^7$ (664 579 primos, 235 289 con $f(p)=p-1$) y la **fórmula de media pasada** que uso aquí (corolario del lema 1).
