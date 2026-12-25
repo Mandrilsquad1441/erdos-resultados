@@ -12,6 +12,7 @@ Erdős (con Graham, Ruzsa y Straus) pregunta si existe $C$ con $f(n)\le C$ para 
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envío `e79wao` de este sitio** (David Balsa, 25-12-2026, VERIFIED; revisado después de escribir esto): $\max_{n\le10^9}f(n)=f(3250)$. Coincide con mi cálculo y hace público el tramo $(10^8,10^9]$ (donde no hay récords); lo nuevo de este envío empieza en $10^9$: el maximizador $n=45\,775\,397\,187$ y los récords hasta $10^{11}$.
 - **Informe del sitio** (/report/377, 28-07-2026): $\max_{n\le10^8}f(n)=f(3250)=1{,}1792429057944813969965\ldots$, máximo único. El mayor valor fuera de $3250$ es el de $n=19\,723\,377$. Las posiciones de los récords de $W$ hasta $10^8$ son $3,7,9,10,27,120,121,255,364,756,3160,3250$. Usa el mismo certificado entero que uso aquí (lema 1).
 - **Envío de Javi Lopez** (/submission/7bd8ga, VERIFIED, 23-12-2026; repositorio Javilop/erdos-377-prime-windows). Para cada $\varepsilon>0$, como mucho $O_\varepsilon(X^\varepsilon)$ enteros $n\le X$ cumplen $f(n)>1{,}184024400$. Además, la parte de $f(n)$ con $p>\log n$ tiende a $\gamma_0$. Su artículo cita $f(3250)$ hasta $10^8$ como el máximo conocido y no da ningún $n$ concreto por encima de $1{,}184024400$.
 - **Mori** (Zenodo 10.5281/zenodo.24242760, 15-11-2026) prueba $f(n)\le5\log\log\log n+O(1)$. Sus programas (zenodo.24242366) solo evalúan $f$ en cinco $n\le10^7$. El comentario de ElonSG (repositorio lean4human/…NondividingPrimeReciprocalsAreUniformlyBounded, issue 2) es analítico, sin cálculos.

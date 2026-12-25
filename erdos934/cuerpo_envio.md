@@ -12,6 +12,7 @@ y un grafo $t$-admisible con grado máximo $\le\Delta$ y $M$ aristas certifica $
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envío `8dk66s` de este sitio** (N. F. Martini, 25-12-2026, VERIFIED; revisado después de escribir esto): $h_4(d)$ y $h_6(d)$ cuando $d-1$ es potencia de primo, borrando aristas en cuadrángulos y hexágonos generalizados. No cubre $\Delta=7$ ni $\Delta=11$ ($6$ y $10$ no son potencias de primo), que son los casos de este envío.
 - **CCJK22** (arXiv:2103.11898): $h_t(\Delta)\le\frac32\Delta^t+1$; para $\Delta-1=q$ potencia de primo, los grafos de incidencia del plano proyectivo, del cuadrángulo $W(q)$ y del hexágono $H(q)$ (con una arista subdividida) dan las cotas inferiores clásicas para $t=3,4,6$.
 - **KMP26** (arXiv:2607.02698): $h_3(4)\ge71$ ($O_4$), $h_3(15)\ge3796$, $\liminf h_3(\Delta)/\Delta^3\ge253/225$. **CvBK26** (arXiv:2608.03965): $h_t(\Delta)\ge(1-o(1))\Delta^t$, asintótico, con $q$ potencia de primo.
 - **Josepho** (envío 89xnh8 de este sitio, VERIFIED): para $\Delta=q+1$, $h_3(\Delta)\ge\Delta^3-\Delta^2+\Delta+\lfloor\Delta/2\rfloor+1$ (borrar $\lfloor\Delta/2\rfloor$ banderas del plano y añadir un vértice).

@@ -16,6 +16,7 @@ Llamo *meseta* a cada intervalo $[m_i,\,m_{i+1}-1]$ entre dos $m$ consecutivos c
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envíos `3hjfio` y `73g6qq` de este sitio** (David Balsa y thealex9817, VERIFIED el 25-12-2026; revisados después de escribir esto): solo $x^2+1$, hasta $10^8$ (el repositorio de Balsa que cito abajo) y hasta $10^6$. No reclamo nada de esos tramos.
 - **Informe del sitio** (/report/976, 29-07-2026). Teoría: la mejor cota general es la de Tenenbaum, $F_f(x)>x\exp((\log x)^\alpha)$ para todo $\alpha<2-\log4$; hay potencias $x^{1+c}$ para familias concretas (Heath-Brown e Irving para $x^3+2$, Ermoshin para cúbicas mónicas, Pascadi y Grimmelt–Merikoski para $x^2+1$, entre otras). Cálculo: factorización exacta de $m^2+1$ para $m\le10^6$, con seis constantes exactas $c_{x^2+1}(A,B)$: en $[2,9]$ y en $[10^k,10^{k+1}]$ para $1\le k\le5$. En particular $F_{x^2+1}(n)\ge0{,}998112594359576\,n^2$ en $[10^5,10^6]$. También da 54 111 récords hasta $10^6$ y la meseta más larga, $[840904,841115]$.
 - **Envíos del sitio:** ninguno sobre #976. **MathMining** (data.json de hoy, 1416 filas): ninguna fila sobre #976.
 - **plasma-ai/erdos** (wiki E0976 y sus 9 páginas de reclamaciones: Heath-Brown, Irving, de la Bretèche, Dartyge–Maynard, Carella, Pascadi, Grimmelt–Merikoski, Ermoshin y Bhalla): todo es teoría; no hay ningún cálculo de $F_f(n)$.

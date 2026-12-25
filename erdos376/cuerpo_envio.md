@@ -10,6 +10,7 @@ Erdős #376 (Graham): ¿hay infinitos $n$ con $\binom{2n}{n}$ coprimo con $105$?
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envío `c7aa8p` de este sitio** (N. F. Martini, 24-12-2026, PARTIAL el 25-12-2026; revisado después de escribir esto): los recuentos hasta $10^{200}$ y la exclusión con 11 hasta $10^{1000}$ del repositorio de rolottr citado abajo. Ya los trato como públicos; lo nuevo de este envío está por encima de $3^{600}$ y, para el primo 11, por encima de $10^{1000}$.
 - **OEIS A030979**: b-file de J. Croom, completo hasta $10^{100}$ (14 274 términos con el $0$).
 - **Informe del sitio** (/report/376, 28-07-2026): la misma lista hasta $10^{100}$, $A(10^{100})=14\,273$. Sin envíos de usuarios en /problem/376 (comprobado hoy).
 - **farev/Matematica** (GitHub, `conjectures/graham-105`, 14-08-2026): censo completo por debajo de $3^{600}\approx1{,}87\cdot10^{286}$ (585 823 270 términos), recuentos $G(3^k)$, la observación de que $[3^{474},3^{530})$ no contiene soluciones (unos 26,7 órdenes de magnitud) y que $0,1,3160$ son las únicas soluciones coprimas además con 11 por debajo de $3^{600}$. **Es el censo público más extenso que encontré.**
