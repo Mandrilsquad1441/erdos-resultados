@@ -65,6 +65,7 @@ Author: Juan Beltran.
 | [#1065](https://erdosproblemaday.com/problem/1065) | [`erdos1065/`](erdos1065/) | queued | recuentos exactos de $\mathcal A_1$ y $\mathcal A_2$ en seis ventanas $(10^k,\,10^k+10^9]$, $k=13,\dots,18$ |
 | [#1072](https://erdosproblemaday.com/problem/1072) | [`erdos1072/`](erdos1072/) | queued | $f(p)$ exacto para todo primo $p\le3\cdot10^7$ |
 | [#1086](https://erdosproblemaday.com/problem/1086) | [`erdos1086/`](erdos1086/) | queued | cotas inferiores explícitas de $g(n)$ para $17\le n\le 30$ y máximos exactos sobre todos los subconjuntos de las rejillas $5\times5$ y $5\times6$ |
+| [#1088](https://erdosproblemaday.com/problem/1088) | [`erdos1088/`](erdos1088/) | queued | primeras cotas inferiores explícitas en el plano para cinco, seis y siete puntos: $f_2(5)\ge 25$, $f_2(6)\ge 38$, $f_2(7)\ge 62$ |
 | [#1100](https://erdosproblemaday.com/problem/1100) | [`erdos1100/`](erdos1100/) | queued | Erdős #1100 (iii): nuevas cotas inferiores $g(14)\ge 1020$, $g(15)\ge 1622$, $g(16)\ge 2638$, $g(17)\ge 4166$, con certificados de pesos enteros |
 | [#1104](https://erdosproblemaday.com/problem/1104) | [`erdos1104/`](erdos1104/) | [eqz2r9](https://erdosproblemaday.com/submission/eqz2r9) | $f(42)=6$, $h_3(7)\ge 43$ y $h_3(8)\ge 54$ con un lema de Ramsey de una línea |
 | [#1107](https://erdosproblemaday.com/problem/1107) | [`erdos1107/`](erdos1107/) | queued | para $r=3$ no hay más excepciones hasta $10^{13}$, y para $r=4$ no las hay hasta $10^{12}$ |

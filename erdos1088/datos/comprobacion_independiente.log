@@ -1,0 +1,11 @@
+# comprobacion independiente (Claude Opus 5.5): subconjuntos arcoiris por tamano
+## ./comprobacion 5 datos/W5.txt
+points 24 distinct distances 10; rainbow subsets by size: 1:24 2:276 3:1527 4:1468 5:0
+## ./comprobacion 4 2
+points 19 distinct distances 8; rainbow subsets by size: 1:19 2:171 3:678 4:228
+## ./comprobacion 6 3
+points 37 distinct distances 15; rainbow subsets by size: 1:37 2:666 3:6318 4:18690 5:4512 6:0
+## ./comprobacion 7 4
+points 61 distinct distances 23; rainbow subsets by size: 1:61 2:1830 3:31314 4:237810 5:398928 6:38928 7:0
+## ./comprobacion 8 5
+points 91 distinct distances 34; rainbow subsets by size: 1:91 2:4095 3:109818 4:1538034 5:7468212 6:6415692 7:341964 8:204
