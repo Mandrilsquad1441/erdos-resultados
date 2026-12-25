@@ -25,6 +25,7 @@ Uso cinco particiones $\mathbb F_{61}\setminus\{0,1\}=U_i\sqcup W_i$, $i=0,\dots
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026, 11:00–12:30 CET)
 
+- **Envío fg7ew5 de Josep Tormo Costa** (25-12-2026, PARTIAL; lo vi después de escribir esto): una clase estructural, la de los conjuntos de suma cero cuyos subconjuntos minimales de suma cero tienen a lo sumo 3 elementos, en grupos abelianos sin 2-torsión. No trata ningún primo concreto ni $p=61$.
 - **Literatura.** Las referencias salen de la página E0475 de la wiki plasma-ai/erdos y de la lista del repositorio de rolottr:
   - Bode–Harborth (2005): $|A|\ge p-2$.
   - Hicks–Ollis–Schmitt (2018): $|A|=p-3$.

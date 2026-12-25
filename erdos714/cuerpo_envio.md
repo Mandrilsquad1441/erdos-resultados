@@ -1,8 +1,8 @@
-# Erdős #714: $\mathrm{ex}(2r+4;K_{r,r})$ exacto para $6\le r\le 12$ (en particular $\mathrm{ex}(16;K_{6,6})=100$) y nueve casillas exactas más con $n=2r+5,\,2r+6,\,2r+7$
+# Erdős #714: $\mathrm{ex}(2r+4;K_{r,r})$ exacto para $r=10,11,12$, $\mathrm{ex}(23;K_{9,9})=226$ y $\mathrm{ex}(20;K_{7,7})=160$ (y confirmación independiente de once casillas de Bitmatico)
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos714 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
-**Tipo:** resultado parcial, computacional, en el régimen finito $n=2r+h$ con $h$ pequeño. **No** dice nada sobre la pregunta asintótica ($r$ fijo, $n\to\infty$). Cierra el caso $r=6$ que el envío i2q9oj (David Balsa, 24-12-2026) dejó entre 100 y 101, y continúa la fila $n=2r+4$ y las filas siguientes.
+**Tipo:** resultado parcial, computacional, en el régimen finito $n=2r+h$ con $h$ pequeño. **No** dice nada sobre la pregunta asintótica ($r$ fijo, $n\to\infty$). Continúa la fila $n=2r+4$ hasta $r=12$ y añade una casilla con $h=5$ y otra con $h=6$. Las otras once casillas de mi tabla ya las había publicado Bitmatico (envío rswnjb); en ellas mis valores y recuentos coinciden con los suyos.
 
 ## 1. Enunciado y notación
 
@@ -14,6 +14,7 @@ Un grafo extremal de $\mathrm{ex}$ es el complementario de un $H$ $r$-unido con 
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026)
 
+- **Bitmatico, envío rswnjb** (24-12-2026, VERIFIED el 25-12; Zenodo 10.5281/zenodo.25608696; lo vi después de escribir esto). Publica nueve valores exactos con $5\le r\le9$ y $2r+4\le n\le2r+7$, con sus recuentos de grafos extremales. Publica además 73, 84 y 100, que ya estaban en el registro de su primer paquete (Zenodo 25545932, público desde el 22-12-2026). Son 11 de mis 16 casillas: $(r,h)=(6,4)$, $(7,4)$, $(8,4)$, $(9,4)$, $(5,5)$, $(6,5)$, $(7,5)$, $(8,5)$, $(5,6)$, $(6,6)$ y $(5,7)$. Mis valores coinciden en todas, y también mis recuentos donde él los da. No reclamo ninguna de ellas.
 - **$h\le1$:** informe de este sitio (/report/714, 28-07-2026).
 - **$h=2$ ($n=2r+2$), todo $r$:** backlands420 (kqf535), jartox11 (pmfrqk) y Fernando Moreno Ruiz (vrh5jp), todos del 22-12-2026.
 - **$h=3$ ($n=2r+3$), todo $r\ge3$:** backlands420 (799mma). Fernando Moreno Ruiz (275juv) da los valores para $r\le8$ y el número de grafos extremales para $r=2,\dots,7$: 5, 3, 23, 22, 5, 645. Bitmatico (Zenodo 10.5281/zenodo.25545931, 22-12-2026) da otra prueba de las fórmulas de $h=2$ y $h=3$.
@@ -24,32 +25,32 @@ Un grafo extremal de $\mathrm{ex}$ es el complementario de un $H$ $r$-unido con 
 
 ## 3. Resultados
 
-### Resultado (d): valores exactos nuevos
+### Resultado (d): valores exactos (en negrita, los nuevos; † = ya publicado por Bitmatico, rswnjb)
 
 | $r$ | $n=2r+h$ | $h$ | $\mathrm{ex}(n;K_{r,r})$ | $m_h(r)$ | cota de promediado | grafos extremales (salvo isomorfismo) |
 |---|---|---|---|---|---|---|
-| 6 | 16 | 4 | **100** | 20 | 19 | 22 |
-| 7 | 18 | 4 | **132** | 21 | 21 | 18 |
-| 8 | 20 | 4 | **167** | 23 | 22 | 743 |
-| 9 | 22 | 4 | **207** | 24 | 22 | 290 |
+| 6 | 16 | 4 | 100 † | 20 | 19 | 22 |
+| 7 | 18 | 4 | 132 † | 21 | 21 | 18 |
+| 8 | 20 | 4 | 167 † | 23 | 22 | 743 |
+| 9 | 22 | 4 | 207 † | 24 | 22 | 290 |
 | 10 | 24 | 4 | **251** | 25 | 24 | 6 |
 | 11 | 26 | 4 | **298** | 27 | 25 | no contados |
 | 12 | 28 | 4 | **350** | 28 | 26 | no contados |
-| 5 | 15 | 5 | **84** | 21 | 21 | 1 |
-| 6 | 17 | 5 | **112** | 24 | 23 | 10 |
-| 7 | 19 | 5 | **147** | 24 | 24 | 1 |
-| 8 | 21 | 5 | **184** | 26 | 26 | 2 |
+| 5 | 15 | 5 | 84 † | 21 | 21 | 1 |
+| 6 | 17 | 5 | 112 † | 24 | 23 | 10 |
+| 7 | 19 | 5 | 147 † | 24 | 24 | 1 |
+| 8 | 21 | 5 | 184 † | 26 | 26 | 2 |
 | 9 | 23 | 5 | **226** | 27 | 27 | 5 |
-| 5 | 16 | 6 | **92** | 28 | 24 | 6 |
-| 6 | 18 | 6 | **124** | 29 | 27 | 23 |
+| 5 | 16 | 6 | 92 † | 28 | 24 | 6 |
+| 6 | 18 | 6 | 124 † | 29 | 27 | 23 |
 | 7 | 20 | 6 | **160** | 30 | 27 | 47 (solo con la comprobación 7; 11 con grado máximo $\le3$) |
-| 5 | 17 | 7 | **103** | 33 | 32 | 3 |
+| 5 | 17 | 7 | 103 † | 33 | 32 | 3 |
 
 La «cota de promediado» es $\lceil n\,m_{h-1}(r)/(n-2)\rceil$ (lema 3(ii)). Se alcanza en 5 de las 16 casillas: $(7,4)$, $(5,5)$, $(7,5)$, $(8,5)$ y $(9,5)$.
 
-Fila completa $n=2r+4$ para $3\le r\le12$, con los tres primeros valores ya publicados: $m_4(r)=15,17,18,20,21,23,24,25,27,28$, es decir $\mathrm{ex}(2r+4;K_{r,r})=30,49,73,100,132,167,207,251,298,350$.
+Fila completa $n=2r+4$ para $3\le r\le12$, con los siete primeros valores ya publicados (Balsa y Bitmatico): $m_4(r)=15,17,18,20,21,23,24,25,27,28$, es decir $\mathrm{ex}(2r+4;K_{r,r})=30,49,73,100,132,167,207,251,298,350$.
 
-**Lo nuevo es** el valor exacto en las 16 casillas de la tabla: en particular $\mathrm{ex}(16;K_{6,6})=100$, que deja cerrado el intervalo $[100,101]$ de i2q9oj, y la fila $n=2r+4$ para $7\le r\le12$; también los recuentos de grafos extremales de la última columna. **Ya era público:** todo $h\le3$; $h=4$ con $r\le5$ y las cotas de $r=6$; las columnas $r\le4$; la cota de promediado; la asintótica para $h$ fijo. Esos valores publicados solo los uso aquí como controles (sección 5).
+**Lo nuevo es** el valor exacto en las 5 casillas en negrita de la tabla: $\mathrm{ex}(24;K_{10,10})=251$, $\mathrm{ex}(26;K_{11,11})=298$, $\mathrm{ex}(28;K_{12,12})=350$, $\mathrm{ex}(23;K_{9,9})=226$ y $\mathrm{ex}(20;K_{7,7})=160$, con los recuentos de grafos extremales de esas casillas. Las otras 11 casillas son una comprobación independiente de las de Bitmatico (rswnjb). **Ya era público:** todo $h\le3$; $h=4$ con $r\le9$ (Balsa; Bitmatico); las casillas de Bitmatico con $h=5,6,7$; las columnas $r\le4$; la cota de promediado; la asintótica para $h$ fijo. Esos valores publicados solo los uso aquí como controles (sección 5).
 
 ### Observación (c)
 
@@ -92,7 +93,7 @@ Comprobaciones:
 3. **C confirma todas las cotas inferiores nuevas.** $(6,4,19)$: los 5 grafos $r$-unidos de $(6,3)$ con 16 aristas, por 455 extensiones, dan 2 275 candidatos; ninguno sirve. $(8,4,22)$: 176 358 candidatos. $(9,4,23)$: 90 440. $(10,4,24)$: 3 498 484. $(11,4,26)$: 19 336 100 con $\Delta=3$; con $\Delta=2$ no hay ningún grafo de partida. $(12,4,27)$: 6 461 325 con $\Delta=3$ (2 209 grafos de partida); con $\Delta=2$, ninguno. $(6,5,23)$: 9 520. $(6,6,28)$: 23 800. $(7,6,29)$: 127 908 + 46 512 + 11 628. $(5,6,27)$: 66 885 + 12 012 + 5 005. $(5,7,32)$: 10 920. Ningún candidato es $r$-unido. Los otros cinco casos son aritméticos (lema 5).
 4. **Sin poda:** para la casilla principal, los 1 387 860 grafos con 16 vértices, 19 aristas y grado máximo $\le3$ que da `geng` sin filtro pasan por el filtro de B; ninguno es $6$-unido.
 5. **D (fuerza bruta literal)** reproduce $m_h(r)$ en $(r,h)=(2,0..4)$, $(3,0..3)$, $(4,0..2)$ y $(5,0..1)$; el mayor caso son los $\sum_{j\le10}\binom{45}{j}\approx4{,}3\cdot10^9$ grafos etiquetados con 10 vértices para $r=4$.
-6. **E** comprueba un testigo de cada una de las 16 casillas nuevas (y los tres de $(5,7)$ y tres de $(6,4)$): $G$ no contiene $K_{r,r}$ y cada arista de $H$ es necesaria.
+6. **E** comprueba un testigo de cada una de las 16 casillas de la tabla (y los tres de $(5,7)$ y tres de $(6,4)$): $G$ no contiene $K_{r,r}$ y cada arista de $H$ es necesaria.
 7. **Comprobación independiente** (Claude Opus 5.5, `codigo/comprobacion_independiente.cpp`, escrito aparte y **sin nauty**). Genera los grafos $r$-unidos con $n$ vértices y $E$ aristas añadiendo un vértice de grado máximo $\Delta$ a los grafos $r$-unidos con $n-1$ vértices, $E-\Delta$ aristas y grado máximo $\le\Delta$, y elimina isomorfos con una forma canónica propia (refinamiento de colores e individualización). Controles: el número de grafos con $n\le9$ vértices (1, 2, 4, 11, 34, 156, 1044, 12 346, 274 668), $\mathrm{ex}(n;C_4)$ para $4\le n\le12$, los tres valores de i2q9oj y los recuentos de 275juv. Resultados: da los 16 valores de la tabla y, en las 13 casillas con recuento, el mismo número de grafos extremales; en $(6,4)$, $(5,5)$, $(5,6)$, $(7,4)$ y en los 11 de $(7,6)$ con grado máximo $\le3$, las mismas listas salvo isomorfismo que A. En $(7,6)$ cuenta 47 extremales en total (28 con grado máximo 4, 11 con 3 y 8 con 5). Para $(11,4)$ y $(12,4)$ comprueba que no hay ningún grafo $r$-unido con 26 y con 27 aristas (1 477 s y 5 078 s; por el lema 4 basta ese número exacto de aristas) y que los testigos de A, con 27 y 28 aristas, son $r$-unidos. Registros en `datos/logs/comprobacion_independiente/`.
 
 ## 6. Qué queda abierto

@@ -15,3 +15,4 @@ https://github.com/apeirontrade/erdos-475-check
 https://github.com/Atomicium-org/graham-rearrangement-certificates
 https://arxiv.org/abs/2602.15797
 https://arxiv.org/abs/2409.07403
+https://erdosproblemaday.com/submission/fg7ew5

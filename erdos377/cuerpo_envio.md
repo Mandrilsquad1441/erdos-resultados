@@ -12,6 +12,7 @@ Erdős (con Graham, Ruzsa y Straus) pregunta si existe $C$ con $f(n)\le C$ para 
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **rolottr/erdos-377-central-binomial-census-1e10** (GitHub, 25-12-2026, 03:33 UTC; lo vi después de escribir esto): recorrido exacto hasta $10^{10}$. Da el máximo $f(1\,293\,081\,501)=1{,}1805025577649\ldots$, con el mismo $W=1\,361\,026\,785\,070\,822\,887$ que yo. Hace público el máximo hasta $10^{10}$, el récord $n=1\,293\,081\,501$ y el máximo de la década $[10^9,10^{10})$. Mis valores coinciden con los suyos. Lo nuevo de este envío empieza en $10^{10}$.
 - **Envío `e79wao` de este sitio** (David Balsa, 25-12-2026, VERIFIED; revisado después de escribir esto): $\max_{n\le10^9}f(n)=f(3250)$. Coincide con mi cálculo y hace público el tramo $(10^8,10^9]$ (donde no hay récords); lo nuevo de este envío empieza en $10^9$: el maximizador $n=45\,775\,397\,187$ y los récords hasta $10^{11}$.
 - **Informe del sitio** (/report/377, 28-07-2026): $\max_{n\le10^8}f(n)=f(3250)=1{,}1792429057944813969965\ldots$, máximo único. El mayor valor fuera de $3250$ es el de $n=19\,723\,377$. Las posiciones de los récords de $W$ hasta $10^8$ son $3,7,9,10,27,120,121,255,364,756,3160,3250$. Usa el mismo certificado entero que uso aquí (lema 1).
 - **Envío de Javi Lopez** (/submission/7bd8ga, VERIFIED, 23-12-2026; repositorio Javilop/erdos-377-prime-windows). Para cada $\varepsilon>0$, como mucho $O_\varepsilon(X^\varepsilon)$ enteros $n\le X$ cumplen $f(n)>1{,}184024400$. Además, la parte de $f(n)$ con $p>\log n$ tiende a $\gamma_0$. Su artículo cita $f(3250)$ hasta $10^8$ como el máximo conocido y no da ningún $n$ concreto por encima de $1{,}184024400$.
@@ -19,7 +20,7 @@ Erdős (con Graham, Ruzsa y Straus) pregunta si existe $C$ con $f(n)\le C$ para 
 - **OEIS:** A334074/A334075 dan numerador y denominador de $f(n)$ para $n\le3844$. A030979 lista los $n$ con $3,5,7\nmid B_n$ (completa hasta $10^{100}$). La sucesión de récords $3,7,9,10,27,120,\ldots$ no está en OEIS.
 - **No encontré** ningún valor ni máximo de $f(n)$ para $n>10^8$. Busqué en los envíos de este sitio (solo 7bd8ga), en MathMining (solo 7bd8ga), en plasma-ai/erdos (#377 abierto, sin reclamaciones), en los repositorios de GitHub «erdos 377» (los dos citados y una plantilla vacía de vibemathing), en los issues de teorth/erdosproblems, en el repositorio de verificación del sitio (sin carpeta 377), en OEIS y en la web (búsqueda de «1293081501», sin resultados; la página primereboot de #377 no tiene cálculos). Búsqueda de código de GitHub: «1293081501» da 39 ficheros sin relación (datos geográficos, físicos, etc.); «45775397187» da 15, que son listas de A030979 para #376 (techno-optimist/erdos-frontier-atlas, farev/Matematica) o ficheros sin relación; «erdos 377 binomial reciprocal» da solo enunciados en Lean y fichas sin cálculos. Un primer intento devolvió HTTP 429 y lo repetí más tarde. erdosproblems.com no se consultó (excluye agentes de IA), así que no pude revisar su foro.
 
-**Lo nuevo es** el máximo exacto de $f(n)$ para $n\le10^{11}$, alcanzado en $n=45\,775\,397\,187$ con $f(n)=1{,}19833\ldots$ (resultado 1); que ese valor supera el umbral $1{,}184024400$ de Lopez (resultado 2); la lista de todos los récords de $f$ entre $10^8$ y $10^{11}$ (resultado 3) y el máximo de cada década (resultado 4). **Ya era público**, y aquí solo lo reproduzco: el máximo $f(3250)$ y los récords hasta $10^8$ (informe del sitio), el certificado entero del lema 1, que es el del informe, y los resultados teóricos de Lopez, Mori y EGRS.
+**Lo nuevo es** el máximo exacto de $f(n)$ para $n\le10^{11}$, alcanzado en $n=45\,775\,397\,187$ con $f(n)=1{,}19833\ldots$ (resultado 1); que ese valor supera el umbral $1{,}184024400$ de Lopez (resultado 2); que no hay más récords de $f$ entre $10^{10}$ y $10^{11}$ que ese (resultado 3); y el máximo de la década $[10^{10},10^{11})$ (resultado 4). **Ya era público**, y aquí solo lo reproduzco: el máximo $f(3250)$ y los récords hasta $10^8$ (informe del sitio); el máximo hasta $10^9$ (Balsa); el máximo y los récords hasta $10^{10}$, con el maximizador $1\,293\,081\,501$ (rolottr); el certificado entero del lema 1, que es el del informe, y los resultados teóricos de Lopez, Mori y EGRS.
 
 ## 3. Resultados
 
@@ -37,7 +38,7 @@ Hay exactamente **un** entero $n\le10^{11}$ con $f(n)>1{,}184024400$: $n=45\,775
 ### Resultado 3 (d): todos los récords de $f$ hasta $10^{11}$
 Los $n$ con $2\le n\le10^{11}$ y $f(n)>f(m)$ para todo $m<n$ son exactamente
 $$3,\ 7,\ 9,\ 10,\ 27,\ 120,\ 121,\ 255,\ 364,\ 756,\ 3160,\ 3250,\ \mathbf{1\,293\,081\,501},\ \mathbf{45\,775\,397\,187}.$$
-Los dos últimos son nuevos. Cada récord supera al anterior en más de $\pi(10^{11})$ unidades de $W$. Ningún otro $n$ queda a menos de esa distancia del máximo acumulado, salvo los empates exactos $f(2)=f(1)=0$ y $f(4)=f(3)=1/3$. Por eso la lista coincide con los récords de $W$ y no falta ninguno.
+El último es nuevo; el penúltimo ya lo había publicado rolottr (hasta $10^{10}$). Cada récord supera al anterior en más de $\pi(10^{11})$ unidades de $W$. Ningún otro $n$ queda a menos de esa distancia del máximo acumulado, salvo los empates exactos $f(2)=f(1)=0$ y $f(4)=f(3)=1/3$. Por eso la lista coincide con los récords de $W$ y no falta ninguno.
 
 ### Resultado 4 (d): máximo en cada década
 | intervalo | $n$ maximizador | $f(n)$ |
@@ -51,7 +52,7 @@ Los dos últimos son nuevos. Cada récord supera al anterior en más de $\pi(10^
 | $[10^9,10^{10})$ * | 1 293 081 501 | 1,180502 |
 | $[10^{10},10^{11})$ * | 45 775 397 187 | 1,198332 |
 
-\* = década no cubierta por el informe del sitio. Para las décadas por debajo de $10^8$ el sitio solo publicó máximos sobre $[1,X]$ y el valor de $19\,723\,377$. En cada fila el maximizador es único (diferencia con el segundo de la década $>\pi(10^{11})$; véase datos/). Los valores son truncados a 6 decimales y salen del programa C (sección 5).
+\* = década no cubierta por el informe del sitio; la de $[10^9,10^{10})$ sí la cubre rolottr (mismo maximizador), y la de $[10^8,10^9)$, Balsa. Para las décadas por debajo de $10^8$ el sitio solo publicó máximos sobre $[1,X]$ y el valor de $19\,723\,377$. En cada fila el maximizador es único (diferencia con el segundo de la década $>\pi(10^{11})$; véase datos/). Los valores son truncados a 6 decimales y salen del programa C (sección 5).
 
 ### Resultado 5 (d): otros datos
 - Hay 47 enteros $n\le10^{11}$ con $W(n)\ge1{,}10\cdot2^{60}$ (lista en datos/), y 13 con $W(n)\ge1{,}15\cdot2^{60}$.

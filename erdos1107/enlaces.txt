@@ -11,3 +11,4 @@ https://oeis.org/A056828
 https://github.com/leandrejack-afk/erdos-computations/blob/main/e1107/README.md
 https://github.com/backlands420/erdos-1107-r-full-exceptions
 https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1107.lean
+https://github.com/rolottr/erdos-1107-rfull-census-closure

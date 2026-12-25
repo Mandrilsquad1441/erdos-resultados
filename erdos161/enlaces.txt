@@ -9,3 +9,4 @@ https://github.com/backlands420/erdos-161-triples
 https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/161.lean
 https://arxiv.org/abs/2611.33108
 https://zenodo.org/records/25582571
+https://erdosproblemaday.com/submission/suupaf

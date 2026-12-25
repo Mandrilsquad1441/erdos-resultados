@@ -10,6 +10,7 @@ Para un primo $p$, $f(p)=\min\{n\ge1:\ p\mid n!+1\}$. Por el teorema de Wilson, 
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **rolottr/erdos-1072-f-values-2e7** (GitHub, 25-12-2026, 09:22 UTC; lo vi después de escribir esto): $f(p)$ para todo primo $p\le2\cdot10^7$, con dos programas. Su fila de $2\cdot10^7$ coincide con la mía columna por columna (1 270 607 primos; 450 086 con $f(p)=p-1$; 149 878; 281 671; 693 010; 760 570), y también su menor $p-f(p)$ por encima de $10^7$ (199, en $p=15\,347\,741$). Así el tramo $(10^7,2\cdot10^7]$ ya es público, y lo nuevo de este envío empieza en $2\cdot10^7$.
 - **Envío `zn4yx6` de este sitio** (backlands420, 24-12-2026, PARTIAL; revisado después de escribir esto): es la tabla hasta $10^7$ del repositorio de backlands420 citado abajo. Lo nuevo de este envío empieza por encima de $10^7$.
 - **Informe del sitio** (/report/1072): $f(p)$ para todo $p\le5\cdot10^5$, con el SHA-256 de la tabla «p,f» y una tabla de recuentos; la reflexión de Wilson (lema 1) y la separación del extremo, $f(p)=p-1$ o $p-f(p)\ge L(p)+1\sim\log p/\log\log p$.
 - **Bitmatico** (envío hs8nb3, VERIFIED; Zenodo 25578344): tabla hasta $10^6$ con su SHA-256, y una cota inferior para $\#\{p\le Y: f(p)<cp\}$ si $c>1/(1+9\log2)$.
@@ -19,7 +20,7 @@ Para un primo $p$, $f(p)=\min\{n\ge1:\ p\mid n!+1\}$. Por el teorema de Wilson, 
 - OEIS A073944 (b-file: los primeros 10 000 primos) y A154554 (1000 términos).
 - **No encontré** $f(p)$ para ningún primo $p>10^7$. Busqué en los envíos de este sitio sobre #1072 (solo hs8nb3), en MathMining (solo esa fila), en la wiki de plasma-ai/erdos (#1072 abierto y sin reclamaciones), en los issues de teorth/erdosproblems (solo el #233, que añade enlaces a OEIS), en GitHub (repositorios «erdos 1072» y código con «A154554», «erdos1072» y «"1072" factorial "f(p)"»), en Zenodo, en OEIS y en arXiv.
 
-**Lo nuevo es** el valor exacto de $f(p)$ para los $1\,193\,280$ primos $10^7<p\le3\cdot10^7$, calculado por dos programas que coinciden (resultado 1), los recuentos acumulados por encima de $10^7$ (resultado 2) y los extremos del tramo nuevo (resultado 3). **Ya era público**: $f(p)$ para todo $p\le10^7$ (Yi Yu; backlands420), y antes hasta $10^6$ (Bitmatico) y $5\cdot10^5$ (informe), que aquí solo reproduzco como control; la reflexión de Wilson y la fórmula de media pasada (informe y Yi Yu); y el modelo aleatorio de Beeren, Harvey y Trudgian.
+**Lo nuevo es** el valor exacto de $f(p)$ para los $587\,252$ primos $2\cdot10^7<p\le3\cdot10^7$, calculado por dos programas que coinciden (resultado 1); las filas $2{,}5\cdot10^7$ y $3\cdot10^7$ de los recuentos (resultado 2); y los extremos del resultado 3 que caen en ese tramo. **Ya era público**: $f(p)$ para todo $p\le2\cdot10^7$ (rolottr; antes, hasta $10^7$, Yi Yu y backlands420), y antes hasta $10^6$ (Bitmatico) y $5\cdot10^5$ (informe), que aquí solo reproduzco como control; la reflexión de Wilson y la fórmula de media pasada (informe y Yi Yu); y el modelo aleatorio de Beeren, Harvey y Trudgian.
 
 ## 3. Resultados
 

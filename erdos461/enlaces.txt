@@ -5,3 +5,4 @@ https://erdosproblemaday.com/submission/5vsybf
 https://github.com/arhancanli/quantavane-erdos-results/tree/main/461
 https://github.com/Foundation-0/math0/tree/main/studies/erdos-open-progress-2/erdos_461
 https://oeis.org/A401328
+https://github.com/rolottr/erdos-461-constant-0382

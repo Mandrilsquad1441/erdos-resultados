@@ -7,3 +7,4 @@ https://github.com/jartox11/erdos-mining/tree/main/problems/425
 https://doi.org/10.5281/zenodo.25586694
 https://oeis.org/A400464
 https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/425.lean
+https://github.com/rolottr/erdos-425-exact-f2-n110

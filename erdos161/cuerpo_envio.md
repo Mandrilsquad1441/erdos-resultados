@@ -17,6 +17,7 @@ siempre que $a_t(n,t+1)\ge1$, lo que ocurre en todos los casos de abajo. Con la 
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026)
 
+- **Envío suupaf de Bitmatico** (24-12-2026, VERIFIED el 25-12; lo vi después de escribir esto): el penúltimo salto de $F(n,\alpha)$ por debajo de $1/2$ para triples ($t=3$), en varias familias de $n$, y $F(14,\alpha)=11$ para $29/60<\alpha\le82/165$. Es $t=3$ con $n$ grande, así que no toca nada de lo que reclamo aquí.
 - **Informe de este sitio** (26-07-2026): la función entera para $n=t+2$, pasando a complementos (grafos).
 - **backlands420** (fq74c6, VERIFIED): la función entera para $t=3$, $7\le n\le11$.
 - **jartox11** (7whgfz, VERIFIED): **Teorema 1**: el último escalón (junto a $1/2$), exacto para $t=2,3$; **Teorema 2**: $a_t(n,n)=E=\lfloor\binom nt/2\rfloor$ y $a_t(n,n-1)=E-\lceil tE/n\rceil$ para todo $n,t$; **Teorema 3**: identidad de segundo momento ($n\ge2t$); **Lema 1**: $S=0$ en todos los $m$-conjuntos $\iff x(J)=0$ para $|J|\le n-m$; **Lema 3**: para $n\equiv2\pmod4$ hay una coloración de las ternas de $[n]$ con todas las sumas de pares nulas; y una partición de los 4-subconjuntos de $[11]$ con $x(J)=0$ para $|J|\le3$, que da $a_4(n,7)=17$ y $a_4(n,8)=35$ para $n\le11$. Cita a Ajoodani-Namini (1998) sobre mitades de 2-diseños.

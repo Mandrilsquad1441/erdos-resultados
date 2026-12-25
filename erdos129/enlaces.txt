@@ -5,3 +5,5 @@ https://erdosproblemaday.com/submission/6jduqe
 https://github.com/backlands420/erdos-129-small-values
 https://doi.org/10.5281/zenodo.25573382
 https://github.com/AItoBit/erdos-129-lean
+https://erdosproblemaday.com/submission/pmq7az
+https://doi.org/10.5281/zenodo.25606926

@@ -10,6 +10,7 @@ $s_t(m)=\prod_{p<t}p^{v_p(m)}$ es la parte $t$-lisa de $m$ y $f(n,t)$ es el núm
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **rolottr/erdos-461-constant-0382** (GitHub, 25-12-2026, 09:33 UTC; lo vi después de escribir esto): certificados por el teorema chino del resto con $f(n,t)\le0{,}3821\,t$ para $t$ entre 500 y 16 000. Son cotas superiores para $t$ grandes. No da ningún $m(t)$ exacto, así que no toca $t=55,\dots,69$.
 - **Envío `rxet6g` de este sitio** (David Balsa, 25-12-2026, VERIFIED; revisado después de escribir esto): ejemplos explícitos con $f(n,500)=212$, $f(n,1000)=420$ y $f(n,2000)=816$, es decir, cotas superiores de $m(t)$ para $t$ grandes. No da valores exactos de $m(t)$ y no se solapa con los de este envío ($t\le69$).
 - **Informe del sitio** (/report/461, 26-07-2026): $m(t)$ exacto para $t\le13$ por enumeración periódica, y $f(n,500)=218$ con un $n$ explícito.
 - **backlands420** (/submission/5vsybf, 24-12-2026, verificado): $m(14),\dots,m(17)=8,8,9,9$.

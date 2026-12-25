@@ -1,8 +1,8 @@
-# Erdős #1191: valores exactos $\rho_{28},\dots,\rho_{32}$ del perfil cuadrático de reglas de Golomb
+# Erdős #1191: valores exactos $\rho_{30},\rho_{31},\rho_{32}$ del perfil cuadrático de reglas de Golomb (y confirmación independiente de $\rho_{28},\rho_{29}$)
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1191 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
-**Tipo:** resultado parcial y computacional. **No** responde a ninguna de las dos preguntas de #1191 (conjuntos de Sidon infinitos). Amplía de $n=27$ a $n=32$ la tabla exacta pública de $\rho_n$.
+**Tipo:** resultado parcial y computacional. **No** responde a ninguna de las dos preguntas de #1191 (conjuntos de Sidon infinitos). Amplía de $n=29$ a $n=32$ la tabla exacta pública de $\rho_n$.
 
 ## 1. Enunciado y notación
 
@@ -14,6 +14,7 @@ $$\rho_n=\min_{0=b_0<\dots<b_n\ \text{Golomb}}\ \max_{1\le k\le n}\frac{b_k}{k^2
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026)
 
+- **Envío esybn7 de DerFredy** (25-12-2026, VERIFIED; lo vi después de escribir esto): $\rho_{28}=61/49$ y $\rho_{29}=495/392$. Coinciden con mis valores, y su recuento de nodos para $n=29$ (341 376 156) es el mío más 1, como en todas las filas anteriores (los recuentos públicos cuentan la raíz). La tabla pública termina ahora en $n=29$, y lo nuevo de este envío empieza en $n=30$.
 - **Informe del sitio** (/report/1191, 28-07-2026): reducción de #1191 a los perfiles $\Lambda_n(d)$, la tabla exacta $\rho_1,\dots,\rho_{21}$ ($\rho_n=1$ para $n\le 12$, …, $\rho_{21}=147/128$) y los recuentos de nodos de sus búsquedas exhaustivas.
 - **Envío httr89 de DerFredy** (24-12-2026, VERIFIED; repositorio `derfredy/erdos-problems`, carpeta `problems/1191-rho-ladder`): $\rho_{22}=147/128$, $\rho_{23}=94/81$, $\rho_{24}=341/288$, $\rho_{25}=695/576$, $\rho_{26}=206/169$, $\rho_{27}=149/121$, con recuentos de nodos. La tabla pública termina en $n=27$.
 - **Envío rfgytn de David Balsa** (21-12-2026): otro perfil ($b_k\le k^2\log_2(2k)$ hasta $n=700$). No trata $\rho_n$.
@@ -31,9 +32,9 @@ $$\rho_n=\min_{0=b_0<\dots<b_n\ \text{Golomb}}\ \max_{1\le k\le n}\frac{b_k}{k^2
 | 31 | $1013/784$ | 1,292092 | 28 | $31/24$ | 2 390 773 375 | 3 453 759 106 |
 | 32 | $885/676$ | 1,309172 | 26 | $1101/841$ | 7 506 935 350 | 10 557 625 012 |
 
-«Alcanzado en $k$» son los índices del testigo con $b_k/k^2=\rho_n$. $L_n$ es el mayor número de la forma $m/k^2$ ($k\le n$) menor que $\rho_n$, para poder comparar con el formato de las tablas públicas. «Nodos» es el número de prefijos $(b_1,\dots,b_k)$, $k\ge1$, que visita la búsqueda exhaustiva que demuestra $\rho_n\ge$ el valor dado.
+Las filas $n=28$ y $29$ ya son públicas (DerFredy, esybn7); aquí son una comprobación independiente. «Alcanzado en $k$» son los índices del testigo con $b_k/k^2=\rho_n$. $L_n$ es el mayor número de la forma $m/k^2$ ($k\le n$) menor que $\rho_n$, para poder comparar con el formato de las tablas públicas. «Nodos» es el número de prefijos $(b_1,\dots,b_k)$, $k\ge1$, que visita la búsqueda exhaustiva que demuestra $\rho_n\ge$ el valor dado.
 
-**Lo nuevo es** la lista de valores exactos $\rho_{28},\dots,\rho_{32}$ con sus testigos y sus certificados exhaustivos: la tabla pública (informe del sitio hasta $n=21$, DerFredy hasta $n=27$) terminaba en $n=27$. **No es nuevo** nada de lo que hay para $n\le 27$: lo recalculo solo como control, y coincide. Tampoco son nuevos la definición de $\rho_n$, la reducción de #1191 a estos perfiles ni el método de búsqueda en profundidad, que son del informe del sitio y de DerFredy. La única diferencia de método es menor: el certificado de la cota inferior es directo (lema 2) y no necesita el argumento del «hueco» en $S_n$.
+**Lo nuevo es** la lista de valores exactos $\rho_{30}=185/144$, $\rho_{31}=1013/784$ y $\rho_{32}=885/676$, con sus testigos y sus certificados exhaustivos: la tabla pública (informe del sitio hasta $n=21$, DerFredy hasta $n=29$) terminaba en $n=29$. **No es nuevo** nada de lo que hay para $n\le 29$: lo recalculo solo como control, y coincide. $\rho_{28}$ y $\rho_{29}$ los publicó DerFredy el mismo día que hice mis cálculos. Tampoco son nuevos la definición de $\rho_n$, la reducción de #1191 a estos perfiles ni el método de búsqueda en profundidad, que son del informe del sitio y de DerFredy. La única diferencia de método es menor: el certificado de la cota inferior es directo (lema 2) y no necesita el argumento del «hueco» en $S_n$.
 
 Los testigos, completos, están en `datos/tabla.txt`. Los de los valores nuevos son:
 
@@ -91,7 +92,7 @@ python3 codigo/check_witness.py datos/tabla.txt        # testigos
 cc -O3 -o ci codigo/comprobacion_independiente.c && ./ci 28 61 49 1   # tercer programa: UNSAT
 python3 codigo/brute.py 19
 python3 codigo/ladder.py 13 27 1                       # tabla pública, unos 10 s
-python3 codigo/ladder.py 28 32 149/121             # valores nuevos
+python3 codigo/ladder.py 28 32 149/121             # n=28..32 (nuevos: 30, 31, 32)
 ```
 
 Argumentos de `rhoF n m q modo`: modo 0 decide $b_k\le\lfloor (m/q)k^2\rfloor$; modo 1 decide $b_k\le\lceil (m/q)k^2\rceil-1$; modo 2 minimiza. Los registros de las ejecuciones están en `datos/`.

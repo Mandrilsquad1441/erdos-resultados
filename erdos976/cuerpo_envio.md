@@ -4,7 +4,7 @@
 
 **Tipo:** resultado parcial y computacional. **No** decide si $F_f(n)\gg n^d$, ni si $F_f(n)\gg n^{1+c}$ para todo $f$. Amplía la tabla del informe de este sitio (29-07-2026, $x^2+1$ hasta $10^6$) a $10^9$ y a cuatro polinomios más. Añade una reducción elemental (lema 1) que hace exacto el cálculo.
 
-**Lo nuevo es** todo lo relativo a $x^2+x+1$, $x^2+2$ y $x^3+2$ (hasta $10^9$) y a $x^4+1$ (hasta $10^7$): las excepciones del resultado 1, las constantes óptimas por década, las cotas de $\kappa_f$ y los recuentos y récords que no figuran en OEIS; y, para $x^2+1$, los valores exactos de $F_{x^2+1}(n)$ en $(10^8,10^9]$. **Ya era público**, y no lo reclamo: para $x^2+1$, la tabla y las constantes hasta $10^6$ (informe del sitio) y hasta $10^8$ (repositorio de David Balsa, publicado el 25-12-2026, después de mi búsqueda; mis valores coinciden con los suyos), la constante de $[10^8,10^9]$, que se deduce del récord de hueco de A308988, y las listas de valores primos de los cinco polinomios.
+**Lo nuevo es** todo lo relativo a $x^2+x+1$, $x^2+2$ y $x^3+2$ (hasta $10^9$) y a $x^4+1$ (hasta $10^7$): las excepciones del resultado 1, las constantes óptimas por década, las cotas de $\kappa_f$ y los recuentos y récords que no figuran en OEIS. **No reclamo nada sobre $x^2+1$.** **Ya era público**, y no lo reclamo: para $x^2+1$, la tabla y las constantes hasta $10^6$ (informe del sitio), hasta $10^8$ (repositorio de David Balsa) y hasta $10^9$ (repositorio de rolottr); ambos se publicaron el 25-12-2026, después de mi búsqueda, y mis valores coinciden con los suyos. También eran públicos la constante de $[10^8,10^9]$, que se deduce del récord de hueco de A308988, y las listas de valores primos de los cinco polinomios.
 
 ## 1. Enunciado y notación
 
@@ -22,13 +22,14 @@ Llamo *meseta* a cada intervalo $[m_i,\,m_{i+1}-1]$ entre dos $m$ consecutivos c
 - **plasma-ai/erdos** (wiki E0976 y sus 9 páginas de reclamaciones: Heath-Brown, Irving, de la Bretèche, Dartyge–Maynard, Carella, Pascadi, Grimmelt–Merikoski, Ermoshin y Bhalla): todo es teoría; no hay ningún cálculo de $F_f(n)$.
 - **GitHub:** los repositorios «erdos 976» son Ranbaixin/erdos-976-lean (Lean, teoría), su copia en PalomarArchive y una plantilla de vibemathing sin resultados. No hay issues de teorth/erdosproblems con «976». La búsqueda de código de GitHub devolvió HTTP 408 y 429 (límite de uso), así que esa vía no está completa; la búsqueda web de las constantes nuevas no encontró nada.
 - **Repositorio `davidbp87-droid/erdos-976-x2plus1-census-1e8`** (David Balsa, creado el 25-12-2026 a las 00:06 UTC, después de mi búsqueda; no figura todavía como envío en este sitio): $F_{x^2+1}(n)$ exacto para $n\le10^8$ y las constantes óptimas por década hasta $[10^7,10^8]$, con mínimo $0{,}999958966995059\ldots$ en $[10^7,10^8]$. Coincide con mi casilla. Solo trata $x^2+1$.
+- **Repositorio `rolottr/erdos-976-x2plus1-1e9`** (25-12-2026, 08:20 UTC, después de mi búsqueda): $F_{x^2+1}(n)$ exacto para $n\le10^9$, con el mínimo de $[10^8,10^9]$ igual a $0{,}999991539009\ldots$ en $n=104\,715\,649$ ($m=104\,715\,206$). Coincide con mi casilla. Solo trata $x^2+1$, así que toda la columna $x^2+1$ de este envío ya es pública.
 - **Los valores primos de estos polinomios ya están enumerados mucho más lejos que aquí**, y no reclamo esas listas como nuevas:
   - $m^2+1$: Wolf (arXiv:0803.1456) hasta $10^{20}$ y Grantham–Graves (arXiv:2502.03513) hasta $6{,}25\cdot10^{28}$. Los recuentos están en OEIS A083844 y los récords de huecos en A293564, A308987 y A308988 (hasta $m\approx8{,}6\cdot10^{10}$).
   - $m^2+m+1$: A002384; los recuentos para $m\le10^k$ están en A319228 hasta $10^{11}$.
   - $m^4+1$: A000068; los recuentos por debajo de $10^j$ están en A214452 hasta $10^{40}$.
   - $m^2+2$ y $m^3+2$: A067201 y A067200, con b-files de 1000 términos.
 - **$F_f(n)$ en OEIS:** solo A219586 ($F_{x^2+1}$, con b-file hasta $n=10^4$). Busqué por términos las sucesiones $F_f(n)$ de los otros cuatro polinomios (3,7,13,13,31,…; 3,3,11,11,11,19,…; 3,5,29,29,127,…; 2,17,41,257,…) y no están. Tampoco están, con varios desplazamientos, los recuentos de primos $m^2+2$ y $m^3+2$, ni los récords de huecos de $x^2+x+1$, $x^2+2$, $x^3+2$ y $x^4+1$.
-- **No encontré**, aparte del repositorio de Balsa ($x^2+1$ hasta $10^8$), ninguna constante $c_f(A,B)$ con $B>10^6$, ni ninguna para un polinomio distinto de $x^2+1$.
+- **No encontré**, aparte de los repositorios de Balsa y rolottr ($x^2+1$ hasta $10^8$ y $10^9$), ninguna constante $c_f(A,B)$ con $B>10^6$, ni ninguna para un polinomio distinto de $x^2+1$.
 
 ## 3. Resultados
 

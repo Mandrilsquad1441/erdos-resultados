@@ -5,3 +5,4 @@ https://erdosproblemaday.com/submission/ff2fvz
 https://github.com/plasma-ai/erdos/blob/main/wiki/problems/additive_bases/E0033/_index.md
 https://github.com/plasma-ai/erdos/blob/main/wiki/problems/additive_bases/E0033/claims/2026_10_19_plasma_ai.md
 https://github.com/LeanMeanBean/erdos-33
+https://github.com/rolottr/erdos-33-square-completion-records

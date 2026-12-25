@@ -12,6 +12,7 @@ $S_k$ es el conjunto de enteros $\ge0$ que son suma de a lo sumo $k$ números $r
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **rolottr/erdos-1107-rfull-census-closure** (GitHub, 25-12-2026, 08:59 UTC; lo vi después de escribir esto) trata otros $r$: recuentos de excepciones para $r=11,\dots,15$ hasta $3\cdot10^{10}$, y cierres por intervalo para $r=7,8$. No trata $r=3$ ni $r=4$, así que no cambia nada de lo que reclamo aquí.
 - **$r=2$:** Heath-Brown (1988) probó que todo entero grande es suma de a lo sumo tres números 2-llenos. A056828 lista las seis excepciones conocidas $\{7,15,23,87,111,119\}$.
 - **Informe del sitio** (/report/1107, 29-07-2026):
   - tablas exactas para $r=3$ hasta $10^7$ y para $4\le r\le8$ hasta $10^8$;

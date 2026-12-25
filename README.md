@@ -17,7 +17,7 @@ Author: Juan Beltran.
 | [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | queued | valores exactos de la versión finita $q(N)$ para todo $N\le 247$ (el informe del sitio llegaba a $N=100$) |
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
 | [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
-| [#129](https://erdosproblemaday.com/problem/129) | [`erdos129/`](erdos129/) | queued | familias infinitas de valores exactos de $R(n;3,r)$ (definición literal) y las filas $n=9,\dots,12$ para $r$ grande |
+| [#129](https://erdosproblemaday.com/problem/129) | [`erdos129/`](erdos129/) | queued | familias infinitas de valores exactos de $R(n;3,r)$ (definición literal) y las filas $n=10,11,12$ para $r$ grande |
 | [#153](https://erdosproblemaday.com/problem/153) | [`erdos153/`](erdos153/) | [5qn3nd](https://erdosproblemaday.com/submission/5qn3nd) | valor exacto para conjuntos de Sidon de 14 elementos, $S_{\min}(14)=1014$ y $f(14)=338/35$ |
 | [#158](https://erdosproblemaday.com/problem/158) | [`erdos158/`](erdos158/) | [sx2k5f](https://erdosproblemaday.com/submission/sx2k5f) | $L_{2,2}(18)=75$ exacto (conjuntos $B_2[2]$ de 18 puntos), sus 3 óptimos canónicos y $77\le L_{2,2}(19)\le 88$ |
 | [#159](https://erdosproblemaday.com/problem/159) | [`erdos159/`](erdos159/) | queued | primeras cotas inferiores explícitas de $R(C_4,K_m)$ para $19\le m\le 30$ |
@@ -61,7 +61,7 @@ Author: Juan Beltran.
 | [#688](https://erdosproblemaday.com/problem/688) | [`erdos688/`](erdos688/) | [33p8j8](https://erdosproblemaday.com/submission/33p8j8) | $L(n)$ exacto para $230\le n\le 300$; el primer $n$ con $L(n)\ge 5$ es $n=239$ |
 | [#693](https://erdosproblemaday.com/problem/693) | [`erdos693/`](erdos693/) | queued | huecos máximos exactos $a_k(n)$ con una criba incremental — $k=2$ hasta $n=400\,000$, $k=3$ hasta $5000$, $k=4$ hasta $600$, $k=5$ hasta $160$ |
 | [#711](https://erdosproblemaday.com/problem/711) | [`erdos711/`](erdos711/) | queued | valores exactos $M(27)=64$ y $M(28)=67$ |
-| [#714](https://erdosproblemaday.com/problem/714) | [`erdos714/`](erdos714/) | queued | $\mathrm{ex}(2r+4;K_{r,r})$ exacto para $6\le r\le 12$ (en particular $\mathrm{ex}(16;K_{6,6})=100$) y nueve casillas exactas más con $n=2r+5,\,2r+6,\,2r+7$ |
+| [#714](https://erdosproblemaday.com/problem/714) | [`erdos714/`](erdos714/) | queued | $\mathrm{ex}(2r+4;K_{r,r})$ exacto para $r=10,11,12$, $\mathrm{ex}(23;K_{9,9})=226$ y $\mathrm{ex}(20;K_{7,7})=160$ (y confirmación independiente de once casillas de Bitmatico) |
 | [#726](https://erdosproblemaday.com/problem/726) | [`erdos726/`](erdos726/) | [54phet](https://erdosproblemaday.com/submission/54phet) | extremos exactos de $2S(n)/H(n)$ en cada década hasta $10^{10}$, y dos lemas elementales sobre $S(n)-\tfrac12H(n)$ |
 | [#826](https://erdosproblemaday.com/problem/826) | [`erdos826/`](erdos826/) | queued | lista completa de los $n\le10^{12}$ con $\tau(n+k)\le3k$ para todo $k\ge1$ |
 | [#828](https://erdosproblemaday.com/problem/828) | [`erdos828/`](erdos828/) | [337fn5](https://erdosproblemaday.com/submission/337fn5) | todos los $n$ con $\phi(n)\mid n+a$ y $\omega(n)\le7$, para cada $1\le a\le100$ |
@@ -83,4 +83,4 @@ Author: Juan Beltran.
 | [#1109](https://erdosproblemaday.com/problem/1109) | [`erdos1109/`](erdos1109/) | [qtekna](https://erdosproblemaday.com/submission/qtekna) | valores exactos $a(68)=3311$, $a(69)=3335$, $a(70)=3359$, $a(71)=3543$ y $a(72)=3623$ de OEIS A392165 |
 | [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | [zte5xf](https://erdosproblemaday.com/submission/zte5xf) | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
 | [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | [m27szd](https://erdosproblemaday.com/submission/m27szd) | cotas inferiores nuevas para $f_3(n;7,4)$: $M(29)\ge54$ y $M(30)\ge58$ |
-| [#1191](https://erdosproblemaday.com/problem/1191) | [`erdos1191/`](erdos1191/) | queued | valores exactos $\rho_{28},\dots,\rho_{32}$ del perfil cuadrático de reglas de Golomb |
+| [#1191](https://erdosproblemaday.com/problem/1191) | [`erdos1191/`](erdos1191/) | queued | valores exactos $\rho_{30},\rho_{31},\rho_{32}$ del perfil cuadrático de reglas de Golomb (y confirmación independiente de $\rho_{28},\rho_{29}$) |

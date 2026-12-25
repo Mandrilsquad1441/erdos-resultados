@@ -17,6 +17,7 @@ $T^\infty(A,B,C)$ es $T(A,B,C)$ más un vértice $\infty$, con $\infty\to(i,0)$ 
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Envío 74dage de Federico Pronesti** (25-12-2026, VERIFIED; lo vi después de escribir esto): torneos de mayoría con $S_4$ y pocos votantes (5 votantes con 380 candidatos, 7 con 196, 9 con 144; con 15 votantes, el torneo de Paley de 67 vértices). No trata automorfismos ni órdenes menores que 67, así que no toca el teorema 1.
 - **Cotas.**
   - $f(4)\ge52$: envío de Mukunda en este sitio (verificado el 25-11-2026, /day/902-mukunda-schutte-f4-at-least-52-refereed).
   - Antes ya se sabía $f(4)\ge48$: Reid, McRae, Hedetniemi y Hedetniemi, Australas. J. Combin. 29 (2004), corolario 7.

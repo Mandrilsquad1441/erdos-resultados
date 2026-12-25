@@ -9,3 +9,4 @@ https://github.com/Vittal-Mukunda/erdos-902-schutte
 https://oeis.org/A362137
 https://arxiv.org/abs/2604.08790
 https://ajc.maths.uq.edu.au/pdf/29/ajc_v29_p157.pdf
+https://erdosproblemaday.com/submission/74dage

@@ -18,3 +18,5 @@ https://doi.org/10.5281/zenodo.25545931
 https://oeis.org/A400308
 https://oeis.org/A006855
 https://users.cecs.anu.edu.au/~bdm/nauty/
+https://erdosproblemaday.com/submission/rswnjb
+https://doi.org/10.5281/zenodo.25608696

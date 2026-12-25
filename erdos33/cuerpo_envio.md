@@ -14,6 +14,7 @@ y, en la convención de enteros positivos, $t(X)=q(X-1)$ (basta trasladar en $1$
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **Después de publicar yo estos datos** (repositorio `Mandrilsquad1441/erdos-resultados`, carpeta `erdos33`, 25-12-2026, 00:37 UTC) apareció `rolottr/erdos-33-square-completion-records` (25-12-2026, 08:57 UTC). Cita mi repositorio y reproduce $a(17),\dots,a(26)$. Además confirma $a(27)=247$ con dos programas suyos, que es la cifra que aquí solo sostiene mi programa A, y añade testigos para $k=31,\dots,50$ ($a(50)\ge747$). Coincide con mis testigos de $k=28,29,30$. No reclamo nada de lo que añade.
 - **Informe del sitio** (/report/33, 27-07-2026): tabla exacta de $q(N)$ para $N\le100$, con búsqueda exhaustiva en Python (1 520 017 nodos para $q(99)>16$) y un testigo por fila. La última fila dice «17: al menos 100». Contiene también la reducción $c_{\rm fin}\le L\le\varphi^{5/2}c_{\rm fin}$, con $c_{\rm fin}=\limsup q(N)/\sqrt N$ y $L$ la respuesta del problema.
 - **Envíos en este sitio:** dos copias de una nota de Jonathan Agustin (12-12-2026, VERIFIED) sobre la optimalidad de la construcción de van Doorn dentro de dos clases de bloques. No calcula $q(N)$. MathMining (datos actuales) solo registra esas dos filas para #33.
 - **plasma-ai/erdos** (wiki E0033): seis reclamaciones (Moser; Cilleruelo y Habsieger, $4/\pi$; van Doorn, $2\varphi^{5/2}$; una nota del foro del 07-09-2026, $13\sqrt2/4$; Plasma AI, $9/2$, pendiente) y la línea «square_complement_repair_frontier». No hay ninguna tabla de $q(N)$.

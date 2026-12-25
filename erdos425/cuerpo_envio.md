@@ -10,6 +10,7 @@ Un conjunto $A\subseteq[n]=\{1,\dots,n\}$ es **$r$-bueno** si dos subconjuntos d
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
+- **rolottr/erdos-425-exact-f2-n110** (GitHub, 25-12-2026, 12:07 UTC; lo vi después de escribir esto): $F_2(n)$ exacto para $88\le n\le110$. Es $F_2$, no $F_3$ ni $F_4$, así que no toca lo que reclamo aquí. Cita las mismas fronteras de $F_3$ (jartox11, $n\le97$) y $F_4$ (Bitmatico, $n\le83$) que uso.
 - **Informe del sitio** (/report/425): $F_2(n)$ exacto hasta $n=61$ y su lema 3 (el lema 1 de abajo). $F_2$ es OEIS A400464; según fq6are, el repositorio thpvz1437/erdos-425-distinct-products lo da hasta $n=87$.
 - **fq6are** (jartox11, 22-12-2026, PARTIAL): $F_3(n)$ para $n\le97$. El revisor lo confirmó para $n\le72$; de 73 a 97 se apoya en los registros del autor. En su repositorio (jartox11/erdos-mining) la carpeta de #425 no cambia desde el 22-12-2026 y sus registros llegan a $n=96$.
 - **q7bsjv** (Bitmatico, 24-12-2026, PARTIAL): $F_4(n)$ para $n\le83$ (el revisor lo reprodujo hasta 79) y $F_r(n)=F_4(n)$ para $9\le n\le63$ y $4\le r\le F_4(n)-3$. El registro de su programa 1 (Zenodo 25586694, v1.0, la única versión) da además $F_4(84),\dots,F_4(89)=32,32,32,32,32,33$, que el texto **no** reclama. Los cuento como públicos y aquí solo los recalculo como control.
