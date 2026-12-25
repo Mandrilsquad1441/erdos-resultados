@@ -14,6 +14,7 @@ Para una arista $uv$, $t(uv)=|N(u)\cap N(v)|$ es el número de triángulos que l
 
 - **Fila $r=3$ hasta $n=12$.** $e(n,3)=4,7,9,13,16,19,22,27,31,37$ para $n=3,\dots,12$. Está en el diccionario `EXACT_E_R3` de `erdos_600_r3_r4_small_values.py`, en el repositorio alpalbayrak91-boop/erdos-kucuk-degerler de A. Albayrak (HEAD 696bd16, 24-12-2026; ese fichero cambió por última vez el 05-12-2026). El sitio verificó la fila $n=12$, con $M(12)=36$, en el envío me24gk de David Balsa (24-12-2026), con SAT y drat-trim. El informe del sitio (/report/600, 28-07-2026) llega a $n=10$.
 - **Otras filas.** El mismo fichero da $r=4$ hasta $n=13$ (con $e(13,4)=46$) y filas más largas para $r\ge5$. La fila $r=2$ se deduce de OEIS A400028, que da $T(n)$ con $e(n,2)=3T(n)+1$.
+- **Fila $n=13$, otras columnas.** rolottr publicó el 25-12-2026 (github.com/rolottr/erdos-600-high-book-closed-forms, después de escribir esta nota) fórmulas cerradas para $r=n-1-s$ con $s=3,4,5$ y las celdas exactas $M_6(13),\dots,M_{11}(13)$, es decir $e(13,r)$ para $7\le r\le12$. No da $M_2(13)$ ni $e(13,3)$.
 - **$e(13,3)$.** No encontré ningún valor ni ninguna cota publicada.
 - **Dónde busqué:**
   - la página /problem/600 y sus tres envíos: grz42y y xnx5kb, sobre la asintótica, y me24gk, sobre la fila $n=12$;
@@ -25,6 +26,8 @@ Para una arista $uv$, $t(uv)=|N(u)\cap N(v)|$ es el número de triángulos que l
   - la wiki de plasma-ai/erdos (E0600, último cambio el 11-10-2026);
   - el issue #629 de teorth/erdosproblems;
   - OEIS, con las filas $3,6,8,12,15,18,21,26,30,36$ y $4,7,9,13,16,19,22,27,31,37$, sin resultados (una consulta de control sí devuelve A399654).
+
+**Lo nuevo es** el valor exacto $e(13,3)=40$, es decir $M(13)=39$ (la cota superior $M(13)\le39$ es la parte nueva; el testigo es el grafo de Paley), junto con la lista completa de los 5 grafos extremales con 13 vértices y los recuentos con 38 y 37 aristas. **Ya era público**: la fila $r=3$ hasta $n=12$ (Albayrak; me24gk para $n=12$), las demás filas citadas, las celdas de rolottr con $r\ge7$ y el hecho clásico de que en $P_{13}$ cada arista está en exactamente 2 triángulos.
 
 ## 3. Resultados
 

@@ -40,6 +40,7 @@ Author: Juan Beltran.
 | [#539](https://erdosproblemaday.com/problem/539) | [`erdos539/`](erdos539/) | [vgv34j](https://erdosproblemaday.com/submission/vgv34j) | $h(14)=11$ por búsqueda exhaustiva exacta, y los dos tipos de conjuntos de 13 elementos con 10 cocientes |
 | [#576](https://erdosproblemaday.com/problem/576) | [`erdos576/`](erdos576/) | queued | cotas inferiores explícitas nuevas para $\mathrm{ex}(n;Q_3)$ en 16 valores de $n$ entre 43 y 60 |
 | [#589](https://erdosproblemaday.com/problem/589) | [`erdos589/`](erdos589/) | queued | $g(n)\ge g(\lfloor (n-1)/2\rfloor)+2$; por tanto $g(29)\ge 9$ y $g(41)\ge 10$ |
+| [#600](https://erdosproblemaday.com/problem/600) | [`erdos600/`](erdos600/) | queued | $e(13,3)=40$, con los cinco grafos extremales (uno es el grafo de Paley de orden 13) |
 | [#629](https://erdosproblemaday.com/problem/629) | [`erdos629/`](erdos629/) | queued | $n(19)\le 118\,060\,850$ por una recomposición de bloques ya publicados, y 16 pares $(a,b)$ explícitos nuevos que no bajan ninguna otra cota |
 | [#653](https://erdosproblemaday.com/problem/653) | [`erdos653/`](erdos653/) | [ahuq3b](https://erdosproblemaday.com/submission/ahuq3b) | $g(16)=13$, con una configuración exacta de 16 puntos, y $n-4\le g(n)\le n-3$ para $17\le n\le 20$ |
 | [#675](https://erdosproblemaday.com/problem/675) | [`erdos675/`](erdos675/) | queued | Erdős #675 (pregunta sobre los libres de cuadrados): el menor desplazamiento $T(N)$ exacto para $289\le N\le 960$ (OEIS A401757) |
@@ -61,3 +62,4 @@ Author: Juan Beltran.
 | [#1104](https://erdosproblemaday.com/problem/1104) | [`erdos1104/`](erdos1104/) | [eqz2r9](https://erdosproblemaday.com/submission/eqz2r9) | $f(42)=6$, $h_3(7)\ge 43$ y $h_3(8)\ge 54$ con un lema de Ramsey de una línea |
 | [#1107](https://erdosproblemaday.com/problem/1107) | [`erdos1107/`](erdos1107/) | queued | para $r=3$ no hay más excepciones hasta $10^{13}$, y para $r=4$ no las hay hasta $10^{12}$ |
 | [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | [zte5xf](https://erdosproblemaday.com/submission/zte5xf) | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
+| [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | queued | cotas inferiores nuevas para $f_3(n;7,4)$: $M(29)\ge54$ y $M(30)\ge58$ |

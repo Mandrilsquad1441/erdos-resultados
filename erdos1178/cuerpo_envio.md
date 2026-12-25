@@ -1,4 +1,4 @@
-# Erdős #1178: cotas inferiores nuevas para $f_3(n;7,4)$: $M(26)\ge44$, $M(28)\ge51$, $M(29)\ge54$, $M(30)\ge58$
+# Erdős #1178: cotas inferiores nuevas para $f_3(n;7,4)$: $M(29)\ge54$ y $M(30)\ge58$
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1178 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
@@ -17,16 +17,18 @@ La convención es la del informe del sitio, de Wu y Peng y de Bitmatico. Lo comp
 - **Bitmatico**, envío cdj8tc (VERIFIED) y Zenodo 10.5281/zenodo.25527017: $M(16..21)=18,21,23,25,28,31$.
 - **David Balsa**, envío o75zhu (VERIFIED) y github.com/davidbp87-droid/erdos-1178-f3-22-7-4: $M(22)\ge34$.
 - **Bitmatico**, Zenodo 10.5281/zenodo.25615113 (24-12-2026): $M(22)=34$, $M(24)=42$, $37\le M(23)\le38$, $M(25)\le46$.
+- **rolottr**, github.com/rolottr/erdos-1178-74free-witnesses (creado el 25-12-2026 a las 04:02 UTC, después de escribir esta nota y antes de enviarla): testigos de $M(26)\ge44$, $M(27)\ge48$, $M(28)\ge51$, $M(29)\ge52$, $M(30)\ge55$, $M(33)\ge64$ y $M(36)\ge75$, y cotas tripartitas $F(9..12)$.
 - **ToskElCalcetin** (6 envíos): cotas de densidad asintóticas, sin valores finitos.
-- **Cotas inferiores públicas para $n=25..30$.** Para $n=26..30$ nadie las enuncia. Las mejores que se deducen de los sistemas publicados quitando puntos o añadiendo puntos aislados son estas (comprobadas con mis programas, §5, control 3):
+- **Cotas inferiores públicas para $n=25..30$.** Hasta el 24-12-2026 nadie las enunciaba para $n=26..30$. Las mejores que se deducen de los sistemas publicados quitando puntos o añadiendo puntos aislados son estas (comprobadas con mis programas, §5, control 3):
 
 | $n$ | 25 | 26 | 27 | 28 | 29 | 30 |
 |---|---|---|---|---|---|---|
 | mejor cota deducible | 42 | 43 | 48 | 49 | 53 | 57 |
 | origen | $W$ + punto aislado | $B_9$ menos un punto de grado 5 | $B_9$ | $B_{10}$ menos sus dos puntos de grado 4 | $B_{10}$ menos un punto de grado 4 | $B_{10}$ |
+| mejor cota pública el 25-12 (con rolottr) | 42 | **44** | 48 | **51** | 53 | 57 |
 
   $W$ y $B_9$ no admiten ninguna terna por un punto nuevo. Los dos puntos de grado 4 de $B_{10}$ no comparten terna, así que quitar ambos deja $57-8=49$. Las uniones disjuntas de sistemas conocidos dan bastante menos.
-- **Busqué también**: GitHub (repositorios «erdos 1178», «erdos-1178», «brown-erdos-sos» y los repositorios de Balsa: solo existe el suyo sobre $n=22$; Bitmatico publica en Zenodo), Zenodo (títulos con «1178» o «Brown Sós»: los tres registros citados), OEIS (la sucesión $3,4,6,7,9,12,13,15,18$ no está), la wiki de plasma-ai/erdos (E1178, sin valores finitos), las 8 filas de MathMining sobre #1178, los issues de teorth/erdosproblems (ninguno sobre #1178) y todos los envíos de este sitio sobre #1178. No encontré ninguna cota inferior para $n\ge26$ salvo las deducibles de $B_9$ y $B_{10}$.
+- **Busqué también**: GitHub (repositorios «erdos 1178», «erdos-1178», «brown-erdos-sos» y los repositorios de Balsa: solo existe el suyo sobre $n=22$; Bitmatico publica en Zenodo), Zenodo (títulos con «1178» o «Brown Sós»: los tres registros citados), OEIS (la sucesión $3,4,6,7,9,12,13,15,18$ no está), la wiki de plasma-ai/erdos (E1178, sin valores finitos), las 8 filas de MathMining sobre #1178, los issues de teorth/erdosproblems (ninguno sobre #1178) y todos los envíos de este sitio sobre #1178. Hasta el 24-12 no encontré ninguna cota inferior para $n\ge26$ salvo las deducibles de $B_9$ y $B_{10}$; el 25-12 apareció el repositorio de rolottr citado arriba.
 
 ## 3. Resultados
 
@@ -56,7 +58,7 @@ Es lineal, no es tripartito y tiene grados $4^3\,5^{18}\,6^5$.
 
 Los resultados 2 y 3 salen del 1 por el lema de §4. Aun así comprobé directamente los cuatro sistemas, con los dos comprobadores (§5).
 
-**Lo nuevo es** que $M(26)\ge44$, $M(28)\ge51$, $M(29)\ge54$ y $M(30)\ge58$, frente a las mejores cotas deducibles de lo publicado: 43, 49, 53 y 57. Conviene decir con claridad de dónde sale cada uno. El de 30 puntos es una modificación pequeña del sistema $B_{10}$ de Wu y Peng (cambio 2 ternas por 3); la encontró una búsqueda local exhaustiva, y no es una simple extensión por un punto. Los de 29 y 28 puntos se obtienen de él quitando puntos. El de 26 puntos es independiente. Todo lo demás de §2 ya era público; aquí solo lo recalculo como control. No reclamo nada sobre $n=23,25,27$.
+**Lo nuevo es** que $M(29)\ge54$ y $M(30)\ge58$, frente a las mejores cotas públicas: 53 y 57 (deducibles de $B_{10}$ de Wu y Peng; rolottr da 52 y 55). Los resultados 3 y 4, $M(28)\ge51$ y $M(26)\ge44$, igualan los valores que rolottr publicó el 25-12-2026 a las 04:02 UTC. Los encontré por separado y con otros sistemas, pero él los publicó antes que este envío, así que **no** los reclamo como nuevos; los dejo como testigos independientes. Conviene decir con claridad de dónde sale cada uno. El de 30 puntos es una modificación pequeña del sistema $B_{10}$ de Wu y Peng (cambio 2 ternas por 3); la encontró una búsqueda local exhaustiva, y no es una simple extensión por un punto. Los de 29 y 28 puntos se obtienen de él quitando puntos. El de 26 puntos es independiente. Todo lo demás de §2 ya era público; aquí solo lo recalculo como control. No reclamo nada sobre $n=23,25,27$.
 
 ## 4. Pruebas (a)
 
