@@ -12,3 +12,4 @@ https://doi.org/10.5281/zenodo.25579424
 https://github.com/leandrejack-afk/erdos-computations/tree/main/e1109
 https://github.com/techno-optimist/erdos-frontier-atlas/tree/main/certificates/erdos-1109
 https://doi.org/10.5281/zenodo.25014738
+https://github.com/rolottr/erdos-1109-squarefree-records
