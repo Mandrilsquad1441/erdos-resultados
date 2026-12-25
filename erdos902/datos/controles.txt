@@ -1,0 +1,68 @@
+# 1. k=2 and k=3: labeled triples (A,B,C) after expanding the symmetry classes (expand.py)
+m=5 k=2 T: A=160 A_allC=160 B=160 C=160
+m=7 k=2 T: A=5380 A_allC=5380 B=5380 C=5380
+m=9 k=2 T: A=116300 A_allC=116300 B=116300 C=116300
+m=11 k=2 T: A=1969308 A_allC=1969308 B=1969308 C=1969308
+m=9 k=3 T: A=0 A_allC=0 B=0 C=0
+m=9 k=3 fp: A=54 A_allC=54 B=54 C=54
+m=11 k=3 T: A=44 A_allC=44 B=44 C=44
+m=11 k=3 fp: A=2552 A_allC=2552 B=2552 C=2552
+m=13 k=3 T: A=67912 A_allC=67912 B=67912 C=67912
+m=13 k=3 fp: A=357916 A_allC=357916 B=357916 C=357916
+
+# 2. positive controls: Paley P_19 (k=3) and P_67 (k=4) in the form T^oo(A,B,C)
+P_19: A=1a8 B=56 C=79 (arc-by-arc identification checked)
+FOUND m=9 k=3 fp=1 A=56 B=1a8 C=79
+FOUND m=9 k=3 fp=1 A=1a8 B=56 C=79
+DONE m=9 k=3 fp=1 allC=1 n=19 necklaces=1 affine_reps=1 passA=1 passB=1 fullchecks=64 found=2 classes=10 afilter_calls=0
+alt2 m=9 k=3: 10 k-set classes
+alt2: 10 circulant tournaments on Z_9 with S_2
+FOUND m=9 k=3 fp=1 A=1,2,4,6, B=3,5,7,8, C=0,3,4,5,6,
+FOUND m=9 k=3 fp=1 A=3,5,7,8, B=1,2,4,6, C=0,3,4,5,6,
+ALT2 DONE m=9 k=3 fp=1 n=19 C_reps=1 passA=1 passB=1 fullchecks=64 found=2 sanity_checks=6 Lpairs=0 Lrejected=0
+tmp/pA_19.txt found lines: 2 isomorphic to P_19: 2
+tmp/pB_19.txt found lines: 2 isomorphic to P_19: 2
+P_67: A=15822ef94 B=a7dd106a C=113d32f23 (arc-by-arc identification checked)
+FOUND m=33 k=4 fp=1 A=a7dd106a B=15822ef94 C=113d32f23
+FOUND m=33 k=4 fp=1 A=15822ef94 B=a7dd106a C=113d32f23
+DONE m=33 k=4 fp=1 allC=1 n=67 necklaces=1 affine_reps=1 passA=1 passB=1 fullchecks=2 found=2 classes=1240 afilter_calls=4
+alt2 m=33 k=4: 1240 k-set classes
+alt2: 6684 circulant tournaments on Z_33 with S_3
+FOUND m=33 k=4 fp=1 A=1,3,5,6,12,16,18,19,20,22,23,24,25,26,29,31, B=2,4,7,8,9,10,11,13,14,15,17,21,27,28,30,32, C=0,1,5,8,9,10,11,13,16,17,20,22,23,24,25,28,32,
+FOUND m=33 k=4 fp=1 A=2,4,7,8,9,10,11,13,14,15,17,21,27,28,30,32, B=1,3,5,6,12,16,18,19,20,22,23,24,25,26,29,31, C=0,1,5,8,9,10,11,13,16,17,20,22,23,24,25,28,32,
+ALT2 DONE m=33 k=4 fp=1 n=67 C_reps=1 passA=1 passB=1 fullchecks=2 found=2 sanity_checks=4 Lpairs=4 Lrejected=262142
+tmp/pA_67.txt found lines: 2 isomorphic to P_67: 2
+tmp/pB_67.txt found lines: 2 isomorphic to P_67: 2
+negative control for iso_paley.py: flip one bit of C in the P_19 solution
+tmp/neg19.txt found lines: 1 isomorphic to P_19: 0
+
+# 3. Burnside: number of affine orbits on subsets of Z_m
+3 4
+5 6
+7 10
+9 22
+11 30
+13 74
+15 368
+17 522
+19 1610
+21 8868
+23 16770
+25 67562
+27 277534
+29 662370
+31 2311470
+33 13045108
+
+# 5. A's filter on A (fp mode) against brute force
+afilter literal check OK 7 40
+afilter literal check OK 9 25
+m=7: 1024 pairs, lists identical; 0 pairs with nonempty lists (sizes [])
+brute force agrees on 1024 pairs (every pair; all 8 A each)
+m=9: 8192 pairs, lists identical; 0 pairs with nonempty lists (sizes [])
+brute force agrees on 0 pairs (sampled nonempty pairs; all 16 A each)
+B=a7dd106a C=113d32f23: admitted 1 of 65536; brute force agrees on 5 A (1 admitted, 4 not)
+B=15822ef94 C=113d32f23: admitted 1 of 65536; brute force agrees on 5 A (1 admitted, 4 not)
+
+# alt2 without the mixed-set list (nolist) at m=27, T^oo: every candidate gets the literal test
+ALT2 DONE m=27 k=4 fp=1 n=55 C_reps=277534 passA=114371 passB=27 fullchecks=499712 found=0 sanity_checks=61 Lpairs=0 Lrejected=0

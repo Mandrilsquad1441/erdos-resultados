@@ -1,0 +1,1 @@
+compared n = 1 .. 3844 mismatches: 0

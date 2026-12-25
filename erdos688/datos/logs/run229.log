@@ -1,0 +1,256 @@
+  depth 0 prefix 5:1  nodes=1 t=0.0s
+  depth 1 prefix 5:1 7:3  nodes=2 t=0.1s
+  depth 2 prefix 5:1 7:3 11:2  nodes=3 t=0.1s
+  depth 2 prefix 5:1 7:3 11:4  nodes=253 t=2.4s
+  depth 2 prefix 5:1 7:3 11:8  nodes=422 t=4.2s
+  depth 2 prefix 5:1 7:3 11:9  nodes=436 t=4.6s
+  depth 2 prefix 5:1 7:3 11:0  nodes=450 t=4.9s
+  depth 2 prefix 5:1 7:3 11:3  nodes=464 t=5.3s
+  depth 2 prefix 5:1 7:3 11:5  nodes=478 t=5.8s
+  depth 2 prefix 5:1 7:3 11:6  nodes=479 t=5.8s
+  depth 2 prefix 5:1 7:3 11:7  nodes=493 t=6.2s
+  depth 2 prefix 5:1 7:3 11:1  nodes=507 t=6.6s
+  depth 2 prefix 5:1 7:3 11:10  nodes=508 t=6.6s
+  depth 1 prefix 5:1 7:5  nodes=509 t=6.7s
+  depth 2 prefix 5:1 7:5 11:3  nodes=510 t=6.7s
+  depth 2 prefix 5:1 7:5 11:4  nodes=524 t=7.1s
+  depth 2 prefix 5:1 7:5 11:8  nodes=538 t=7.5s
+  depth 2 prefix 5:1 7:5 11:1  nodes=707 t=9.4s
+  depth 2 prefix 5:1 7:5 11:2  nodes=721 t=9.8s
+  depth 2 prefix 5:1 7:5 11:5  nodes=735 t=10.2s
+  depth 2 prefix 5:1 7:5 11:6  nodes=749 t=10.6s
+  depth 2 prefix 5:1 7:5 11:7  nodes=763 t=11.0s
+  depth 2 prefix 5:1 7:5 11:9  nodes=764 t=11.1s
+  depth 2 prefix 5:1 7:5 11:10  nodes=765 t=11.1s
+  depth 2 prefix 5:1 7:5 11:0  nodes=935 t=13.1s
+  depth 1 prefix 5:1 7:0  nodes=936 t=13.1s
+  depth 2 prefix 5:1 7:0 11:3  nodes=937 t=13.2s
+  depth 2 prefix 5:1 7:0 11:5  nodes=1010 t=14.5s
+  depth 2 prefix 5:1 7:0 11:7  nodes=1112 t=16.0s
+  depth 2 prefix 5:1 7:0 11:9  nodes=1126 t=16.5s
+  depth 2 prefix 5:1 7:0 11:0  nodes=1127 t=16.5s
+  depth 2 prefix 5:1 7:0 11:1  nodes=1141 t=16.7s
+  depth 2 prefix 5:1 7:0 11:2  nodes=1155 t=17.1s
+  depth 2 prefix 5:1 7:0 11:4  nodes=1156 t=17.2s
+  depth 2 prefix 5:1 7:0 11:8  nodes=1157 t=17.2s
+  depth 2 prefix 5:1 7:0 11:10  nodes=1158 t=17.3s
+  depth 2 prefix 5:1 7:0 11:6  nodes=1172 t=17.6s
+  depth 1 prefix 5:1 7:1  nodes=1173 t=17.7s
+  depth 2 prefix 5:1 7:1 11:2  nodes=1174 t=17.7s
+  depth 2 prefix 5:1 7:1 11:3  nodes=1188 t=18.1s
+  depth 2 prefix 5:1 7:1 11:5  nodes=1189 t=18.2s
+  depth 2 prefix 5:1 7:1 11:7  nodes=1239 t=19.2s
+  depth 2 prefix 5:1 7:1 11:9  nodes=1341 t=20.7s
+  depth 2 prefix 5:1 7:1 11:0  nodes=1414 t=22.1s
+  depth 2 prefix 5:1 7:1 11:1  nodes=1428 t=22.6s
+  depth 2 prefix 5:1 7:1 11:4  nodes=1442 t=23.1s
+  depth 2 prefix 5:1 7:1 11:8  nodes=1443 t=23.1s
+  depth 2 prefix 5:1 7:1 11:6  nodes=1444 t=23.2s
+  depth 2 prefix 5:1 7:1 11:10  nodes=1445 t=23.2s
+  depth 1 prefix 5:1 7:2  nodes=1446 t=23.3s
+  depth 2 prefix 5:1 7:2 11:2  nodes=1447 t=23.3s
+  depth 2 prefix 5:1 7:2 11:4  nodes=1497 t=24.4s
+  depth 2 prefix 5:1 7:2 11:5  nodes=1511 t=24.9s
+  depth 2 prefix 5:1 7:2 11:7  nodes=1525 t=25.2s
+  depth 2 prefix 5:1 7:2 11:9  nodes=1539 t=25.7s
+  depth 2 prefix 5:1 7:2 11:0  nodes=1589 t=26.7s
+  depth 2 prefix 5:1 7:2 11:3  nodes=1691 t=28.2s
+  depth 2 prefix 5:1 7:2 11:6  nodes=1692 t=28.3s
+  depth 2 prefix 5:1 7:2 11:8  nodes=1706 t=28.7s
+  depth 2 prefix 5:1 7:2 11:1  nodes=1707 t=28.7s
+  depth 2 prefix 5:1 7:2 11:10  nodes=1708 t=28.8s
+  depth 1 prefix 5:1 7:4  nodes=1709 t=28.9s
+  depth 2 prefix 5:1 7:4 11:2  nodes=1710 t=28.9s
+  depth 2 prefix 5:1 7:4 11:4  nodes=1711 t=28.9s
+  depth 2 prefix 5:1 7:4 11:8  nodes=1761 t=30.0s
+  depth 2 prefix 5:1 7:4 11:0  nodes=1811 t=31.1s
+  depth 2 prefix 5:1 7:4 11:1  nodes=1825 t=31.5s
+  depth 2 prefix 5:1 7:4 11:3  nodes=1839 t=31.9s
+  depth 2 prefix 5:1 7:4 11:5  nodes=1840 t=31.9s
+  depth 2 prefix 5:1 7:4 11:6  nodes=1841 t=32.0s
+  depth 2 prefix 5:1 7:4 11:7  nodes=1891 t=33.0s
+  depth 2 prefix 5:1 7:4 11:9  nodes=1892 t=33.1s
+  depth 2 prefix 5:1 7:4 11:10  nodes=1893 t=33.1s
+  depth 1 prefix 5:1 7:6  nodes=1894 t=33.2s
+  depth 2 prefix 5:1 7:6 11:3  nodes=1895 t=33.2s
+  depth 2 prefix 5:1 7:6 11:5  nodes=1926 t=34.0s
+  depth 2 prefix 5:1 7:6 11:7  nodes=1940 t=34.4s
+  depth 2 prefix 5:1 7:6 11:8  nodes=1954 t=34.8s
+  depth 2 prefix 5:1 7:6 11:10  nodes=1955 t=34.9s
+  depth 2 prefix 5:1 7:6 11:1  nodes=2005 t=35.9s
+  depth 2 prefix 5:1 7:6 11:2  nodes=2055 t=37.0s
+  depth 2 prefix 5:1 7:6 11:4  nodes=2056 t=37.0s
+  depth 2 prefix 5:1 7:6 11:6  nodes=2057 t=37.1s
+  depth 2 prefix 5:1 7:6 11:9  nodes=2071 t=37.5s
+  depth 2 prefix 5:1 7:6 11:0  nodes=2072 t=37.6s
+  depth 0 prefix 5:2  nodes=2073 t=37.6s
+  depth 1 prefix 5:2 7:1  nodes=2074 t=37.7s
+  depth 2 prefix 5:2 7:1 11:4  nodes=2075 t=37.7s
+  depth 2 prefix 5:2 7:1 11:6  nodes=2148 t=39.0s
+  depth 2 prefix 5:2 7:1 11:8  nodes=2399 t=41.2s
+  depth 2 prefix 5:2 7:1 11:0  nodes=2413 t=41.7s
+  depth 2 prefix 5:2 7:1 11:1  nodes=2427 t=42.1s
+  depth 2 prefix 5:2 7:1 11:2  nodes=2441 t=42.5s
+  depth 2 prefix 5:2 7:1 11:3  nodes=2455 t=43.0s
+  depth 2 prefix 5:2 7:1 11:5  nodes=2456 t=43.0s
+  depth 2 prefix 5:2 7:1 11:9  nodes=2457 t=43.1s
+  depth 2 prefix 5:2 7:1 11:10  nodes=2458 t=43.2s
+  depth 2 prefix 5:2 7:1 11:7  nodes=2459 t=43.2s
+  depth 1 prefix 5:2 7:4  nodes=2460 t=43.3s
+  depth 2 prefix 5:2 7:4 11:1  nodes=2461 t=43.3s
+  depth 2 prefix 5:2 7:4 11:3  nodes=2475 t=43.7s
+  depth 2 prefix 5:2 7:4 11:5  nodes=2645 t=45.7s
+  depth 2 prefix 5:2 7:4 11:9  nodes=2814 t=47.6s
+  depth 2 prefix 5:2 7:4 11:4  nodes=2828 t=48.0s
+  depth 2 prefix 5:2 7:4 11:6  nodes=2842 t=48.2s
+  depth 2 prefix 5:2 7:4 11:7  nodes=2843 t=48.3s
+  depth 2 prefix 5:2 7:4 11:8  nodes=2857 t=48.7s
+  depth 2 prefix 5:2 7:4 11:10  nodes=2871 t=49.1s
+  depth 2 prefix 5:2 7:4 11:0  nodes=2872 t=49.1s
+  depth 2 prefix 5:2 7:4 11:2  nodes=2873 t=49.2s
+  depth 1 prefix 5:2 7:2  nodes=2874 t=49.3s
+  depth 2 prefix 5:2 7:2 11:1  nodes=2875 t=49.3s
+  depth 2 prefix 5:2 7:2 11:3  nodes=2889 t=49.7s
+  depth 2 prefix 5:2 7:2 11:4  nodes=2903 t=50.1s
+  depth 2 prefix 5:2 7:2 11:6  nodes=2904 t=50.2s
+  depth 2 prefix 5:2 7:2 11:8  nodes=2954 t=51.2s
+  depth 2 prefix 5:2 7:2 11:2  nodes=3165 t=53.2s
+  depth 2 prefix 5:2 7:2 11:5  nodes=3179 t=53.6s
+  depth 2 prefix 5:2 7:2 11:9  nodes=3180 t=53.7s
+  depth 2 prefix 5:2 7:2 11:10  nodes=3181 t=53.7s
+  depth 2 prefix 5:2 7:2 11:0  nodes=3231 t=54.8s
+  depth 2 prefix 5:2 7:2 11:7  nodes=3232 t=54.8s
+  depth 1 prefix 5:2 7:3  nodes=3233 t=54.9s
+  depth 2 prefix 5:2 7:3 11:1  nodes=3234 t=54.9s
+  depth 2 prefix 5:2 7:3 11:3  nodes=3336 t=56.5s
+  depth 2 prefix 5:2 7:3 11:5  nodes=3386 t=57.5s
+  depth 2 prefix 5:2 7:3 11:6  nodes=3387 t=57.5s
+  depth 2 prefix 5:2 7:3 11:8  nodes=3401 t=57.9s
+  depth 2 prefix 5:2 7:3 11:4  nodes=3415 t=58.3s
+  depth 2 prefix 5:2 7:3 11:7  nodes=3416 t=58.4s
+  depth 2 prefix 5:2 7:3 11:9  nodes=3430 t=58.8s
+  depth 2 prefix 5:2 7:3 11:10  nodes=3431 t=58.8s
+  depth 2 prefix 5:2 7:3 11:0  nodes=3481 t=59.8s
+  depth 2 prefix 5:2 7:3 11:2  nodes=3482 t=59.9s
+  depth 1 prefix 5:2 7:5  nodes=3483 t=59.9s
+  depth 2 prefix 5:2 7:5 11:1  nodes=3484 t=60.0s
+  depth 2 prefix 5:2 7:5 11:3  nodes=3498 t=60.4s
+  depth 2 prefix 5:2 7:5 11:5  nodes=3512 t=60.8s
+  depth 2 prefix 5:2 7:5 11:9  nodes=3562 t=61.8s
+  depth 2 prefix 5:2 7:5 11:0  nodes=3593 t=62.6s
+  depth 2 prefix 5:2 7:5 11:2  nodes=3594 t=62.7s
+  depth 2 prefix 5:2 7:5 11:4  nodes=3608 t=63.1s
+  depth 2 prefix 5:2 7:5 11:6  nodes=3609 t=63.1s
+  depth 2 prefix 5:2 7:5 11:7  nodes=3610 t=63.2s
+  depth 2 prefix 5:2 7:5 11:8  nodes=3660 t=64.2s
+  depth 2 prefix 5:2 7:5 11:10  nodes=3661 t=64.3s
+  depth 1 prefix 5:2 7:6  nodes=3662 t=64.3s
+  depth 2 prefix 5:2 7:6 11:4  nodes=3663 t=64.4s
+  depth 2 prefix 5:2 7:6 11:5  nodes=3677 t=64.8s
+  depth 2 prefix 5:2 7:6 11:9  nodes=3691 t=65.2s
+  depth 2 prefix 5:2 7:6 11:0  nodes=3793 t=66.8s
+  depth 2 prefix 5:2 7:6 11:1  nodes=3895 t=68.2s
+  depth 2 prefix 5:2 7:6 11:2  nodes=3896 t=68.2s
+  depth 2 prefix 5:2 7:6 11:3  nodes=3897 t=68.3s
+  depth 2 prefix 5:2 7:6 11:6  nodes=3898 t=68.3s
+  depth 2 prefix 5:2 7:6 11:7  nodes=3899 t=68.4s
+  depth 2 prefix 5:2 7:6 11:8  nodes=3913 t=68.6s
+  depth 2 prefix 5:2 7:6 11:10  nodes=3914 t=68.7s
+  depth 1 prefix 5:2 7:0  nodes=3915 t=68.7s
+  depth 2 prefix 5:2 7:0 11:0  nodes=3916 t=68.8s
+  depth 2 prefix 5:2 7:0 11:4  nodes=3947 t=69.6s
+  depth 2 prefix 5:2 7:0 11:6  nodes=3978 t=70.3s
+  depth 2 prefix 5:2 7:0 11:8  nodes=3992 t=70.8s
+  depth 2 prefix 5:2 7:0 11:9  nodes=4006 t=71.2s
+  depth 2 prefix 5:2 7:0 11:1  nodes=4007 t=71.3s
+  depth 2 prefix 5:2 7:0 11:2  nodes=4008 t=71.3s
+  depth 2 prefix 5:2 7:0 11:3  nodes=4058 t=72.5s
+  depth 2 prefix 5:2 7:0 11:5  nodes=4059 t=72.6s
+  depth 2 prefix 5:2 7:0 11:7  nodes=4060 t=72.7s
+  depth 2 prefix 5:2 7:0 11:10  nodes=4074 t=73.5s
+  depth 0 prefix 5:0  nodes=4075 t=73.5s
+  depth 1 prefix 5:0 7:2  nodes=4076 t=73.6s
+  depth 2 prefix 5:0 7:2 11:1  nodes=4077 t=73.7s
+  depth 2 prefix 5:0 7:2 11:3  nodes=4247 t=76.4s
+  depth 2 prefix 5:0 7:2 11:7  nodes=4320 t=78.2s
+  depth 2 prefix 5:0 7:2 11:8  nodes=4334 t=78.8s
+  depth 2 prefix 5:0 7:2 11:2  nodes=4335 t=78.9s
+  depth 2 prefix 5:0 7:2 11:4  nodes=4336 t=79.0s
+  depth 2 prefix 5:0 7:2 11:5  nodes=4337 t=79.1s
+  depth 2 prefix 5:0 7:2 11:6  nodes=4351 t=79.7s
+  depth 2 prefix 5:0 7:2 11:9  nodes=4352 t=79.8s
+  depth 2 prefix 5:0 7:2 11:10  nodes=4353 t=79.8s
+  depth 2 prefix 5:0 7:2 11:0  nodes=4367 t=80.4s
+  depth 1 prefix 5:0 7:4  nodes=4368 t=80.4s
+  depth 2 prefix 5:0 7:4 11:2  nodes=4369 t=80.5s
+  depth 2 prefix 5:0 7:4 11:3  nodes=4370 t=80.6s
+  depth 2 prefix 5:0 7:4 11:7  nodes=4384 t=81.1s
+  depth 2 prefix 5:0 7:4 11:9  nodes=4457 t=82.9s
+  depth 2 prefix 5:0 7:4 11:0  nodes=4627 t=85.3s
+  depth 2 prefix 5:0 7:4 11:1  nodes=4641 t=85.8s
+  depth 2 prefix 5:0 7:4 11:4  nodes=4642 t=85.8s
+  depth 2 prefix 5:0 7:4 11:5  nodes=4643 t=85.9s
+  depth 2 prefix 5:0 7:4 11:6  nodes=4657 t=86.3s
+  depth 2 prefix 5:0 7:4 11:8  nodes=4658 t=86.4s
+  depth 2 prefix 5:0 7:4 11:10  nodes=4659 t=86.4s
+  depth 1 prefix 5:0 7:0  nodes=4660 t=86.5s
+  depth 2 prefix 5:0 7:0 11:1  nodes=4661 t=86.5s
+  depth 2 prefix 5:0 7:0 11:2  nodes=4675 t=86.9s
+  depth 2 prefix 5:0 7:0 11:4  nodes=4676 t=87.0s
+  depth 2 prefix 5:0 7:0 11:6  nodes=4690 t=87.4s
+  depth 2 prefix 5:0 7:0 11:8  nodes=4792 t=88.9s
+  depth 2 prefix 5:0 7:0 11:0  nodes=4865 t=90.2s
+  depth 2 prefix 5:0 7:0 11:3  nodes=4866 t=90.3s
+  depth 2 prefix 5:0 7:0 11:7  nodes=4867 t=90.3s
+  depth 2 prefix 5:0 7:0 11:9  nodes=4868 t=90.4s
+  depth 2 prefix 5:0 7:0 11:10  nodes=4869 t=90.4s
+  depth 2 prefix 5:0 7:0 11:5  nodes=4883 t=90.8s
+  depth 1 prefix 5:0 7:1  nodes=4884 t=90.9s
+  depth 2 prefix 5:0 7:1 11:1  nodes=4885 t=90.9s
+  depth 2 prefix 5:0 7:1 11:3  nodes=4935 t=92.0s
+  depth 2 prefix 5:0 7:1 11:4  nodes=4936 t=92.1s
+  depth 2 prefix 5:0 7:1 11:6  nodes=4950 t=92.4s
+  depth 2 prefix 5:0 7:1 11:8  nodes=4964 t=92.9s
+  depth 2 prefix 5:0 7:1 11:2  nodes=4995 t=93.7s
+  depth 2 prefix 5:0 7:1 11:5  nodes=4996 t=93.7s
+  depth 2 prefix 5:0 7:1 11:7  nodes=5010 t=94.2s
+  depth 2 prefix 5:0 7:1 11:9  nodes=5011 t=94.2s
+  depth 2 prefix 5:0 7:1 11:10  nodes=5012 t=94.3s
+  depth 2 prefix 5:0 7:1 11:0  nodes=5062 t=95.5s
+  depth 1 prefix 5:0 7:3  nodes=5063 t=95.5s
+  depth 2 prefix 5:0 7:3 11:1  nodes=5064 t=95.6s
+  depth 2 prefix 5:0 7:3 11:3  nodes=5065 t=95.6s
+  depth 2 prefix 5:0 7:3 11:7  nodes=5115 t=96.7s
+  depth 2 prefix 5:0 7:3 11:9  nodes=5165 t=97.8s
+  depth 2 prefix 5:0 7:3 11:0  nodes=5166 t=97.9s
+  depth 2 prefix 5:0 7:3 11:2  nodes=5167 t=98.0s
+  depth 2 prefix 5:0 7:3 11:4  nodes=5168 t=98.1s
+  depth 2 prefix 5:0 7:3 11:5  nodes=5169 t=98.1s
+  depth 2 prefix 5:0 7:3 11:6  nodes=5219 t=99.3s
+  depth 2 prefix 5:0 7:3 11:8  nodes=5220 t=99.4s
+  depth 2 prefix 5:0 7:3 11:10  nodes=5221 t=99.4s
+  depth 1 prefix 5:0 7:5  nodes=5222 t=99.5s
+  depth 2 prefix 5:0 7:5 11:2  nodes=5223 t=99.6s
+  depth 2 prefix 5:0 7:5 11:4  nodes=5254 t=100.4s
+  depth 2 prefix 5:0 7:5 11:6  nodes=5268 t=100.8s
+  depth 2 prefix 5:0 7:5 11:7  nodes=5282 t=101.3s
+  depth 2 prefix 5:0 7:5 11:9  nodes=5283 t=101.3s
+  depth 2 prefix 5:0 7:5 11:0  nodes=5333 t=102.3s
+  depth 2 prefix 5:0 7:5 11:1  nodes=5383 t=103.3s
+  depth 2 prefix 5:0 7:5 11:3  nodes=5384 t=103.4s
+  depth 2 prefix 5:0 7:5 11:5  nodes=5385 t=103.4s
+  depth 2 prefix 5:0 7:5 11:8  nodes=5399 t=103.9s
+  depth 2 prefix 5:0 7:5 11:10  nodes=5400 t=103.9s
+  depth 1 prefix 5:0 7:6  nodes=5401 t=104.0s
+  depth 2 prefix 5:0 7:6 11:2  nodes=5402 t=104.0s
+  depth 2 prefix 5:0 7:6 11:4  nodes=5475 t=105.3s
+  depth 2 prefix 5:0 7:6 11:6  nodes=5577 t=106.8s
+  depth 2 prefix 5:0 7:6 11:8  nodes=5591 t=107.2s
+  depth 2 prefix 5:0 7:6 11:9  nodes=5592 t=107.3s
+  depth 2 prefix 5:0 7:6 11:0  nodes=5606 t=107.7s
+  depth 2 prefix 5:0 7:6 11:1  nodes=5620 t=108.1s
+  depth 2 prefix 5:0 7:6 11:3  nodes=5621 t=108.1s
+  depth 2 prefix 5:0 7:6 11:7  nodes=5622 t=108.2s
+  depth 2 prefix 5:0 7:6 11:10  nodes=5623 t=108.2s
+  depth 2 prefix 5:0 7:6 11:5  nodes=5624 t=108.3s
+RESULT n=229 q=5 P=229 cover=NO nodes=5625 union=0 inherited=141 lpleaves=5168 lpcalls=5484 lpiters=4578933 lpfail=0 early=5064 maxdepth=12 time=108.34s

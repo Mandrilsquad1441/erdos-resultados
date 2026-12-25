@@ -1,0 +1,7 @@
+m=26 S=[0, 2] E=[6, 9, 21, 22]: per-residue (o,rho) from cert338 == integer DP on last period: True
+m=53 S=[0, 1] E=[3, 12, 42, 51]: per-residue (o,rho) from cert338 == integer DP on last period: True
+m=64 S=[0, 1] E=[11, 52, 62]: per-residue (o,rho) from cert338 == integer DP on last period: True
+m=64 S=[0, 1] E=[7, 56, 62]: per-residue (o,rho) from cert338 == integer DP on last period: True
+m=10 S=[0, 3] E=[4, 6]: per-residue (o,rho) from cert338 == integer DP on last period: True
+m=12 S=[0, 1] E=[3, 10]: per-residue (o,rho) from cert338 == integer DP on last period: True
+m=30 S=[0, 1] E=[3, 10, 28]: per-residue (o,rho) from cert338 == integer DP on last period: True

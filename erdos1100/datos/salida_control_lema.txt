@@ -1,0 +1,1 @@
+vectores comprobados: 313 maximos por k: {2: 2, 3: 4, 4: 7, 5: 9} PASS

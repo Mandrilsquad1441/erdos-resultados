@@ -1,0 +1,7 @@
+rejected as expected (inflated weight, line 2377): leaf inequality fails
+rejected as expected (inflated weight, line 4561): leaf inequality fails
+rejected as expected (inflated weight, line 8826): leaf inequality fails
+rejected as expected (root child C 1 deleted): residue 1 mod 5 not accounted for
+rejected as expected (mirror flag on a non-root branch): mirror reduction used away from the full root
+covering mutation test: each covering line has a single-residue change that the checker rejects
+ALL NEGATIVE CONTROLS OK

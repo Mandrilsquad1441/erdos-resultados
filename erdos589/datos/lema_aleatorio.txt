@@ -1,0 +1,1 @@
+configurations: 399  non-adjacent pairs checked: 17586  ALL ASSERTIONS PASSED

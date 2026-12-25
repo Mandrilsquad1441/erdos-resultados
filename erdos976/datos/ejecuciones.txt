@@ -1,0 +1,59 @@
+# run logs (A = pa.c, B = pbq.c / pbc.c)
+run_quad.log:id=1 M=1000000000 P0=65536 primes=34900213
+run_quad.log:      178.69 real       147.55 user         0.33 sys
+run_quad.log:b=0 c=1 M=1000000000 L=1000000000 sieving_primes=50847534 marks=2957773696 primes=34900213
+run_quad.log:       43.04 real        35.15 user         0.16 sys
+run_quad.log:06cd150284e371380f1daf49029c6ff904aa43693df0c90225a7c09037b8128d  ../tmp/A1.bin
+run_quad.log:06cd150284e371380f1daf49029c6ff904aa43693df0c90225a7c09037b8128d  ../tmp/B1.bin
+run_quad.log:IDENTICAL id=1
+run_quad.log:id=2 M=1000000000 P0=65536 primes=56988601
+run_quad.log:      280.38 real       244.29 user         0.65 sys
+run_quad.log:b=1 c=1 M=1000000000 L=1000000000 sieving_primes=50847534 marks=2650808380 primes=56988601
+run_quad.log:       44.66 real        35.98 user         0.24 sys
+run_quad.log:943e2f191017ce5489ee44a1719db0e36267cf88268425f32061f6e4f4da91ac  ../tmp/A2.bin
+run_quad.log:943e2f191017ce5489ee44a1719db0e36267cf88268425f32061f6e4f4da91ac  ../tmp/B2.bin
+run_quad.log:IDENTICAL id=2
+run_quad.log:id=3 M=1000000000 P0=65536 primes=18127692
+run_quad.log:       86.85 real        79.68 user         0.21 sys
+run_quad.log:b=0 c=2 M=1000000000 L=1000000000 sieving_primes=50847534 marks=3283068911 primes=18127692
+run_quad.log:       35.13 real        32.55 user         0.11 sys
+run_quad.log:d2c26ce64dd33059420c05a90c6e3b9c40f1f24497a77f09689c111fc5d4ba7f  ../tmp/A3.bin
+run_quad.log:d2c26ce64dd33059420c05a90c6e3b9c40f1f24497a77f09689c111fc5d4ba7f  ../tmp/B3.bin
+run_quad.log:IDENTICAL id=3
+run_high.log:id=5 M=1000000 P0=65536 primes=52611
+run_high.log:        0.84 real         0.83 user         0.00 sys
+run_high.log:id=5 M=1000000 proven_primes=52611 composite_by_factor=785168 composite_by_fermat=162221 undecided=0
+run_high.log:        0.99 real         0.92 user         0.00 sys
+run_high.log:087200e772f7505d0049f86b7524cc8738be2863b9e6765b28c664b2209ec4c5  ../tmp/A5.bin
+run_high.log:087200e772f7505d0049f86b7524cc8738be2863b9e6765b28c664b2209ec4c5  ../tmp/C5.bin
+run_high.log:IDENTICAL id=5
+run_high.log:id=4 M=100000000 P0=65536 primes=2492536
+run_high.log:       30.74 real        30.05 user         0.05 sys
+run_high.log:id=4 M=100000000 proven_primes=2492536 composite_by_factor=89532903 composite_by_fermat=7974561 undecided=0
+run_high.log:       86.27 real        85.98 user         0.09 sys
+run_high.log:7abfa13747faa3a844d64c1671566a81c0fa1b57757e6437090e8d1a79a465dd  ../tmp/A4.bin
+run_high.log:7abfa13747faa3a844d64c1671566a81c0fa1b57757e6437090e8d1a79a465dd  ../tmp/C4.bin
+run_high.log:IDENTICAL id=4
+run_ext.log:id=5 M=10000000 proven_primes=445869 composite_by_factor=7851453 composite_by_fermat=1702678 undecided=0
+run_ext.log:        7.21 real         7.17 user         0.01 sys
+run_ext.log:id=5 M=10000000 P0=65536 primes=445869
+run_ext.log:        5.80 real         5.77 user         0.01 sys
+run_ext.log:c70a98a7e954b4e0966a13ed807017ec7988bb5f4bc01c37694291ed14b87fc0  ../tmp/A5x.bin
+run_ext.log:c70a98a7e954b4e0966a13ed807017ec7988bb5f4bc01c37694291ed14b87fc0  ../tmp/C5x.bin
+run_ext.log:IDENTICAL id=5
+run_ext.log:id=4 M=1000000000 proven_primes=22009948 composite_by_factor=895331332 composite_by_fermat=82658719 undecided=1
+run_ext.log:     1192.86 real      1188.48 user         1.06 sys
+run_ext.log:id=4 M=1000000000 P0=65536 primes=22009949
+run_ext.log:      268.96 real       268.11 user         0.33 sys
+run_ext.log:4980ad0449dfad4c219e4d8b65cae7a75e0f611a930835236d197e76efc793c9  ../tmp/A4x.bin
+run_ext.log:eadc4f00a115ce0609d1df2965539a85c93d53ecd8cc390e4c350121379a246f  ../tmp/C4x.bin
+run_c4y.log:id=4 M=1000000000 proven_primes=22009949 composite_by_factor=895331332 composite_by_fermat=82658719 undecided=0
+run_c4y.log:     1292.77 real      1288.27 user         1.07 sys
+run_c4y.log:4980ad0449dfad4c219e4d8b65cae7a75e0f611a930835236d197e76efc793c9  ../tmp/A4x.bin
+run_c4y.log:4980ad0449dfad4c219e4d8b65cae7a75e0f611a930835236d197e76efc793c9  ../tmp/C4y.bin
+run_c4y.log:IDENTICAL
+# Nota: C4x.bin salió de la primera versión de pbc.c (bases de Lucas = primos <= 97). Dejó sin decidir
+# m=685544469: los 25 primos <= 97 son restos cuadráticos módulo N=m^3+2 y la base 101 resuelve q=2.
+# La versión final (bases = primos < 1000) se ejecutó de nuevo entera (C4y.bin): 0 sin decidir, idéntica a A.
+# C4.bin (10^8), C5.bin y C5x.bin se hicieron con la primera versión, pero sin casos sin decidir; la versión
+# final prueba las mismas bases en el mismo orden, así que da las mismas listas.

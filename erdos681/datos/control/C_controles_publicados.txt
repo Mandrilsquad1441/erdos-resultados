@@ -1,0 +1,5 @@
+999997304513 True BAD (exception) verified: 499 odd shifts, 39 prime, 460 killed by d<=k^2
+10018368102877 True BAD (exception) verified: 889 odd shifts, 70 prime, 819 killed by d<=k^2
+10002925621397 True BAD (exception) verified: 888 odd shifts, 65 prime, 823 killed by d<=k^2
+167 False witness k=3 (n+k composite, no factor <= k^2)
+1069 False witness k=5 (n+k composite, no factor <= k^2)

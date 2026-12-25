@@ -1,0 +1,8 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos589
+https://erdosproblemaday.com/report/589
+https://erdosproblemaday.com/submission/2zjdeg
+https://doi.org/10.5281/zenodo.25528685
+https://en.wikipedia.org/wiki/Sylvester%E2%80%93Gallai_theorem
+https://oeis.org/A003035
+https://arxiv.org/abs/1208.5289
+https://arxiv.org/abs/1704.05089

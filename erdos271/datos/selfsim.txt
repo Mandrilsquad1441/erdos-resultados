@@ -1,0 +1,5 @@
+n_max=483416: best period 0.494 in ln n (ratio 1.6389), rms 0.0136; one period earlier higher by +0.0187
+n_max=1000001: best period 0.492 in ln n (ratio 1.6356), rms 0.0150; one period earlier higher by +0.0165
+n_max=2068909: best period 0.490 in ln n (ratio 1.6323), rms 0.0122; one period earlier higher by +0.0140
+n_max=2300001: best period 0.490 in ln n (ratio 1.6323), rms 0.0152; one period earlier higher by +0.0136
+n_max=3500001: best period 0.490 in ln n (ratio 1.6323), rms 0.0149; one period earlier higher by +0.0123

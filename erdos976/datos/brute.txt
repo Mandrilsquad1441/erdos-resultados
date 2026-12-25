@@ -1,0 +1,15 @@
+id 1 M 20000 primes 1559
+brute prefix id=1 OK (1559 primes)
+  next listed m after range: 20014
+id 2 M 20000 primes 2580
+brute prefix id=2 OK (2580 primes)
+  next listed m after range: 20007
+id 3 M 20000 primes 817
+brute prefix id=3 OK (817 primes)
+  next listed m after range: 20025
+id 4 M 3000 primes 190
+brute prefix id=4 OK (190 primes)
+  next listed m after range: 3005
+id 5 M 400 primes 52
+brute prefix id=5 OK (52 primes)
+  next listed m after range: 414

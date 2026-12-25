@@ -1,0 +1,18 @@
+# Tiempos de pared en segundos (un hilo, máquina compartida).
+scan2_1e7 ~600 (8:14+ elapsed)
+scan3_5e6 935
+scan2_5e6 167
+fb300 0
+CHAIN_DONE
+deepk k=3 Y=10000000000 59
+deepk2 k=3 Y=10000000000 365
+deepk k=4 Y=1000000000 6
+deepk2 k=4 Y=1000000000 51
+CHAIN2_DONE
+bloq3 Y=1e10 k=2..32 775
+bloq4 Y=1e10 k=2..32 334
+CHAIN4_DONE
+fb800 5
+CHAIN5_DONE
+bloq4b Y=1e10 k=2..32 338
+CHAIN6_DONE

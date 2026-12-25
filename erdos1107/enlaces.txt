@@ -1,0 +1,13 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1107
+https://erdosproblemaday.com/problem/1107
+https://erdosproblemaday.com/report/1107
+https://erdosproblemaday.com/submission/pt3yxf
+https://oeis.org/A392342
+https://oeis.org/A392343
+https://oeis.org/A401477
+https://oeis.org/A401478
+https://oeis.org/A036966
+https://oeis.org/A056828
+https://github.com/leandrejack-afk/erdos-computations/blob/main/e1107/README.md
+https://github.com/backlands420/erdos-1107-r-full-exceptions
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1107.lean

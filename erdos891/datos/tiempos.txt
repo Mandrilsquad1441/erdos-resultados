@@ -1,0 +1,17 @@
+# seconds: wall (real) and CPU (user), single thread, Apple Silicon Mac shared with other jobs; the wall clock of this machine was unreliable at times, so CPU time is the figure to use
+# file real user
+S1_k10_1e30.time 107.95 97.49
+S1_k5_1e30.time 1.58 1.37
+S1_k6_1e30.time 6.89 5.88
+S1_k7_1e30.time 19.05 17.15
+S1_k8_1e30.time 38.58 38.16
+S1_k9_1e30.time 79.69 71.11
+S2_k10_1e30.time 550.47 461.51
+S2_k5_1e30.time 10.17 8.08
+S2_k6_1e30.time 37.19 33.38
+S2_k7_1e30.time 99.32 96.26
+S2_k8_1e30.time 223.45 211.57
+S2_k9_1e30.time 431.74 378.93
+sieve_k8_Y10000000000.time 39.94 39.47
+sieve_k9_Y50000000000.time 219.67 208.21
+verify891.time 16.03 13.98

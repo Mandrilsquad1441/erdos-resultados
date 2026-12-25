@@ -1,0 +1,4 @@
+verify_sample OK: file strictly increasing (2099547 lines, last 9999996006641791); 100000 random entries re-verified
+real 12.27
+user 12.23
+sys 0.02

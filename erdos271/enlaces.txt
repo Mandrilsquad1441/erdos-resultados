@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos271
+https://erdosproblemaday.com/report/271
+https://erdosproblemaday.com/problem/271
+https://oeis.org/A005487
+https://oeis.org/A005487/b005487.txt
+https://arxiv.org/abs/2512.11983
+https://github.com/segno-seerinx/stanley-phases
+https://doi.org/10.5281/zenodo.25113951
+https://github.com/davidbp87-droid/erdos-271-stanley-s04-a200000
+https://github.com/przchojecki/agentic-erdos/blob/main/notes/ep271.md
+https://arxiv.org/abs/1408.1940
+https://arxiv.org/abs/1101.0022

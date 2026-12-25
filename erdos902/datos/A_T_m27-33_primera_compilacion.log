@@ -1,0 +1,16 @@
+DONE m=27 k=4 fp=0 allC=0 n=54 necklaces=4971068 affine_reps=277534 passA=77953 passB=0 fullchecks=0 found=0 classes=650
+real 15.76
+user 7.53
+sys 0.00
+DONE m=29 k=4 fp=0 allC=0 n=58 necklaces=18512792 affine_reps=662370 passA=212014 passB=0 fullchecks=0 found=0 classes=819
+real 70.39
+user 34.23
+sys 0.03
+DONE m=31 k=4 fp=0 allC=0 n=62 necklaces=69273668 affine_reps=2311470 passA=800618 passB=2 fullchecks=12 found=0 classes=1015
+real 310.29
+user 170.49
+sys 0.21
+DONE m=33 k=4 fp=0 allC=0 n=66 necklaces=260301176 affine_reps=13045108 passA=4884201 passB=4 fullchecks=6 found=0 classes=1240
+real 1766.23
+user 885.31
+sys 0.96

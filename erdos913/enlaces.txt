@@ -1,0 +1,8 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos913
+https://erdosproblemaday.com/problem/913
+https://erdosproblemaday.com/report/913
+https://erdosproblemaday.com/submission/gaa9jo
+https://github.com/davidbp87-droid/erdos-913-distinct-exponents-census
+https://github.com/rolottr/erdos-913-distinct-exponents-1e16
+https://oeis.org/A359747
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/913.lean

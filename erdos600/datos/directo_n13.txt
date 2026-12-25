@@ -1,0 +1,4 @@
+>A ./geng_b3 -d2D10 n=13 e=40-65
+>Z 0 graphs generated in 1693.58 sec
+nice -n 10 ./geng_b3 -d2 -D10 13 40:78 > direct_n13_ge40.g6  1692.17s user 1.42s system 94% cpu 29:59.44 total
+lineas de salida:        0

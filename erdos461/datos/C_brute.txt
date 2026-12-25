@@ -1,0 +1,14 @@
+t=3 range=[0,4) min_f=2 count=2 least_n_at_min=0 least_n_with_f<=2: 0
+t=4 range=[0,36) min_f=3 count=12 least_n_at_min=3 least_n_with_f<=3: 3
+t=5 range=[0,72) min_f=3 count=6 least_n_at_min=9 least_n_with_f<=3: 9
+t=6 range=[0,1800) min_f=4 count=60 least_n_at_min=56 least_n_with_f<=4: 56
+t=7 range=[0,1800) min_f=4 count=10 least_n_at_min=176 least_n_with_f<=4: 176
+t=8 range=[0,88200) min_f=5 count=140 least_n_at_min=1255 least_n_with_f<=5: 1255
+t=9 range=[0,176400) min_f=5 count=70 least_n_at_min=2515 least_n_with_f<=5: 2515
+t=10 range=[0,529200) min_f=6 count=420 least_n_at_min=2514 least_n_with_f<=6: 2514
+t=11 range=[0,529200) min_f=6 count=126 least_n_at_min=5034 least_n_with_f<=6: 5034
+t=12 range=[0,64033200) min_f=7 count=2772 least_n_at_min=55433 least_n_with_f<=7: 55433
+t=13 range=[0,64033200) min_f=7 count=1386 least_n_at_min=55433 least_n_with_f<=7: 55433
+t=18 range=[0,12252231) min_f=10 count=1 least_n_at_min=12252230 least_n_with_f<=10: 12252230
+t=19 range=[0,73513431) min_f=10 count=1 least_n_at_min=73513430 least_n_with_f<=10: 73513430
+t=26 range=[0,2109178) min_f=14 count=1 least_n_at_min=2109177 least_n_with_f<=14: 2109177

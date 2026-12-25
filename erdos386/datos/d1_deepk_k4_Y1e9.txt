@@ -1,0 +1,5 @@
+SOL k=4 n=10 primes 2..7 (4 primes)
+SOL k=4 n=6 primes 3..5 (2 primes)
+SOL k=4 n=7 primes 5..7 (2 primes)
+SOL k=4 n=14 primes 7..13 (3 primes)
+DONE k=4 Y=1000000000 start_primes=50847534 blocks=177111664 solutions=4

@@ -1,0 +1,6 @@
+j=4 k=6 X=1000000000000000000 distinct=0 primes<=1000 count=168
+DUP 26602322488254580 mult=2
+DUP 237601071471338068 mult=2
+DUP 489212745166243228 mult=2
+total_tuples=29699799 repeated_values=3
+mult 2: 3

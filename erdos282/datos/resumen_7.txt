@@ -1,0 +1,25 @@
+A=7  Impl1 chunks=20 range=11..2000000000 count=857142853 hard(unresolved)=0
+      Impl2 chunks=20 range=11..2000000000 count=857142853 (C tiers) + 3103366 via cert_big
+expected count 857142853 Impl1 ok Impl2 ok
+hist equal: True  first-b equal: True  maxnum equal: True
+total in hist: 857142853 857142853
+HIST 3:593385045 5:146603891 7:99825453 9:10331446 11:4736656 13:1301898 15:649938 17:173512 19:90497 21:32903 23:9344 25:1469 27:443 29:302 31:32 33:16 35:6 37:2
+MAXNUM (12746, 1666849277) (12746, 1666849277)
+RECORDS (b, terms):
+   11 5
+   39 7
+   65 9
+   487 11
+   1387 13
+   1597 15
+   2927 17
+   33727 19
+   46811 21
+   271867 23
+   1617713 25
+   1851137 29
+   9071369 31
+   55752817 35
+   1535775907 37
+records equal: True
+checksum of all (b, numerator sequence) pairs: Impl1 4123726632639392186  Impl2 4123726632639392186  equal: True

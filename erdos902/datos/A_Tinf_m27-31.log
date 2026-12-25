@@ -1,0 +1,16 @@
+m=27: 234 circulant S_3 tournaments on Z_m
+DONE m=27 k=4 fp=1 allC=0 n=55 necklaces=4971068 affine_reps=277534 passA=114371 passB=27 fullchecks=0 found=0 classes=650 afilter_calls=61
+real 13.34
+user 7.37
+sys 0.01
+m=29: 816 circulant S_3 tournaments on Z_m
+DONE m=29 k=4 fp=1 allC=0 n=59 necklaces=18512792 affine_reps=662370 passA=317341 passB=710 fullchecks=0 found=0 classes=819 afilter_calls=5093
+real 69.49
+user 34.06
+sys 0.03
+m=31: 2462 circulant S_3 tournaments on Z_m
+DONE m=31 k=4 fp=1 allC=0 n=63 necklaces=69273668 affine_reps=2311470 passA=1163441 passB=9363 fullchecks=0 found=0 classes=1015 afilter_calls=246691
+real 420.58
+user 216.71
+sys 0.23
+m=33: 6684 circulant S_3 tournaments on Z_m

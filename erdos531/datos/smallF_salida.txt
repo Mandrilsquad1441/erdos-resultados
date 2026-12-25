@@ -1,0 +1,31 @@
+k=2 n=8 edges=12
+proper colourings (all 2^n): 2
+k=2 n=8 edges=12
+dpll nodes=4 solutions(with col1=0)=1
+k=2 n=9 edges=16
+proper colourings (all 2^n): 0
+k=2 n=9 edges=16
+dpll nodes=3 solutions(with col1=0)=0
+k=3 n=12 edges=23
+proper colourings (all 2^n): 3196
+k=3 n=12 edges=23
+dpll nodes=3195 solutions(with col1=0)=1598
+k=3 n=16 edges=67
+proper colourings (all 2^n): 36334
+k=3 n=16 edges=67
+dpll nodes=36337 solutions(with col1=0)=18167
+k=3 n=20 edges=147
+proper colourings (all 2^n): 307432
+k=3 n=20 edges=147
+dpll nodes=307898 solutions(with col1=0)=153716
+k=3 n=53 edges=3572
+proper colouring of [53]: 00101110000000000110110110111101101101111000000000110
+dpll nodes=188052 solutions(with col1=0)=1 (stopped at first)
+k=3 n=54 edges=3789
+dpll nodes=716050 solutions(with col1=0)=0 -> NONE: no proper colouring
+k=3 N=53 eligible_sets=3572
+k=3 N=54 eligible_sets=3789
+k=3 n=22 edges=204
+proper colourings (all 2^n): 760490
+k=3 n=22 edges=204
+dpll nodes=762745 solutions(with col1=0)=380245

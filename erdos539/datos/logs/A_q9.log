@@ -1,0 +1,12 @@
+q=9 n=1 types=1 modT=1
+q=9 n=2 types=2 modT=2 bylabels: 2:1/1 3:1/1  [nodes=4 fulltests=3 leaves=3 t=0.0s]
+q=9 n=3 types=18 modT=12 bylabels: 3:3/2 4:5/3 5:5/3 6:4/3 7:1/1  [nodes=79 fulltests=77 leaves=57 t=0.0s]
+q=9 n=4 types=513 modT=282 bylabels: 4:7/5 5:23/13 6:51/30 7:98/54 8:155/84 9:179/96  [nodes=23511 fulltests=26812 leaves=2536 t=0.6s]
+q=9 n=5 types=3840 modT=1950 bylabels: 5:18/10 6:88/47 7:318/162 8:950/484 9:2466/1247  [nodes=149178 fulltests=712960 leaves=12234 t=6.2s]
+q=9 n=6 types=7729 modT=3954 bylabels: 6:43/26 7:308/163 8:1517/783 9:5861/2982  [nodes=377117 fulltests=3110788 leaves=25134 t=17.0s]
+q=9 n=7 types=7348 modT=3706 bylabels: 6:1/1 7:110/57 8:1025/523 9:6212/3125  [nodes=559689 fulltests=5221448 leaves=27419 t=29.9s]
+q=9 n=8 types=3581 modT=1839 bylabels: 7:3/2 8:292/159 9:3286/1678  [nodes=464704 fulltests=4388970 leaves=14879 t=39.7s]
+q=9 n=9 types=876 modT=448 bylabels: 8:18/11 9:858/437  [nodes=214820 fulltests=1986008 leaves=4084 t=44.7s]
+q=9 n=10 types=82 modT=45 bylabels: 8:1/1 9:81/44  [nodes=51096 fulltests=434292 leaves=426 t=45.9s]
+q=9 n=11 types=5 modT=3 bylabels: 9:5/3  [nodes=5236 fulltests=31080 leaves=32 t=45.9s]
+q=9 n=12 types=0 modT=0 bylabels:  [nodes=342 fulltests=2019 leaves=0 t=45.9s]

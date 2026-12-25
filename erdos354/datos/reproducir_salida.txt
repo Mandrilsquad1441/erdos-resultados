@@ -1,0 +1,28 @@
+nodes=20 leaves=19 uncertified=0
+nodes=48756 leaves=35252 uncertified=2339
+cells 4096 nodes 37591 used 37591 unused(overlapping) 0 PARTITION_OK
+verified=35252 failures=0 skipped(deeper than 16)=0
+coarse cells 4096 fully certified 4038 constant 3773 with uncertified parts 58
+uncertified area 5.445908755064011e-07 (unit square area 1 if region is the unit square at d0)
+certified area 0.9999994554091245 distinct G values 9276
+{'constant': 3773, 'piecewise': 265, 'incomplete_pair_inside': 58}
+constant cells: distinct G values 899 min 207 max 2073
+good cells: leaves 9201 G min 207 G max 73038 distinct 1605 max depth 12
+argmax leaf ('L', 12, 58676, 73344, 73038) alpha in [14669/1024,58677/4096) beta in [573/32,73345/4096)
+area where G=207: 1/128 [(6, 896, 1088), (6, 896, 1089), (6, 896, 1090), (6, 896, 1091), (6, 896, 1092), (6, 896, 1093), (6, 896, 1094), (6, 896, 1095), (6, 897, 1088), (6, 897, 1089)]
+1/256 cells inside good 1/64 cells: 64608 with constant G: 64581
+uncertified area 2339/4294967296 5.445908755064011e-07 number of U squares 2339
+random rational points: agree 35252 disagree 0
+sqrt family: pairs 952 agree with cell table 952 in uncertified cells 0 not certified by point method 0
+pairs confirmed 58
+pair sqrt(200),sqrt(300): terms<=X: 33; non-representable m<=1000000: 154; largest 558; checksum 322041178; calls 75267374
+pair sqrt(201),sqrt(314): terms<=X: 33; non-representable m<=1000000: 370; largest 14326; checksum 878781612; calls 138018250
+0
+nodes=96024 leaves=68909 uncertified=4133
+coarse cells 4096 fully certified 4038 constant 3773 with uncertified parts 58
+uncertified area 3.758941602427512e-09 (unit square area 1 if region is the unit square at d0)
+certified area 0.9999999962410584 distinct G values 19364
+nice -n 10 zsh   2>&1  94.12s user 1.24s system 96% cpu 1:38.63 total
+tail -30  0.00s user 0.00s system 0% cpu 1:38.63 total
+
+[exited with code 0]

@@ -1,0 +1,4 @@
+random_check OK: 60000 values n = m-1, m (m = a^2 b^3 random, upper half of [1, 10000000000000000]) tested, 315 solutions, all agree with the list
+real 15.36
+user 15.26
+sys 0.03

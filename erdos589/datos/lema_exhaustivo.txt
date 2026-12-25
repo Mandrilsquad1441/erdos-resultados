@@ -1,0 +1,1 @@
+configurations checked: 201 ; cases with alpha(P) = 2 + min alpha(X): 60 ; ALL CHECKS PASSED

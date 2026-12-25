@@ -1,0 +1,6 @@
+https://erdosproblemaday.com/problem/726
+https://erdosproblemaday.com/report/726
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/integer_sequences/E0726/_index.md
+https://zenodo.org/records/21882603
+https://doi.org/10.1090/S0025-5718-1975-0369288-3
+https://arxiv.org/abs/2106.03335

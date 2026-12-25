@@ -1,0 +1,60 @@
+base h_3(6) >= 33  fuentes R(3,t): ds1
+k=7  h_3(k) >= 43   [solo (R): 43, solo (D): 42]  => f(n) <= 6 para n <= 42
+k=8  h_3(k) >= 54   [solo (R): 54, solo (D): 53]  => f(n) <= 7 para n <= 53
+k=9  h_3(k) >= 66   [solo (R): 66, solo (D): 66]  => f(n) <= 8 para n <= 65
+k=10  h_3(k) >= 80   [solo (R): 80, solo (D): 79]  => f(n) <= 9 para n <= 79
+k=11  h_3(k) >= 95   [solo (R): 95, solo (D): 95]  => f(n) <= 10 para n <= 94
+k=12  h_3(k) >= 112   [solo (R): 112, solo (D): 111]  => f(n) <= 11 para n <= 111
+k=13  h_3(k) >= 130   [solo (R): 130, solo (D): 130]  => f(n) <= 12 para n <= 129
+k=14  h_3(k) >= 150   [solo (R): 150, solo (D): 149]  => f(n) <= 13 para n <= 149
+
+base h_3(6) >= 33  fuentes R(3,t): rev
+k=7  h_3(k) >= 43   [solo (R): 43, solo (D): 42]  => f(n) <= 6 para n <= 42
+k=8  h_3(k) >= 54   [solo (R): 54, solo (D): 53]  => f(n) <= 7 para n <= 53
+k=9  h_3(k) >= 66   [solo (R): 66, solo (D): 66]  => f(n) <= 8 para n <= 65
+k=10  h_3(k) >= 80   [solo (R): 80, solo (D): 79]  => f(n) <= 9 para n <= 79
+k=11  h_3(k) >= 95   [solo (R): 95, solo (D): 95]  => f(n) <= 10 para n <= 94
+k=12  h_3(k) >= 111   [solo (R): 111, solo (D): 111]  => f(n) <= 11 para n <= 110
+k=13  h_3(k) >= 129   [solo (R): 128, solo (D): 129]  => f(n) <= 12 para n <= 128
+k=14  h_3(k) >= 148   [solo (R): 147, solo (D): 148]  => f(n) <= 13 para n <= 147
+
+base h_3(6) >= 33  fuentes R(3,t): gr13
+k=7  h_3(k) >= 43   [solo (R): 43, solo (D): 42]  => f(n) <= 6 para n <= 42
+k=8  h_3(k) >= 54   [solo (R): 54, solo (D): 53]  => f(n) <= 7 para n <= 53
+k=9  h_3(k) >= 66   [solo (R): 66, solo (D): 66]  => f(n) <= 8 para n <= 65
+k=10  h_3(k) >= 80   [solo (R): 80, solo (D): 79]  => f(n) <= 9 para n <= 79
+k=11  h_3(k) >= 95   [solo (R): 95, solo (D): 95]  => f(n) <= 10 para n <= 94
+k=12  h_3(k) >= 111   [solo (R): 111, solo (D): 111]  => f(n) <= 11 para n <= 110
+k=13  h_3(k) >= 129   [solo (R): 128, solo (D): 129]  => f(n) <= 12 para n <= 128
+k=14  h_3(k) >= 148   [solo (R): 147, solo (D): 148]  => f(n) <= 13 para n <= 147
+
+base h_3(6) >= 32  fuentes R(3,t): ds1
+k=7  h_3(k) >= 42   [solo (R): 42, solo (D): 41]  => f(n) <= 6 para n <= 41
+k=8  h_3(k) >= 53   [solo (R): 53, solo (D): 52]  => f(n) <= 7 para n <= 52
+k=9  h_3(k) >= 65   [solo (R): 65, solo (D): 65]  => f(n) <= 8 para n <= 64
+k=10  h_3(k) >= 79   [solo (R): 79, solo (D): 78]  => f(n) <= 9 para n <= 78
+k=11  h_3(k) >= 94   [solo (R): 94, solo (D): 94]  => f(n) <= 10 para n <= 93
+k=12  h_3(k) >= 111   [solo (R): 111, solo (D): 110]  => f(n) <= 11 para n <= 110
+k=13  h_3(k) >= 129   [solo (R): 129, solo (D): 129]  => f(n) <= 12 para n <= 128
+k=14  h_3(k) >= 149   [solo (R): 149, solo (D): 148]  => f(n) <= 13 para n <= 148
+
+base h_3(6) >= 32  fuentes R(3,t): rev
+k=7  h_3(k) >= 42   [solo (R): 42, solo (D): 41]  => f(n) <= 6 para n <= 41
+k=8  h_3(k) >= 53   [solo (R): 53, solo (D): 52]  => f(n) <= 7 para n <= 52
+k=9  h_3(k) >= 65   [solo (R): 65, solo (D): 65]  => f(n) <= 8 para n <= 64
+k=10  h_3(k) >= 79   [solo (R): 79, solo (D): 78]  => f(n) <= 9 para n <= 78
+k=11  h_3(k) >= 94   [solo (R): 94, solo (D): 94]  => f(n) <= 10 para n <= 93
+k=12  h_3(k) >= 110   [solo (R): 110, solo (D): 110]  => f(n) <= 11 para n <= 109
+k=13  h_3(k) >= 128   [solo (R): 127, solo (D): 128]  => f(n) <= 12 para n <= 127
+k=14  h_3(k) >= 147   [solo (R): 146, solo (D): 147]  => f(n) <= 13 para n <= 146
+
+base h_3(6) >= 32  fuentes R(3,t): gr13
+k=7  h_3(k) >= 41   [solo (R): 41, solo (D): 41]  => f(n) <= 6 para n <= 40
+k=8  h_3(k) >= 52   [solo (R): 52, solo (D): 51]  => f(n) <= 7 para n <= 51
+k=9  h_3(k) >= 64   [solo (R): 64, solo (D): 64]  => f(n) <= 8 para n <= 63
+k=10  h_3(k) >= 78   [solo (R): 78, solo (D): 77]  => f(n) <= 9 para n <= 77
+k=11  h_3(k) >= 93   [solo (R): 93, solo (D): 93]  => f(n) <= 10 para n <= 92
+k=12  h_3(k) >= 109   [solo (R): 109, solo (D): 109]  => f(n) <= 11 para n <= 108
+k=13  h_3(k) >= 127   [solo (R): 126, solo (D): 127]  => f(n) <= 12 para n <= 126
+k=14  h_3(k) >= 146   [solo (R): 145, solo (D): 146]  => f(n) <= 13 para n <= 145
+

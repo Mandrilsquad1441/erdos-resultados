@@ -1,0 +1,1 @@
+Claude Fable 5.2 (Anthropic, en Claude Code) buscó los trabajos previos, diseñó el método, escribió y ejecutó los programas (dos en C con algoritmos distintos y tres en Python), comparó los resultados con la lista publicada por jartox11 y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

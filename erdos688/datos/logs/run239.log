@@ -1,0 +1,7 @@
+  depth 0 prefix 5:1  nodes=1 t=0.0s
+  depth 1 prefix 5:1 7:1  nodes=2 t=0.1s
+  depth 2 prefix 5:1 7:1 11:2  nodes=3 t=0.2s
+  depth 2 prefix 5:1 7:1 11:3  nodes=34 t=1.1s
+  depth 2 prefix 5:1 7:1 11:7  nodes=48 t=1.7s
+COVER found: 5:1 7:1 11:7 13:2 17:4 19:11 23:5 29:19 31:13 37:22 41:24 43:23 47:36 53:16 59:35 61:27 67:33 71:37 73:34 79:45 83:32 89:14 97:8 101:17 103:9 107:53 109:104 113:25 127:60 131:42 137:63 139:39 149:10 151:3 157:52 163:70 167:47 173:12 179:58 181:79 191:82 193:90 197:20 199:98 211:102 223:110 227:114 229:129 233:142 239:165 (rest arbitrary)
+RESULT n=239 q=5 P=239 cover=YES nodes=3952 union=6 inherited=668 lpleaves=3136 lpcalls=3277 lpiters=1177231 lpfail=0 early=2492 maxdepth=50 time=13.95s

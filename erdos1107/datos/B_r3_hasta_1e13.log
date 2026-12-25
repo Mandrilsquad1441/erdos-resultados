@@ -1,0 +1,52 @@
+verifyB: r=3 X=10000000000000 M=4294967296 threads=2 main range [4294967296, 10000000000000] segw=65536 blk=262144
+[      0.0s] F: 90619 r-full numbers <= 10000000000000 from 2692 canonical (b_1..b_2) tuples (0.00s); largest 10000000000000
+[      0.0s] F: all 90619 elements verified r-full by trial division with the 2417 primes <= 21546 (0.01s)
+[      0.0s] F: DFS over prime powers gives 90619 numbers: IDENTICAL list (0.01s)
+[      0.1s] F: SPF sieve on [1, 10000000]: 713 r-full numbers, 0 mismatches with F (0.09s)
+[      0.2s] S2: 6215 r-full numbers < M; 16862635 raw sums -> 16249277 distinct sums of <= 2 below M (0.12s, 62.0 MB)
+[     25.3s] T: [bit segments of 524288 n] sums of <= 3 below M=4294967296 as sparse sumset S2 (+) ({0} u F): 79710968656 pairs written, 4054727289 members (density 0.944065) (25.06s, 512.0 MB)
+[     25.3s] T: checksum e4d23c4c97173025
+[     25.4s] EXCEPTIONS: 45 positive integers < M=4294967296 are NOT sums of at most 4 3-full numbers; largest = 2039 (0.08s)
+EXCEPTION LIST (45): 5 6 7 12 13 14 15 20 21 22 23 31 38 39 46 47 53 58 69 77 79 85 95 101 103 111 175 196 212 228 231 247 327 444 458 490 606 662 860 975 1167 1470 1821 1967 2039
+[     25.4s] exception list written to final_r3_exceptions.txt
+COUNTS of n in [1, N] that are sums of at most k 3-full numbers:
+               N           k=1           k=2           k=3           k=4
+              10             2             4             6             7
+             100             7            27            54            77
+            1000            20           168           632           960
+           10000            51          1029          7011          9955
+          100000           129          6384         78481         99955
+         1000000           307         36721        847375        999955
+        10000000           713        204292       8881821       9999955
+       100000000          1645       1102938      91629415      99999955
+      1000000000          3721       5771124     935293507     999999955
+[     36.9s] TCHECK: 200000 random s < M: T[s] vs exhaustive list search: 0 mismatches (189234 members) (11.49s)
+[     36.9s] MAIN: checking every n in [4294967296, 10000000000000] (38130589 blocks of 262144) with 2 thread(s)
+[    164.4s] MAIN quick pass: 38130589 blocks, 9995705032705 n, 127.5s (7.84e+10 n/s); dense passes 97551670 (2.56/block), sparse passes 93774984 (7341607910 words); quick-fails 63
+  candidates used per block: 3:1928 4:10780836 5:17980548 6:7500327 7:1662450 8:186525 9:16419 10:1424 11:121 12:11
+  quick-fail 7609114052114 resolved (stage B): 7604780468625 39201376 3748096000 546286113
+  quick-fail 7609127799146 resolved (stage B): 7604780468625 68841472 4097152081 181336968
+  quick-fail 7609159350510 resolved (stage B): 7604780468625 177447456 3706088125 495346304
+  quick-fail 7744633158246 resolved (stage B): 7740119359449 4434684928 58863869 20250000
+  quick-fail 8829437031858 resolved (stage B): 8825115913616 56953125 4125976704 138188413
+  quick-fail 8829600225142 resolved (stage B): 8825115913616 2202073901 2205472000 76765625
+  quick-fail 8829687158898 resolved (stage B): 8825307558624 88121125 4270968000 20511149
+  quick-fail 8911974425754 resolved (stage B): 8907657939351 38614472 4219911328 57960603
+  quick-fail 9012772443244 resolved (stage B): 9008435017449 49691875 4287437568 296352
+  quick-fail 9012827745724 resolved (stage B): 9008435017449 154457888 3054936851 1183333536
+[    164.6s] MAIN thorough pass: 63 quick-fails -> 0 resolved with one large summand (all admissible c), 63 with two large summands, 0 UNRESOLVED (0.19s, 2162435 pair tests)
+MAIN RESULT: r=3, range [4294967296, 10000000000000]: every n is a sum of at most r+1 r-full numbers
+  example: 3247488307 = 3241792000 + 5545233 + 148877 + 2197
+  example: 1307364032537 = 1303210000000 + 4096770048 + 57102489 + 160000
+  example: 1320941782391 = 1316873605000 + 3811055616 + 214921799 + 42199976
+  example: 2173878096920 = 2169735566536 + 4135597648 + 6912000 + 20736
+  example: 411592677 = 410758000 + 663552 + 91125 + 80000
+  example: 1912294137832 = 1908008174827 + 4012099469 + 199344128 + 74519408
+[    164.9s] SPOT: 10000 explicit representations found and verified (sum + trial-division r-fullness), 0 failures (0.37s); written to final_r3_reps.txt
+CERTIFICATE: r=3: the positive integers < M=4294967296 that are not sums of at most 4 3-full numbers are exactly the 45 listed above (largest E=2039), and every n in [M, X=10000000000000] is such a sum; hence every n with 2039 < n <= 10000000000000 is a sum of at most 4 3-full numbers.
+[    164.9s] done. max RSS 680.2 MB
+      165.07 real       313.65 user         0.38 sys
+           713211904  maximum resident set size
+       2972413324161  instructions retired
+       1129177193753  cycles elapsed
+           712950648  peak memory footprint

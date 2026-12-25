@@ -1,0 +1,14 @@
+box q=10 4 2 2 nodes=2003530
+  n=2 subsets=990 distinct_patterns=2 (of 2 stored) missing=0
+  n=3 subsets=14190 distinct_patterns=12 (of 12 stored) missing=0
+  n=4 subsets=144929 distinct_patterns=350 (of 375 stored) missing=0
+  n=5 subsets=508169 distinct_patterns=3699 (of 4871 stored) missing=0
+  n=6 subsets=609487 distinct_patterns=8359 (of 13936 stored) missing=0
+  n=7 subsets=447013 distinct_patterns=8227 (of 18285 stored) missing=0
+  n=8 subsets=208989 distinct_patterns=4402 (of 13593 stored) missing=0
+  n=9 subsets=59626 distinct_patterns=1296 (of 5774 stored) missing=0
+  n=10 subsets=9368 distinct_patterns=220 (of 1473 stored) missing=0
+  n=11 subsets=667 distinct_patterns=18 (of 206 stored) missing=0
+  n=12 subsets=52 distinct_patterns=3 (of 25 stored) missing=0
+  n=13 subsets=4 distinct_patterns=1 (of 2 stored) missing=0
+  n=14 subsets=0 distinct_patterns=0 (of 0 stored) missing=0

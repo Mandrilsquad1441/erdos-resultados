@@ -1,0 +1,1 @@
+checked 3000 values > 0: 41 satisfy tau(n+k) <= 3k for all k <= 2560; failures: [5, 7, 9, 11, 13, 14, 15, 17, 19, 20]

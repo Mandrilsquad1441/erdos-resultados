@@ -1,0 +1,93 @@
+base: f(n) exacto para n<=32 (f(32)=5); Kostochka=1; fuente R(3,t)=DS1.18
+U(n) sube a 6 en n=33  => h_3(6) >= 33
+U(n) sube a 7 en n=43  => h_3(7) >= 43
+U(n) sube a 8 en n=54  => h_3(8) >= 54
+U(n) sube a 9 en n=66  => h_3(9) >= 66
+U(n) sube a 10 en n=80  => h_3(10) >= 80
+U(n) sube a 11 en n=95  => h_3(11) >= 95
+U(n) sube a 12 en n=112  => h_3(12) >= 112
+U(n) sube a 13 en n=130  => h_3(13) >= 130
+U(n) sube a 14 en n=150  => h_3(14) >= 150
+
+base: f(n) exacto para n<=32 (f(32)=5); Kostochka=1; fuente R(3,t)=revisadas
+U(n) sube a 6 en n=33  => h_3(6) >= 33
+U(n) sube a 7 en n=43  => h_3(7) >= 43
+U(n) sube a 8 en n=54  => h_3(8) >= 54
+U(n) sube a 9 en n=66  => h_3(9) >= 66
+U(n) sube a 10 en n=80  => h_3(10) >= 80
+U(n) sube a 11 en n=95  => h_3(11) >= 95
+U(n) sube a 12 en n=111  => h_3(12) >= 111
+U(n) sube a 13 en n=129  => h_3(13) >= 129
+U(n) sube a 14 en n=148  => h_3(14) >= 148
+
+base: f(n) exacto para n<=32 (f(32)=5); Kostochka=1; fuente R(3,t)=GR2013 (sin Angeltveit)
+U(n) sube a 6 en n=33  => h_3(6) >= 33
+U(n) sube a 7 en n=43  => h_3(7) >= 43
+U(n) sube a 8 en n=54  => h_3(8) >= 54
+U(n) sube a 9 en n=66  => h_3(9) >= 66
+U(n) sube a 10 en n=80  => h_3(10) >= 80
+U(n) sube a 11 en n=95  => h_3(11) >= 95
+U(n) sube a 12 en n=111  => h_3(12) >= 111
+U(n) sube a 13 en n=129  => h_3(13) >= 129
+U(n) sube a 14 en n=148  => h_3(14) >= 148
+
+base: f(n) exacto para n<=31 (f(31)=5); Kostochka=1; fuente R(3,t)=DS1.18
+U(n) sube a 6 en n=32  => h_3(6) >= 32
+U(n) sube a 7 en n=42  => h_3(7) >= 42
+U(n) sube a 8 en n=53  => h_3(8) >= 53
+U(n) sube a 9 en n=65  => h_3(9) >= 65
+U(n) sube a 10 en n=79  => h_3(10) >= 79
+U(n) sube a 11 en n=94  => h_3(11) >= 94
+U(n) sube a 12 en n=111  => h_3(12) >= 111
+U(n) sube a 13 en n=129  => h_3(13) >= 129
+U(n) sube a 14 en n=149  => h_3(14) >= 149
+
+base: f(n) exacto para n<=31 (f(31)=5); Kostochka=1; fuente R(3,t)=revisadas
+U(n) sube a 6 en n=32  => h_3(6) >= 32
+U(n) sube a 7 en n=42  => h_3(7) >= 42
+U(n) sube a 8 en n=53  => h_3(8) >= 53
+U(n) sube a 9 en n=65  => h_3(9) >= 65
+U(n) sube a 10 en n=79  => h_3(10) >= 79
+U(n) sube a 11 en n=94  => h_3(11) >= 94
+U(n) sube a 12 en n=110  => h_3(12) >= 110
+U(n) sube a 13 en n=128  => h_3(13) >= 128
+U(n) sube a 14 en n=147  => h_3(14) >= 147
+
+base: f(n) exacto para n<=31 (f(31)=5); Kostochka=1; fuente R(3,t)=GR2013 (sin Angeltveit)
+U(n) sube a 6 en n=32  => h_3(6) >= 32
+U(n) sube a 7 en n=41  => h_3(7) >= 41
+U(n) sube a 8 en n=52  => h_3(8) >= 52
+U(n) sube a 9 en n=64  => h_3(9) >= 64
+U(n) sube a 10 en n=78  => h_3(10) >= 78
+U(n) sube a 11 en n=93  => h_3(11) >= 93
+U(n) sube a 12 en n=109  => h_3(12) >= 109
+U(n) sube a 13 en n=127  => h_3(13) >= 127
+U(n) sube a 14 en n=146  => h_3(14) >= 146
+
+base: f(n) exacto para n<=32 (f(32)=5); Kostochka=0; fuente R(3,t)=DS1.18
+U(n) sube a 6 en n=33  => h_3(6) >= 33
+U(n) sube a 7 en n=43  => h_3(7) >= 43
+U(n) sube a 8 en n=54  => h_3(8) >= 54
+U(n) sube a 9 en n=66  => h_3(9) >= 66
+U(n) sube a 10 en n=80  => h_3(10) >= 80
+U(n) sube a 11 en n=95  => h_3(11) >= 95
+U(n) sube a 12 en n=112  => h_3(12) >= 112
+U(n) sube a 13 en n=130  => h_3(13) >= 130
+U(n) sube a 14 en n=150  => h_3(14) >= 150
+
+base: f(n) exacto para n<=31 (f(31)=5); Kostochka=0; fuente R(3,t)=DS1.18
+U(n) sube a 6 en n=32  => h_3(6) >= 32
+U(n) sube a 7 en n=42  => h_3(7) >= 42
+U(n) sube a 8 en n=53  => h_3(8) >= 53
+U(n) sube a 9 en n=65  => h_3(9) >= 65
+U(n) sube a 10 en n=79  => h_3(10) >= 79
+U(n) sube a 11 en n=94  => h_3(11) >= 94
+U(n) sube a 12 en n=111  => h_3(12) >= 111
+U(n) sube a 13 en n=129  => h_3(13) >= 129
+U(n) sube a 14 en n=149  => h_3(14) >= 149
+
+base: f(n) exacto para n<=1 (f(1)=1); Kostochka=1; fuente R(3,t)=DS1.18
+U(n) sube a 2 en n=2  => h_3(2) >= 2
+U(n) sube a 3 en n=5  => h_3(3) >= 5
+U(n) sube a 4 en n=10  => h_3(4) >= 10
+

@@ -1,0 +1,50 @@
+rec454a N=20000000000 T=1024 R=67000000 LIMIT=1104289043293
+p_10 = 29  sum(p_1..p_k)=129
+p_100 = 541  sum(p_1..p_k)=24133
+p_1000 = 7919  sum(p_1..p_k)=3682913
+p_10000 = 104729  sum(p_1..p_k)=496165411
+p_100000 = 1299709  sum(p_1..p_k)=62260698721
+p_1000000 = 15485863  sum(p_1..p_k)=7472966967499
+p_10000000 = 179424673  sum(p_1..p_k)=870530414842019
+record n=2 p_n=3 M_n=1 argmin_i=1 [exact in-ring]
+record n=4 p_n=7 M_n=2 argmin_i=1 [exact in-ring]
+record n=21 p_n=73 M_n=4 argmin_i=1 [exact in-ring]
+record n=30 p_n=113 M_n=10 argmin_i=1 [exact in-ring]
+record n=189 p_n=1129 M_n=12 argmin_i=2 [exact in-ring]
+record n=217 p_n=1327 M_n=18 argmin_i=40 [exact in-ring]
+record n=985 p_n=7759 M_n=24 argmin_i=20 [exact in-ring]
+record n=1847 p_n=15823 M_n=26 argmin_i=10 [exact in-ring]
+record n=4612 p_n=44293 M_n=32 argmin_i=115 [exact in-ring]
+record n=9834 p_n=102701 M_n=38 argmin_i=1 [exact in-ring]
+record n=14357 p_n=155921 M_n=58 argmin_i=1 [exact in-ring]
+record n=63536 p_n=794249 M_n=68 argmin_i=1 [exact in-ring]
+record n=189689 p_n=2597117 M_n=70 argmin_i=1 [exact in-ring]
+record n=266856 p_n=3751919 M_n=72 argmin_i=3 [exact in-ring]
+record n=298595 p_n=4234537 M_n=78 argmin_i=1 [exact in-ring]
+record n=316504 p_n=4508341 M_n=82 argmin_i=1 [exact in-ring]
+record n=381415 p_n=5509453 M_n=88 argmin_i=2 [exact in-ring]
+record n=733588 p_n=11113933 M_n=90 argmin_i=6 [exact in-ring]
+record n=765401 p_n=11630503 M_n=118 argmin_i=1 [exact in-ring]
+record n=2886673 p_n=47973257 M_n=148 argmin_i=1 [exact in-ring]
+record n=11766312 p_n=213158279 M_n=202 argmin_i=3 [exact in-ring]
+record n=27355651 p_n=520058533 M_n=218 argmin_i=1 [exact in-ring]
+p_100000000 = 2038074743  sum(p_1..p_k)=99262851056183695
+p_1000000000 = 22801763489  sum(p_1..p_k)=11138479445180240497
+p_10000000000 = 252097800623  sum(p_1..p_k)=1234379338586942892505
+stream done: p_40000000000 = 1066173339601, sum(p_1..p_K)=20906792795861414127761, fnv(g_1..g_{K-1})=fc855920be8ee854, maxgap=540
+centers processed up to n=20000000000; witnessed at i=1: 19999391057; max witness radius 50395115; candidates 163; H_low=218 (n=27355651); time 1338s
+candidate n=292090918 p_n=6282735829 m_R=226 cells=439632 refined=0 -> M_n=226 argmin=2 (H before=218)
+record n=292090918 p_n=6282735829 M_n=226 argmin_i=2 [candidate, far range certified]
+candidate n=307628667 p_n=6633716527 m_R=246 cells=469978 refined=0 -> M_n=246 argmin=397076 (H before=226)
+record n=307628667 p_n=6633716527 M_n=246 argmin_i=397076 [candidate, far range certified]
+candidate n=1292628097 p_n=29821997753 m_R=254 cells=2393806 refined=0 -> M_n=254 argmin=1 (H before=246)
+record n=1292628097 p_n=29821997753 M_n=254 argmin_i=1 [candidate, far range certified]
+candidate n=1655256640 p_n=38616785593 m_R=284 cells=3102064 refined=0 -> M_n=284 argmin=4 (H before=254)
+record n=1655256640 p_n=38616785593 M_n=284 argmin_i=4 [candidate, far range certified]
+candidate n=5353210078 p_n=131460832753 m_R=298 cells=10324630 refined=0 -> M_n=298 argmin=5 (H before=284)
+record n=5353210078 p_n=131460832753 M_n=298 argmin_i=5 [candidate, far range certified]
+candidate n=9339028614 p_n=234768456199 m_R=314 cells=18109432 refined=0 -> M_n=314 argmin=2 (H before=298)
+record n=9339028614 p_n=234768456199 M_n=314 argmin_i=2 [candidate, far range certified]
+candidate n=14839749733 p_n=380215809577 m_R=388 cells=28853028 refined=0 -> M_n=388 argmin=2 (H before=314)
+record n=14839749733 p_n=380215809577 M_n=388 argmin_i=2 [candidate, far range certified]
+DONE N=20000000000 max_{2<=n<=N} M_n = 388 first at n=14839749733 ; candidates 163 ; refined cells 0 ; total time 1339s

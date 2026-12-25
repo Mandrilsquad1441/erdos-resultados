@@ -1,0 +1,8 @@
+NOCOVER-VERIFIED n=229 q=5 P=229 prefix=None branch=316 lp_leaves=5309 union_leaves=0
+real 2.29
+NOCOVER-VERIFIED n=233 q=5 P=233 prefix=None branch=669 lp_leaves=14852 union_leaves=0
+real 6.02
+NOCOVER-VERIFIED n=239 q=7 P=239 prefix=None branch=0 lp_leaves=1 union_leaves=0
+real 0.05
+NOCOVER-VERIFIED n=241 q=7 P=241 prefix=None branch=0 lp_leaves=1 union_leaves=0
+real 0.04

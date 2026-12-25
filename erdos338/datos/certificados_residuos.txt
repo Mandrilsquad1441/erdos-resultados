@@ -1,0 +1,214 @@
+m=26 S=[0, 2] E=[6, 9, 21, 22] : ordinary order 3, restricted order 8
+r= 0  ord 1 via 0               rord  1 via D=[] + tail residues [0]
+r= 1  ord 3 via 0+6+21          rord  3 via D=[6, 21] + tail residues [0]
+r= 2  ord 1 via 2               rord  1 via D=[] + tail residues [2]
+r= 3  ord 3 via 2+6+21          rord  3 via D=[6, 21] + tail residues [2]
+r= 4  ord 2 via 2+2             rord  2 via D=[] + tail residues [2, 2]
+r= 5  ord 3 via 0+9+22          rord  3 via D=[9, 22] + tail residues [0]
+r= 6  ord 2 via 0+6             rord  2 via D=[6] + tail residues [0]
+r= 7  ord 3 via 2+9+22          rord  3 via D=[9, 22] + tail residues [2]
+r= 8  ord 2 via 2+6             rord  2 via D=[6] + tail residues [2]
+r= 9  ord 2 via 0+9             rord  2 via D=[9] + tail residues [0]
+r=10  ord 3 via 2+2+6           rord  3 via D=[6] + tail residues [2, 2]
+r=11  ord 2 via 2+9             rord  2 via D=[9] + tail residues [2]
+r=12  ord 3 via 0+6+6           rord  4 via D=[6] + tail residues [2, 2, 2]
+r=13  ord 3 via 2+2+9           rord  3 via D=[9] + tail residues [2, 2]
+r=14  ord 3 via 2+6+6           rord  5 via D=[6] + tail residues [2, 2, 2, 2]
+r=15  ord 3 via 0+6+9           rord  3 via D=[6, 9] + tail residues [0]
+r=16  ord 3 via 0+21+21         rord  6 via D=[6] + tail residues [2, 2, 2, 2, 2]
+r=17  ord 3 via 0+21+22         rord  3 via D=[6, 9] + tail residues [2]
+r=18  ord 3 via 0+9+9           rord  7 via D=[6] + tail residues [2, 2, 2, 2, 2, 2]
+r=19  ord 3 via 2+21+22         rord  3 via D=[21, 22] + tail residues [2]
+r=20  ord 3 via 2+9+9           rord  8 via D=[6] + tail residues [2, 2, 2, 2, 2, 2, 2]
+r=21  ord 2 via 0+21            rord  2 via D=[21] + tail residues [0]
+r=22  ord 2 via 0+22            rord  2 via D=[22] + tail residues [0]
+r=23  ord 2 via 2+21            rord  2 via D=[21] + tail residues [2]
+r=24  ord 2 via 2+22            rord  2 via D=[22] + tail residues [2]
+r=25  ord 3 via 2+2+21          rord  3 via D=[21] + tail residues [2, 2]
+m=53 S=[0, 1] E=[3, 12, 42, 51] : ordinary order 4, restricted order 26
+r= 0  ord 1 via 0               rord  1 via D=[] + tail residues [0]
+r= 1  ord 1 via 1               rord  1 via D=[] + tail residues [1]
+r= 2  ord 2 via 1+1             rord  2 via D=[] + tail residues [1, 1]
+r= 3  ord 2 via 0+3             rord  2 via D=[3] + tail residues [0]
+r= 4  ord 2 via 1+3             rord  2 via D=[3] + tail residues [1]
+r= 5  ord 3 via 1+1+3           rord  3 via D=[3] + tail residues [1, 1]
+r= 6  ord 3 via 0+3+3           rord  4 via D=[3] + tail residues [1, 1, 1]
+r= 7  ord 3 via 1+3+3           rord  5 via D=[3] + tail residues [1, 1, 1, 1]
+r= 8  ord 4 via 0+12+51+51      rord  6 via D=[3] + tail residues [1, 1, 1, 1, 1]
+r= 9  ord 4 via 0+3+3+3         rord  7 via D=[3] + tail residues [1, 1, 1, 1, 1, 1]
+r=10  ord 3 via 0+12+51         rord  3 via D=[12, 51] + tail residues [0]
+r=11  ord 3 via 1+12+51         rord  3 via D=[12, 51] + tail residues [1]
+r=12  ord 2 via 0+12            rord  2 via D=[12] + tail residues [0]
+r=13  ord 2 via 1+12            rord  2 via D=[12] + tail residues [1]
+r=14  ord 3 via 1+1+12          rord  3 via D=[12] + tail residues [1, 1]
+r=15  ord 3 via 0+3+12          rord  3 via D=[3, 12] + tail residues [0]
+r=16  ord 3 via 1+3+12          rord  3 via D=[3, 12] + tail residues [1]
+r=17  ord 4 via 1+1+3+12        rord  4 via D=[3, 12] + tail residues [1, 1]
+r=18  ord 4 via 0+3+3+12        rord  5 via D=[3, 12] + tail residues [1, 1, 1]
+r=19  ord 4 via 1+3+3+12        rord  6 via D=[3, 12] + tail residues [1, 1, 1, 1]
+r=20  ord 4 via 0+42+42+42      rord  7 via D=[3, 12] + tail residues [1, 1, 1, 1, 1]
+r=21  ord 4 via 1+42+42+42      rord  8 via D=[3, 12] + tail residues [1, 1, 1, 1, 1, 1]
+r=22  ord 4 via 0+12+12+51      rord  9 via D=[3, 12] + tail residues [1, 1, 1, 1, 1, 1, 1]
+r=23  ord 4 via 1+12+12+51      rord 10 via D=[3, 12] + tail residues [1, 1, 1, 1, 1, 1, 1, 1]
+r=24  ord 3 via 0+12+12         rord 11 via D=[3, 12] + tail residues [1, 1, 1]...(9 terms)
+r=25  ord 3 via 1+12+12         rord 12 via D=[3, 12] + tail residues [1, 1, 1]...(10 terms)
+r=26  ord 4 via 1+1+12+12       rord 13 via D=[3, 12] + tail residues [1, 1, 1]...(11 terms)
+r=27  ord 4 via 0+3+12+12       rord 14 via D=[3, 12] + tail residues [1, 1, 1]...(12 terms)
+r=28  ord 4 via 1+3+12+12       rord 15 via D=[3, 12] + tail residues [1, 1, 1]...(13 terms)
+r=29  ord 4 via 0+42+42+51      rord 16 via D=[3, 12] + tail residues [1, 1, 1]...(14 terms)
+r=30  ord 4 via 1+42+42+51      rord 17 via D=[3, 12] + tail residues [1, 1, 1]...(15 terms)
+r=31  ord 3 via 0+42+42         rord 18 via D=[3, 12] + tail residues [1, 1, 1]...(16 terms)
+r=32  ord 3 via 1+42+42         rord 19 via D=[3, 12] + tail residues [1, 1, 1]...(17 terms)
+r=33  ord 4 via 1+1+42+42       rord 20 via D=[3, 12] + tail residues [1, 1, 1]...(18 terms)
+r=34  ord 4 via 0+3+42+42       rord 21 via D=[3, 12] + tail residues [1, 1, 1]...(19 terms)
+r=35  ord 4 via 1+3+42+42       rord 22 via D=[3, 12] + tail residues [1, 1, 1]...(20 terms)
+r=36  ord 4 via 0+12+12+12      rord 23 via D=[3, 12] + tail residues [1, 1, 1]...(21 terms)
+r=37  ord 4 via 1+12+12+12      rord 24 via D=[3, 12] + tail residues [1, 1, 1]...(22 terms)
+r=38  ord 4 via 0+42+51+51      rord 25 via D=[3, 12] + tail residues [1, 1, 1]...(23 terms)
+r=39  ord 4 via 1+42+51+51      rord 26 via D=[3, 12] + tail residues [1, 1, 1]...(24 terms)
+r=40  ord 3 via 0+42+51         rord  3 via D=[42, 51] + tail residues [0]
+r=41  ord 3 via 1+42+51         rord  3 via D=[42, 51] + tail residues [1]
+r=42  ord 2 via 0+42            rord  2 via D=[42] + tail residues [0]
+r=43  ord 2 via 1+42            rord  2 via D=[42] + tail residues [1]
+r=44  ord 3 via 1+1+42          rord  3 via D=[42] + tail residues [1, 1]
+r=45  ord 3 via 0+3+42          rord  3 via D=[3, 42] + tail residues [0]
+r=46  ord 3 via 1+3+42          rord  3 via D=[3, 42] + tail residues [1]
+r=47  ord 4 via 0+51+51+51      rord  4 via D=[3, 42] + tail residues [1, 1]
+r=48  ord 4 via 0+3+3+42        rord  5 via D=[3, 42] + tail residues [1, 1, 1]
+r=49  ord 3 via 0+51+51         rord  6 via D=[3, 42] + tail residues [1, 1, 1, 1]
+r=50  ord 3 via 1+51+51         rord  7 via D=[3, 42] + tail residues [1, 1, 1, 1, 1]
+r=51  ord 2 via 0+51            rord  2 via D=[51] + tail residues [0]
+r=52  ord 2 via 1+51            rord  2 via D=[51] + tail residues [1]
+m=64 S=[0, 1] E=[11, 52, 62] : ordinary order 5, restricted order 39
+r= 0  ord 1 via 0               rord  1 via D=[] + tail residues [0]
+r= 1  ord 1 via 1               rord  1 via D=[] + tail residues [1]
+r= 2  ord 2 via 1+1             rord  2 via D=[] + tail residues [1, 1]
+r= 3  ord 3 via 1+1+1           rord  3 via D=[] + tail residues [1, 1, 1]
+r= 4  ord 4 via 1+1+1+1         rord  4 via D=[] + tail residues [1, 1, 1, 1]
+r= 5  ord 5 via 0+11+62+62+62   rord  5 via D=[] + tail residues [1, 1, 1, 1, 1]
+r= 6  ord 5 via 1+11+62+62+62   rord  6 via D=[] + tail residues [1, 1, 1, 1, 1, 1]
+r= 7  ord 4 via 0+11+62+62      rord  7 via D=[] + tail residues [1, 1, 1, 1, 1, 1, 1]
+r= 8  ord 4 via 1+11+62+62      rord  8 via D=[] + tail residues [1, 1, 1, 1, 1, 1, 1, 1]
+r= 9  ord 3 via 0+11+62         rord  3 via D=[11, 62] + tail residues [0]
+r=10  ord 3 via 1+11+62         rord  3 via D=[11, 62] + tail residues [1]
+r=11  ord 2 via 0+11            rord  2 via D=[11] + tail residues [0]
+r=12  ord 2 via 1+11            rord  2 via D=[11] + tail residues [1]
+r=13  ord 3 via 1+1+11          rord  3 via D=[11] + tail residues [1, 1]
+r=14  ord 4 via 1+1+1+11        rord  4 via D=[11] + tail residues [1, 1, 1]
+r=15  ord 5 via 1+1+1+1+11      rord  5 via D=[11] + tail residues [1, 1, 1, 1]
+r=16  ord 5 via 0+52+52+52+52   rord  6 via D=[11] + tail residues [1, 1, 1, 1, 1]
+r=17  ord 5 via 1+52+52+52+52   rord  7 via D=[11] + tail residues [1, 1, 1, 1, 1, 1]
+r=18  ord 5 via 0+11+11+62+62   rord  8 via D=[11] + tail residues [1, 1, 1, 1, 1, 1, 1]
+r=19  ord 5 via 1+11+11+62+62   rord  9 via D=[11] + tail residues [1, 1, 1, 1, 1, 1, 1, 1]
+r=20  ord 4 via 0+11+11+62      rord 10 via D=[11] + tail residues [1, 1, 1]...(9 terms)
+r=21  ord 4 via 1+11+11+62      rord 11 via D=[11] + tail residues [1, 1, 1]...(10 terms)
+r=22  ord 3 via 0+11+11         rord 12 via D=[11] + tail residues [1, 1, 1]...(11 terms)
+r=23  ord 3 via 1+11+11         rord 13 via D=[11] + tail residues [1, 1, 1]...(12 terms)
+r=24  ord 4 via 1+1+11+11       rord 14 via D=[11] + tail residues [1, 1, 1]...(13 terms)
+r=25  ord 5 via 1+1+1+11+11     rord 15 via D=[11] + tail residues [1, 1, 1]...(14 terms)
+r=26  ord 5 via 0+52+52+52+62   rord 16 via D=[11] + tail residues [1, 1, 1]...(15 terms)
+r=27  ord 5 via 1+52+52+52+62   rord 17 via D=[11] + tail residues [1, 1, 1]...(16 terms)
+r=28  ord 4 via 0+52+52+52      rord 18 via D=[11] + tail residues [1, 1, 1]...(17 terms)
+r=29  ord 4 via 1+52+52+52      rord 19 via D=[11] + tail residues [1, 1, 1]...(18 terms)
+r=30  ord 5 via 1+1+52+52+52    rord 20 via D=[11] + tail residues [1, 1, 1]...(19 terms)
+r=31  ord 5 via 0+11+11+11+62   rord 21 via D=[11] + tail residues [1, 1, 1]...(20 terms)
+r=32  ord 5 via 1+11+11+11+62   rord 22 via D=[11] + tail residues [1, 1, 1]...(21 terms)
+r=33  ord 4 via 0+11+11+11      rord 23 via D=[11] + tail residues [1, 1, 1]...(22 terms)
+r=34  ord 4 via 1+11+11+11      rord 24 via D=[11] + tail residues [1, 1, 1]...(23 terms)
+r=35  ord 5 via 1+1+11+11+11    rord 25 via D=[11] + tail residues [1, 1, 1]...(24 terms)
+r=36  ord 5 via 0+52+52+62+62   rord 26 via D=[11] + tail residues [1, 1, 1]...(25 terms)
+r=37  ord 5 via 1+52+52+62+62   rord 27 via D=[11] + tail residues [1, 1, 1]...(26 terms)
+r=38  ord 4 via 0+52+52+62      rord 28 via D=[11] + tail residues [1, 1, 1]...(27 terms)
+r=39  ord 4 via 1+52+52+62      rord 29 via D=[11] + tail residues [1, 1, 1]...(28 terms)
+r=40  ord 3 via 0+52+52         rord 30 via D=[11] + tail residues [1, 1, 1]...(29 terms)
+r=41  ord 3 via 1+52+52         rord 31 via D=[11] + tail residues [1, 1, 1]...(30 terms)
+r=42  ord 4 via 1+1+52+52       rord 32 via D=[11] + tail residues [1, 1, 1]...(31 terms)
+r=43  ord 5 via 1+1+1+52+52     rord 33 via D=[11] + tail residues [1, 1, 1]...(32 terms)
+r=44  ord 5 via 0+11+11+11+11   rord 34 via D=[11] + tail residues [1, 1, 1]...(33 terms)
+r=45  ord 5 via 1+11+11+11+11   rord 35 via D=[11] + tail residues [1, 1, 1]...(34 terms)
+r=46  ord 5 via 0+52+62+62+62   rord 36 via D=[11] + tail residues [1, 1, 1]...(35 terms)
+r=47  ord 5 via 1+52+62+62+62   rord 37 via D=[11] + tail residues [1, 1, 1]...(36 terms)
+r=48  ord 4 via 0+52+62+62      rord 38 via D=[11] + tail residues [1, 1, 1]...(37 terms)
+r=49  ord 4 via 1+52+62+62      rord 39 via D=[11] + tail residues [1, 1, 1]...(38 terms)
+r=50  ord 3 via 0+52+62         rord  3 via D=[52, 62] + tail residues [0]
+r=51  ord 3 via 1+52+62         rord  3 via D=[52, 62] + tail residues [1]
+r=52  ord 2 via 0+52            rord  2 via D=[52] + tail residues [0]
+r=53  ord 2 via 1+52            rord  2 via D=[52] + tail residues [1]
+r=54  ord 3 via 1+1+52          rord  3 via D=[52] + tail residues [1, 1]
+r=55  ord 4 via 1+1+1+52        rord  4 via D=[52] + tail residues [1, 1, 1]
+r=56  ord 5 via 0+62+62+62+62   rord  5 via D=[52] + tail residues [1, 1, 1, 1]
+r=57  ord 5 via 1+62+62+62+62   rord  6 via D=[52] + tail residues [1, 1, 1, 1, 1]
+r=58  ord 4 via 0+62+62+62      rord  7 via D=[52] + tail residues [1, 1, 1, 1, 1, 1]
+r=59  ord 4 via 1+62+62+62      rord  8 via D=[52] + tail residues [1, 1, 1, 1, 1, 1, 1]
+r=60  ord 3 via 0+62+62         rord  9 via D=[52] + tail residues [1, 1, 1, 1, 1, 1, 1, 1]
+r=61  ord 3 via 1+62+62         rord  4 via D=[11, 52, 62] + tail residues [0]
+r=62  ord 2 via 0+62            rord  2 via D=[62] + tail residues [0]
+r=63  ord 2 via 1+62            rord  2 via D=[62] + tail residues [1]
+m=64 S=[0, 1] E=[7, 56, 62] : ordinary order 6, restricted order 47
+r= 0  ord 1 via 0               rord  1 via D=[] + tail residues [0]
+r= 1  ord 1 via 1               rord  1 via D=[] + tail residues [1]
+r= 2  ord 2 via 1+1             rord  2 via D=[] + tail residues [1, 1]
+r= 3  ord 3 via 1+1+1           rord  3 via D=[] + tail residues [1, 1, 1]
+r= 4  ord 4 via 1+1+1+1         rord  4 via D=[] + tail residues [1, 1, 1, 1]
+r= 5  ord 3 via 0+7+62          rord  3 via D=[7, 62] + tail residues [0]
+r= 6  ord 3 via 1+7+62          rord  3 via D=[7, 62] + tail residues [1]
+r= 7  ord 2 via 0+7             rord  2 via D=[7] + tail residues [0]
+r= 8  ord 2 via 1+7             rord  2 via D=[7] + tail residues [1]
+r= 9  ord 3 via 1+1+7           rord  3 via D=[7] + tail residues [1, 1]
+r=10  ord 4 via 1+1+1+7         rord  4 via D=[7] + tail residues [1, 1, 1]
+r=11  ord 5 via 1+1+1+1+7       rord  5 via D=[7] + tail residues [1, 1, 1, 1]
+r=12  ord 4 via 0+7+7+62        rord  6 via D=[7] + tail residues [1, 1, 1, 1, 1]
+r=13  ord 4 via 1+7+7+62        rord  7 via D=[7] + tail residues [1, 1, 1, 1, 1, 1]
+r=14  ord 3 via 0+7+7           rord  8 via D=[7] + tail residues [1, 1, 1, 1, 1, 1, 1]
+r=15  ord 3 via 1+7+7           rord  9 via D=[7] + tail residues [1, 1, 1, 1, 1, 1, 1, 1]
+r=16  ord 4 via 1+1+7+7         rord 10 via D=[7] + tail residues [1, 1, 1]...(9 terms)
+r=17  ord 5 via 1+1+1+7+7       rord 11 via D=[7] + tail residues [1, 1, 1]...(10 terms)
+r=18  ord 6 via 1+1+1+1+7+7     rord 12 via D=[7] + tail residues [1, 1, 1]...(11 terms)
+r=19  ord 5 via 0+7+7+7+62      rord 13 via D=[7] + tail residues [1, 1, 1]...(12 terms)
+r=20  ord 5 via 1+7+7+7+62      rord 14 via D=[7] + tail residues [1, 1, 1]...(13 terms)
+r=21  ord 4 via 0+7+7+7         rord 15 via D=[7] + tail residues [1, 1, 1]...(14 terms)
+r=22  ord 4 via 1+7+7+7         rord 16 via D=[7] + tail residues [1, 1, 1]...(15 terms)
+r=23  ord 5 via 1+1+7+7+7       rord 17 via D=[7] + tail residues [1, 1, 1]...(16 terms)
+r=24  ord 6 via 0+56+56+56+56+56  rord 18 via D=[7] + tail residues [1, 1, 1]...(17 terms)
+r=25  ord 6 via 1+56+56+56+56+56  rord 19 via D=[7] + tail residues [1, 1, 1]...(18 terms)
+r=26  ord 6 via 0+7+7+7+7+62    rord 20 via D=[7] + tail residues [1, 1, 1]...(19 terms)
+r=27  ord 6 via 1+7+7+7+7+62    rord 21 via D=[7] + tail residues [1, 1, 1]...(20 terms)
+r=28  ord 5 via 0+7+7+7+7       rord 22 via D=[7] + tail residues [1, 1, 1]...(21 terms)
+r=29  ord 5 via 1+7+7+7+7       rord 23 via D=[7] + tail residues [1, 1, 1]...(22 terms)
+r=30  ord 6 via 0+56+56+56+56+62  rord 24 via D=[7] + tail residues [1, 1, 1]...(23 terms)
+r=31  ord 6 via 1+56+56+56+56+62  rord 25 via D=[7] + tail residues [1, 1, 1]...(24 terms)
+r=32  ord 5 via 0+56+56+56+56   rord 26 via D=[7] + tail residues [1, 1, 1]...(25 terms)
+r=33  ord 5 via 1+56+56+56+56   rord 27 via D=[7] + tail residues [1, 1, 1]...(26 terms)
+r=34  ord 6 via 1+1+56+56+56+56  rord 28 via D=[7] + tail residues [1, 1, 1]...(27 terms)
+r=35  ord 6 via 0+7+7+7+7+7     rord 29 via D=[7] + tail residues [1, 1, 1]...(28 terms)
+r=36  ord 6 via 0+56+56+56+62+62  rord 30 via D=[7] + tail residues [1, 1, 1]...(29 terms)
+r=37  ord 6 via 1+56+56+56+62+62  rord 31 via D=[7] + tail residues [1, 1, 1]...(30 terms)
+r=38  ord 5 via 0+56+56+56+62   rord 32 via D=[7] + tail residues [1, 1, 1]...(31 terms)
+r=39  ord 5 via 1+56+56+56+62   rord 33 via D=[7] + tail residues [1, 1, 1]...(32 terms)
+r=40  ord 4 via 0+56+56+56      rord 34 via D=[7] + tail residues [1, 1, 1]...(33 terms)
+r=41  ord 4 via 1+56+56+56      rord 35 via D=[7] + tail residues [1, 1, 1]...(34 terms)
+r=42  ord 5 via 1+1+56+56+56    rord 36 via D=[7] + tail residues [1, 1, 1]...(35 terms)
+r=43  ord 6 via 1+1+1+56+56+56  rord 37 via D=[7] + tail residues [1, 1, 1]...(36 terms)
+r=44  ord 5 via 0+56+56+62+62   rord 38 via D=[7] + tail residues [1, 1, 1]...(37 terms)
+r=45  ord 5 via 1+56+56+62+62   rord 39 via D=[7] + tail residues [1, 1, 1]...(38 terms)
+r=46  ord 4 via 0+56+56+62      rord 40 via D=[7] + tail residues [1, 1, 1]...(39 terms)
+r=47  ord 4 via 1+56+56+62      rord 41 via D=[7] + tail residues [1, 1, 1]...(40 terms)
+r=48  ord 3 via 0+56+56         rord 42 via D=[7] + tail residues [1, 1, 1]...(41 terms)
+r=49  ord 3 via 1+56+56         rord 43 via D=[7] + tail residues [1, 1, 1]...(42 terms)
+r=50  ord 4 via 1+1+56+56       rord 44 via D=[7] + tail residues [1, 1, 1]...(43 terms)
+r=51  ord 5 via 1+1+1+56+56     rord 45 via D=[7] + tail residues [1, 1, 1]...(44 terms)
+r=52  ord 4 via 0+56+62+62      rord 46 via D=[7] + tail residues [1, 1, 1]...(45 terms)
+r=53  ord 4 via 1+56+62+62      rord 47 via D=[7] + tail residues [1, 1, 1]...(46 terms)
+r=54  ord 3 via 0+56+62         rord  3 via D=[56, 62] + tail residues [0]
+r=55  ord 3 via 1+56+62         rord  3 via D=[56, 62] + tail residues [1]
+r=56  ord 2 via 0+56            rord  2 via D=[56] + tail residues [0]
+r=57  ord 2 via 1+56            rord  2 via D=[56] + tail residues [1]
+r=58  ord 3 via 1+1+56          rord  3 via D=[56] + tail residues [1, 1]
+r=59  ord 4 via 1+1+1+56        rord  4 via D=[56] + tail residues [1, 1, 1]
+r=60  ord 3 via 0+62+62         rord  5 via D=[56] + tail residues [1, 1, 1, 1]
+r=61  ord 3 via 1+62+62         rord  4 via D=[7, 56, 62] + tail residues [0]
+r=62  ord 2 via 0+62            rord  2 via D=[62] + tail residues [0]
+r=63  ord 2 via 1+62            rord  2 via D=[62] + tail residues [1]
+m=10 S=[0, 3] E=[4, 6] : ordinary order 3, restricted order 6
+m=12 S=[0, 1] E=[3, 10] : ordinary order 3, restricted order 7
+m=30 S=[0, 1] E=[3, 10, 28] : ordinary order 4, restricted order 16

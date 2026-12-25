@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, escribió el buscador local (C) y, por separado, los dos verificadores (C y Python) y el control de F(2) y F(3), ejecutó todo y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

@@ -1,0 +1,3 @@
+search A == search B for all a: True
+verified solutions: 2084 omega distribution: [(0, 100), (1, 381), (2, 441), (3, 259), (4, 200), (5, 226), (6, 259), (7, 218)] largest: (3138686665614001187725731879190485, 43)
+nice -n 10 python3 -I verify828.py dfs_R7_a1_100.txt dfsb_R7.txt 7   0.23s user 0.01s system 95% cpu 0.256 total

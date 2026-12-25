@@ -1,0 +1,9 @@
+Comparaciones línea a línea (b, L, sucesión completa de numeradores)
+A=7: ptrack == cshrink+cert_big en las 428567 fracciones con 11<=b<=10^6 (sha256 d01f113e06e296fd...)
+A=7: exact_ref (Fraction, regla incluida) == ptrack en las 1067 fracciones con 11<=b<=2500
+A=8: ptrack == cshrink+cert_big en las 499994 fracciones con 13<=b<=10^6 (sha256 0d866dd0383f2ffe...)
+A=8: exact_ref (Fraction, regla incluida) == ptrack en las 1244 fracciones con 13<=b<=2500
+Casos con la regla (exact_ref):
+7/9 7 7,4,11,32,37,2,1
+8/9 8 8,5,16,67,32,37,2,1
+8/11 6 8,13,32,59,4,1

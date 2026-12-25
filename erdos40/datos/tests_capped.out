@@ -1,0 +1,12 @@
+
+(a) f=k^2*1/2, m=3..10: certificates fired = 0
+
+(a) f=k^2*2/3, m=3..16: certificates fired = 0
+
+(a) f=k^2*1/1, m=3..28: certificates fired = 0
+
+(b) toy 2k^2/3: LB<=energy for 131388 sets, 1313880 (set,u) checks: OK
+
+(b') k^2 model: LB<=energy on 1580 (prefix,u,mode) checks: OK
+(c) f=k^2*1/2: capped certificate first fires at m=17 (exhaustive max length: 10)
+(c) f=k^2*2/3: capped certificate first fires at m=33 (exhaustive max length: 16)

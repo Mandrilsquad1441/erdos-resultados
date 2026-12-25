@@ -1,0 +1,27 @@
+base 280 reproducida
+base 1056 reproducida
+base 1092 reproducida
+OK n=80 edges=280 maxdeg=7 degseq=[(7, 80)] max_min_endpoint_dist=2 (need <= 2) hist=[(0, 1680), (1, 9960), (2, 27420)]
+=> h_3(7) >= 281
+OK n=80 edges=280 maxdeg=7 max_min_endpoint_dist=2 hist: 0:1680 1:9960 2:27420
+OK n=82 edges=286 maxdeg=7 degseq=[(6, 2), (7, 80)] max_min_endpoint_dist=2 (need <= 2) hist=[(0, 1710), (1, 10086), (2, 28959)]
+=> h_3(7) >= 287
+OK n=82 edges=286 maxdeg=7 max_min_endpoint_dist=2 hist: 0:1710 1:10086 2:28959
+OK n=192 edges=1056 maxdeg=11 degseq=[(11, 192)] max_min_endpoint_dist=2 (need <= 2) hist=[(0, 10560), (1, 103872), (2, 442608)]
+=> h_3(11) >= 1057
+OK n=192 edges=1056 maxdeg=11 max_min_endpoint_dist=2 hist: 0:10560 1:103872 2:442608
+OK n=194 edges=1066 maxdeg=11 degseq=[(10, 2), (11, 192)] max_min_endpoint_dist=2 (need <= 2) hist=[(0, 10650), (1, 104592), (2, 452403)]
+=> h_3(11) >= 1067
+OK n=194 edges=1066 maxdeg=11 max_min_endpoint_dist=2 hist: 0:10650 1:104592 2:452403
+OK n=312 edges=1092 maxdeg=7 degseq=[(7, 312)] max_min_endpoint_dist=3 (need <= 3) hist=[(0, 6552), (1, 38956), (2, 204685), (3, 345493)]
+=> h_4(7) >= 1093
+OK n=312 edges=1092 maxdeg=7 max_min_endpoint_dist=3 hist: 0:6552 1:38956 2:204685 3:345493
+OK n=320 edges=1116 maxdeg=7 degseq=[(6, 8), (7, 312)] max_min_endpoint_dist=3 (need <= 3) hist=[(0, 6672), (1, 39568), (2, 208485), (3, 367445)]
+=> h_4(7) >= 1117
+OK n=320 edges=1116 maxdeg=7 max_min_endpoint_dist=3 hist: 0:6672 1:39568 2:208485 3:367445
+--- controles negativos (deben decir FAIL) ---
+FAIL n=82 edges=286 maxdeg=7 degseq=[(6, 2), (7, 80)] max_min_endpoint_dist=2 (n
+AssertionError: degree
+FAIL n=82 edges=285 maxdeg=7 degseq=[(5, 1), (6, 2), (7, 79)] max_min_endpoint_dist=3 (need <= 2) hist=[(0, 16
+FAIL n=82 edges=285 maxdeg=7 max_min_endpoint_dist=3 hist: 0:1699 1:10001 2:2873
+./verificar.sh  1.27s user 0.16s system 79% cpu 1.783 total

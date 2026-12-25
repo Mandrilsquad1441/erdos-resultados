@@ -1,0 +1,5 @@
+k=14 declarado=1020 contado=1020 max_peso=331503 OK
+k=15 declarado=1622 contado=1622 max_peso=404948 OK
+k=16 declarado=2638 contado=2638 max_peso=134208981 OK
+k=17 declarado=4166 contado=4166 max_peso=167775320 OK
+PASS

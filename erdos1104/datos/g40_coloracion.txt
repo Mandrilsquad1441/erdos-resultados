@@ -1,0 +1,20 @@
+n=40 aristas=213 simetrico_sin_lazos=1 triangulos=0
+k=6: COLOREABLE (nodos=41)
+coloracion verificada=1 : 2 5 2 1 1 1 4 4 2 1 3 0 0 0 4 1 3 3 2 1 2 0 2 0 3 1 1 0 1 0 2 3 0 1 3 2 0 1 0 0
+n=40 aristas=213 simetrico_sin_lazos=1 triangulos=0
+k=6: COLOREABLE (nodos=41)
+coloracion verificada=1 : 2 5 2 1 1 1 4 4 2 1 3 0 0 0 4 1 3 3 2 1 2 0 2 0 3 1 1 0 1 0 2 3 0 1 3 2 0 1 0 0
+n=40 aristas=213 triangulos=0
+k=6: COLOREABLE (nodos=41)
+coloracion verificada=1
+n=40 aristas=213 triangulos=0
+k=6: COLOREABLE (nodos=41)
+coloracion verificada=1
+n=40 aristas=213 simetrico_sin_lazos=1 triangulos=0
+k=5: NO COLOREABLE (nodos=1313044)
+n=40 aristas=213 simetrico_sin_lazos=1 triangulos=0
+k=5: NO COLOREABLE (nodos=1313044)
+n=40 aristas=213 triangulos=0
+k=5: NO COLOREABLE (nodos=269684902)
+n=40 aristas=213 triangulos=0
+k=5: NO COLOREABLE (nodos=269684902)

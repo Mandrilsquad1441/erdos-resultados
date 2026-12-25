@@ -1,0 +1,20 @@
+N=400 ok attempt=1 seed=101 done steps=2 best=0 V=0 time=0.0
+N=401 ok attempt=1 seed=102 done steps=32683 best=0 V=0 time=261.8
+N=402 ok attempt=1 seed=103 done steps=0 best=0 V=0 time=0.0
+N=403 ok attempt=1 seed=104 done steps=25780 best=0 V=0 time=214.6
+N=404 ok attempt=1 seed=105 done steps=1 best=0 V=0 time=0.0
+N=405 ok seed=201 pad=1 from=chain/w404.txt done steps=48029 best=0 V=0 time=208.3
+N=406 ok seed=202 pad=0 from=chain/w405.txt done steps=1 best=0 V=0 time=0.0
+N=407 fail seed=203 pad=1 from=chain/w406.txt best=best=3
+N=407 fail seed=401 pad=1 perturb=0 best=best=2
+N=407 fail seed=402 pad=0 perturb=4 best=best=4
+N=407 fail seed=403 pad=1 perturb=8 best=best=1
+N=407 fail seed=404 pad=0 perturb=0 best=best=3
+-- restarted from w406_ww (wall 70) at Thu Dec 24 22:30:09 CET 2026
+N=407 fail seed=601 pad=0 perturb=0 best=best=3
+N=407 fail seed=602 pad=0 perturb=12 best=best=2
+N=407 fail seed=603 pad=1 perturb=4 best=best=4
+N=407 fail seed=604 pad=0 perturb=0 best=best=2
+N=407 fail seed=605 pad=0 perturb=12 best=best=4
+N=407 fail seed=606 pad=0 perturb=4 best=best=4
+N=407 fail seed=607 pad=1 perturb=0 best=best=3

@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos162
+https://erdosproblemaday.com/problem/162
+https://erdosproblemaday.com/report/162
+https://erdosproblemaday.com/report/563
+https://erdosproblemaday.com/submission/je3m83
+https://erdosproblemaday.com/submission/ghq7yp
+https://erdosproblemaday.com/submission/wp6psw
+https://github.com/rolottr/erdos-563-balanced-subsets
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/162.lean
+https://arxiv.org/abs/2407.19026
+https://github.com/neelsomani/gpt-erdos/blob/main/data/solutions/563/candidate_solution.md

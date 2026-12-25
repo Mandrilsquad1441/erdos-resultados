@@ -1,0 +1,14 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos160
+https://erdosproblemaday.com/problem/160
+https://erdosproblemaday.com/submission/ehxfw0
+https://erdosproblemaday.com/submission/pfau3b
+https://oeis.org/A402186
+https://github.com/scottschluer/erdos160
+https://doi.org/10.5281/zenodo.23473523
+https://github.com/Maxwell-II/erdos-160-a402186
+https://github.com/arhancanli/quantavane-erdos-results
+https://isitsolved.com/journal/2612.01264/seven-colors-suffice-on-78-positions-in-erdos-problem-160
+https://github.com/555tery/quandle-orbit-series/issues/135
+https://github.com/rolottr/erdos-160-4ap-coloring-bounds
+https://github.com/davidbp87-droid/erdos-160-exact-h52-h53
+https://arxiv.org/abs/2607.20752

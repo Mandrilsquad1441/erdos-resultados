@@ -1,0 +1,20 @@
+== 27 4
+DONE m=27 k=4 fp=0 allC=0 n=54 necklaces=4971068 affine_reps=277534 passA=77953 passB=0 fullchecks=0 found=0 classes=650 afilter_calls=0
+real 15.70
+user 7.65
+sys 0.01
+== 29 4
+DONE m=29 k=4 fp=0 allC=0 n=58 necklaces=18512792 affine_reps=662370 passA=212014 passB=0 fullchecks=0 found=0 classes=819 afilter_calls=0
+real 71.39
+user 34.76
+sys 0.03
+== 31 4
+DONE m=31 k=4 fp=0 allC=0 n=62 necklaces=69273668 affine_reps=2311470 passA=800618 passB=2 fullchecks=12 found=0 classes=1015 afilter_calls=0
+real 325.54
+user 169.00
+sys 0.17
+== 33 4
+DONE m=33 k=4 fp=0 allC=0 n=66 necklaces=260301176 affine_reps=13045108 passA=4884201 passB=4 fullchecks=6 found=0 classes=1240 afilter_calls=0
+real 1603.62
+user 867.88
+sys 0.96

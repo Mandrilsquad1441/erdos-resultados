@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, escribió y ejecutó el programa A (C) y los comprobadores fac.py y fnv.c, y comparó los resultados. Otra sesión de Claude, sin ver A, escribió el programa B (C) y sus pruebas (C y Python). Claude redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

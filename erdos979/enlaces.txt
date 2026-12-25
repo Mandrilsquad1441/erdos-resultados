@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos979
+https://erdosproblemaday.com/report/979
+https://erdosproblemaday.com/problem/979
+https://erdosproblemaday.com/submission/95wskd
+https://arxiv.org/abs/2608.19262
+https://oeis.org/A338799
+https://oeis.org/A374270
+https://oeis.org/A374271
+https://oeis.org/A374272
+https://github.com/jeffsponaugle/Mathpub/blob/main/A385316/NOTES.md
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/diophantine_problems/E0979/_index.md
+https://github.com/rolottr/erdos-979-prime-fourth-powers-5way

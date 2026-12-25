@@ -1,0 +1,28 @@
+f=floor(k^2*1/2) maxlen=10
+ len 1: 1 sets
+ len 2: 2 sets
+ len 3: 5 sets
+ len 4: 19 sets
+ len 5: 56 sets
+ len 6: 151 sets
+ len 7: 184 sets
+ len 8: 195 sets
+ len 9: 61 sets
+ len 10: 9 sets
+f=floor(k^2*2/3) maxlen=16
+ len 1: 1 sets
+ len 2: 2 sets
+ len 3: 9 sets
+ len 4: 43 sets
+ len 5: 231 sets
+ len 6: 1260 sets
+ len 7: 4670 sets
+ len 8: 13787 sets
+ len 9: 31492 sets
+ len 10: 36896 sets
+ len 11: 27642 sets
+ len 12: 12612 sets
+ len 13: 2493 sets
+ len 14: 240 sets
+ len 15: 12 sets
+ len 16: 1 sets

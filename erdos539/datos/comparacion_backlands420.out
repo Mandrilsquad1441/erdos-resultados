@@ -1,0 +1,46 @@
+q=4 n= 2  A:      2 (modT     2)  backlands420:      2 (modT None)  bylabels equal: True  OK
+q=4 n= 3  A:      8 (modT     5)  backlands420:      8 (modT None)  bylabels equal: True  OK
+q=4 n= 4  A:      7 (modT     5)  backlands420:      7 (modT None)  bylabels equal: True  OK
+q=4 n= 5  A:      0 (modT     0)  backlands420:      0 (modT None)  bylabels equal: True  OK
+q=5 n= 2  A:      2 (modT     2)  backlands420:      2 (modT None)  bylabels equal: True  OK
+q=5 n= 3  A:     13 (modT     8)  backlands420:     13 (modT None)  bylabels equal: True  OK
+q=5 n= 4  A:     30 (modT    18)  backlands420:     30 (modT None)  bylabels equal: True  OK
+q=5 n= 5  A:     18 (modT    10)  backlands420:     18 (modT None)  bylabels equal: True  OK
+q=5 n= 6  A:      0 (modT     0)  backlands420:      0 (modT None)  bylabels equal: True  OK
+q=6 n= 2  A:      2 (modT     2)  backlands420:      2 (modT None)  bylabels equal: True  OK
+q=6 n= 3  A:     17 (modT    11)  backlands420:     17 (modT None)  bylabels equal: True  OK
+q=6 n= 4  A:     81 (modT    48)  backlands420:     81 (modT None)  bylabels equal: True  OK
+q=6 n= 5  A:    106 (modT    57)  backlands420:    106 (modT None)  bylabels equal: True  OK
+q=6 n= 6  A:     43 (modT    26)  backlands420:     43 (modT None)  bylabels equal: True  OK
+q=6 n= 7  A:      1 (modT     1)  backlands420:      1 (modT None)  bylabels equal: True  OK
+q=6 n= 8  A:      0 (modT     0)  backlands420:      0 (modT None)  bylabels equal: True  OK
+q=7 n= 2  A:      2 (modT     2)  backlands420:      2 (modT 2)  bylabels equal: True  OK
+q=7 n= 3  A:     18 (modT    12)  backlands420:     18 (modT 12)  bylabels equal: True  OK
+q=7 n= 4  A:    179 (modT   102)  backlands420:    179 (modT 102)  bylabels equal: True  OK
+q=7 n= 5  A:    424 (modT   219)  backlands420:    424 (modT 219)  bylabels equal: True  OK
+q=7 n= 6  A:    351 (modT   189)  backlands420:    351 (modT 189)  bylabels equal: True  OK
+q=7 n= 7  A:    111 (modT    58)  backlands420:    111 (modT 58)  bylabels equal: True  OK
+q=7 n= 8  A:      3 (modT     2)  backlands420:      3 (modT 2)  bylabels equal: True  OK
+q=7 n= 9  A:      0 (modT     0)  backlands420:      0 (modT 0)  bylabels equal: True  OK
+q=8 n= 2  A:      2 (modT     2)  backlands420:      2 (modT 2)  bylabels equal: True  OK
+q=8 n= 3  A:     18 (modT    12)  backlands420:     18 (modT 12)  bylabels equal: True  OK
+q=8 n= 4  A:    334 (modT   186)  backlands420:    334 (modT 186)  bylabels equal: True  OK
+q=8 n= 5  A:   1374 (modT   703)  backlands420:   1374 (modT 703)  bylabels equal: True  OK
+q=8 n= 6  A:   1868 (modT   972)  backlands420:   1868 (modT 972)  bylabels equal: True  OK
+q=8 n= 7  A:   1136 (modT   581)  backlands420:   1136 (modT 581)  bylabels equal: True  OK
+q=8 n= 8  A:    295 (modT   161)  backlands420:    295 (modT 161)  bylabels equal: True  OK
+q=8 n= 9  A:     18 (modT    11)  backlands420:     18 (modT 11)  bylabels equal: True  OK
+q=8 n=10  A:      1 (modT     1)  backlands420:      1 (modT 1)  bylabels equal: True  OK
+q=8 n=11  A:      0 (modT     0)  backlands420:      0 (modT 0)  bylabels equal: True  OK
+q=9 n= 2  A:      2 (modT     2)  backlands420:      2 (modT 2)  bylabels equal: True  OK
+q=9 n= 3  A:     18 (modT    12)  backlands420:     18 (modT 12)  bylabels equal: True  OK
+q=9 n= 4  A:    513 (modT   282)  backlands420:    513 (modT 282)  bylabels equal: True  OK
+q=9 n= 5  A:   3840 (modT  1950)  backlands420:   3840 (modT 1950)  bylabels equal: True  OK
+q=9 n= 6  A:   7729 (modT  3954)  backlands420:   7729 (modT 3954)  bylabels equal: True  OK
+q=9 n= 7  A:   7348 (modT  3706)  backlands420:   7348 (modT 3706)  bylabels equal: True  OK
+q=9 n= 8  A:   3581 (modT  1839)  backlands420:   3581 (modT 1839)  bylabels equal: True  OK
+q=9 n= 9  A:    876 (modT   448)  backlands420:    876 (modT 448)  bylabels equal: True  OK
+q=9 n=10  A:     82 (modT    45)  backlands420:     82 (modT 45)  bylabels equal: True  OK
+q=9 n=11  A:      5 (modT     3)  backlands420:      5 (modT 3)  bylabels equal: True  OK
+q=9 n=12  A:      0 (modT     0)  backlands420:      0 (modT 0)  bylabels equal: True  OK
+ALL EQUAL

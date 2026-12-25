@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1086
+https://erdosproblemaday.com/problem/1086
+https://erdosproblemaday.com/submission/pe8poh
+https://erdosproblemaday.com/submission/ggcd2g
+https://github.com/incrediblecrab/armchair-mathematics/tree/main/results/erdos-1086
+https://github.com/incrediblecrab/armchair-mathematics/blob/main/results/erdos-1086/results/lower_search.json
+https://github.com/davidbp87-droid/erdos-1086-g12-bound
+https://github.com/Aleznox/erdos-1086
+https://github.com/teorth/erdosproblems/issues/298
+https://github.com/teorth/erdosproblems/pull/420
+https://arxiv.org/abs/0710.4109
+https://arxiv.org/abs/1501.00379

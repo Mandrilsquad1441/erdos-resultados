@@ -1,0 +1,1 @@
+terms=481 prefix_with_a_k<=k^2=481 max_ordered_r=4 #n_with_r=max: 17464 min(k^2-a_k)=1 a_L=231273

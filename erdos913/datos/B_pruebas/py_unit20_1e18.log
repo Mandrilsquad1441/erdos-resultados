@@ -1,0 +1,4 @@
+unit_check OK: X=1000000000000000000 unit 20 (A in [4980736,5242880)): |S|=77, 16936 primes A, 1288390 candidates (python count), 96350 listed solutions all verified, 5000 sampled decisions (191 solutions) agree
+real 16.90
+user 16.62
+sys 0.02

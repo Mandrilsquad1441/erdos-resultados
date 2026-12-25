@@ -1,0 +1,7 @@
+q=10 resume from n=8 with 13593 patterns (mod T)
+q=10 n=9 types=11453 modT=5774 bylabels: 8:18/11 9:858/437 10:10577/5326  [nodes=2111619 fulltests=26709019 leaves=53162 t=128.3s]
+q=10 n=10 types=2845 modT=1473 bylabels: 8:1/1 9:81/44 10:2763/1428  [nodes=863487 fulltests=10222155 leaves=14409 t=183.7s]
+q=10 n=11 types=392 modT=206 bylabels: 9:5/3 10:387/203  [nodes=217824 fulltests=2275835 leaves=2225 t=198.1s]
+q=10 n=12 types=40 modT=25 bylabels: 10:40/25  [nodes=32420 fulltests=247366 leaves=235 t=198.2s]
+q=10 n=13 types=2 modT=2 bylabels: 10:2/2  [nodes=3877 fulltests=31755 leaves=8 t=198.2s]
+q=10 n=14 types=0 modT=0 bylabels:  [nodes=353 fulltests=3095 leaves=0 t=198.2s]

@@ -1,0 +1,14 @@
+j=2 k=4 B=3262811042 distinct=0 primes=52 tuples=1270 repeated=1
+3262811042 2 [(7, 239), (157, 227)]
+j=2 k=4 B=3262811042 distinct=1 primes=52 tuples=1224 repeated=1
+3262811042 2 [(7, 239), (157, 227)]
+j=3 k=4 B=104986323 distinct=0 primes=26 tuples=2745 repeated=1
+104986323 2 [(7, 31, 101), (61, 73, 89)]
+j=4 k=5 B=12575521200 distinct=0 primes=27 tuples=21725 repeated=1
+12575521200 2 [(13, 59, 67, 101), (29, 31, 83, 97)]
+j=4 k=5 B=12575521200 distinct=1 primes=27 tuples=13903 repeated=1
+12575521200 2 [(13, 59, 67, 101), (29, 31, 83, 97)]
+j=5 k=6 B=376579712885 distinct=0 primes=23 tuples=63286 repeated=1
+376579712885 2 [(19, 29, 41, 71, 79), (53, 53, 67, 67, 73)]
+j=5 k=6 B=1397942436749 distinct=1 primes=27 tuples=64439 repeated=1
+1397942436749 2 [(23, 31, 61, 73, 103), (29, 37, 43, 83, 101)]

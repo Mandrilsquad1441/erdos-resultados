@@ -1,0 +1,12 @@
+k=4 j=2 value=3262811042 equal=True allprime=True distinct_multisets=True each_side_distinct=True disjoint=True
+k=4 j=3 value=104986323 equal=True allprime=True distinct_multisets=True each_side_distinct=True disjoint=True
+k=5 j=4 value=12575521200 equal=True allprime=True distinct_multisets=True each_side_distinct=True disjoint=True
+k=6 j=4 value=26602322488254580 equal=True allprime=True distinct_multisets=True each_side_distinct=True disjoint=True
+k=6 j=5 value=1397942436749 equal=True allprime=True distinct_multisets=True each_side_distinct=True disjoint=True
+k=6 j=5 value=376579712885 equal=True allprime=True distinct_multisets=True each_side_distinct=False disjoint=True
+k=7 j=5 value=109766842690491263 equal=True allprime=True distinct_multisets=True each_side_distinct=True disjoint=True
+k=7 j=6 value=55128163459622280 equal=True allprime=True distinct_multisets=True each_side_distinct=False disjoint=True
+k=7 j=6 value=109766842690491391 equal=True allprime=True distinct_multisets=True each_side_distinct=True disjoint=False
+k=8 j=7 value=426004616516205069127 equal=True allprime=True distinct_multisets=True each_side_distinct=True disjoint=True
+k=8 j=7 value=82782964672009740487 equal=True allprime=True distinct_multisets=True each_side_distinct=False disjoint=True
+ALL IDENTITIES OK

@@ -1,0 +1,20 @@
+X=1000000000000000000  |S|=1227115  td primes=46 (<= 211)  AMAX=1000000000  setup 0.11s
+  progress: unit 256 / 3816 done (thread-local: 88356807 candidates, 6205894 solutions)
+  progress: unit 512 / 3816 done (thread-local: 101445105 candidates, 6800970 solutions)
+  progress: unit 768 / 3816 done (thread-local: 108545469 candidates, 7356124 solutions)
+  progress: unit 1024 / 3816 done (thread-local: 113265762 candidates, 7578507 solutions)
+  progress: unit 1280 / 3816 done (thread-local: 116704660 candidates, 7726716 solutions)
+  progress: unit 1536 / 3816 done (thread-local: 119864480 candidates, 7580035 solutions)
+  progress: unit 1792 / 3816 done (thread-local: 121642688 candidates, 7580035 solutions)
+  progress: unit 2048 / 3816 done (thread-local: 123369138 candidates, 7580035 solutions)
+  progress: unit 2304 / 3816 done (thread-local: 123792877 candidates, 7765728 solutions)
+  progress: unit 2560 / 3816 done (thread-local: 125421626 candidates, 7765729 solutions)
+  progress: unit 2816 / 3816 done (thread-local: 127042117 candidates, 7765730 solutions)
+  progress: unit 3072 / 3816 done (thread-local: 129988632 candidates, 7580036 solutions)
+  progress: unit 3328 / 3816 done (thread-local: 130327037 candidates, 7765731 solutions)
+  progress: unit 3584 / 3816 done (thread-local: 133146155 candidates, 7580039 solutions)
+      458.67 real       809.92 user         1.39 sys
+           314458112  maximum resident set size
+       8919237297655  instructions retired
+       2918681747879  cycles elapsed
+           314016368  peak memory footprint

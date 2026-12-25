@@ -1,0 +1,4 @@
+# ./gen 4 3500000 24 s4_3500k.bin s4_2300k.bin  (reanudado desde el prefijo de 2 300 001 terminos)
+resumed with 2300001 terms, L=139271721497, lo=1952742
+done K=3500000 a_K=339881114869 marks=3331245660934 cpu=3286.4s
+339881114869

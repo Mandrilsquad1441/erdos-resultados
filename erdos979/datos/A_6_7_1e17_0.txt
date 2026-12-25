@@ -1,0 +1,4 @@
+j=6 k=7 X=100000000000000000 distinct=0 primes<=268 count=56
+DUP 55128163459622280 mult=2
+total_tuples=45489673 repeated_values=1
+mult 2: 1

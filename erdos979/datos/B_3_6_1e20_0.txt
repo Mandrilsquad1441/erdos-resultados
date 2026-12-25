@@ -1,0 +1,2 @@
+eqs2 j=3 k=6 X=100000000000000000000 distinct=0 primes=325 nA=325 nB=51305
+total_tuples=5281072 repeated_values=0

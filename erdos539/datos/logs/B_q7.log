@@ -1,0 +1,9 @@
+B q=7 n=1 types=1
+B q=7 n=2 types=2 bylabels: 2:1 3:1  [nodes=4 tests=3 raw=3 t=0.0s]
+B q=7 n=3 types=18 bylabels: 3:3 4:5 5:5 6:4 7:1  [nodes=79 tests=77 raw=57 t=0.0s]
+B q=7 n=4 types=179 bylabels: 4:7 5:23 6:51 7:98  [nodes=2326 tests=9815 raw=921 t=0.0s]
+B q=7 n=5 types=424 bylabels: 5:18 6:88 7:318  [nodes=16417 tests=105715 raw=2357 t=0.1s]
+B q=7 n=6 types=351 bylabels: 6:43 7:308  [nodes=32913 tests=233290 raw=2234 t=0.3s]
+B q=7 n=7 types=111 bylabels: 6:1 7:110  [nodes=25473 tests=191296 raw=764 t=0.5s]
+B q=7 n=8 types=3 bylabels: 7:3  [nodes=7690 tests=59865 raw=26 t=0.6s]
+B q=7 n=9 types=0 bylabels:  [nodes=222 tests=1493 raw=0 t=0.6s]

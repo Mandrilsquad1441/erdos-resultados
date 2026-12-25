@@ -1,0 +1,6 @@
+B q=5 n=1 types=1
+B q=5 n=2 types=2 bylabels: 2:1 3:1  [nodes=4 tests=3 raw=3 t=0.0s]
+B q=5 n=3 types=13 bylabels: 3:3 4:5 5:5  [nodes=61 tests=59 raw=39 t=0.0s]
+B q=5 n=4 types=30 bylabels: 4:7 5:23  [nodes=558 tests=1079 raw=137 t=0.0s]
+B q=5 n=5 types=18 bylabels: 5:18  [nodes=1053 tests=2568 raw=86 t=0.0s]
+B q=5 n=6 types=0 bylabels:  [nodes=545 tests=1504 raw=0 t=0.0s]

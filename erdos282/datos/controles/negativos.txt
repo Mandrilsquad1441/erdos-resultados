@@ -1,0 +1,22 @@
+== Control negativo 1: ptrack_bug.c con BUGG=1 (fuerza g=1)
+$ BUGG=1 ./ptrack_bug 7 11 1000
+parity/gcd violation b=11
+$ BUGG=1 ./ptrack_bug 8 13 1000
+parity/gcd violation b=13
+== Control negativo 2: cshrink_bug.c con BUGG=1 (divide mal g)
+$ BUGG=1 ./cshrink_bug 7 11 1000 h
+invariant violated b=11
+$ BUGG=1 ./cshrink_bug 8 13 1000 h
+invariant violated b=13
+== Sin BUGG los mismos binarios terminan bien:
+SUMMARY A=7 blo=11 bhi=1000 count=425 tier2=1 tier3=0 hard=0 maxterms_certified=11
+SUMMARY A=7 blo=11 bhi=1000 count=425 tierB=4 hard=2 maxterms_certified=11
+== Control negativo 3: bloque de prueba b<=2e6 (A=7); se cambia un numerador en UNA línea de la salida de C
+original : 66399 9 7,10,17,28,23,16,17,2,1 P=64 depth=8
+alterada : 66399 9 7,10,19,28,23,16,17,2,1 P=64 depth=8
+-- merge sobre la copia original:
+hist equal: True  first-b equal: True  maxnum equal: True
+checksum of all (b, numerator sequence) pairs: Impl1 7309318770200960498  Impl2 7309318770200960498  equal: True
+-- merge sobre la copia alterada:
+hist equal: True  first-b equal: True  maxnum equal: True
+checksum of all (b, numerator sequence) pairs: Impl1 7309318770200960498  Impl2 15705628436856590153  equal: False

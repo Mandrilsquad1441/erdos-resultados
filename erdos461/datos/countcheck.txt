@@ -1,0 +1,22 @@
+t=3 A:min=2 count/Qt=2  B:min=2 count/Qt=2  SAME  C(literal, n<Q_t=4):min=2 count=2 SAME
+t=4 A:min=3 count/Qt=12  B:min=3 count/Qt=12  SAME  C(literal, n<Q_t=36):min=3 count=12 SAME
+t=5 A:min=3 count/Qt=6  B:min=3 count/Qt=6  SAME  C(literal, n<Q_t=72):min=3 count=6 SAME
+t=6 A:min=4 count/Qt=60  B:min=4 count/Qt=60  SAME  C(literal, n<Q_t=1800):min=4 count=60 SAME
+t=7 A:min=4 count/Qt=10  B:min=4 count/Qt=10  SAME  C(literal, n<Q_t=1800):min=4 count=10 SAME
+t=8 A:min=5 count/Qt=140  B:min=5 count/Qt=140  SAME  C(literal, n<Q_t=88200):min=5 count=140 SAME
+t=9 A:min=5 count/Qt=70  B:min=5 count/Qt=70  SAME  C(literal, n<Q_t=176400):min=5 count=70 SAME
+t=10 A:min=6 count/Qt=420  B:min=6 count/Qt=420  SAME  C(literal, n<Q_t=529200):min=6 count=420 SAME
+t=11 A:min=6 count/Qt=126  B:min=6 count/Qt=126  SAME  C(literal, n<Q_t=529200):min=6 count=126 SAME
+t=12 A:min=7 count/Qt=2772  B:min=7 count/Qt=2772  SAME  C(literal, n<Q_t=64033200):min=7 count=2772 SAME
+t=13 A:min=7 count/Qt=1386  B:min=7 count/Qt=1386  SAME  C(literal, n<Q_t=64033200):min=7 count=1386 SAME
+t=14 A:min=8 count/Qt=36036  B:min=8 count/Qt=36036  SAME
+t=15 A:min=8 count/Qt=12870  B:min=8 count/Qt=12870  SAME
+t=16 A:min=9 count/Qt=25740  B:min=9 count/Qt=25740  SAME
+t=17 A:min=9 count/Qt=12870  B:min=9 count/Qt=12870  SAME
+t=18 A:min=10 count/Qt=437580  B:min=10 count/Qt=437580  SAME
+t=19 A:min=10 count/Qt=72930  B:min=10 count/Qt=72930  SAME
+t=20 A:min=11 count/Qt=2771340  B:min=11 count/Qt=2771340  SAME
+t=21 A:min=11 count/Qt=461890  B:min=11 count/Qt=461890  SAME
+t=22 A:min=12 count/Qt=923780  B:min=12 count/Qt=923780  SAME
+t=23 A:min=12 count/Qt=377910  B:min=12 count/Qt=377910  SAME
+t=24 A:min=13 count/Qt=17383860  B:min=13 count/Qt=17383860  SAME

@@ -1,0 +1,4 @@
+unit_check OK: X=1000000000000000000 unit 3000 (A in [786169856,786432000)): |S|=1, 12859 primes A, 12859 candidates (python count), 0 listed solutions all verified, 6000 sampled decisions (0 solutions) agree
+real 2.88
+user 2.85
+sys 0.01

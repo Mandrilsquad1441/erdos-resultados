@@ -1,0 +1,16 @@
+H=100 Q=2 L=14 guaranteed 3 : max N_T(kQ)=5  max N(H,H+kQ)=6  OK
+H=250 Q=6 L=29 guaranteed 8 : max N_T(kQ)=11  max N(H,H+kQ)=12  OK
+H=500 Q=6 L=40 guaranteed 15 : max N_T(kQ)=22  max N(H,H+kQ)=24  OK
+H=1000 Q=6 L=49 guaranteed 24 : max N_T(kQ)=37  max N(H,H+kQ)=39  OK
+H=2000 Q=6 L=87 guaranteed 45 : max N_T(kQ)=59  max N(H,H+kQ)=63  OK
+H=5000 Q=30 L=359 guaranteed 104 : max N_T(kQ)=143  max N(H,H+kQ)=158  OK
+H=10000 Q=30 L=445 guaranteed 192 : max N_T(kQ)=256  max N(H,H+kQ)=268  OK
+H=20000 Q=30 L=658 guaranteed 345 : max N_T(kQ)=428  max N(H,H+kQ)=448  OK
+H=50000 Q=210 L=3360 guaranteed 768 : max N_T(kQ)=951  max N(H,H+kQ)=1035  OK
+H=100000 Q=210 L=4613 guaranteed 1457 : max N_T(kQ)=1779  max N(H,H+kQ)=1862  OK
+H=200000 Q=210 L=6294 guaranteed 2710 : max N_T(kQ)=3256  max N(H,H+kQ)=3335  OK
+H=500000 Q=210 L=10264 guaranteed 6115 : max N_T(kQ)=7094  max N(H,H+kQ)=7158  OK
+H=1000000 Q=210 L=15325 guaranteed 11246 : max N_T(kQ)=12744  max N(H,H+kQ)=12868  OK
+H=2000000 Q=210 L=21810 guaranteed 20764 : max N_T(kQ)=23262  max N(H,H+kQ)=23363  OK
+H=5000000 Q=2310 L=117807 guaranteed 48016 : max N_T(kQ)=55566  max N(H,H+kQ)=56188  OK
+H=10000000 Q=2310 L=168548 guaranteed 89917 : max N_T(kQ)=101911  max N(H,H+kQ)=102485  OK

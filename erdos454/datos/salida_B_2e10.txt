@@ -1,0 +1,49 @@
+chk454b N=20000000000 R=33554422 TB=512 I1=6300000000 X=714586517386
+prime #10 = 29 ; sum of the first 10 primes = 129
+prime #100 = 541 ; sum of the first 100 primes = 24133
+prime #1000 = 7919 ; sum of the first 1000 primes = 3682913
+prime #10000 = 104729 ; sum of the first 10000 primes = 496165411
+prime #100000 = 1299709 ; sum of the first 100000 primes = 62260698721
+prime #1000000 = 15485863 ; sum of the first 1000000 primes = 7472966967499
+prime #10000000 = 179424673 ; sum of the first 10000000 primes = 870530414842019
+RECORD 2 3 1 1 (complete scan inside ring)
+RECORD 4 7 2 1 (complete scan inside ring)
+RECORD 21 73 4 1 (complete scan inside ring)
+RECORD 30 113 10 1 (complete scan inside ring)
+RECORD 189 1129 12 2 (complete scan inside ring)
+RECORD 217 1327 18 40 (complete scan inside ring)
+RECORD 985 7759 24 20 (complete scan inside ring)
+RECORD 1847 15823 26 10 (complete scan inside ring)
+RECORD 4612 44293 32 115 (complete scan inside ring)
+RECORD 9834 102701 38 1 (complete scan inside ring)
+RECORD 14357 155921 58 1 (complete scan inside ring)
+RECORD 63536 794249 68 1 (complete scan inside ring)
+RECORD 189689 2597117 70 1 (complete scan inside ring)
+RECORD 266856 3751919 72 3 (complete scan inside ring)
+RECORD 298595 4234537 78 1 (complete scan inside ring)
+RECORD 316504 4508341 82 1 (complete scan inside ring)
+RECORD 381415 5509453 88 2 (complete scan inside ring)
+RECORD 733588 11113933 90 6 (complete scan inside ring)
+RECORD 765401 11630503 118 1 (complete scan inside ring)
+RECORD 2886673 47973257 148 1 (complete scan inside ring)
+RECORD 11766312 213158279 202 3 (complete scan inside ring)
+RECORD 27355651 520058533 218 1 (complete scan inside ring)
+prime #100000000 = 2038074743 ; sum of the first 100000000 primes = 99262851056183695
+prime #1000000000 = 22801763489 ; sum of the first 1000000000 primes = 11138479445180240497
+prime #10000000000 = 252097800623 ; sum of the first 10000000000 primes = 1234379338586942892505
+stream: 26300000000 primes, last 689527651333, sum 8887019678710756938533, fnv(gaps up to p_KMAX)=6438dbb2abdbbc8c; centers to 20000000000; candidates 166; max witness radius 29443316; H=218 at 27355651; 747s
+candidate n=292090918 p=6282735829 m_R=226 cells=1009909 refined=0 dusart_steps=0 -> M=226 at i=2 (H=218)
+RECORD 292090918 6282735829 226 2 (candidate; table cells + Dusart tail)
+candidate n=307628667 p=6633716527 m_R=246 cells=1070603 refined=0 dusart_steps=0 -> M=246 at i=397076 (H=226)
+RECORD 307628667 6633716527 246 397076 (candidate; table cells + Dusart tail)
+candidate n=1292628097 p=29821997753 m_R=254 cells=4918257 refined=0 dusart_steps=0 -> M=254 at i=1 (H=246)
+RECORD 1292628097 29821997753 254 1 (candidate; table cells + Dusart tail)
+candidate n=1655256640 p=38616785593 m_R=284 cells=6334775 refined=0 dusart_steps=0 -> M=284 at i=4 (H=254)
+RECORD 1655256640 38616785593 284 4 (candidate; table cells + Dusart tail)
+candidate n=5353210078 p=131460832753 m_R=298 cells=20779905 refined=0 dusart_steps=0 -> M=298 at i=5 (H=284)
+RECORD 5353210078 131460832753 298 5 (candidate; table cells + Dusart tail)
+candidate n=9339028614 p=234768456199 m_R=314 cells=24478304 refined=0 dusart_steps=22 -> M=314 at i=2 (H=298)
+RECORD 9339028614 234768456199 314 2 (candidate; table cells + Dusart tail)
+candidate n=14839749733 p=380215809577 m_R=388 cells=24478304 refined=0 dusart_steps=66 -> M=388 at i=2 (H=314)
+RECORD 14839749733 380215809577 388 2 (candidate; table cells + Dusart tail)
+END N=20000000000 max M_n = 388 first at n=14839749733 ; 747s

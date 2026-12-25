@@ -1,0 +1,8 @@
+m=130 u in [1488,1488]: best plain margin 1735.722216 at u=1488; best integer-strengthened margin 2809.444449 at u=1488
+m=129 u in [1300,1700]: best plain margin -2545.652936 at u=1452; best integer-strengthened margin -1126.533921 at u=1449
+m=121 u=1370 blocks=3088 D=2353268 UB=2353080 margin=188 maxLam/2=26.5
+m=121 u in [1370,1370]: best capped-dual margin 188 at u=1370
+m=120 u in [1250,1600]: best capped-dual margin -3748 at u=1348
+[exact] m=121 u=1370: capped LB = 2353268 , UB = 2353080, LB-UB = 188, certified=True
+[lemma] n, brute max weak Sidon in [0,n-1], Fub(n): [(1, 1, 1), (2, 2, 2), (3, 3, 3), (4, 3, 3), (5, 4, 4), (6, 4, 4), (7, 4, 4), (8, 5, 5), (9, 5, 5), (10, 5, 5), (11, 5, 5), (12, 5, 6), (13, 6, 6), (14, 6, 6), (15, 6, 6), (16, 6, 6), (17, 6, 7), (18, 6, 7), (19, 7, 7), (20, 7, 7), (21, 7, 7), (22, 7, 7)]
+[sanity m=121,u=1370] sets respecting caps tested=302 (skipped 50 violating caps); min (sum w^2 - capped LB) = 78162

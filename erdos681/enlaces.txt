@@ -1,0 +1,10 @@
+https://erdosproblemaday.com/problem/681
+https://erdosproblemaday.com/report/681
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/681.lean
+https://oeis.org/A389680
+https://isitsolved.com/journal/2611.00180/erdos-680-and-681-exceptions-to-680-up-to-x-number
+https://github.com/jaredwilder/erdos681-large-prime-shifts
+https://github.com/jaredwilder/erdos681-large-prime-shifts/blob/main/campaign/topdown.log
+https://github.com/Ranbaixin/exceptional-rough-composite-shifts
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/primes/E0681/_index.md
+https://github.com/grandchallenge/MATH-PROGRAMME/issues/1952

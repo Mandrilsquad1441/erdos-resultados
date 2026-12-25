@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, escribió y ejecutó los programas (dos en C, uno de ellos con un símplex propio, y siete guiones en Python, entre ellos el verificador independiente), comprobó los certificados y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

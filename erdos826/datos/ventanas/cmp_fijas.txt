@@ -1,0 +1,6 @@
+A_100000000001_101000000000.txt: A sols=5 B sols=5 lists equal=True ; SURV3 j=2..40 equal=True ; A j=2..6 [1602199, 417263, 92085, 47612, 6840]
+A_1_10000000000.txt: A sols=1526 B sols=1526 lists equal=True ; SURV3 j=2..40 equal=True ; A j=2..6 [21474863, 6292233, 1574752, 906523, 153189]
+A_250000000001_251000000000.txt: A sols=4 B sols=4 lists equal=True ; SURV3 j=2..40 equal=True ; A j=2..6 [1490475, 377093, 80211, 40363, 5649]
+A_500000000001_501000000000.txt: A sols=3 B sols=3 lists equal=True ; SURV3 j=2..40 equal=True ; A j=2..6 [1413866, 350873, 73006, 36097, 4933]
+A_750000000001_751000000000.txt: A sols=3 B sols=3 lists equal=True ; SURV3 j=2..40 equal=True ; A j=2..6 [1369464, 336038, 69277, 34108, 4526]
+A_999000000001_1000000000000.txt: A sols=2 B sols=2 lists equal=True ; SURV3 j=2..40 equal=True ; A j=2..6 [1343797, 327019, 66899, 32624, 4358]

@@ -1,0 +1,18 @@
+k=11 declarado=247 contado=247 max_peso=4188713 OK
+k=13 declarado=634 contado=634 max_peso=134207941 OK
+k=14 declarado=895 contado=895 max_peso=116157 OK
+k=15 declarado=1311 contado=1311 max_peso=291332 OK
+k=16 declarado=2578 contado=2578 max_peso=524300 OK
+k=12 declarado=382 contado=382 max_peso=2048 OK
+k=13 declarado=598 contado=598 max_peso=4096 OK
+k=14 declarado=938 contado=938 max_peso=8192 OK
+k=15 declarado=1470 contado=1470 max_peso=16384 OK
+k=16 declarado=2304 contado=2304 max_peso=32768 OK
+k=16 declarado=2366 contado=2366 max_peso=32768 OK
+k=17 declarado=3825 contado=3825 max_peso=65536 OK
+k=14 declarado=956 contado=956 max_peso=43764 OK
+k=15 declarado=1537 contado=1537 max_peso=87312 OK
+k=16 declarado=2492 contado=2492 max_peso=174836 OK
+k=17 declarado=4021 contado=4021 max_peso=349456 OK
+k=18 declarado=6510 contado=6510 max_peso=699124 OK
+PASS

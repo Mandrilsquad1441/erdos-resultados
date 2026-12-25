@@ -1,0 +1,9 @@
+q=10 n=1 types=1 modT=1
+q=10 n=2 types=2 modT=2 bylabels: 2:1/1 3:1/1  [nodes=4 fulltests=3 leaves=3 t=0.0s]
+q=10 n=3 types=18 modT=12 bylabels: 3:3/2 4:5/3 5:5/3 6:4/3 7:1/1  [nodes=79 fulltests=77 leaves=57 t=0.0s]
+q=10 n=4 types=678 modT=375 bylabels: 4:7/5 5:23/13 6:51/30 7:98/54 8:155/84 9:179/96 10:165/93  [nodes=29877 fulltests=33178 leaves=4071 t=3.1s]
+q=10 n=5 types=9629 modT=4871 bylabels: 5:18/10 6:88/47 7:318/162 8:950/484 9:2466/1247 10:5789/2921  [nodes=536147 fulltests=2153066 leaves=30903 t=88.9s]
+q=10 n=6 types=27465 modT=13936 bylabels: 6:43/26 7:308/163 8:1517/783 9:5861/2982 10:19736/9982  [nodes=1645314 fulltests=15461558 leaves=88478 t=280.0s]
+q=10 n=7 types=36401 modT=18285 bylabels: 6:1/1 7:110/57 8:1025/523 9:6212/3125 10:29053/14579  [nodes=2819571 fulltests=34767177 leaves=134034 t=512.9s]
+q=10 n=8 types=26833 modT=13593 bylabels: 7:3/2 8:292/159 9:3286/1678 10:23252/11754  [nodes=3090709 fulltests=39987009 leaves=110409 t=720.5s]
+FATAL: canon states overflow

@@ -1,0 +1,2 @@
+T1: basic LB <= energy on 215 sets; capped LB <= energy on 210 cap-respecting sets: OK
+T2: energy <= UB and caps respected on 2100 (set,u) pairs of 300 weak Sidon sets: OK; max #3-AP 15

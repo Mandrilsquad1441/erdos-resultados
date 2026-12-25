@@ -1,0 +1,60 @@
+all-zero n=40: direct tested=2724 mono=2724 grow=2724 DP=2724 OK
+all-zero n=80: direct tested=56259 mono=56259 grow=56259 DP=56259 OK
+all-zero n=120: direct tested=308605 mono=308605 grow=308605 DP=308605 OK
+random #0 n=406 p=0.3: direct mono=184990 grow=184990 OK
+random #1 n=150 p=0.4: direct mono=592 grow=592 OK
+random #2 n=250 p=0.5: direct mono=314 grow=314 OK
+random #3 n=250 p=0.5: direct mono=332 grow=332 OK
+random #4 n=406 p=0.4: direct mono=20947 grow=20947 OK
+random #5 n=250 p=0.5: direct mono=314 grow=314 OK
+random #6 n=406 p=0.3: direct mono=414344 grow=414344 OK
+random #7 n=406 p=0.5: direct mono=2252 grow=2252 OK
+random #8 n=406 p=0.4: direct mono=17052 grow=17052 OK
+random #9 n=406 p=0.4: direct mono=49322 grow=49322 OK
+random #10 n=150 p=0.5: direct mono=392 grow=392 OK
+random #11 n=150 p=0.3: direct mono=5450 grow=5450 OK
+witness N=406: direct tested=45110539 mono=0 grow=0, eligible sets (DP)=45110539 OK
+witness+0 (N=407): direct mono=102 grow=102 agree
+witness+1 (N=407): direct mono=201 grow=201 agree
+flip 1: direct mono=451 grow=451
+flip 11: direct mono=116 grow=116
+flip 21: direct mono=17 grow=17
+flip 32: direct mono=7 grow=7
+flip 42: direct mono=240 grow=240
+flip 52: direct mono=308 grow=308
+flip 63: direct mono=44 grow=44
+flip 73: direct mono=201 grow=201
+flip 84: direct mono=240 grow=240
+flip 94: direct mono=20 grow=20
+flip 104: direct mono=308 grow=308
+flip 115: direct mono=62 grow=62
+flip 125: direct mono=17 grow=17
+flip 136: direct mono=17 grow=17
+flip 146: direct mono=16 grow=16
+flip 156: direct mono=31 grow=31
+flip 167: direct mono=24 grow=24
+flip 177: direct mono=215 grow=215
+flip 187: direct mono=98 grow=98
+flip 198: direct mono=5 grow=5
+flip 208: direct mono=27 grow=27
+flip 219: direct mono=3 grow=3
+flip 229: direct mono=30 grow=30
+flip 239: direct mono=12 grow=12
+flip 250: direct mono=13 grow=13
+flip 260: direct mono=39 grow=39
+flip 271: direct mono=8 grow=8
+flip 281: direct mono=7 grow=7
+flip 291: direct mono=51 grow=51
+flip 302: direct mono=72 grow=72
+flip 312: direct mono=39 grow=39
+flip 322: direct mono=242 grow=242
+flip 333: direct mono=143 grow=143
+flip 343: direct mono=10 grow=10
+flip 354: direct mono=18 grow=18
+flip 364: direct mono=142 grow=142
+flip 374: direct mono=60 grow=60
+flip 385: direct mono=5 grow=5
+flip 395: direct mono=295 grow=295
+flip 406: direct mono=14 grow=14
+flips: 40 positions, checkers agree on 40, 40 flips create a monochromatic set
+done

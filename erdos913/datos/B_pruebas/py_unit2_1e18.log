@@ -1,0 +1,3 @@
+unit_check OK: X=1000000000000000000 unit 2 (A in [262144,524288)): |S|=565, 20390 primes A, 9072949 candidates (python count), 703889 listed solutions (150000 of them re-verified from the definition, all OK), 6000 sampled decisions (216 solutions) agree
+       25.94 real        25.48 user         0.07 sys
+           623394816  maximum resident set size

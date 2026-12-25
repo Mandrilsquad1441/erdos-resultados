@@ -1,0 +1,4 @@
+# ./verify s4_3500k.bin 24 139271721497   (verify.c, tramo B: c en [a_2300000+1, a_3500000]; terms_seen = terminos del tramo)
+K=3500000 n=4 a_K=339881114869 terms_seen=1200000 pairs_marked=3331105902633 bad1=0 bad2=0 cpu=3436.2s
+checked integers c in [139271721497, 339881114869]
+PASS

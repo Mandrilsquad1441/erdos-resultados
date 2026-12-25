@@ -1,0 +1,25 @@
+# resume test 1: prefix a_0..a_20000 -> a_200000
+resumed with 20001 terms, L=14757569, lo=14504
+done K=200000 a_K=1333042839 marks=15290662337 cpu=16.1s
+1333042839
+sha256 febfa03a883dbfced424523a5495e053c98287dcbcbef0864592598ed091d4ff
+# resume test 2: prefix a_0..a_200000 -> a_200000 (identity)
+resumed with 200001 terms, L=1333042840, lo=166778
+done K=200000 a_K=1333042839 marks=0 cpu=0.0s
+1333042839
+identical
+# range-mode tests of verify
+K=200000 n=4 a_K=1333042839 terms_seen=180000 pairs_marked=15267082368 bad1=0 bad2=0 cpu=15.5s
+checked integers c in [14757569, 1333042839]
+PASS
+covered term near 600268833
+uncovered non-term near 600268833
+uncovered non-term near 611225121
+uncovered non-term near 611321889
+covered term near 619343617
+uncovered non-term near 626847073
+covered term near 639609537
+covered term near 642357953
+K=200000 n=4 a_K=1333042839 terms_seen=180000 pairs_marked=15267082368 bad1=14 bad2=10 cpu=15.0s
+checked integers c in [14757569, 1333042839]
+FAIL

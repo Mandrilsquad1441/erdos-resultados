@@ -1,0 +1,49 @@
+# all odd m from 3 to 25, both forms, both programs (k=4)
+DONE m=3 k=4 fp=0 allC=0 n=6 necklaces=4 affine_reps=4 passA=4 passB=4 fullchecks=16 found=0 classes=0 afilter_calls=0 
+alt2 m=3 k=4: 0 k-set classes ALT2 DONE m=3 k=4 fp=0 n=6 C_reps=4 passA=4 passB=4 fullchecks=16 found=0 sanity_checks=8 Lpairs=0 Lrejected=0 
+m=3: 0 circulant S_3 tournaments on Z_m DONE m=3 k=4 fp=1 allC=0 n=7 necklaces=4 affine_reps=4 passA=1 passB=0 fullchecks=0 found=0 classes=0 afilter_calls=0 
+alt2 m=3 k=4: 0 k-set classes alt2: 0 circulant tournaments on Z_3 with S_3 ALT2 DONE m=3 k=4 fp=1 n=7 C_reps=4 passA=1 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=5 k=4 fp=0 allC=0 n=10 necklaces=8 affine_reps=6 passA=2 passB=0 fullchecks=0 found=0 classes=1 afilter_calls=0 
+alt2 m=5 k=4: 1 k-set classes ALT2 DONE m=5 k=4 fp=0 n=10 C_reps=6 passA=2 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=5: 0 circulant S_3 tournaments on Z_m DONE m=5 k=4 fp=1 allC=0 n=11 necklaces=8 affine_reps=6 passA=2 passB=0 fullchecks=0 found=0 classes=1 afilter_calls=0 
+alt2 m=5 k=4: 1 k-set classes alt2: 0 circulant tournaments on Z_5 with S_3 ALT2 DONE m=5 k=4 fp=1 n=11 C_reps=6 passA=2 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=7 k=4 fp=0 allC=0 n=14 necklaces=20 affine_reps=10 passA=2 passB=0 fullchecks=0 found=0 classes=5 afilter_calls=0 
+alt2 m=7 k=4: 5 k-set classes ALT2 DONE m=7 k=4 fp=0 n=14 C_reps=10 passA=2 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=7: 0 circulant S_3 tournaments on Z_m DONE m=7 k=4 fp=1 allC=0 n=15 necklaces=20 affine_reps=10 passA=3 passB=0 fullchecks=0 found=0 classes=5 afilter_calls=0 
+alt2 m=7 k=4: 5 k-set classes alt2: 0 circulant tournaments on Z_7 with S_3 ALT2 DONE m=7 k=4 fp=1 n=15 C_reps=10 passA=3 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=9 k=4 fp=0 allC=0 n=18 necklaces=60 affine_reps=22 passA=4 passB=0 fullchecks=0 found=0 classes=14 afilter_calls=0 
+alt2 m=9 k=4: 14 k-set classes ALT2 DONE m=9 k=4 fp=0 n=18 C_reps=22 passA=4 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=9: 0 circulant S_3 tournaments on Z_m DONE m=9 k=4 fp=1 allC=0 n=19 necklaces=60 affine_reps=22 passA=5 passB=0 fullchecks=0 found=0 classes=14 afilter_calls=0 
+alt2 m=9 k=4: 14 k-set classes alt2: 0 circulant tournaments on Z_9 with S_3 ALT2 DONE m=9 k=4 fp=1 n=19 C_reps=22 passA=5 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=11 k=4 fp=0 allC=0 n=22 necklaces=188 affine_reps=30 passA=5 passB=0 fullchecks=0 found=0 classes=30 afilter_calls=0 
+alt2 m=11 k=4: 30 k-set classes ALT2 DONE m=11 k=4 fp=0 n=22 C_reps=30 passA=5 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=11: 0 circulant S_3 tournaments on Z_m DONE m=11 k=4 fp=1 allC=0 n=23 necklaces=188 affine_reps=30 passA=9 passB=0 fullchecks=0 found=0 classes=30 afilter_calls=0 
+alt2 m=11 k=4: 30 k-set classes alt2: 0 circulant tournaments on Z_11 with S_3 ALT2 DONE m=11 k=4 fp=1 n=23 C_reps=30 passA=9 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=13 k=4 fp=0 allC=0 n=26 necklaces=632 affine_reps=74 passA=12 passB=0 fullchecks=0 found=0 classes=55 afilter_calls=0 
+alt2 m=13 k=4: 55 k-set classes ALT2 DONE m=13 k=4 fp=0 n=26 C_reps=74 passA=12 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=13: 0 circulant S_3 tournaments on Z_m DONE m=13 k=4 fp=1 allC=0 n=27 necklaces=632 affine_reps=74 passA=24 passB=0 fullchecks=0 found=0 classes=55 afilter_calls=0 
+alt2 m=13 k=4: 55 k-set classes alt2: 0 circulant tournaments on Z_13 with S_3 ALT2 DONE m=13 k=4 fp=1 n=27 C_reps=74 passA=24 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=15 k=4 fp=0 allC=0 n=30 necklaces=2192 affine_reps=368 passA=57 passB=0 fullchecks=0 found=0 classes=91 afilter_calls=0 
+alt2 m=15 k=4: 91 k-set classes ALT2 DONE m=15 k=4 fp=0 n=30 C_reps=368 passA=57 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=15: 0 circulant S_3 tournaments on Z_m DONE m=15 k=4 fp=1 allC=0 n=31 necklaces=2192 affine_reps=368 passA=98 passB=0 fullchecks=0 found=0 classes=91 afilter_calls=0 
+alt2 m=15 k=4: 91 k-set classes alt2: 0 circulant tournaments on Z_15 with S_3 ALT2 DONE m=15 k=4 fp=1 n=31 C_reps=368 passA=98 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=17 k=4 fp=0 allC=0 n=34 necklaces=7712 affine_reps=522 passA=86 passB=0 fullchecks=0 found=0 classes=140 afilter_calls=0 
+alt2 m=17 k=4: 140 k-set classes ALT2 DONE m=17 k=4 fp=0 n=34 C_reps=522 passA=86 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=17: 0 circulant S_3 tournaments on Z_m DONE m=17 k=4 fp=1 allC=0 n=35 necklaces=7712 affine_reps=522 passA=177 passB=0 fullchecks=0 found=0 classes=140 afilter_calls=0 
+alt2 m=17 k=4: 140 k-set classes alt2: 0 circulant tournaments on Z_17 with S_3 ALT2 DONE m=17 k=4 fp=1 n=35 C_reps=522 passA=177 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=19 k=4 fp=0 allC=0 n=38 necklaces=27596 affine_reps=1610 passA=285 passB=0 fullchecks=0 found=0 classes=204 afilter_calls=0 
+alt2 m=19 k=4: 204 k-set classes ALT2 DONE m=19 k=4 fp=0 n=38 C_reps=1610 passA=285 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=19: 2 circulant S_3 tournaments on Z_m DONE m=19 k=4 fp=1 allC=0 n=39 necklaces=27596 affine_reps=1610 passA=583 passB=0 fullchecks=0 found=0 classes=204 afilter_calls=0 
+alt2 m=19 k=4: 204 k-set classes alt2: 2 circulant tournaments on Z_19 with S_3 ALT2 DONE m=19 k=4 fp=1 n=39 C_reps=1610 passA=583 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=21 k=4 fp=0 allC=0 n=42 necklaces=99880 affine_reps=8868 passA=1722 passB=0 fullchecks=0 found=0 classes=285 afilter_calls=0 
+alt2 m=21 k=4: 285 k-set classes ALT2 DONE m=21 k=4 fp=0 n=42 C_reps=8868 passA=1722 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=21: 0 circulant S_3 tournaments on Z_m DONE m=21 k=4 fp=1 allC=0 n=43 necklaces=99880 affine_reps=8868 passA=3014 passB=0 fullchecks=0 found=0 classes=285 afilter_calls=0 
+alt2 m=21 k=4: 285 k-set classes alt2: 0 circulant tournaments on Z_21 with S_3 ALT2 DONE m=21 k=4 fp=1 n=43 C_reps=8868 passA=3014 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+DONE m=23 k=4 fp=0 allC=0 n=46 necklaces=364724 affine_reps=16770 passA=3631 passB=0 fullchecks=0 found=0 classes=385 afilter_calls=0 
+alt2 m=23 k=4: 385 k-set classes ALT2 DONE m=23 k=4 fp=0 n=46 C_reps=16770 passA=3631 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=23: 2 circulant S_3 tournaments on Z_m DONE m=23 k=4 fp=1 allC=0 n=47 necklaces=364724 affine_reps=16770 passA=6843 passB=1 fullchecks=0 found=0 classes=385 afilter_calls=1 
+alt2 m=23 k=4: 385 k-set classes alt2: 2 circulant tournaments on Z_23 with S_3 ALT2 DONE m=23 k=4 fp=1 n=47 C_reps=16770 passA=6843 passB=1 fullchecks=0 found=0 sanity_checks=0 Lpairs=1 Lrejected=2048 
+DONE m=25 k=4 fp=0 allC=0 n=50 necklaces=1342184 affine_reps=67562 passA=16941 passB=0 fullchecks=0 found=0 classes=506 afilter_calls=0 
+alt2 m=25 k=4: 506 k-set classes ALT2 DONE m=25 k=4 fp=0 n=50 C_reps=67562 passA=16941 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 
+m=25: 80 circulant S_3 tournaments on Z_m DONE m=25 k=4 fp=1 allC=0 n=51 necklaces=1342184 affine_reps=67562 passA=29132 passB=0 fullchecks=0 found=0 classes=506 afilter_calls=0 
+alt2 m=25 k=4: 506 k-set classes alt2: 80 circulant tournaments on Z_25 with S_3 ALT2 DONE m=25 k=4 fp=1 n=51 C_reps=67562 passA=29132 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0 

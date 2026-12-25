@@ -1,0 +1,8 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos600
+https://erdosproblemaday.com/problem/600
+https://erdosproblemaday.com/report/600
+https://erdosproblemaday.com/submission/me24gk
+https://github.com/alpalbayrak91-boop/erdos-kucuk-degerler/blob/696bd16addadc0d85a51041446977dca02375fe0/erdos_600_r3_r4_small_values.py
+https://github.com/davidbp87-droid/erdos-600-booksize-n12
+https://oeis.org/A400028
+https://users.cecs.anu.edu.au/~bdm/nauty/

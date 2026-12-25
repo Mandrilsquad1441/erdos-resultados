@@ -1,0 +1,4 @@
+checkreps: final_r3_reps.txt: r=3, 10000 representations checked (n from 2609519 to 9998346039949), 0 bad; 0 UNRESOLVED lines
+checkreps: final_r3_fails.txt: r=3, 63 representations checked (n from 7609114052114 to 9985848833756), 0 bad; 0 UNRESOLVED lines
+checkreps: final_r4_reps.txt: r=4, 10000 representations checked (n from 307223 to 999770937004), 0 bad; 0 UNRESOLVED lines
+checkreps: final_r4_fails.txt: no representations; 0 UNRESOLVED lines

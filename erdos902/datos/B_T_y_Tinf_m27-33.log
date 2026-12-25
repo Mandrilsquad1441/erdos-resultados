@@ -1,0 +1,45 @@
+== 27 4 fp
+alt2 m=27 k=4: 650 k-set classes
+alt2: 234 circulant tournaments on Z_27 with S_3
+ALT2 DONE m=27 k=4 fp=1 n=55 C_reps=277534 passA=114371 passB=27 fullchecks=0 found=0 sanity_checks=0 Lpairs=61 Lrejected=499712
+real 6.13
+user 2.87
+sys 0.00
+== 29 4 fp
+alt2 m=29 k=4: 819 k-set classes
+alt2: 816 circulant tournaments on Z_29 with S_3
+ALT2 DONE m=29 k=4 fp=1 n=59 C_reps=662370 passA=317341 passB=710 fullchecks=0 found=0 sanity_checks=0 Lpairs=5093 Lrejected=83443712
+real 33.95
+user 15.88
+sys 0.01
+== 31 4 fp
+alt2 m=31 k=4: 1015 k-set classes
+alt2: 2462 circulant tournaments on Z_31 with S_3
+ALT2 DONE m=31 k=4 fp=1 n=63 C_reps=2311470 passA=1163441 passB=9363 fullchecks=0 found=0 sanity_checks=0 Lpairs=246691 Lrejected=8083570688
+real 629.77
+user 310.76
+sys 0.30
+== 27 4
+alt2 m=27 k=4: 650 k-set classes
+ALT2 DONE m=27 k=4 fp=0 n=54 C_reps=277534 passA=77953 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0
+real 5.79
+user 2.93
+sys 0.00
+== 29 4
+alt2 m=29 k=4: 819 k-set classes
+ALT2 DONE m=29 k=4 fp=0 n=58 C_reps=662370 passA=212014 passB=0 fullchecks=0 found=0 sanity_checks=0 Lpairs=0 Lrejected=0
+real 26.22
+user 13.35
+sys 0.01
+== 31 4
+alt2 m=31 k=4: 1015 k-set classes
+ALT2 DONE m=31 k=4 fp=0 n=62 C_reps=2311470 passA=800618 passB=2 fullchecks=12 found=0 sanity_checks=7 Lpairs=0 Lrejected=0
+real 163.75
+user 80.03
+sys 0.07
+== 33 4
+alt2 m=33 k=4: 1240 k-set classes
+ALT2 DONE m=33 k=4 fp=0 n=66 C_reps=13045108 passA=4884201 passB=4 fullchecks=6 found=0 sanity_checks=5 Lpairs=0 Lrejected=0
+real 1629.12
+user 779.82
+sys 0.74

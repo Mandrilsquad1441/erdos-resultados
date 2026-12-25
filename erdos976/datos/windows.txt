@@ -1,0 +1,30 @@
+window [999980001,1000000000]: 663 primes in list, checked
+window [879842714,879847713]: 160 primes in list, checked
+window [356080202,356085201]: 177 primes in list, checked
+window [794961806,794966805]: 168 primes in list, checked
+window [734998828,735003827]: 179 primes in list, checked
+id=1 checked 40000 values (1347 listed primes re-proved), mismatches=0
+window [999980001,1000000000]: 1129 primes in list, checked
+window [879842714,879847713]: 264 primes in list, checked
+window [356080202,356085201]: 291 primes in list, checked
+window [794961806,794966805]: 278 primes in list, checked
+window [734998828,735003827]: 269 primes in list, checked
+id=2 checked 40000 values (2231 listed primes re-proved), mismatches=0
+window [999980001,1000000000]: 334 primes in list, checked
+window [879842714,879847713]: 95 primes in list, checked
+window [356080202,356085201]: 88 primes in list, checked
+window [794961806,794966805]: 96 primes in list, checked
+window [734998828,735003827]: 81 primes in list, checked
+id=3 checked 40000 values (694 listed primes re-proved), mismatches=0
+window [999996001,1000000000]: 88 primes in list, checked
+window [879842714,879843713]: 18 primes in list, checked
+window [356080202,356081201]: 22 primes in list, checked
+window [794961806,794962805]: 20 primes in list, checked
+window [734998828,734999827]: 26 primes in list, checked
+id=4 checked 8000 values (174 listed primes re-proved), mismatches=0
+window [9996001,10000000]: 186 primes in list, checked
+window [5563755,5564754]: 45 primes in list, checked
+window [3172530,3173529]: 44 primes in list, checked
+window [897616,898615]: 42 primes in list, checked
+window [4885536,4886535]: 48 primes in list, checked
+id=5 checked 8000 values (365 listed primes re-proved), mismatches=0

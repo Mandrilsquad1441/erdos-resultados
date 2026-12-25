@@ -1,0 +1,10 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos84
+https://erdosproblemaday.com/report/84
+https://erdosproblemaday.com/submission/8djm0k
+https://erdosproblemaday.com/submission/jxdpxt
+https://erdosproblemaday.com/submission/jb2exp
+https://oeis.org/A399654
+https://github.com/jrusakie/erdos84-cycle-sets/tree/89c56565b718caa00890b8b071676b1b73431200/data
+https://github.com/davidbp87-droid/erdos-84-f19-lower-bound/tree/fd521472b2202aec007ca90e1d144a23dbb679f7
+https://github.com/teorth/erdosproblems/issues/290
+https://doi.org/10.5281/zenodo.24356011

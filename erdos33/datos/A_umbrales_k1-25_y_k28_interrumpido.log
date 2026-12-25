@@ -1,0 +1,30 @@
+== A final code: ./qa -t 25
+Thu Dec 24 21:33:31 CET 2026
+k=1 a(k)=1 infeasible_at=2 infeas_nodes=1 feas_nodes=1 time=0.00s witness={0}
+k=2 a(k)=4 infeasible_at=5 infeas_nodes=1 feas_nodes=2 time=0.00s witness={0,2}
+k=3 a(k)=6 infeasible_at=7 infeas_nodes=2 feas_nodes=3 time=0.00s witness={0,2,5}
+k=4 a(k)=11 infeasible_at=12 infeas_nodes=4 feas_nodes=8 time=0.00s witness={0,1,2,7}
+k=5 a(k)=14 infeasible_at=15 infeas_nodes=4 feas_nodes=16 time=0.00s witness={0,2,3,4,10}
+k=6 a(k)=20 infeasible_at=21 infeas_nodes=12 feas_nodes=19 time=0.00s witness={0,2,4,6,8,10}
+k=7 a(k)=25 infeasible_at=26 infeas_nodes=26 feas_nodes=14 time=0.00s witness={0,2,4,5,6,8,19}
+k=8 a(k)=33 infeasible_at=34 infeas_nodes=28 feas_nodes=18 time=0.00s witness={0,2,3,4,6,14,17,23}
+k=9 a(k)=40 infeasible_at=41 infeas_nodes=76 feas_nodes=40 time=0.00s witness={0,2,4,6,10,12,17,23,30}
+k=10 a(k)=46 infeasible_at=47 infeas_nodes=96 feas_nodes=58 time=0.00s witness={0,2,5,6,8,9,10,19,28,39}
+k=11 a(k)=55 infeasible_at=56 infeas_nodes=240 feas_nodes=138 time=0.00s witness={0,2,4,6,10,12,16,23,29,34,43}
+k=12 a(k)=61 infeasible_at=62 infeas_nodes=380 feas_nodes=149 time=0.00s witness={0,2,5,6,8,9,10,11,14,28,39,52}
+k=13 a(k)=70 infeasible_at=71 infeas_nodes=1653 feas_nodes=194 time=0.00s witness={0,2,4,5,6,8,10,14,27,31,33,44,61}
+k=14 a(k)=78 infeasible_at=79 infeas_nodes=2129 feas_nodes=309 time=0.00s witness={0,2,4,5,6,7,8,9,10,11,12,14,51,61}
+k=15 a(k)=90 infeasible_at=91 infeas_nodes=6984 feas_nodes=2322 time=0.01s witness={0,2,4,6,7,8,12,14,18,26,37,43,44,49,68}
+k=16 a(k)=98 infeasible_at=99 infeas_nodes=10932 feas_nodes=1553 time=0.01s witness={0,2,5,6,8,9,10,14,16,28,31,39,60,62,68,78}
+k=17 a(k)=113 infeasible_at=114 infeas_nodes=24533 feas_nodes=19503 time=0.05s witness={0,2,4,6,10,12,16,20,22,30,32,41,43,53,59,63,73}
+k=18 a(k)=121 infeasible_at=122 infeas_nodes=44933 feas_nodes=14334 time=0.09s witness={0,2,4,6,7,8,9,10,11,12,14,15,16,18,37,68,94,104}
+k=19 a(k)=134 infeasible_at=135 infeas_nodes=166972 feas_nodes=118308 time=0.47s witness={0,2,3,4,7,8,10,11,12,18,30,33,41,62,64,70,92,100,111}
+k=20 a(k)=144 infeasible_at=145 infeas_nodes=379256 feas_nodes=63757 time=0.84s witness={0,2,4,6,7,8,9,10,11,12,13,14,15,16,18,20,22,89,115,117}
+k=21 a(k)=160 infeasible_at=161 infeas_nodes=841018 feas_nodes=904650 time=3.42s witness={0,2,4,6,8,12,14,16,18,22,24,26,30,36,55,68,73,92,104,106,134}
+k=22 a(k)=169 infeasible_at=170 infeas_nodes=2036009 feas_nodes=387519 time=5.65s witness={0,2,4,6,8,9,10,11,12,13,14,15,16,17,18,20,22,24,103,126,140,147}
+k=23 a(k)=187 infeasible_at=188 infeas_nodes=5035365 feas_nodes=11100 time=13.27s witness={0,2,4,5,6,8,9,10,11,12,13,14,15,16,17,18,20,22,24,103,106,140,147}
+k=24 a(k)=198 infeasible_at=199 infeas_nodes=15021082 feas_nodes=6487990 time=56.03s witness={0,2,4,6,8,10,11,12,13,14,15,16,17,18,19,20,22,24,26,28,126,149,167,178}
+k=25 a(k)=218 infeasible_at=219 infeas_nodes=28557755 feas_nodes=5829655 time=102.61s witness={0,2,4,6,8,10,11,12,13,14,15,16,17,18,19,20,21,22,24,26,28,30,32,167,169}
+      184.37 real       181.77 user         0.67 sys
+== A final code (TIEMX): ./qa2 259 28
+Thu Dec 24 21:36:35 CET 2026

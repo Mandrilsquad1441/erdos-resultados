@@ -1,0 +1,1 @@
+checked 483 values > 0: 483 satisfy tau(n+k) <= 3k for all k <= 2560; failures: []

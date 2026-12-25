@@ -1,0 +1,2 @@
+verify_sample OK: file strictly increasing (15345770 lines, last 999999797554778431); 100000 random entries re-verified
+verify_omega OK: 118481 solutions <= 10000000000000, omega histogram [(1, 1), (2, 13), (3, 34903), (4, 63485), (5, 19805), (6, 274)]

@@ -1,0 +1,66 @@
+== build
+9b06e331fe4be42a2066f3e48b350b48146b59376a91f522f353fef8bbf5b1fc  b913.c
+2382d51a6caeaa807546acba0af3e35be6b29a879b84def52bee36ffca0aba33  nt64.h
+bf3c94ae27b2901025e096c79f934913241189fafcea7e983004a54ca0a24708  brute1.c
+f666ccbbad7542041fe194597fc0db2e31f472c92a6d1b52d6defc8dab8c46f2  brute2.c
+2babac551ffd9dd637139b87bf20807c24a448d53100a3e7c831f84ebc96fede  pycheck.py
+9bce33e3902e2e8fc0f083ae8e487492122c432de1b0361d39f2f96fe64eddb9  summarize.py
+== (1) literal brute force (SPF sieve) vs b913, n <= 10^6
+brute1: C(1000000) = 299
+PASS list n<=1e6 identical (     299 solutions)
+== (1b) segmented brute force vs b913, n <= 10^9
+brute2: C(1000000000) = 3358
+X=1000000000000  |S|=19035  td primes=46 (<= 211)  AMAX=1000000  setup 0.00s
+PASS list n<=1e9 identical
+== (2) known values up to 10^12
+# b913: X=1000000000000 threads=1 B=211 sqsplit=1 batch=1 allpow=0
+# candidates m=481787  neighbour checks=963573  rho calls=218020  rho iters=55907968  duplicates=0
+# time: setup 0.00s  search 0.29s wall  (0.612 us per candidate per thread)  total cpu 0.30s  maxrss 3.8 MB
+# C(10^k) = #solutions n <= 10^k; last = largest solution <= 10^k (10^k itself is never a solution);
+# omega: counts of solutions <= 10^k with omega(n(n+1)) = 1,2,...,10 distinct primes
+C(10^0) = 1  last=1  omega: 1 0 0 0 0 0 0 0 0 0
+C(10^1) = 5  last=8  omega: 1 4 0 0 0 0 0 0 0 0
+C(10^2) = 13  last=72  omega: 1 6 6 0 0 0 0 0 0 0
+C(10^3) = 32  last=971  omega: 1 8 22 1 0 0 0 0 0 0
+C(10^4) = 66  last=8747  omega: 1 9 48 8 0 0 0 0 0 0
+C(10^5) = 140  last=95256  omega: 1 10 90 39 0 0 0 0 0 0
+C(10^6) = 299  last=998000  omega: 1 12 153 129 4 0 0 0 0 0
+C(10^7) = 662  last=9924623  omega: 1 12 293 342 14 0 0 0 0 0
+C(10^8) = 1469  last=99740268  omega: 1 12 530 875 51 0 0 0 0 0
+C(10^9) = 3358  last=997793791  omega: 1 12 1062 2046 237 0 0 0 0 0
+C(10^10) = 7864  last=9998111231  omega: 1 13 2353 4684 812 1 0 0 0 0
+C(10^11) = 19074  last=99984783888  omega: 1 13 5568 10953 2530 9 0 0 0 0
+C(10^12) = 46992  last=999760216968  omega: 1 13 13682 25970 7276 50 0 0 0 0
+PASS C(10^1) = 5 
+PASS C(10^2) = 13 
+PASS C(10^3) = 32 
+PASS C(10^4) = 66 
+PASS C(10^5) = 140 
+PASS C(10^6) = 299 
+PASS C(10^7) = 662 
+PASS C(10^8) = 1469 
+PASS C(10^9) = 3358 
+PASS C(10^10) = 7864 
+PASS C(10^11) = 19074 
+PASS C(10^12) = 46992  last=999760216968 
+1,3,4,7,8,16,24,27,31,48,63,71,72,107,108,124,127,199,242,243,256,400,
+PASS first 22 terms
+== (4) negative / positive controls
+PASS 288 rejected
+PASS 9800 rejected
+PASS 8 counted once
+8 {2: 3} 9 {3: 2} solution
+288 {2: 5, 3: 2} 289 {17: 2} NOT a solution
+9800 {2: 3, 5: 2, 7: 2} 9801 {3: 4, 11: 2} NOT a solution
+== (3) python: every solution <= 10^13 re-verified (own factorization), omega too
+verify OK: 118481 listed solutions <= 10000000000000 all satisfy the definition (strictly increasing)
+verify_omega OK: 118481 solutions <= 10000000000000, omega histogram [(1, 1), (2, 13), (3, 34903), (4, 63485), (5, 19805), (6, 274)]
+== (5) python: independent completeness via ALL powerful numbers, n <= 10^10
+complete: 214122 powerful m <= 10000000001, 7864 solutions found independently, list has 7864 -> MATCH
+== (6) internal cross-checks at 10^14 (scalar path / no square split / other B / allpow enumeration)
+# time: setup 0.01s  search 3.32s wall  (0.865 us per candidate per thread)  total cpu 3.32s  maxrss 13.7 MB
+# b913: X=100000000000000 threads=1 B=997 sqsplit=0 batch=0 allpow=0
+# b913: X=100000000000000 threads=1 B=211 sqsplit=1 batch=1 allpow=1
+PASS 1e14 lists identical across 3 code paths
+f3ab86058a2882d303a8aa9b5ddabfafee25d1aa43b9fdaaf14c4fcebd688a54  lists/t_def_1e14.txt
+ALL TESTS PASSED

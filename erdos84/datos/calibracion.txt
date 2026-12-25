@@ -1,0 +1,18 @@
+Calibracion desde cero (calibrar.sh): numero de conjuntos distintos por orden
+n=3: obtenidos 2  valor publicado 2
+n=4: obtenidos 4  valor publicado 4
+n=5: obtenidos 6  valor publicado 6
+n=6: obtenidos 11  valor publicado 11
+n=7: obtenidos 21  valor publicado 21
+n=8: obtenidos 40  valor publicado 40
+n=9: obtenidos 75  valor publicado 75
+n=10: obtenidos 133  valor publicado 133
+n=11: obtenidos 247  valor publicado 247
+n=12: obtenidos 467  valor publicado 467
+n=13: obtenidos 878  valor publicado 878  | vs R13_programA: fuera=0 faltan=[]
+n=14: obtenidos 1644  valor publicado 1644  | vs R14_programA: fuera=0 faltan=[]
+n=15: obtenidos 3152  valor publicado 3152  | vs R15_programA: fuera=0 faltan=[]
+n=16: obtenidos 5947  valor publicado 5947  | vs R16_programA: fuera=0 faltan=[]
+n=17: obtenidos 11271  valor publicado 11273  | vs R17_programA: fuera=0 faltan=[[3, 4, 5, 7, 9, 11, 13, 15], [3, 4, 7, 8, 9, 10, 11, 13, 15, 17]]
+n=18: obtenidos 21340  valor publicado 21342  | vs R18_programA: fuera=0 faltan=[[3, 4, 5, 7, 9, 11, 13, 15], [4, 5, 7, 8, 9, 10, 11, 13, 14, 17, 18]]
+Desde R17_programA completo (level.sh 18): obtenidos 21341 de 21342; fuera=0; faltan=[[4, 5, 6, 8, 9, 10, 11, 14, 15, 18]]

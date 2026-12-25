@@ -1,0 +1,22 @@
+A=3  Impl1 chunks=10 range=5..1000000000 count=333333332 hard(unresolved)=0
+      Impl2 chunks=10 range=5..1000000000 count=333333332 (C tiers) + 223206 via cert_big
+expected count 333333332 Impl1 ok Impl2 ok
+hist equal: True  first-b equal: True  maxnum equal: True
+total in hist: 333333332 333333332
+HIST 3:233333333 5:84126984 7:3174603 9:2077921 11:7636809 13:1156929 15:802327 17:434918 19:400021 21:137580 23:38198 25:2577 27:2348 29:7558 31:286 33:591 35:284 37:52 39:11 41:2
+MAXNUM (3326, 718082117) (3326, 718082117)
+RECORDS (b, terms):
+   5 3
+   17 5
+   89 7
+   107 11
+   179 19
+   2879 21
+   21599 25
+   46547 29
+   1104317 35
+   11994317 37
+   32854949 39
+   806733197 41
+records equal: True
+checksum: not available for these chunks

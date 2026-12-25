@@ -1,0 +1,57 @@
+# Erdős problems: code and data behind my submissions
+
+Code, data and certificates for the partial results I submit to [Erdős Problem a Day](https://erdosproblemaday.com/submit) for the [MathMining](https://mathmining.xyz/) ranking. Each folder `erdosN/` is one submission on problem N:
+
+- `cuerpo_envio.md`: the write-up exactly as submitted (in Spanish). The paths `codigo/…` and `datos/…` it cites are relative to the same folder.
+- `codigo/`: the search programs and the independent checkers (C and Python).
+- `datos/`: results, run logs, witnesses and certificates. Read the `.gz` files with `gzip -dc`.
+- `herramientas.txt` and `enlaces.txt`: the "tools" and "links" fields of the submission.
+
+AI-assisted work (Anthropic's Claude models, through Claude Code). `herramientas.txt` and each write-up say which tool did what and what was checked, and each write-up separates what was already public from what is new.
+
+Author: Juan Beltran.
+
+| problem | folder | submission | result (title of the write-up, in Spanish) |
+|---|---|---|---|
+| [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | queued | valores exactos de la versión finita $q(N)$ para todo $N\le 247$ (el informe del sitio llegaba a $N=100$) |
+| [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
+| [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
+| [#158](https://erdosproblemaday.com/problem/158) | [`erdos158/`](erdos158/) | queued | $L_{2,2}(18)=75$ exacto (conjuntos $B_2[2]$ de 18 puntos), sus 3 óptimos canónicos y $77\le L_{2,2}(19)\le 88$ |
+| [#160](https://erdosproblemaday.com/problem/160) | [`erdos160/`](erdos160/) | queued | $h(102)\le 8$, $h(130)\le 9$ y $h(155)\le 10$, es decir $M(8)\ge 102$, $M(9)\ge 130$ y $M(10)\ge155$, con coloraciones explícitas |
+| [#162](https://erdosproblemaday.com/problem/162) | [`erdos162/`](erdos162/) | queued | $F(n,\alpha)\ge 1+\big\lfloor(\lfloor\log_2 n\rfloor+1)/\gamma(\alpha)\big\rfloor$ con $\gamma(\alpha)=1-\sqrt\alpha+\sqrt{1-\alpha}$, con un lema de cadenas que es óptimo |
+| [#236](https://erdosproblemaday.com/problem/236) | [`erdos236/`](erdos236/) | [bjmgbf](https://erdosproblemaday.com/submission/bjmgbf) | $f(n)$ para todo $n\le10^{12}$: máximo 25, y los menores $n$ con $f(n)=23,24,25$ |
+| [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | queued | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
+| [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
+| [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | queued | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
+| [#338](https://erdosproblemaday.com/problem/338) | [`erdos338/`](erdos338/) | queued | una base de orden 3 con orden restringido 8, y bases periódicas de órdenes 4, 5 y 6 con órdenes restringidos 26, 39 y 47 |
+| [#354](https://erdosproblemaday.com/problem/354) | [`erdos354/`](erdos354/) | queued | el mayor entero no representable $G(\alpha,\beta)$ en todo el cuadrado $[14,15)\times[17,18)$, y el mínimo exacto de $G$ en 91 clases de partes enteras |
+| [#376](https://erdosproblemaday.com/problem/376) | [`erdos376/`](erdos376/) | queued | mapa exacto de décadas y de desiertos hasta $10^{2000}$, un desierto récord de 31 órdenes de magnitud y la menor solución por encima de $10^{10000}$ |
+| [#377](https://erdosproblemaday.com/problem/377) | [`erdos377/`](erdos377/) | queued | máximo exacto de $f(n)$ para $n\le 10^{11}$; nuevo maximizador $n=45\,775\,397\,187$ con $f(n)=1{,}19833\ldots$ |
+| [#386](https://erdosproblemaday.com/problem/386) | [`erdos386/`](erdos386/) | [qvasut](https://erdosproblemaday.com/submission/qvasut) | ninguna solución nueva con $3\le k\le 32$ y $n\le 10^{10}$ |
+| [#417](https://erdosproblemaday.com/problem/417) | [`erdos417/`](erdos417/) | [wbnzj7](https://erdosproblemaday.com/submission/wbnzj7) | $V'(x)$ exacto hasta $10^{10}$ y extremos exactos de $V(x)/V'(x)$ en cada década hasta $10^{10}$ |
+| [#423](https://erdosproblemaday.com/problem/423) | [`erdos423/`](erdos423/) | queued | los enteros omitidos por la sucesión de Hofstadter, lista exacta de $2^{42}$ a $2^{44}$ |
+| [#428](https://erdosproblemaday.com/problem/428) | [`erdos428/`](erdos428/) | queued | el cociente de dos testigos $R(H)$ del informe, exacto hasta $H=10^7$, y una cota inferior $R(H)\ge(e^\gamma-o(1))\log\log H/\log H$ |
+| [#454](https://erdosproblemaday.com/problem/454) | [`erdos454/`](erdos454/) | [f7m54h](https://erdosproblemaday.com/submission/f7m54h) | récords exactos de $M_n=f(n)-2p_n$ para todo $n\le 2\cdot10^{10}$ (tres récords nuevos: 298, 314 y 388) |
+| [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |
+| [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | queued | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
+| [#539](https://erdosproblemaday.com/problem/539) | [`erdos539/`](erdos539/) | queued | $h(14)=11$ por búsqueda exhaustiva exacta, y los dos tipos de conjuntos de 13 elementos con 10 cocientes |
+| [#589](https://erdosproblemaday.com/problem/589) | [`erdos589/`](erdos589/) | queued | $g(n)\ge g(\lfloor (n-1)/2\rfloor)+2$; por tanto $g(29)\ge 9$ y $g(41)\ge 10$ |
+| [#600](https://erdosproblemaday.com/problem/600) | [`erdos600/`](erdos600/) | queued | $e(13,3)=40$, con los cinco grafos extremales (uno es el grafo de Paley de orden 13) |
+| [#681](https://erdosproblemaday.com/problem/681) | [`erdos681/`](erdos681/) | [74swvv](https://erdosproblemaday.com/submission/74swvv) | ocho excepciones nuevas entre $2\cdot10^{13}$ y $4{,}14\cdot10^{13}$, con certificado completo, y recuentos exhaustivos en tres ventanas nuevas |
+| [#688](https://erdosproblemaday.com/problem/688) | [`erdos688/`](erdos688/) | [33p8j8](https://erdosproblemaday.com/submission/33p8j8) | $L(n)$ exacto para $230\le n\le 300$; el primer $n$ con $L(n)\ge 5$ es $n=239$ |
+| [#726](https://erdosproblemaday.com/problem/726) | [`erdos726/`](erdos726/) | [54phet](https://erdosproblemaday.com/submission/54phet) | extremos exactos de $2S(n)/H(n)$ en cada década hasta $10^{10}$, y dos lemas elementales sobre $S(n)-\tfrac12H(n)$ |
+| [#826](https://erdosproblemaday.com/problem/826) | [`erdos826/`](erdos826/) | queued | lista completa de los $n\le10^{12}$ con $\tau(n+k)\le3k$ para todo $k\ge1$ |
+| [#828](https://erdosproblemaday.com/problem/828) | [`erdos828/`](erdos828/) | [337fn5](https://erdosproblemaday.com/submission/337fn5) | todos los $n$ con $\phi(n)\mid n+a$ y $\omega(n)\le7$, para cada $1\le a\le100$ |
+| [#891](https://erdosproblemaday.com/problem/891) | [`erdos891/`](erdos891/) | queued | todos los comienzos malos hasta $10^{30}$ para $k=5,\dots,10$ (primeros datos para $k=9,10$; $k=8$ de $10^{18}$ a $10^{30}$) |
+| [#902](https://erdosproblemaday.com/problem/902) | [`erdos902/`](erdos902/) | queued | ningún torneo con $S_4$ y a lo sumo 66 vértices tiene un automorfismo formado por dos ciclos iguales, con o sin un punto fijo |
+| [#913](https://erdosproblemaday.com/problem/913) | [`erdos913/`](erdos913/) | queued | censo exacto hasta $10^{18}$ de los $n$ con todos los exponentes de $n(n+1)$ distintos |
+| [#934](https://erdosproblemaday.com/problem/934) | [`erdos934/`](erdos934/) | queued | cotas inferiores nuevas cuando $\Delta-1$ no es potencia de primo: $h_3(7)\ge 287$, $h_4(7)\ge 1117$, $h_3(11)\ge 1067$ |
+| [#976](https://erdosproblemaday.com/problem/976) | [`erdos976/`](erdos976/) | queued | $F_f(n)$ exacto hasta $n=10^9$ para $x^2+1$, $x^2+x+1$, $x^2+2$ y $x^3+2$, y hasta $10^7$ para $x^4+1$, con las constantes óptimas $\min F_f(n)/n^d$ en cada década |
+| [#979](https://erdosproblemaday.com/problem/979) | [`erdos979/`](erdos979/) | queued | $\limsup F_k(n)\ge 2$ para $k=4,5,6,7,8$ con un lema elemental de relleno (sin Green–Tao–Ziegler) |
+| [#1065](https://erdosproblemaday.com/problem/1065) | [`erdos1065/`](erdos1065/) | queued | recuentos exactos de $\mathcal A_1$ y $\mathcal A_2$ en seis ventanas $(10^k,\,10^k+10^9]$, $k=13,\dots,18$ |
+| [#1072](https://erdosproblemaday.com/problem/1072) | [`erdos1072/`](erdos1072/) | queued | $f(p)$ exacto para todo primo $p\le3\cdot10^7$ |
+| [#1086](https://erdosproblemaday.com/problem/1086) | [`erdos1086/`](erdos1086/) | queued | cotas inferiores explícitas de $g(n)$ para $17\le n\le 30$ y máximos exactos sobre todos los subconjuntos de las rejillas $5\times5$ y $5\times6$ |
+| [#1100](https://erdosproblemaday.com/problem/1100) | [`erdos1100/`](erdos1100/) | queued | Erdős #1100 (iii): nuevas cotas inferiores $g(14)\ge 1020$, $g(15)\ge 1622$, $g(16)\ge 2638$, $g(17)\ge 4166$, con certificados de pesos enteros |
+| [#1104](https://erdosproblemaday.com/problem/1104) | [`erdos1104/`](erdos1104/) | [eqz2r9](https://erdosproblemaday.com/submission/eqz2r9) | $f(42)=6$, $h_3(7)\ge 43$ y $h_3(8)\ge 54$ con un lema de Ramsey de una línea |
+| [#1107](https://erdosproblemaday.com/problem/1107) | [`erdos1107/`](erdos1107/) | queued | para $r=3$ no hay más excepciones hasta $10^{13}$, y para $r=4$ no las hay hasta $10^{12}$ |
+| [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | queued | cotas inferiores nuevas para $f_3(n;7,4)$: $M(26)\ge44$, $M(28)\ge51$, $M(29)\ge54$, $M(30)\ge58$ |

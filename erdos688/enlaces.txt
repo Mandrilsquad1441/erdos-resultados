@@ -1,0 +1,11 @@
+https://erdosproblemaday.com/problem/688
+https://erdosproblemaday.com/report/688
+https://erdosproblemaday.com/submission/5g2wo9
+https://erdosproblemaday.com/submission/vjsrpz
+https://erdosproblemaday.com/submission/e2ytdw
+https://github.com/davidbp87-droid/erdos-688-exact-L-to-229
+https://github.com/f3rnandomoreno/erdos-688-prime-residue-covering-up-to-179
+https://github.com/backlands420/erdos-688-small-values
+https://github.com/ZeroxLeVrai/erdos-688-lean-proof
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/integer_sequences/E0688/_index.md
+https://github.com/acikgozibrahim032-hub/erdos688-lean4-proof

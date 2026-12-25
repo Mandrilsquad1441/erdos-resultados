@@ -1,0 +1,4 @@
+verified 63 coverings and 13 non-covering certificates
+n = 229..238 : L(n) = 3  (exact)
+n = 239..300 : L(n) = 5  (exact)
+nice -n 10 python3 -I table688.py 229 300 ../datos/coberturas.txt   7.13s user 0.03s system 80% cpu 8.915 total

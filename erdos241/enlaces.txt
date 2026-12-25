@@ -1,0 +1,9 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos241
+https://erdosproblemaday.com/problem/241
+https://erdosproblemaday.com/submission/2tdj2w
+https://arxiv.org/abs/2308.12406
+https://cs.uwaterloo.ca/journals/JIS/VOL27/OBryant/obry7.html
+https://oeis.org/A227358
+https://oeis.org/A387704
+https://doi.org/10.5281/zenodo.23132452
+https://github.com/shanjiushanben-bit/erdos-241-b3-lean4-

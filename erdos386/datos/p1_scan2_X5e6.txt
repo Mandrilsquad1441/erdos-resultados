@@ -1,0 +1,10 @@
+FOUND n=4 k=2
+FOUND n=6 k=2
+FOUND n=7 k=3
+FOUND n=10 k=4
+FOUND n=14 k=4
+FOUND n=15 k=6
+FOUND n=15 k=2
+FOUND n=21 k=2
+FOUND n=715 k=2
+DONE X=5000000 candidates=59447530471 survivors=22464074

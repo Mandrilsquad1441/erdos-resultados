@@ -1,0 +1,51 @@
+== B threshold table k<=22 (from scratch)
+Thu Dec 24 19:55:49 CET 2026
+k=1 last_coverable_N=1 first_uncoverable_N=2 nodes_infeasible=1 nodes_feasible=2 wall=0s D={0}
+k=2 last_coverable_N=4 first_uncoverable_N=5 nodes_infeasible=1 nodes_feasible=6 wall=0s D={0,2}
+k=3 last_coverable_N=6 first_uncoverable_N=7 nodes_infeasible=2 nodes_feasible=6 wall=0s D={0,1,2}
+k=4 last_coverable_N=11 first_uncoverable_N=12 nodes_infeasible=6 nodes_feasible=20 wall=0s D={0,1,2,7}
+k=5 last_coverable_N=14 first_uncoverable_N=15 nodes_infeasible=4 nodes_feasible=18 wall=0s D={0,2,3,4,10}
+k=6 last_coverable_N=20 first_uncoverable_N=21 nodes_infeasible=17 nodes_feasible=36 wall=0s D={0,1,2,3,4,14}
+k=7 last_coverable_N=25 first_uncoverable_N=26 nodes_infeasible=32 nodes_feasible=80 wall=1s D={0,2,4,5,6,8,19}
+k=8 last_coverable_N=33 first_uncoverable_N=34 nodes_infeasible=30 nodes_feasible=91 wall=0s D={0,2,3,4,5,6,17,23}
+k=9 last_coverable_N=40 first_uncoverable_N=41 nodes_infeasible=135 nodes_feasible=298 wall=0s D={0,2,4,6,7,8,10,12,30}
+k=10 last_coverable_N=46 first_uncoverable_N=47 nodes_infeasible=131 nodes_feasible=225 wall=0s D={0,2,4,6,7,8,10,12,30,41}
+k=11 last_coverable_N=55 first_uncoverable_N=56 nodes_infeasible=517 nodes_feasible=848 wall=0s D={0,1,2,4,6,10,12,23,25,29,43}
+k=12 last_coverable_N=61 first_uncoverable_N=62 nodes_infeasible=835 nodes_feasible=1668 wall=0s D={0,2,4,7,8,10,12,14,18,22,41,51}
+k=13 last_coverable_N=70 first_uncoverable_N=71 nodes_infeasible=4252 nodes_feasible=12270 wall=1s D={0,2,4,5,6,8,10,14,27,31,33,44,61}
+k=14 last_coverable_N=78 first_uncoverable_N=79 nodes_infeasible=6161 nodes_feasible=8045 wall=0s D={0,2,3,4,5,6,7,8,9,10,11,12,14,61}
+k=15 last_coverable_N=90 first_uncoverable_N=91 nodes_infeasible=23498 nodes_feasible=73407 wall=0s D={0,2,4,6,7,8,12,14,18,26,37,43,44,49,68}
+k=16 last_coverable_N=98 first_uncoverable_N=99 nodes_infeasible=30567 nodes_feasible=80501 wall=0s D={0,2,5,6,8,9,10,14,16,28,31,39,60,62,68,78}
+k=17 last_coverable_N=113 first_uncoverable_N=114 nodes_infeasible=96977 nodes_feasible=886425 wall=1s D={0,2,4,6,10,12,16,20,22,30,32,41,43,53,59,63,73}
+k=18 last_coverable_N=121 first_uncoverable_N=122 nodes_infeasible=150285 nodes_feasible=571129 wall=1s D={0,2,4,6,7,8,9,10,11,12,14,15,16,18,37,68,94,104}
+k=19 last_coverable_N=134 first_uncoverable_N=135 nodes_infeasible=850879 nodes_feasible=4615512 wall=6s D={0,2,3,4,7,8,10,11,12,18,30,33,41,62,64,70,92,100,111}
+k=20 last_coverable_N=144 first_uncoverable_N=145 nodes_infeasible=1480307 nodes_feasible=6296199 wall=9s D={0,2,4,6,7,8,9,10,11,12,13,14,15,16,18,20,22,89,115,117}
+k=21 last_coverable_N=160 first_uncoverable_N=161 nodes_infeasible=4635491 nodes_feasible=37812556 wall=52s D={0,2,4,6,8,12,14,16,18,22,24,26,30,36,55,68,73,92,104,106,134}
+k=22 last_coverable_N=169 first_uncoverable_N=170 nodes_infeasible=8957784 nodes_feasible=31132801 wall=60s D={0,2,4,6,8,9,10,11,12,13,14,15,16,17,18,20,22,24,103,117,140,147}
+      131.04 real       130.34 user         0.17 sys
+== B 188 23
+Thu Dec 24 19:58:00 CET 2026
+N=188 k=23 NOT_COVERABLE nodes=36003952 cpu=60.26s
+       60.38 real        60.18 user         0.07 sys
+           672989184  maximum resident set size
+== B 199 24
+Thu Dec 24 19:59:00 CET 2026
+N=199 k=24 NOT_COVERABLE nodes=97248019 cpu=180.58s
+      181.36 real       180.40 user         0.17 sys
+           672989184  maximum resident set size
+== B 219 25
+Thu Dec 24 20:02:01 CET 2026
+N=219 k=25 NOT_COVERABLE nodes=410923633 cpu=786.87s
+      788.73 real       786.38 user         0.49 sys
+           672989184  maximum resident set size
+== B 230 26
+Thu Dec 24 20:15:10 CET 2026
+N=230 k=26 NOT_COVERABLE nodes=1827833005 cpu=3843.79s
+     3852.52 real      3841.24 user         2.55 sys
+           672940032  maximum resident set size
+== A(td) 248 27
+Thu Dec 24 21:19:23 CET 2026
+N=248 k=27 INFEASIBLE nodes=200188753 time=734.52s
+      742.46 real       732.64 user         1.87 sys
+             2850816  maximum resident set size
+Thu Dec 24 21:31:45 CET 2026

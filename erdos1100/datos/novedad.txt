@@ -1,0 +1,39 @@
+# Busqueda de codigo en GitHub (gh api search/code), 2026-12-24T23:52Z
+## q="coprime consecutive" 1020 1622
+total_count=2
+MingLiiii/ThinkARM data/label/DeepSeek-R1-Distill-Qwen-1.5B/90.json
+tonghuikang/aimo3 runs/2026-01-07-23-20-48/solutions/pe_833/3-38896-28-NA-text.txt
+## q="erdos" "1100" "g(14)"
+total_count=9
+MarcosGalan/HadesSaveEditor main.py
+korentomas/cuando-la-inteligencia-no-alcanza slides.js
+ljack/manimgl-explorer data/_2025_cosmic_distance.js
+AliceeMadness/GachaMath tools/dibujos/discreta.py
+santo29/rafaga-studio ui/paginas/director.py
+NameAIAK/PMF data/ml-DD/ChemicalUnique.txt
+andreadrozd/CianoAlert-BsAs index.html
+officegemfi-ai/miraclehealth-site ai/ai.js
+AlexenderSokolov/cross-theory-formal-database editable-corpus/sources/206475/source0.tex
+## q="erdos-1100" 1622
+total_count=1
+weiyangzen/awesome_theorems theorems/corpus/intake_pools/conjecturebench_atomic_part06.jsonl
+## q="tau_perp" 1622
+total_count=3
+Ma1achy/Almagest src/photometric/physics/data/ism-reference/baseline-renders.json
+wirkung-research/zerofp-cap certs/ym26_star_decimation_obstruction_flips_v1.json
+zheyuanlai/ABF-Fisher-Rao results/ot_repair_campaign/pentane_r15/P1P2/p1p2.json
+## q="coprime" "divisor" "1020" "1622" "2638"
+{"message":"too many shards failed","documentation_url":"https://docs.github.com/rest/search/search#search-code","status":"503"}gh: too many shards failed (HTTP 503)
+## q="erdos" 1100 4166
+total_count=26528
+bavla/Nets data/Pajek/nets/Erdos02.net
+ericproffitt/TopicModelsVB.jl datasets/nsf/nsfvocab.txt
+ericproffitt/TopicModelsVB.jl v0.6/datasets/nsf/nsflex.txt
+engri-1101/textbook labs/minimum_cut/data-lab/erdos2.txt
+ysc/superword src/main/resources/word_TEM4.txt
+ysc/superword src/main/resources/word_IELTS.txt
+ysc/superword src/main/resources/word_GRE.txt
+safrolab/minimum-vertex-separator-results graphs/Erdos992.mtx
+danielascherer/MOQC realLifeGraphs/erdos02.mtx
+yujia2/PathSim term.txt
+guoyilin/NetClus data/term.txt

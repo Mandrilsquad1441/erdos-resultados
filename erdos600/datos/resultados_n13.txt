@@ -1,0 +1,36 @@
+== metodo 1 (geng_b3nf + ext600.py), n=13, aristas >= 37
+ext600.py d=2 emin=37: input graphs=11, admissible extensions=4, max edges=37
+ext600.py d=3 emin=37: input graphs=92, admissible extensions=109, max edges=38
+ext600.py d=4 emin=37: input graphs=2542, admissible extensions=1563, max edges=39
+ext600.py d=5 emin=37: input graphs=70694, admissible extensions=7311, max edges=39
+ext600.py d=6 emin=37: input graphs=25953, admissible extensions=1, max edges=39
+ext600.py d=7 emin=37: input graphs=4, admissible extensions=0, max edges=-1
+done
+tiempos geng (s):
+real 55.32
+real 79.20
+real 105.88
+real 89.51
+real 7.55
+real 0.18
+
+== metodo 2 (geng_b2full + ext600), n=13, aristas >= 37
+ext600 d=2 emin=37: input graphs=11, admissible extensions=4, max edges=37
+ext600 d=3 emin=37: input graphs=92, admissible extensions=109, max edges=38
+ext600 d=4 emin=37: input graphs=2542, admissible extensions=1563, max edges=39
+ext600 d=5 emin=37: input graphs=70694, admissible extensions=7311, max edges=39
+ext600 d=6 emin=37: input graphs=25953, admissible extensions=1, max edges=39
+ext600 d=7 emin=37: input graphs=4, admissible extensions=0, max edges=-1
+tiempos geng (s):
+real 64.92
+real 96.97
+real 116.69
+real 101.96
+real 8.51
+real 0.19
+
+== clases de isomorfia (labelg), metodo 1 / metodo 2
+aristas=37:     2576 /     2576  identicas
+aristas=38:      103 /      103  identicas
+aristas=39:        5 /        5  identicas
+8988 grafos etiquetados en cada metodo; como multiconjuntos de conjuntos de aristas, identicos

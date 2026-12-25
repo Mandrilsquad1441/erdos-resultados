@@ -1,0 +1,10 @@
+https://erdosproblemaday.com/report/236
+https://erdosproblemaday.com/submission/jmg4aa
+https://erdosproblemaday.com/submission/n6wee9
+https://erdosproblemaday.com/submission/qus7j9
+https://oeis.org/A109926
+https://oeis.org/A109925
+https://github.com/backlands420/erdos-236-first-occurrences
+https://github.com/davidbp87-droid/erdos-236-census-1e10
+https://github.com/rolottr/erdos-236-prime-plus-power-of-two
+https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/oeis-a109926.R1.lean

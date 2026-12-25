@@ -1,0 +1,2 @@
+unit_check OK: X=1000000000000000000 unit 0 (A in [1,1)): |S|=1227115, 0 primes A, 1227115 candidates (python count), 125773 listed solutions (125773 of them re-verified from the definition, all OK), 6000 sampled decisions (312 solutions) agree
+real 24.45

@@ -1,0 +1,3 @@
+C=3 list up to 1e11: backlands 2917, A 2917, equal=True
+C=3 survivor table up to 1e11, j=2..20: equal=True
+C=2 survivor table, four quarters of [1,1e12], j=2..40: equal=True

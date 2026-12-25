@@ -1,0 +1,10 @@
+CAND n=4 k=2 primes 2..3 len=2
+CAND n=6 k=2 primes 3..5 len=2
+CAND n=7 k=3 primes 5..7 len=2
+CAND n=15 k=2 primes 3..7 len=3
+CAND n=21 k=2 primes 2..7 len=4
+CAND n=10 k=4 primes 2..7 len=4
+CAND n=14 k=4 primes 7..13 len=3
+CAND n=15 k=6 primes 5..13 len=4
+CAND n=715 k=2 primes 3..17 len=6
+DONE Y=10000000000 k=2..32 primes=455052511 blocks=13362973733 exact_tests=544710 cands=9 maxlen=123

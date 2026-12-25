@@ -1,0 +1,13 @@
+t=55 UB=26 none<=UB nodes=18929309 leaves=0 secs=30
+t=56 UB=27 none<=UB nodes=53499573 leaves=0 secs=75
+t=57 UB=27 none<=UB nodes=35026637 leaves=0 secs=62
+t=58 UB=27 none<=UB nodes=23528381 leaves=0 secs=49
+t=59 UB=28 none<=UB nodes=68876989 leaves=0 secs=134
+t=60 UB=28 none<=UB nodes=39003681 leaves=0 secs=80
+t=61 UB=29 none<=UB nodes=119794793 leaves=0 secs=288
+t=62 UB=29 none<=UB nodes=70661581 leaves=0 secs=143
+t=63 UB=30 none<=UB nodes=188231877 leaves=0 secs=405
+t=64 UB=30 none<=UB nodes=110861713 leaves=0 secs=258
+t=65 UB=31 none<=UB nodes=661274937 leaves=0 secs=1172
+t=66 UB=31 none<=UB nodes=405585485 leaves=0 secs=859
+t=68 UB=32 none<=UB nodes=781555597 leaves=0 secs=1512

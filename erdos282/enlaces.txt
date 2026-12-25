@@ -1,0 +1,15 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos282
+https://erdosproblemaday.com/problem/282
+https://erdosproblemaday.com/report/282
+https://erdosproblemaday.com/day/282-odd-greedy-after-the-factorial-runs-out
+https://erdosproblemaday.com/submission/9fqjfk
+https://oeis.org/A401318
+https://oeis.org/A031285
+https://oeis.org/A030542
+https://oeis.org/A030543
+https://github.com/rolottr/erdos-282-odd-greedy-frontier
+https://github.com/Ashutosh0x/jsp-000240-odd-greedy
+https://ics.uci.edu/~eppstein/numth/egypt/3-179.html
+https://www.mathpages.com/home/kmath478.htm
+https://doi.org/10.1080/00150517.2001.12428725
+https://arxiv.org/abs/2309.07280

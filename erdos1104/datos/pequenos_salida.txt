@@ -1,0 +1,12 @@
+n=1 grafos=1 min_alpha=1 (a(n)=1) max_chi=f(n)=1 criticos(chi>=3)=0 fallos: (1)=0 (2)=0 (3)=0
+n=2 grafos=2 min_alpha=1 (a(n)=1) max_chi=f(n)=2 criticos(chi>=3)=0 fallos: (1)=0 (2)=0 (3)=0
+n=3 grafos=3 min_alpha=2 (a(n)=2) max_chi=f(n)=2 criticos(chi>=3)=0 fallos: (1)=0 (2)=0 (3)=0
+n=4 grafos=7 min_alpha=2 (a(n)=2) max_chi=f(n)=2 criticos(chi>=3)=0 fallos: (1)=0 (2)=0 (3)=0
+n=5 grafos=14 min_alpha=2 (a(n)=2) max_chi=f(n)=3 criticos(chi>=3)=1 fallos: (1)=0 (2)=0 (3)=0
+n=6 grafos=38 min_alpha=3 (a(n)=3) max_chi=f(n)=3 criticos(chi>=3)=0 fallos: (1)=0 (2)=0 (3)=0
+n=7 grafos=107 min_alpha=3 (a(n)=3) max_chi=f(n)=3 criticos(chi>=3)=1 fallos: (1)=0 (2)=0 (3)=0
+n=8 grafos=410 min_alpha=3 (a(n)=3) max_chi=f(n)=3 criticos(chi>=3)=0 fallos: (1)=0 (2)=0 (3)=0
+n=9 grafos=1897 min_alpha=4 (a(n)=4) max_chi=f(n)=3 criticos(chi>=3)=1 fallos: (1)=0 (2)=0 (3)=0
+n=10 grafos=12172 min_alpha=4 (a(n)=4) max_chi=f(n)=3 criticos(chi>=3)=0 fallos: (1)=0 (2)=0 (3)=0
+n=11 grafos=105071 min_alpha=4 (a(n)=4) max_chi=f(n)=4 criticos(chi>=3)=2 fallos: (1)=0 (2)=0 (3)=0
+n=12 grafos=1262180 min_alpha=4 (a(n)=4) max_chi=f(n)=4 criticos(chi>=3)=4 fallos: (1)=0 (2)=0 (3)=0

@@ -1,0 +1,5 @@
+k=14 declarado=1020 contado=1020 distintas=1 central_complementario=1 bajo_mitad+1=1020 OK
+k=15 declarado=1622 contado=1622 distintas=1 central_complementario=1 bajo_mitad+1=1622 OK
+k=16 declarado=2638 contado=2638 distintas=1 central_complementario=1 bajo_mitad+1=2638 OK
+k=17 declarado=4166 contado=4166 distintas=1 central_complementario=1 bajo_mitad+1=4166 OK
+PASS

@@ -1,0 +1,4 @@
+eqs2 j=5 k=7 X=10000000000000000000 distinct=0 primes=97 nA=4679 nB=149645
+DUP 109766842690491263 mult=2
+total_tuples=67998844 repeated_values=1
+mult 2: 1

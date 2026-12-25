@@ -1,0 +1,13 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos377
+https://erdosproblemaday.com/report/377
+https://erdosproblemaday.com/problem/377
+https://erdosproblemaday.com/submission/7bd8ga
+https://github.com/Javilop/erdos-377-prime-windows
+https://doi.org/10.5281/zenodo.24242760
+https://doi.org/10.5281/zenodo.24242366
+https://github.com/lean4human/L4H-20261214-234919-256D-NondividingPrimeReciprocalsAreUniformlyBounded/issues/2
+https://oeis.org/A334074
+https://oeis.org/A334075
+https://oeis.org/A030979
+https://doi.org/10.1090/S0025-5718-1975-0369288-3
+https://oeis.org/A006880

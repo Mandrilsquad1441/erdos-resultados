@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, encontró las pruebas, escribió los programas (C y Python) y redactó el texto. Un subagente hizo una revisión adversarial con programas propios; otra instancia de Claude rehízo las pruebas paso a paso y recalculó m_α(t). Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

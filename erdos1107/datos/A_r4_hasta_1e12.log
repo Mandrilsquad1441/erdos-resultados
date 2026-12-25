@@ -1,0 +1,20 @@
+r=4 L=2^32=4294967296 X=1000000000000 threads=1
+r-full <= 1000000000000: 6236 ; < L: 1373 ; largest <= N: 1000000000000
+S_2 built (0.1s)
+S_3 built (19.9s)
+S_4 built (39.6s)
+S_5 built (57.6s)
+count of n in [1,10000000] in S_3,S_4,S_5: 1182349 9503105 9998682
+count of n in [1,100000000] in S_3,S_4,S_5: 9555487 98712504 99998682
+count of n in [1,1000000000] in S_3,S_4,S_5: 73375840 997405621 999998682
+count of n in [1,4294967295] in S_3,S_4,S_5: 262461448 4291353268 4294965977
+exceptions in [1,4294967295]: 1318, largest 150271 -> exc_r4_L32.txt (59.1s)
+cover [4294967296, 1000000000000]: blocks=15193254, min/max candidates per block 3/1325, avg tries per word 1.246
+fallback1 (other c) resolved 0, fallback2 (two big summands) resolved 0, UNRESOLVED 0 (96.6s)
+n resolved only by fallback2 written to fallback2_r4_L32.txt
+RESULT: every n in [4294967296, 1000000000000] is a sum of at most 5 4-full numbers
+       96.59 real        96.13 user         0.17 sys
+          1612611584  maximum resident set size
+        988875857536  instructions retired
+        367727554519  cycles elapsed
+          1612842496  peak memory footprint

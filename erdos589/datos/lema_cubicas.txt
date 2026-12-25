@@ -1,0 +1,8 @@
+Z/29 s=0: n=29 alpha=12 ordinary pairs=56 min|B'|=14 max|B'|=14 (bound 14) min(alpha(H)-alpha(B'))=2
+Z/29 s=1: n=29 alpha=12 ordinary pairs=56 min|B'|=14 max|B'|=14 (bound 14) min(alpha(H)-alpha(B'))=2
+Z/31 s=0: n=31 alpha=12 ordinary pairs=60 min|B'|=15 max|B'|=15 (bound 15) min(alpha(H)-alpha(B'))=2
+Z/33 s=0: n=33 alpha=12 ordinary pairs=60 min|B'|=16 max|B'|=16 (bound 16) min(alpha(H)-alpha(B'))=2
+Z/35 s=0: n=35 alpha=14 ordinary pairs=68 min|B'|=17 max|B'|=17 (bound 17) min(alpha(H)-alpha(B'))=2
+Z/37 s=1: n=37 alpha=14 ordinary pairs=72 min|B'|=18 max|B'|=18 (bound 18) min(alpha(H)-alpha(B'))=2
+Z/41 s=0: n=41 alpha=16 ordinary pairs=80 min|B'|=20 max|B'|=20 (bound 20) min(alpha(H)-alpha(B'))=2
+alpha checks on B': 475  ALL ASSERTIONS PASSED

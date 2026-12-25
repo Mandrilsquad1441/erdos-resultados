@@ -1,0 +1,9 @@
+q=7 n=1 types=1 modT=1
+q=7 n=2 types=2 modT=2 bylabels: 2:1/1 3:1/1  [nodes=4 fulltests=3 leaves=3 t=0.0s]
+q=7 n=3 types=18 modT=12 bylabels: 3:3/2 4:5/3 5:5/3 6:4/3 7:1/1  [nodes=79 fulltests=77 leaves=57 t=0.0s]
+q=7 n=4 types=179 modT=102 bylabels: 4:7/5 5:23/13 6:51/30 7:98/54  [nodes=3407 fulltests=5813 leaves=587 t=0.0s]
+q=7 n=5 types=424 modT=219 bylabels: 5:18/10 6:88/47 7:318/162  [nodes=11038 fulltests=42952 leaves=1362 t=0.1s]
+q=7 n=6 types=351 modT=189 bylabels: 6:43/26 7:308/163  [nodes=17171 fulltests=74856 leaves=1174 t=0.1s]
+q=7 n=7 types=111 modT=58 bylabels: 6:1/1 7:110/57  [nodes=13169 fulltests=59256 leaves=419 t=0.2s]
+q=7 n=8 types=3 modT=2 bylabels: 7:3/2  [nodes=3648 fulltests=16968 leaves=15 t=0.2s]
+q=7 n=9 types=0 modT=0 bylabels:  [nodes=115 fulltests=376 leaves=0 t=0.2s]

@@ -1,0 +1,3 @@
+# ./verify s4_2300k.bin 24   (binario de verify_v1.c; tramo A: c en [0, a_2300000])
+K=2300000 n=4 a_K=139271721496 terms_seen=2300001 pairs_marked=2099639945880 bad1=0 bad2=0 cpu=2143.6s
+PASS

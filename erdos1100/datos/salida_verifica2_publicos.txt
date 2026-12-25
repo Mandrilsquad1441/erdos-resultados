@@ -1,0 +1,18 @@
+k=11 declarado=247 contado=247 distintas=1 central_complementario=1 bajo_mitad+1=247 OK
+k=13 declarado=634 contado=634 distintas=1 central_complementario=1 bajo_mitad+1=634 OK
+k=14 declarado=895 contado=895 distintas=1 central_complementario=1 bajo_mitad+1=895 OK
+k=15 declarado=1311 contado=1311 distintas=1 central_complementario=1 bajo_mitad+1=1311 OK
+k=16 declarado=2578 contado=2578 distintas=1 central_complementario=1 bajo_mitad+1=2578 OK
+k=12 declarado=382 contado=382 distintas=1 central_complementario=1 bajo_mitad+1=382 OK
+k=13 declarado=598 contado=598 distintas=1 central_complementario=1 bajo_mitad+1=598 OK
+k=14 declarado=938 contado=938 distintas=1 central_complementario=1 bajo_mitad+1=938 OK
+k=15 declarado=1470 contado=1470 distintas=1 central_complementario=1 bajo_mitad+1=1470 OK
+k=16 declarado=2304 contado=2304 distintas=1 central_complementario=1 bajo_mitad+1=2304 OK
+k=16 declarado=2366 contado=2366 distintas=1 central_complementario=1 bajo_mitad+1=2366 OK
+k=17 declarado=3825 contado=3825 distintas=1 central_complementario=1 bajo_mitad+1=3825 OK
+k=14 declarado=956 contado=956 distintas=1 central_complementario=1 bajo_mitad+1=956 OK
+k=15 declarado=1537 contado=1537 distintas=1 central_complementario=1 bajo_mitad+1=1537 OK
+k=16 declarado=2492 contado=2492 distintas=1 central_complementario=1 bajo_mitad+1=2492 OK
+k=17 declarado=4021 contado=4021 distintas=1 central_complementario=1 bajo_mitad+1=4021 OK
+k=18 declarado=6510 contado=6510 distintas=1 central_complementario=1 bajo_mitad+1=6510 OK
+PASS

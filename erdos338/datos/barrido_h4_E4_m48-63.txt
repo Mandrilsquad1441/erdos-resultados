@@ -1,0 +1,17 @@
+m=48 ord=4 rord=23 S={0,1} E={3,11,38,46} DONE m=48 H=4 emax=4 smax=2 best=23 count=1 
+m=49 ord=4 rord=24 S={0,1} E={3,11,39,47} DONE m=49 H=4 emax=4 smax=2 best=24 count=1 
+m=50 ord=4 rord=23 S={0,1} E={7,9,43,45} DONE m=50 H=4 emax=4 smax=2 best=23 count=2 
+m=51 ord=4 rord=22 S={0,1} E={7,9,43,45} DONE m=51 H=4 emax=4 smax=2 best=22 count=2 
+m=52 ord=4 rord=23 S={0,1} E={7,9,44,46} DONE m=52 H=4 emax=4 smax=2 best=23 count=1 
+m=53 ord=4 rord=26 S={0,1} E={3,12,42,51} DONE m=53 H=4 emax=4 smax=2 best=26 count=1 
+m=54 ord=4 rord=23 S={0,1} E={7,11,45,49} DONE m=54 H=4 emax=4 smax=2 best=23 count=2 
+m=55 ord=4 rord=20 S={0,1} E={8,11,45,48} DONE m=55 H=4 emax=4 smax=2 best=20 count=2 
+m=56 ord=4 rord=21 S={0,1} E={8,11,46,49} DONE m=56 H=4 emax=4 smax=2 best=21 count=2 
+m=57 ord=4 rord=24 S={0,1} E={7,11,47,51} DONE m=57 H=4 emax=4 smax=2 best=24 count=1 
+m=58 ord=4 rord=19 S={0,1} E={9,12,47,50} DONE m=58 H=4 emax=4 smax=2 best=19 count=1 
+m=59 ord=4 rord=22 S={0,1} E={3,17,43,57} DONE m=59 H=4 emax=4 smax=2 best=22 count=1 
+m=60 ord=4 rord=16 S={0,2} E={10,17,21,44} DONE m=60 H=4 emax=4 smax=2 best=16 count=28 
+m=61 ord=4 rord=22 S={0,1} E={9,12,50,53} DONE m=61 H=4 emax=4 smax=2 best=22 count=1 
+m=62 ord=4 rord=23 S={0,1} E={9,12,51,54} DONE m=62 H=4 emax=4 smax=2 best=23 count=1 
+m=63 ord=4 rord=14 S={1,62} E={5,14,49,58} DONE m=63 H=4 emax=4 smax=2 best=14 count=1 
+m=64 ord=4 rord=14 S={1,32} E={26,28,36,38} DONE m=64 H=4 emax=4 smax=2 best=14 count=6 

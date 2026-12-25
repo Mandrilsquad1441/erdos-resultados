@@ -1,0 +1,10 @@
+RECORD b=9 terms=3 nums=5,2,1
+RECORD b=17 terms=5 nums=5,8,3,4,1
+RECORD b=37 terms=7 nums=5,8,11,14,17,28,1
+RECORD b=53 terms=9 nums=5,2,3,4,5,6,7,2,1
+RECORD b=139 terms=19 nums=5,6,7,8,9,10,11,12,13,14,15,16,17,26,51,2,3
+RECORD b=5809 terms=27 nums=5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20
+RECORD b=75113 terms=31 nums=5,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
+RECORD b=1444613 terms=37 nums=5,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,
+RECORD b=16355453 terms=41 nums=5,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
+SUMMARY A=5 blo=9 bhi=20000000 count=7999997 tier2=4773 tier3=5 hard=0

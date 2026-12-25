@@ -1,0 +1,10 @@
+original                     -> PASS
+term +1 (middle)             -> rejected
+term -1 (middle)             -> rejected
+delete middle term           -> rejected
+replace by two others        -> rejected
+last term +1                 -> rejected
+last term -1                 -> rejected
+wrong seed                   -> rejected
+insert omitted integer       -> rejected
+negative controls accepted: 0

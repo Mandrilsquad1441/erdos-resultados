@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, escribió y ejecutó los seis programas (cuatro en C y dos en Python; los grafos pequeños los genera geng de nauty), comparó los resultados y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

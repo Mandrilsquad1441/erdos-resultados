@@ -1,0 +1,6 @@
+K=20000 n=4 a_K=14757568 terms_seen=20001 pairs_marked=114500544 bad1=0 bad2=0 cpu=0.1s
+checked integers c in [0, 14757568]
+PASS
+K=200000 n=4 a_K=1333042839 terms_seen=200001 pairs_marked=15381582912 bad1=0 bad2=0 cpu=15.2s
+checked integers c in [0, 1333042839]
+PASS

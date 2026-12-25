@@ -1,0 +1,2 @@
+eqs2 j=2 k=5 X=1000000000000000 distinct=0 primes=168 nA=168 nB=168
+total_tuples=13666 repeated_values=0

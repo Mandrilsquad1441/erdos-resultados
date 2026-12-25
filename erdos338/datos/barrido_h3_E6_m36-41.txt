@@ -1,0 +1,7 @@
+m=36 ord=3 rord=7 S={0,1} E={3,14,22,23,33,35} DONE m=36 H=3 emax=6 smax=2 best=7 count=16 
+m=37 ord=3 rord=6 S={0,1} E={3,8,10,26,29,31} DONE m=37 H=3 emax=6 smax=2 best=6 count=54 
+m=38 ord=3 rord=8 S={0,2} E={6,10,11,31,32,36} DONE m=38 H=3 emax=6 smax=2 best=8 count=4 
+m=39 ord=3 rord=6 S={0,1} E={3,10,15,25,30,37} DONE m=39 H=3 emax=6 smax=2 best=6 count=48 
+m=40 ord=3 rord=7 S={0,2} E={6,10,11,29,32,36} DONE m=40 H=3 emax=6 smax=2 best=7 count=8 
+m=41 ord=3 rord=6 S={0,1} E={3,11,13,18,30,38} DONE m=41 H=3 emax=6 smax=2 best=6 count=32 
+m=42 ord=3 rord=8 S={0,2} E={6,10,11,33,34,38} m=42 ord=3 rord=8 S={0,2} E={6,10,13,33,34,38} 

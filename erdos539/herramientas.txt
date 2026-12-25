@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, escribió las pruebas de los lemas y dos enumeradores independientes en C, más los comprobadores (C y Python), los ejecutó, comparó los resultados y redactó el texto. No se usó el código de backlands420. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

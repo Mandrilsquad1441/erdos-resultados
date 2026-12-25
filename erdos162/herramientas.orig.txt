@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, encontró y escribió las pruebas, escribió y ejecutó los programas (C y Python) y redactó el texto. Un subagente de Claude hizo una revisión adversarial con programas propios. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

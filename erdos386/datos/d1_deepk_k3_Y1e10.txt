@@ -1,0 +1,2 @@
+SOL k=3 n=7 primes 5..7 (2 primes)
+DONE k=3 Y=10000000000 start_primes=455052511 blocks=1168892439 solutions=1

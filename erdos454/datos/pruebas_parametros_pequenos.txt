@@ -1,0 +1,90 @@
+== rec454a 200000 16 50
+record n=2 p_n=3 M_n=1 argmin_i=1 [exact in-ring]
+record n=4 p_n=7 M_n=2 argmin_i=1 [exact in-ring]
+record n=21 p_n=73 M_n=4 argmin_i=1 [exact in-ring]
+record n=30 p_n=113 M_n=10 argmin_i=1 [exact in-ring]
+record n=189 p_n=1129 M_n=12 argmin_i=2 [candidate, far range certified]
+record n=217 p_n=1327 M_n=18 argmin_i=40 [candidate, far range certified]
+record n=985 p_n=7759 M_n=24 argmin_i=20 [candidate, far range certified]
+record n=1847 p_n=15823 M_n=26 argmin_i=10 [candidate, far range certified]
+record n=4612 p_n=44293 M_n=32 argmin_i=115 [candidate, far range certified]
+record n=9834 p_n=102701 M_n=38 argmin_i=1 [candidate, far range certified]
+record n=14357 p_n=155921 M_n=58 argmin_i=1 [candidate, far range certified]
+record n=63536 p_n=794249 M_n=68 argmin_i=1 [candidate, far range certified]
+record n=189689 p_n=2597117 M_n=70 argmin_i=1 [candidate, far range certified]
+DONE N=200000 max_{2<=n<=N} M_n = 70 first at n=189689 ; candidates 5674 ; refined cells 9289 ; total time 0s
+== rec454a 200000 4 3
+record n=2 p_n=3 M_n=1 argmin_i=1 [exact in-ring]
+record n=4 p_n=7 M_n=2 argmin_i=1 [exact in-ring]
+record n=21 p_n=73 M_n=4 argmin_i=1 [candidate, far range certified]
+record n=30 p_n=113 M_n=10 argmin_i=1 [candidate, far range certified]
+record n=189 p_n=1129 M_n=12 argmin_i=2 [candidate, far range certified]
+record n=217 p_n=1327 M_n=18 argmin_i=40 [candidate, far range certified]
+record n=985 p_n=7759 M_n=24 argmin_i=20 [candidate, far range certified]
+record n=1847 p_n=15823 M_n=26 argmin_i=10 [candidate, far range certified]
+record n=4612 p_n=44293 M_n=32 argmin_i=115 [candidate, far range certified]
+record n=9834 p_n=102701 M_n=38 argmin_i=1 [candidate, far range certified]
+record n=14357 p_n=155921 M_n=58 argmin_i=1 [candidate, far range certified]
+record n=63536 p_n=794249 M_n=68 argmin_i=1 [candidate, far range certified]
+record n=189689 p_n=2597117 M_n=70 argmin_i=1 [candidate, far range certified]
+DONE N=200000 max_{2<=n<=N} M_n = 70 first at n=189689 ; candidates 48630 ; refined cells 25933 ; total time 0s
+== rec454a 200000 1024 1000
+record n=2 p_n=3 M_n=1 argmin_i=1 [exact in-ring]
+record n=4 p_n=7 M_n=2 argmin_i=1 [exact in-ring]
+record n=21 p_n=73 M_n=4 argmin_i=1 [exact in-ring]
+record n=30 p_n=113 M_n=10 argmin_i=1 [exact in-ring]
+record n=189 p_n=1129 M_n=12 argmin_i=2 [exact in-ring]
+record n=217 p_n=1327 M_n=18 argmin_i=40 [exact in-ring]
+record n=985 p_n=7759 M_n=24 argmin_i=20 [exact in-ring]
+record n=1847 p_n=15823 M_n=26 argmin_i=10 [candidate, far range certified]
+record n=4612 p_n=44293 M_n=32 argmin_i=115 [candidate, far range certified]
+record n=9834 p_n=102701 M_n=38 argmin_i=1 [candidate, far range certified]
+record n=14357 p_n=155921 M_n=58 argmin_i=1 [candidate, far range certified]
+record n=63536 p_n=794249 M_n=68 argmin_i=1 [candidate, far range certified]
+record n=189689 p_n=2597117 M_n=70 argmin_i=1 [candidate, far range certified]
+DONE N=200000 max_{2<=n<=N} M_n = 70 first at n=189689 ; candidates 369 ; refined cells 333 ; total time 0s
+== chk454b 200000 50 16 150000
+RECORD 2 3 1 1 (complete scan inside ring)
+RECORD 4 7 2 1 (complete scan inside ring)
+RECORD 21 73 4 1 (complete scan inside ring)
+RECORD 30 113 10 1 (complete scan inside ring)
+RECORD 189 1129 12 2 (candidate; table cells + Dusart tail)
+RECORD 217 1327 18 40 (candidate; table cells + Dusart tail)
+RECORD 985 7759 24 20 (candidate; table cells + Dusart tail)
+RECORD 1847 15823 26 10 (candidate; table cells + Dusart tail)
+RECORD 4612 44293 32 115 (candidate; table cells + Dusart tail)
+RECORD 9834 102701 38 1 (candidate; table cells + Dusart tail)
+RECORD 14357 155921 58 1 (candidate; table cells + Dusart tail)
+RECORD 63536 794249 68 1 (candidate; table cells + Dusart tail)
+RECORD 189689 2597117 70 1 (candidate; table cells + Dusart tail)
+END N=200000 max M_n = 70 first at n=189689 ; 0s
+== chk454b 200000 1000 1024 100000
+RECORD 2 3 1 1 (complete scan inside ring)
+RECORD 4 7 2 1 (complete scan inside ring)
+RECORD 21 73 4 1 (complete scan inside ring)
+RECORD 30 113 10 1 (complete scan inside ring)
+RECORD 189 1129 12 2 (complete scan inside ring)
+RECORD 217 1327 18 40 (complete scan inside ring)
+RECORD 985 7759 24 20 (complete scan inside ring)
+RECORD 1847 15823 26 10 (candidate; table cells + Dusart tail)
+RECORD 4612 44293 32 115 (candidate; table cells + Dusart tail)
+RECORD 9834 102701 38 1 (candidate; table cells + Dusart tail)
+RECORD 14357 155921 58 1 (candidate; table cells + Dusart tail)
+RECORD 63536 794249 68 1 (candidate; table cells + Dusart tail)
+RECORD 189689 2597117 70 1 (candidate; table cells + Dusart tail)
+END N=200000 max M_n = 70 first at n=189689 ; 0s
+== chk454b 200000 5 8 70000
+RECORD 2 3 1 1 (complete scan inside ring)
+RECORD 4 7 2 1 (complete scan inside ring)
+RECORD 21 73 4 1 (candidate; table cells + Dusart tail)
+RECORD 30 113 10 1 (candidate; table cells + Dusart tail)
+RECORD 189 1129 12 2 (candidate; table cells + Dusart tail)
+RECORD 217 1327 18 40 (candidate; table cells + Dusart tail)
+RECORD 985 7759 24 20 (candidate; table cells + Dusart tail)
+RECORD 1847 15823 26 10 (candidate; table cells + Dusart tail)
+RECORD 4612 44293 32 115 (candidate; table cells + Dusart tail)
+RECORD 9834 102701 38 1 (candidate; table cells + Dusart tail)
+RECORD 14357 155921 58 1 (candidate; table cells + Dusart tail)
+RECORD 63536 794249 68 1 (candidate; table cells + Dusart tail)
+RECORD 189689 2597117 70 1 (candidate; table cells + Dusart tail)
+END N=200000 max M_n = 70 first at n=189689 ; 1s

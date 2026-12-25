@@ -1,0 +1,6 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos891
+https://erdosproblemaday.com/report/891
+https://erdosproblemaday.com/submission/9n4ceg
+https://github.com/Mauricio-Leyva/erdos-891-smooth-centres
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/891.lean
+https://github.com/rolottr/erdos-891-smooth-centres-k8

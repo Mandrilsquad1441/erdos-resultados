@@ -1,0 +1,27 @@
+# Controles negativos: valor declarado +1, -1, y w_1 := w_2 (empate). Todas las filas deben FALLAR.
+k=14 declarado=1021 contado=1020 max_peso=331503 FALLO
+k=14 declarado=1019 contado=1020 max_peso=331503 FALLO
+k=14 declarado=1020 contado=None max_peso=331503 FALLO
+k=15 declarado=1623 contado=1622 max_peso=404948 FALLO
+k=15 declarado=1621 contado=1622 max_peso=404948 FALLO
+k=15 declarado=1622 contado=None max_peso=404948 FALLO
+k=16 declarado=2639 contado=2638 max_peso=134208981 FALLO
+k=16 declarado=2637 contado=2638 max_peso=134208981 FALLO
+k=16 declarado=2638 contado=None max_peso=134208981 FALLO
+k=17 declarado=4167 contado=4166 max_peso=167775320 FALLO
+k=17 declarado=4165 contado=4166 max_peso=167775320 FALLO
+k=17 declarado=4166 contado=None max_peso=167775320 FALLO
+FAIL
+k=14 declarado=1021 contado=1020 distintas=1 central_complementario=1 bajo_mitad+1=1020 FALLO
+k=14 declarado=1019 contado=1020 distintas=1 central_complementario=1 bajo_mitad+1=1020 FALLO
+k=14 declarado=1020 contado=287 distintas=0 central_complementario=1 bajo_mitad+1=287 FALLO
+k=15 declarado=1623 contado=1622 distintas=1 central_complementario=1 bajo_mitad+1=1622 FALLO
+k=15 declarado=1621 contado=1622 distintas=1 central_complementario=1 bajo_mitad+1=1622 FALLO
+k=15 declarado=1622 contado=482 distintas=0 central_complementario=1 bajo_mitad+1=482 FALLO
+k=16 declarado=2639 contado=2638 distintas=1 central_complementario=1 bajo_mitad+1=2638 FALLO
+k=16 declarado=2637 contado=2638 distintas=1 central_complementario=1 bajo_mitad+1=2638 FALLO
+k=16 declarado=2638 contado=767 distintas=0 central_complementario=1 bajo_mitad+1=767 FALLO
+k=17 declarado=4167 contado=4166 distintas=1 central_complementario=1 bajo_mitad+1=4166 FALLO
+k=17 declarado=4165 contado=4166 distintas=1 central_complementario=1 bajo_mitad+1=4166 FALLO
+k=17 declarado=4166 contado=1156 distintas=0 central_complementario=1 bajo_mitad+1=1156 FALLO
+FAIL

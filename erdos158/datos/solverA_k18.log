@@ -1,0 +1,19 @@
+L=67 r=0 DONE k=18 L=67 M=2 r=0 nodes=554770520 sols=0 secs=30
+L=68 r=0 DONE k=18 L=68 M=2 r=0 nodes=1244909155 sols=0 secs=79
+L=69 r=0 DONE k=18 L=69 M=2 r=0 nodes=2127974910 sols=0 secs=146
+L=70 r=0 DONE k=18 L=70 M=2 r=0 nodes=3404371457 sols=0 secs=286
+L=71 r=0 DONE k=18 L=71 M=2 r=0 nodes=5391908532 sols=0 secs=415
+L=72 r=0 DONE k=18 L=72 M=2 r=0 nodes=7691265179 sols=0 secs=553
+L=73 r=0 DONE k=18 L=73 M=2 r=0 nodes=11275974626 sols=0 secs=837
+L=74 r=0 DONE k=18 L=74 M=2 r=0 nodes=15528982520 sols=0 secs=1149
+L=75 r=0 DONE k=18 L=75 M=2 r=0 nodes=22513472846 sols=3 secs=1572
+L=76 r=0  secs=154
+L=67 r=1 DONE k=18 L=67 M=2 r=1 nodes=341750316 sols=0 secs=23
+L=68 r=1 DONE k=18 L=68 M=2 r=1 nodes=894067111 sols=0 secs=60
+L=69 r=1 DONE k=18 L=69 M=2 r=1 nodes=2046459031 sols=0 secs=155
+L=70 r=1 DONE k=18 L=70 M=2 r=1 nodes=3026895640 sols=0 secs=228
+L=71 r=1 DONE k=18 L=71 M=2 r=1 nodes=4965679467 sols=0 secs=378
+L=72 r=1 DONE k=18 L=72 M=2 r=1 nodes=6773316333 sols=0 secs=488
+L=73 r=1 DONE k=18 L=73 M=2 r=1 nodes=10646093362 sols=0 secs=794
+L=74 r=1 DONE k=18 L=74 M=2 r=1 nodes=13925727925 sols=0 secs=971
+L=75 r=1 DONE k=18 L=75 M=2 r=1 nodes=21321989669 sols=0 secs=1553

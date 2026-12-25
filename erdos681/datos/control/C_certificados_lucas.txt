@@ -1,0 +1,8 @@
+20005654554359 True BAD (exception) verified: 1056 odd shifts, 94 prime, 962 killed by d<=k^2
+20070693660169 True BAD (exception) verified: 1057 odd shifts, 71 prime, 986 killed by d<=k^2
+30370091943319 True BAD (exception) verified: 1173 odd shifts, 85 prime, 1088 killed by d<=k^2
+30370091943343 True BAD (exception) verified: 1173 odd shifts, 85 prime, 1088 killed by d<=k^2
+30370091943349 True BAD (exception) verified: 1173 odd shifts, 84 prime, 1089 killed by d<=k^2
+30480266705849 True BAD (exception) verified: 1174 odd shifts, 84 prime, 1090 killed by d<=k^2
+30480266705851 True BAD (exception) verified: 1174 odd shifts, 83 prime, 1091 killed by d<=k^2
+41328471104467 True BAD (exception) verified: 1267 odd shifts, 89 prime, 1178 killed by d<=k^2

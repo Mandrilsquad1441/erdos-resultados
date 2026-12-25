@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos376
+https://erdosproblemaday.com/problem/376
+https://erdosproblemaday.com/report/376
+https://oeis.org/A030979
+https://oeis.org/A030979/b030979.txt
+https://github.com/farev/Matematica/tree/HEAD/conjectures/graham-105
+https://github.com/farev/Matematica/blob/HEAD/log/2026-08-14-graham-105.md
+https://github.com/rolottr/erdos-376-binomial-105-frontier
+https://github.com/jaredwilder/erdos376-successor-frontier
+https://arxiv.org/abs/2509.02835
+https://arxiv.org/abs/2004.05924

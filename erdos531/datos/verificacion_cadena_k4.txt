@@ -1,0 +1,16 @@
+k=4 N=399 tested=42045762 mono=0
+k=4 N=399 mono_counts[1..4]=[399, 9631, 22860, 0]
+k=4 N=400 tested=42473739 mono=0
+k=4 N=400 mono_counts[1..4]=[400, 9684, 23057, 0]
+k=4 N=401 tested=42904950 mono=0
+k=4 N=401 mono_counts[1..4]=[401, 9748, 23431, 0]
+k=4 N=402 tested=43339461 mono=0
+k=4 N=402 mono_counts[1..4]=[402, 9793, 23541, 0]
+k=4 N=403 tested=43777239 mono=0
+k=4 N=403 mono_counts[1..4]=[403, 9852, 23729, 0]
+k=4 N=404 tested=44218350 mono=0
+k=4 N=404 mono_counts[1..4]=[404, 9906, 23926, 0]
+k=4 N=405 tested=44662761 mono=0
+k=4 N=405 mono_counts[1..4]=[405, 9940, 24028, 0]
+k=4 N=406 tested=45110539 mono=0
+k=4 N=406 mono_counts[1..4]=[406, 9993, 24193, 0]

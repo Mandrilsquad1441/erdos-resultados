@@ -1,0 +1,6 @@
+https://erdosproblemaday.com/report/417
+https://erdosproblemaday.com/day/416-openai-totient-count-asymptotic-refereed
+https://github.com/pw/erdosproblemaday-verification/blob/main/416/openai-referee/numerics/analyze.out
+https://oeis.org/A061070
+https://oeis.org/A221283
+https://github.com/openai/math/blob/main/lean/ComparatorChallenges/TotientAsymptotic.lean
