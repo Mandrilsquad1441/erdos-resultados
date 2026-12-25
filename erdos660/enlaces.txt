@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos660
+https://erdosproblemaday.com/problem/660
+https://erdosproblemaday.com/report/660
+https://erdosproblemaday.com/submission/yqekvk
+https://erdosproblemaday.com/submission/686ts2
+https://github.com/rolottr/erdos-660-convex-distance-bounds
+https://github.com/Javilop/erdos-660-circles
+https://arxiv.org/abs/1804.06040
+https://doi.org/10.37236/8565
+https://arxiv.org/abs/2009.13111
+https://github.com/plasma-ai/erdos

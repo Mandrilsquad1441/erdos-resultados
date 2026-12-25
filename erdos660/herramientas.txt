@@ -1,0 +1,1 @@
+Claude Opus 5.6 (Anthropic, en Claude Code) buscó los trabajos previos, escribió y ejecutó la búsqueda de uniones de órbitas icosaédricas y dos comprobadores escritos por separado (uno exacto en Python, otro en C con long double), comparó con las cotas públicas y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

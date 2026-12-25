@@ -1,0 +1,12 @@
+group order 120
+control icosahedron (expect 12 points, 3): n=12 distinct_sq_distances=3 min_rel_gap=2.764e-01 max_rel_spread=7.365e-16 min_sqdist=4.000000 convex_bad=0 min_margin=1.051e+00
+control dodecahedron (expect 20, 5): n=20 distinct_sq_distances=5 min_rel_gap=1.273e-01 max_rel_spread=1.628e-15 min_sqdist=1.527864 convex_bad=0 min_margin=4.411e-01
+control icosidodecahedron (expect 30, 8): n=30 distinct_sq_distances=8 min_rel_gap=9.549e-02 max_rel_spread=1.696e-15 min_sqdist=1.000000 convex_bad=0 min_margin=3.090e-01
+control rhombicosidodecahedron (expect 60, 17): n=60 distinct_sq_distances=17 min_rel_gap=3.099e-02 max_rel_spread=2.137e-15 min_sqdist=0.583592 convex_bad=0 min_margin=1.152e-01
+n92: n=92 distinct_sq_distances=38 min_rel_gap=1.774e-03 max_rel_spread=2.072e-15 min_sqdist=0.201626 convex_bad=0 min_margin=1.636e-02
+n102: n=102 distinct_sq_distances=46 min_rel_gap=1.383e-03 max_rel_spread=2.035e-15 min_sqdist=0.308704 convex_bad=0 min_margin=5.093e-02
+n120: n=120 distinct_sq_distances=47 min_rel_gap=1.326e-02 max_rel_spread=2.907e-15 min_sqdist=0.583592 convex_bad=0 min_margin=1.504e-02
+n132: n=132 distinct_sq_distances=59 min_rel_gap=1.129e-04 max_rel_spread=2.907e-15 min_sqdist=0.583592 convex_bad=0 min_margin=5.381e-02
+n140: n=140 distinct_sq_distances=63 min_rel_gap=2.676e-04 max_rel_spread=2.907e-15 min_sqdist=0.583592 convex_bad=0 min_margin=9.127e-03
+n150: n=150 distinct_sq_distances=68 min_rel_gap=7.768e-05 max_rel_spread=2.665e-15 min_sqdist=0.579863 convex_bad=0 min_margin=2.245e-03
+n180: n=180 distinct_sq_distances=85 min_rel_gap=6.188e-05 max_rel_spread=2.907e-15 min_sqdist=0.216878 convex_bad=0 min_margin=5.009e-02

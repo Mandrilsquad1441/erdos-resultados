@@ -1,0 +1,28 @@
+# v660.py
+group order 120
+orbit sizes 12 20 30 60 60 120
+controls (Ico,Dod,ID,RID): 3 5 8 17
+X92: points=92 distances=38 min_convex_margin(c=p)=1.915e-02 rank3=True
+X102: points=102 distances=46 min_convex_margin(c=p)=2.798e-02 rank3=True
+X120: points=120 distances=47 min_convex_margin(c=p)=2.653e-02 rank3=True
+X132: points=132 distances=59 min_convex_margin(c=p)=2.653e-02 rank3=True
+X140: points=140 distances=63 min_convex_margin(c=p)=2.653e-02 rank3=True
+X150: points=150 distances=68 min_convex_margin(c=p)=-1.910e-02 rank3=True
+X180: points=180 distances=85 min_convex_margin(c=p)=-8.914e-04 rank3=True
+
+# cvx660.py (vectores de exposición, recomprobados con 60 cifras)
+X150: every point exposed; smallest c.(p-q) over all p,q = 5.063e-03 (>0 means strictly convex); max perceptron steps 9
+X180: every point exposed; smallest c.(p-q) over all p,q = 1.237e-04 (>0 means strictly convex); max perceptron steps 2
+X92: every point exposed; smallest c.(p-q) over all p,q = 3.267e-02 (>0 means strictly convex); max perceptron steps 0
+X102: every point exposed; smallest c.(p-q) over all p,q = 4.772e-02 (>0 means strictly convex); max perceptron steps 0
+X120: every point exposed; smallest c.(p-q) over all p,q = 8.798e-02 (>0 means strictly convex); max perceptron steps 0
+X132: every point exposed; smallest c.(p-q) over all p,q = 8.798e-02 (>0 means strictly convex); max perceptron steps 0
+X140: every point exposed; smallest c.(p-q) over all p,q = 8.798e-02 (>0 means strictly convex); max perceptron steps 0
+
+# arch660.py (sólidos arquimedianos truncados, para comparar)
+trunc. icosidodecahedron a: 120 points, 61 distances, edge^2 = 1.527864, second = 3.055728
+trunc. icosidodecahedron b: 120 points, 61 distances, edge^2 = 1.527864, second = 3.055728
+trunc. icosahedron a: 60 points, 23 distances, edge^2 = 1.909830, second = 4.000000
+trunc. icosahedron b: 60 points, 21 distances, edge^2 = 4.000000, second = 10.472136
+trunc. dodecahedron a: 60 points, 19 distances, edge^2 = 1.527864, second = 5.527864
+trunc. dodecahedron b: 60 points, 23 distances, edge^2 = 1.527864, second = 2.618034

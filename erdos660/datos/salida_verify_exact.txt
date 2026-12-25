@@ -1,0 +1,9 @@
+n92: n=92 orbit sizes=[60, 20, 12] distinct squared distances=38 rank3=True convex_position=True OK
+n102: n=102 orbit sizes=[60, 12, 30] distinct squared distances=46 rank3=True convex_position=True OK
+n120: n=120 orbit sizes=[120] distinct squared distances=47 rank3=True convex_position=True OK
+n132: n=132 orbit sizes=[120, 12] distinct squared distances=59 rank3=True convex_position=True OK
+n140: n=140 orbit sizes=[120, 20] distinct squared distances=63 rank3=True convex_position=True OK
+n150: n=150 orbit sizes=[120, 30] distinct squared distances=68 rank3=True convex_position=True OK
+n180: n=180 orbit sizes=[120, 60] distinct squared distances=85 rank3=True convex_position=True OK
+ALL OK
+nice -n 15 python3 verify_exact.py  23.79s user 0.11s system 98% cpu 24.386 total
