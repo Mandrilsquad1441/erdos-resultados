@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos400
+https://erdosproblemaday.com/problem/400
+https://erdosproblemaday.com/report/400
+https://oeis.org/A400981
+https://oeis.org/A400982
+https://github.com/davidbp87-droid/erdos-400-g3-table-6000
+https://github.com/rolottr/erdos-400-factorial-excess-1e6
+https://github.com/DerDaehne/claude-hobby
+https://github.com/oakplank/mathematics/blob/main/erdos/400-factorial-excess/three-factor-limsup.md
+https://arxiv.org/abs/2606.23661
+https://erdosproblemaday.com/submission/xf1n1y

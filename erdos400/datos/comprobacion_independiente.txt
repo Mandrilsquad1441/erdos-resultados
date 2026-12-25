@@ -1,0 +1,15 @@
+== comprobacion_independiente.c (modo full), 0..10^6 en 10 tramos
+range [0,99999] full: lines 100000, sum g 2541998, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 636487732
+range [100000,199999] full: lines 100000, sum g 2980744, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 1905526693
+range [200000,299999] full: lines 100000, sum g 3133286, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 5956880925
+range [300000,399999] full: lines 100000, sum g 3222540, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 3532995821
+range [400000,499999] full: lines 100000, sum g 3265752, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 3407807177
+range [500000,599999] full: lines 100000, sum g 3383574, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 9691166946
+range [600000,699999] full: lines 100000, sum g 3415249, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 3532248543
+range [700000,799999] full: lines 100000, sum g 3412125, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 2218322293
+range [800000,899999] full: lines 100000, sum g 3454145, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 6868412156
+range [900000,1000000] full: lines 100001, sum g 3450568, bad witnesses 0, search misses at T=g 0, T=g+1 feasible 0, leaves 3149567271
+suma total de g: 32259981
+
+== potencias de 2, m=20..32: comprobacion_independiente_potencias.c en modo w (solo testigos) y comprobacion aparte en Python con la formula de Legendre: 13 de 13 testigos correctos
+   (las cotas superiores de m>=20 no las repeti: con solo el primo 2 para podar el arbol crece como 3^m)

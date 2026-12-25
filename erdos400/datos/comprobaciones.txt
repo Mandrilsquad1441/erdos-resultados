@@ -1,0 +1,31 @@
+== 1. A vs D, (n, g_3(n)) for n = 0..10^6
+identical (1000001 lines)
+sha256 of the lines 'n g' (n=0..10^6): 3b9e7413676b402104157ff8d716e7deeb492683675cfaf1de1a559967893435
+== 2. OEIS A400981 b-file (n=0..10000) vs A, D, B, C
+outA_1e6.txt: identical on 0..10000
+outD_1e6.txt: identical on 0..10000
+outB_1e5.txt: identical on 0..10000
+outC_1e5.txt: identical on 0..10000
+A400982(10000) (OEIS) = 185971; sum from A = 185971
+== 3. B (g3b.c) and C (g3c.c) vs A on n = 0..10^5
+outB_1e5.txt: identical on 0..100000
+outC_1e5.txt: identical on 0..100000
+== 4. literal brute force (brute.py, exact factorials) vs A on n = 0..250
+identical on 0..250
+== 5. D. Balsa's table (davidbp87-droid/erdos-400-g3-table-6000, g3_table.txt) vs A
+lines 6000 mismatches 0
+== 6. witness verifier (verify_witness.c) on the full tables, and negative controls
+lines=1000001 bad=0 last_n=1000000
+lines=1000001 bad=0 last_n=1000000
+BAD line n=524929 g=37 292800 176119 56047
+BAD line n=524930 g=35 292799 176119 56047
+lines=1000001 bad=2 last_n=1000000
+BAD line n=700000 g=34 458495 130976 110563
+lines=1000001 bad=1 last_n=1000000
+== 7. powers of two: witnesses checked by verify_lines.py
+checked 12 bad 0
+checked 10 bad 0
+== 8. first version of A (g3a_v1.c: no table F, no base-5 bound) vs final A, n=0..10^5
+identical on 0..100000
+== 9. maxsd/maxds routine vs brute force (tmaxsd.c)
+tests=300000 bad=0
