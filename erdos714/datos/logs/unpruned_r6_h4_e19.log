@@ -1,0 +1,22 @@
+>A $NA/geng -d0D3 n=16 e=19
+>Z 1387860 graphs generated in 2.11 sec
+filterB r=6: read 1387860, good 0
+       0
+>A $NA/geng -d0D3 n=15 e=15
+>Z 98761 graphs generated in 0.11 sec
+filterB r=6: read 98761, good 0
+       0
+>A $NA/geng -d0D3 n=14 e=11
+>Z 3376 graphs generated in 0.01 sec
+filterB r=6: read 3376, good 0
+       0
+>E geng: impossible mine,maxe,mindeg,maxdeg values
+>E Usage: geng [-cCmtfkbd#D#] [-kTSPF] [-uygsnh] [-lvq] 
+              [-x#X#] n [mine[:maxe]] [res/mod] [file]
+   Use $NA/geng -help to see more detailed instructions.
+filterB r=6: read 0, good 0
+       0
+>A $NA/geng -d0D5 n=12 e=5
+>Z 26 graphs generated in 0.00 sec
+filterB r=6: read 26, good 0
+       0

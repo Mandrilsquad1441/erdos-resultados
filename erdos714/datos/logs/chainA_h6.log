@@ -1,0 +1,184 @@
+r=3 h=0 N=6 e=0 D<=0 (full) good=0 time=0.00s
+r=3 h=0 N=6 e=1 D<=1 (full) good=0 time=0.00s
+r=3 h=0 N=6 e=2 D<=2 (full) good=0 time=0.00s
+r=3 h=0 N=6 e=3 D<=3 (full) good=3 time=0.00s
+RESULT r=3 h=0 N=6 m=3 ex=12 averaging_bound=0 found_by=full(D<=3)
+r=3 h=1 N=7 e=4 D<=1 (full) good=0 time=0s
+r=3 h=1 N=7 e=5 D<=2 (full) good=1 time=0.00s
+RESULT r=3 h=1 N=7 m=5 ex=16 averaging_bound=5 found_by=full(D<=2)
+r=3 h=2 N=8 e=6 D<=1 (full) good=0 time=0s
+r=3 h=2 N=8 e=7 D<=2 (full) good=0 time=0.00s
+r=3 h=2 N=8 e=8 D<=3 (full) good=0 time=0.00s
+r=3 h=2 N=8 e=9 D<=3 (witness search) good=9 time=0.00s
+RESULT r=3 h=2 N=8 m=9 ex=19 averaging_bound=7 found_by=witness(D<=3)
+r=3 h=3 N=9 e=11 D<=2 (full) good=0 time=0s
+r=3 h=3 N=9 e=12 D<=3 (full) good=3 time=0.00s
+RESULT r=3 h=3 N=9 m=12 ex=24 averaging_bound=12 found_by=full(D<=3)
+r=3 h=4 N=10 e=14 D<=2 (full) good=0 time=0s
+r=3 h=4 N=10 e=15 D<=3 (full) good=1 time=0.00s
+RESULT r=3 h=4 N=10 m=15 ex=30 averaging_bound=15 found_by=full(D<=3)
+r=3 h=5 N=11 e=18 D<=3 (full) good=0 time=0s
+r=3 h=5 N=11 e=19 D<=3 (witness search) good=0 time=0s
+r=3 h=5 N=11 e=19 D<=4 (full) good=0 time=0.00s
+r=3 h=5 N=11 e=20 D<=3 (witness search) good=0 time=0s
+r=3 h=5 N=11 e=20 D<=5 (full) good=0 time=0.00s
+r=3 h=5 N=11 e=21 D<=3 (witness search) good=0 time=0s
+r=3 h=5 N=11 e=21 D<=6 (full) good=2 time=0.00s
+RESULT r=3 h=5 N=11 m=21 ex=34 averaging_bound=19 found_by=full(D<=6)
+r=3 h=6 N=12 e=25 D<=3 (witness search) good=0 time=0s
+r=3 h=6 N=12 e=25 D<=4 (full) good=0 time=0s
+r=3 h=6 N=12 e=26 D<=3 (witness search) good=0 time=0s
+r=3 h=6 N=12 e=26 D<=5 (full) good=1 time=0.00s
+RESULT r=3 h=6 N=12 m=26 ex=40 averaging_bound=26 found_by=full(D<=5)
+r=4 h=0 N=8 e=0 D<=0 (full) good=0 time=0.00s
+r=4 h=0 N=8 e=1 D<=1 (full) good=0 time=0.00s
+r=4 h=0 N=8 e=2 D<=2 (full) good=0 time=0.00s
+r=4 h=0 N=8 e=3 D<=3 (full) good=0 time=0.00s
+r=4 h=0 N=8 e=4 D<=3 (witness search) good=2 time=0.00s
+RESULT r=4 h=0 N=8 m=4 ex=24 averaging_bound=0 found_by=witness(D<=3)
+r=4 h=1 N=9 e=5 D<=1 (full) good=0 time=0s
+r=4 h=1 N=9 e=6 D<=2 (full) good=1 time=0.00s
+RESULT r=4 h=1 N=9 m=6 ex=30 averaging_bound=6 found_by=full(D<=2)
+r=4 h=2 N=10 e=7 D<=1 (full) good=0 time=0s
+r=4 h=2 N=10 e=8 D<=2 (full) good=0 time=0.00s
+r=4 h=2 N=10 e=9 D<=3 (full) good=0 time=0.00s
+r=4 h=2 N=10 e=10 D<=3 (witness search) good=2 time=0.00s
+RESULT r=4 h=2 N=10 m=10 ex=35 averaging_bound=8 found_by=witness(D<=3)
+r=4 h=3 N=11 e=12 D<=2 (full) good=0 time=0s
+r=4 h=3 N=11 e=13 D<=3 (full) good=0 time=0.00s
+r=4 h=3 N=11 e=14 D<=3 (witness search) good=16 time=0.00s
+RESULT r=4 h=3 N=11 m=14 ex=41 averaging_bound=13 found_by=witness(D<=3)
+r=4 h=4 N=12 e=16 D<=2 (full) good=0 time=0s
+r=4 h=4 N=12 e=17 D<=3 (full) good=1 time=0.00s
+RESULT r=4 h=4 N=12 m=17 ex=49 averaging_bound=17 found_by=full(D<=3)
+r=4 h=5 N=13 e=20 D<=3 (full) good=0 time=0s
+r=4 h=5 N=13 e=21 D<=3 (witness search) good=0 time=0s
+r=4 h=5 N=13 e=21 D<=4 (full) good=1 time=0.00s
+RESULT r=4 h=5 N=13 m=21 ex=57 averaging_bound=21 found_by=full(D<=4)
+r=4 h=6 N=14 e=24 D<=3 (full) good=0 time=0s
+r=4 h=6 N=14 e=25 D<=3 (witness search) good=0 time=0s
+r=4 h=6 N=14 e=25 D<=4 (full) good=0 time=0.00s
+r=4 h=6 N=14 e=26 D<=3 (witness search) good=0 time=0s
+r=4 h=6 N=14 e=26 D<=5 (full) good=0 time=0.01s
+r=4 h=6 N=14 e=27 D<=3 (witness search) good=0 time=0s
+r=4 h=6 N=14 e=27 D<=6 (full) good=0 time=0.07s
+r=4 h=6 N=14 e=28 D<=3 (witness search) good=0 time=0s
+r=4 h=6 N=14 e=28 D<=7 (full) good=32 time=0.92s
+RESULT r=4 h=6 N=14 m=28 ex=63 averaging_bound=25 found_by=full(D<=7)
+r=5 h=0 N=10 e=0 D<=0 (full) good=0 time=0.00s
+r=5 h=0 N=10 e=1 D<=1 (full) good=0 time=0.00s
+r=5 h=0 N=10 e=2 D<=2 (full) good=0 time=0.00s
+r=5 h=0 N=10 e=3 D<=3 (full) good=0 time=0.00s
+r=5 h=0 N=10 e=4 D<=3 (witness search) good=0 time=0.00s
+r=5 h=0 N=10 e=4 D<=4 (full) good=0 time=0.00s
+r=5 h=0 N=10 e=5 D<=3 (witness search) good=5 time=0.00s
+RESULT r=5 h=0 N=10 m=5 ex=40 averaging_bound=0 found_by=witness(D<=3)
+r=5 h=1 N=11 e=6 D<=1 (full) good=0 time=0s
+r=5 h=1 N=11 e=7 D<=2 (full) good=1 time=0.00s
+RESULT r=5 h=1 N=11 m=7 ex=48 averaging_bound=7 found_by=full(D<=2)
+r=5 h=2 N=12 e=8 D<=1 (full) good=0 time=0s
+r=5 h=2 N=12 e=9 D<=2 (full) good=0 time=0.00s
+r=5 h=2 N=12 e=10 D<=3 (full) good=0 time=0.00s
+r=5 h=2 N=12 e=11 D<=3 (witness search) good=1 time=0.00s
+RESULT r=5 h=2 N=12 m=11 ex=55 averaging_bound=9 found_by=witness(D<=3)
+r=5 h=3 N=13 e=12 D<=1 (full) good=0 time=0s
+r=5 h=3 N=13 e=13 D<=2 (full) good=0 time=0.00s
+r=5 h=3 N=13 e=14 D<=3 (full) good=0 time=0.00s
+r=5 h=3 N=13 e=15 D<=3 (witness search) good=21 time=0.00s
+RESULT r=5 h=3 N=13 m=15 ex=63 averaging_bound=13 found_by=witness(D<=3)
+r=5 h=4 N=14 e=17 D<=2 (full) good=0 time=0s
+r=5 h=4 N=14 e=18 D<=3 (full) good=3 time=0.01s
+RESULT r=5 h=4 N=14 m=18 ex=73 averaging_bound=18 found_by=full(D<=3)
+r=5 h=5 N=15 e=20 D<=2 (full) good=0 time=0s
+r=5 h=5 N=15 e=21 D<=3 (full) good=1 time=0.01s
+RESULT r=5 h=5 N=15 m=21 ex=84 averaging_bound=21 found_by=full(D<=3)
+r=5 h=6 N=16 e=23 D<=2 (full) good=0 time=0s
+r=5 h=6 N=16 e=24 D<=3 (full) good=0 time=0.00s
+r=5 h=6 N=16 e=25 D<=3 (witness search) good=0 time=0s
+r=5 h=6 N=16 e=25 D<=4 (full) good=0 time=0.01s
+r=5 h=6 N=16 e=26 D<=3 (witness search) good=0 time=0s
+r=5 h=6 N=16 e=26 D<=5 (full) good=0 time=0.03s
+r=5 h=6 N=16 e=27 D<=3 (witness search) good=0 time=0s
+r=5 h=6 N=16 e=27 D<=6 (full) good=0 time=0.05s
+r=5 h=6 N=16 e=28 D<=3 (witness search) good=0 time=0s
+r=5 h=6 N=16 e=28 D<=7 (full) good=6 time=1.22s
+RESULT r=5 h=6 N=16 m=28 ex=92 averaging_bound=24 found_by=full(D<=7)
+r=6 h=0 N=12 e=0 D<=0 (full) good=0 time=0.00s
+r=6 h=0 N=12 e=1 D<=1 (full) good=0 time=0.00s
+r=6 h=0 N=12 e=2 D<=2 (full) good=0 time=0.00s
+r=6 h=0 N=12 e=3 D<=3 (full) good=0 time=0.00s
+r=6 h=0 N=12 e=4 D<=3 (witness search) good=0 time=0.00s
+r=6 h=0 N=12 e=4 D<=4 (full) good=0 time=0.00s
+r=6 h=0 N=12 e=5 D<=3 (witness search) good=0 time=0.00s
+r=6 h=0 N=12 e=5 D<=5 (full) good=0 time=0.00s
+r=6 h=0 N=12 e=6 D<=3 (witness search) good=6 time=0.00s
+RESULT r=6 h=0 N=12 m=6 ex=60 averaging_bound=0 found_by=witness(D<=3)
+r=6 h=1 N=13 e=7 D<=1 (full) good=0 time=0s
+r=6 h=1 N=13 e=8 D<=2 (full) good=1 time=0.00s
+RESULT r=6 h=1 N=13 m=8 ex=70 averaging_bound=8 found_by=full(D<=2)
+r=6 h=2 N=14 e=9 D<=1 (full) good=0 time=0s
+r=6 h=2 N=14 e=10 D<=2 (full) good=0 time=0.00s
+r=6 h=2 N=14 e=11 D<=3 (full) good=0 time=0.00s
+r=6 h=2 N=14 e=12 D<=3 (witness search) good=1 time=0.00s
+RESULT r=6 h=2 N=14 m=12 ex=79 averaging_bound=10 found_by=witness(D<=3)
+r=6 h=3 N=15 e=13 D<=1 (full) good=0 time=0s
+r=6 h=3 N=15 e=14 D<=2 (full) good=0 time=0.00s
+r=6 h=3 N=15 e=15 D<=3 (full) good=0 time=0.00s
+r=6 h=3 N=15 e=16 D<=3 (witness search) good=5 time=0.01s
+RESULT r=6 h=3 N=15 m=16 ex=89 averaging_bound=14 found_by=witness(D<=3)
+r=6 h=4 N=16 e=18 D<=2 (full) good=0 time=0s
+r=6 h=4 N=16 e=19 D<=3 (full) good=0 time=0.01s
+r=6 h=4 N=16 e=20 D<=3 (witness search) good=17 time=0.06s
+RESULT r=6 h=4 N=16 m=20 ex=100 averaging_bound=19 found_by=witness(D<=3)
+r=6 h=5 N=17 e=22 D<=2 (full) good=0 time=0s
+r=6 h=5 N=17 e=23 D<=3 (full) good=0 time=0.05s
+r=6 h=5 N=17 e=24 D<=3 (witness search) good=6 time=0.35s
+RESULT r=6 h=5 N=17 m=24 ex=112 averaging_bound=23 found_by=witness(D<=3)
+r=6 h=6 N=18 e=26 D<=2 (full) good=0 time=0s
+r=6 h=6 N=18 e=27 D<=3 (full) good=0 time=0.34s
+r=6 h=6 N=18 e=28 D<=3 (witness search) good=0 time=0s
+r=6 h=6 N=18 e=28 D<=4 (full) good=0 time=0.44s
+r=6 h=6 N=18 e=29 D<=3 (witness search) good=0 time=0s
+r=6 h=6 N=18 e=29 D<=5 (full) good=23 time=8.54s
+RESULT r=6 h=6 N=18 m=29 ex=124 averaging_bound=27 found_by=full(D<=5)
+r=7 h=0 N=14 e=0 D<=0 (full) good=0 time=0.00s
+r=7 h=0 N=14 e=1 D<=1 (full) good=0 time=0.00s
+r=7 h=0 N=14 e=2 D<=2 (full) good=0 time=0.00s
+r=7 h=0 N=14 e=3 D<=3 (full) good=0 time=0.00s
+r=7 h=0 N=14 e=4 D<=3 (witness search) good=0 time=0.00s
+r=7 h=0 N=14 e=4 D<=4 (full) good=0 time=0.00s
+r=7 h=0 N=14 e=5 D<=3 (witness search) good=0 time=0.00s
+r=7 h=0 N=14 e=5 D<=5 (full) good=0 time=0.00s
+r=7 h=0 N=14 e=6 D<=3 (witness search) good=0 time=0.00s
+r=7 h=0 N=14 e=6 D<=6 (full) good=0 time=0.00s
+r=7 h=0 N=14 e=7 D<=3 (witness search) good=12 time=0.00s
+RESULT r=7 h=0 N=14 m=7 ex=84 averaging_bound=0 found_by=witness(D<=3)
+r=7 h=1 N=15 e=8 D<=1 (full) good=0 time=0s
+r=7 h=1 N=15 e=9 D<=2 (full) good=1 time=0.00s
+RESULT r=7 h=1 N=15 m=9 ex=96 averaging_bound=9 found_by=full(D<=2)
+r=7 h=2 N=16 e=10 D<=1 (full) good=0 time=0s
+r=7 h=2 N=16 e=11 D<=2 (full) good=0 time=0.00s
+r=7 h=2 N=16 e=12 D<=3 (full) good=0 time=0.00s
+r=7 h=2 N=16 e=13 D<=3 (witness search) good=0 time=0.00s
+r=7 h=2 N=16 e=13 D<=4 (full) good=0 time=0.01s
+r=7 h=2 N=16 e=14 D<=3 (witness search) good=71 time=0.01s
+RESULT r=7 h=2 N=16 m=14 ex=106 averaging_bound=11 found_by=witness(D<=3)
+r=7 h=3 N=17 e=15 D<=1 (full) good=0 time=0s
+r=7 h=3 N=17 e=16 D<=2 (full) good=0 time=0.00s
+r=7 h=3 N=17 e=17 D<=3 (full) good=0 time=0.02s
+r=7 h=3 N=17 e=18 D<=3 (witness search) good=375 time=0.12s
+RESULT r=7 h=3 N=17 m=18 ex=118 averaging_bound=16 found_by=witness(D<=3)
+r=7 h=4 N=18 e=20 D<=2 (full) good=0 time=0s
+r=7 h=4 N=18 e=21 D<=3 (full) good=18 time=0.15s
+RESULT r=7 h=4 N=18 m=21 ex=132 averaging_bound=21 found_by=full(D<=3)
+r=7 h=5 N=19 e=23 D<=2 (full) good=0 time=0s
+r=7 h=5 N=19 e=24 D<=3 (full) good=1 time=0.17s
+RESULT r=7 h=5 N=19 m=24 ex=147 averaging_bound=24 found_by=full(D<=3)
+r=7 h=6 N=20 e=26 D<=2 (full) good=0 time=0s
+r=7 h=6 N=20 e=27 D<=3 (full) good=0 time=0.15s
+r=7 h=6 N=20 e=28 D<=3 (witness search) good=0 time=1.25s
+r=7 h=6 N=20 e=28 D<=4 (full) good=0 time=1.45s
+r=7 h=6 N=20 e=29 D<=3 (witness search) good=0 time=9.31s
+r=7 h=6 N=20 e=29 D<=5 (full) good=0 time=10.85s
+r=7 h=6 N=20 e=30 D<=3 (witness search) good=11 time=39.82s
+RESULT r=7 h=6 N=20 m=30 ex=160 averaging_bound=27 found_by=witness(D<=3)

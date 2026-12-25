@@ -1,0 +1,2 @@
+r=5 h=7 n=17 m=33 ex=103 extremal=3 leaves=2129699
+secs=393

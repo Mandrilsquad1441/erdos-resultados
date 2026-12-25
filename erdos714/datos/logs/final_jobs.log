@@ -1,0 +1,22 @@
+== B versions of auxiliary L lists
+Fri Dec 25 06:45:29 CET 2026
+>Z 309 graphs generated in 0.03 sec
+>Z 5 graphs generated in 0.01 sec
+>Z 49 graphs generated in 0.02 sec
+>Z 4 graphs generated in 0.02 sec
+>Z 132 graphs generated in 4.31 sec
+>Z 12 graphs generated in 1.06 sec
+>Z 0 graphs generated in 0.17 sec
+== method C (11,4,26) Delta=3 input A_r11_h3_e23.D3.g6
+Fri Dec 25 06:45:34 CET 2026
+ext714 r=11 d=3: input graphs 8407, candidates 19336100, K_{r,r}-free complements 0
+== B r=12 h=4 e=27 D<=3 (lower bound m_4(12)>=28)
+Fri Dec 25 06:47:30 CET 2026
+>S methodB r=12 final good = 0, output = 0, cpu=1793.67
+>Z 0 graphs generated in 1793.67 sec
+== B r=12 h=3 e=24 D<=3 (input list for C)
+Fri Dec 25 07:17:25 CET 2026
+>S methodB r=12 final good = 2209, output = 2209, cpu=1866.56
+>Z 2209 graphs generated in 1866.56 sec
+== all done
+Fri Dec 25 07:48:40 CET 2026

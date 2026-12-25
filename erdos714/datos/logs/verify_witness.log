@@ -1,0 +1,17 @@
+n=16 r=6 e(H)=20 e(G)=100 Krr_free=True every_H_edge_needed=True
+n=18 r=7 e(H)=21 e(G)=132 Krr_free=True every_H_edge_needed=True
+n=20 r=8 e(H)=23 e(G)=167 Krr_free=True every_H_edge_needed=True
+n=22 r=9 e(H)=24 e(G)=207 Krr_free=True every_H_edge_needed=True
+n=24 r=10 e(H)=25 e(G)=251 Krr_free=True every_H_edge_needed=True
+n=26 r=11 e(H)=27 e(G)=298 Krr_free=True every_H_edge_needed=True
+n=15 r=5 e(H)=21 e(G)=84 Krr_free=True every_H_edge_needed=True
+n=17 r=6 e(H)=24 e(G)=112 Krr_free=True every_H_edge_needed=True
+n=19 r=7 e(H)=24 e(G)=147 Krr_free=True every_H_edge_needed=True
+n=21 r=8 e(H)=26 e(G)=184 Krr_free=True every_H_edge_needed=True
+n=23 r=9 e(H)=27 e(G)=226 Krr_free=True every_H_edge_needed=True
+n=16 r=5 e(H)=28 e(G)=92 Krr_free=True every_H_edge_needed=True
+n=18 r=6 e(H)=29 e(G)=124 Krr_free=True every_H_edge_needed=True
+n=20 r=7 e(H)=30 e(G)=160 Krr_free=True every_H_edge_needed=True
+n=17 r=5 e(H)=33 e(G)=103 Krr_free=True every_H_edge_needed=True
+n=28 r=12 e(H)=28 e(G)=350 Krr_free=True every_H_edge_needed=True
+SUMMARY W_r12_h4_e28.g6: 1/1 K_{r,r}-free

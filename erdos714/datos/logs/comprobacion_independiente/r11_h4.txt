@@ -1,0 +1,1 @@
+min 11 4 (sin cota de aristas) se detuvo por el limite de 90 minutos; el caso decisivo esta en r11_h4_E26.txt (26 aristas: ningun grafo 11-unido).

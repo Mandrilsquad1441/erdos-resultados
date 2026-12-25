@@ -1,0 +1,2 @@
+r=12 h=4 n=28 E=27 joined=0 leaves=315440233
+secs=5078

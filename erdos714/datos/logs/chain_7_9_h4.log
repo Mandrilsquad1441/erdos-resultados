@@ -1,0 +1,84 @@
+r=7 h=0 N=14 e=0 D<=0 good=0 time=0.00s
+r=7 h=0 N=14 e=1 D<=1 good=0 time=0.00s
+r=7 h=0 N=14 e=2 D<=2 good=0 time=0.00s
+r=7 h=0 N=14 e=3 D<=3 good=0 time=0.00s
+r=7 h=0 N=14 e=4 D<=4 good=0 time=0.00s
+r=7 h=0 N=14 e=5 D<=5 good=0 time=0.00s
+r=7 h=0 N=14 e=6 D<=6 good=0 time=0.00s
+r=7 h=0 N=14 e=7 D<=7 good=24 time=0.00s
+RESULT r=7 h=0 m=7 ex=84 (averaging bound 0)
+r=7 h=1 N=15 e=8 D<=1 good=0 time=s
+r=7 h=1 N=15 e=9 D<=2 good=1 time=0.00s
+RESULT r=7 h=1 m=9 ex=96 (averaging bound 9)
+r=7 h=2 N=16 e=10 D<=1 good=0 time=s
+r=7 h=2 N=16 e=11 D<=2 good=0 time=0.00s
+r=7 h=2 N=16 e=12 D<=3 good=0 time=0.00s
+r=7 h=2 N=16 e=13 D<=4 good=0 time=0.00s
+r=7 h=2 N=16 e=14 D<=5 good=112 time=0.02s
+RESULT r=7 h=2 m=14 ex=106 (averaging bound 11)
+r=7 h=3 N=17 e=15 D<=1 good=0 time=s
+r=7 h=3 N=17 e=16 D<=2 good=0 time=0.00s
+r=7 h=3 N=17 e=17 D<=3 good=0 time=0.02s
+r=7 h=3 N=17 e=18 D<=4 good=645 time=0.24s
+RESULT r=7 h=3 m=18 ex=118 (averaging bound 16)
+r=7 h=4 N=18 e=20 D<=2 good=0 time=s
+r=7 h=4 N=18 e=21 D<=3 good=18 time=0.14s
+RESULT r=7 h=4 m=21 ex=132 (averaging bound 21)
+r=8 h=0 N=16 e=0 D<=0 good=0 time=0.00s
+r=8 h=0 N=16 e=1 D<=1 good=0 time=0.00s
+r=8 h=0 N=16 e=2 D<=2 good=0 time=0.00s
+r=8 h=0 N=16 e=3 D<=3 good=0 time=0.00s
+r=8 h=0 N=16 e=4 D<=4 good=0 time=0.00s
+r=8 h=0 N=16 e=5 D<=5 good=0 time=0.00s
+r=8 h=0 N=16 e=6 D<=6 good=0 time=0.00s
+r=8 h=0 N=16 e=7 D<=7 good=0 time=0.00s
+r=8 h=0 N=16 e=8 D<=8 good=47 time=0.01s
+RESULT r=8 h=0 m=8 ex=112 (averaging bound 0)
+r=8 h=1 N=17 e=9 D<=1 good=0 time=s
+r=8 h=1 N=17 e=10 D<=2 good=1 time=0.00s
+RESULT r=8 h=1 m=10 ex=126 (averaging bound 10)
+r=8 h=2 N=18 e=11 D<=1 good=0 time=s
+r=8 h=2 N=18 e=12 D<=2 good=0 time=0.00s
+r=8 h=2 N=18 e=13 D<=3 good=0 time=0.00s
+r=8 h=2 N=18 e=14 D<=4 good=0 time=0.01s
+r=8 h=2 N=18 e=15 D<=5 good=69 time=0.06s
+RESULT r=8 h=2 m=15 ex=138 (averaging bound 12)
+r=8 h=3 N=19 e=16 D<=1 good=0 time=s
+r=8 h=3 N=19 e=17 D<=2 good=0 time=0.00s
+r=8 h=3 N=19 e=18 D<=3 good=0 time=0.04s
+r=8 h=3 N=19 e=19 D<=4 good=217 time=0.54s
+RESULT r=8 h=3 m=19 ex=152 (averaging bound 17)
+r=8 h=4 N=20 e=21 D<=2 good=0 time=s
+r=8 h=4 N=20 e=22 D<=3 good=0 time=0.34s
+r=8 h=4 N=20 e=23 D<=4 good=743 time=5.87s
+RESULT r=8 h=4 m=23 ex=167 (averaging bound 22)
+r=9 h=0 N=18 e=0 D<=0 good=0 time=0.00s
+r=9 h=0 N=18 e=1 D<=1 good=0 time=0.00s
+r=9 h=0 N=18 e=2 D<=2 good=0 time=0.00s
+r=9 h=0 N=18 e=3 D<=3 good=0 time=0.00s
+r=9 h=0 N=18 e=4 D<=4 good=0 time=0.00s
+r=9 h=0 N=18 e=5 D<=5 good=0 time=0.00s
+r=9 h=0 N=18 e=6 D<=6 good=0 time=0.01s
+r=9 h=0 N=18 e=7 D<=7 good=0 time=0.01s
+r=9 h=0 N=18 e=8 D<=8 good=0 time=0.02s
+r=9 h=0 N=18 e=9 D<=9 good=107 time=0.03s
+RESULT r=9 h=0 m=9 ex=144 (averaging bound 0)
+r=9 h=1 N=19 e=10 D<=1 good=0 time=s
+r=9 h=1 N=19 e=11 D<=2 good=1 time=0.00s
+RESULT r=9 h=1 m=11 ex=160 (averaging bound 11)
+r=9 h=2 N=20 e=12 D<=1 good=0 time=s
+r=9 h=2 N=20 e=13 D<=2 good=0 time=0.00s
+r=9 h=2 N=20 e=14 D<=3 good=0 time=0.01s
+r=9 h=2 N=20 e=15 D<=4 good=0 time=0.04s
+r=9 h=2 N=20 e=16 D<=5 good=47 time=0.18s
+RESULT r=9 h=2 m=16 ex=174 (averaging bound 13)
+r=9 h=3 N=21 e=17 D<=1 good=0 time=s
+r=9 h=3 N=21 e=18 D<=2 good=0 time=0.00s
+r=9 h=3 N=21 e=19 D<=3 good=0 time=0.11s
+r=9 h=3 N=21 e=20 D<=4 good=70 time=1.39s
+RESULT r=9 h=3 m=20 ex=190 (averaging bound 18)
+r=9 h=4 N=22 e=21 D<=1 good=0 time=s
+r=9 h=4 N=22 e=22 D<=2 good=0 time=0.01s
+r=9 h=4 N=22 e=23 D<=3 good=0 time=0.97s
+r=9 h=4 N=22 e=24 D<=4 good=290 time=12.61s
+RESULT r=9 h=4 m=24 ex=207 (averaging bound 22)

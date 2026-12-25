@@ -1,0 +1,48 @@
+claim (6,4,19) input A_r6_h3_e16.D3.g6
+ext714 r=6 d=3: input graphs 5, candidates 2275, K_{r,r}-free complements 0
+found: 0
+claim (8,4,22) input A_r8_h3_e19.D3.g6
+ext714 r=8 d=3: input graphs 182, candidates 176358, K_{r,r}-free complements 0
+found: 0
+claim (9,4,23) input A_r9_h3_e20.D3.g6
+ext714 r=9 d=3: input graphs 68, candidates 90440, K_{r,r}-free complements 0
+found: 0
+claim (10,4,24) input A_r10_h3_e22.D3.g6
+ext714 r=10 d=2: input graphs 13828, candidates 3498484, K_{r,r}-free complements 0
+found: 0
+claim (11,4,26)Delta=2 input A_r11_h3_e24.D2.g6
+ext714 r=11 d=2: input graphs 0, candidates 0, K_{r,r}-free complements 0
+found: 0
+claim (6,5,23) input A_r6_h4_e20.D3.g6
+ext714 r=6 d=3: input graphs 17, candidates 9520, K_{r,r}-free complements 0
+found: 0
+claim (6,6,28) input A_r6_n17_e24.full.D4.g6
+ext714 r=6 d=4: input graphs 10, candidates 23800, K_{r,r}-free complements 0
+found: 0
+claim (7,6,29)Delta=3 input L_r7_h5_e26.D3.g6
+ext714 r=7 d=3: input graphs 132, candidates 127908, K_{r,r}-free complements 0
+found: 0
+claim (7,6,29)Delta=4 input L_r7_h5_e25.D4.g6
+ext714 r=7 d=4: input graphs 12, candidates 46512, K_{r,r}-free complements 0
+found: 0
+claim (7,6,29)Delta=5 input A_r7_h5_e24.D3.g6
+ext714 r=7 d=5: input graphs 1, candidates 11628, K_{r,r}-free complements 0
+found: 0
+claim (5,6,27)Delta=4 input L_r5_h5_e23.D4.g6
+ext714 r=5 d=4: input graphs 49, candidates 66885, K_{r,r}-free complements 0
+found: 0
+claim (5,6,27)Delta=5 input L_r5_h5_e22.D4.g6
+ext714 r=5 d=5: input graphs 4, candidates 12012, K_{r,r}-free complements 0
+found: 0
+claim (5,6,27)Delta=6 input A_r5_h5_e21.D3.g6
+ext714 r=5 d=6: input graphs 1, candidates 5005, K_{r,r}-free complements 0
+found: 0
+claim (5,7,32) input A_r5_h6_e28.D7.g6
+ext714 r=5 d=4: input graphs 6, candidates 10920, K_{r,r}-free complements 0
+found: 0
+ext714 r=6 d=3: input graphs 309, candidates 140595, K_{r,r}-free complements 128
+ext714 r=6 d=4: input graphs 5, candidates 6825, K_{r,r}-free complements 21
+C reproduces the 22 extremal graphs of (6,4)
+claim (12,4,27)Delta=3 input A_r12_h3_e24.D3.g6
+ext714 r=12 d=3: input graphs 2209, candidates 6461325, K_{r,r}-free complements 0
+claim (12,4,27)Delta=2: L_r12_h3_e25.D2.g6 is empty (0 graphs)

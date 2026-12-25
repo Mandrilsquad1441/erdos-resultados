@@ -1,0 +1,1 @@
+r=11 h=4 n=26 E=26 joined=0 leaves=111375456
