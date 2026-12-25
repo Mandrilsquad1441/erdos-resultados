@@ -1,0 +1,5 @@
+config16.txt n= 16 R= [3, 4, 14, 15, 13, 11, 12, 9, 9, 6, 7, 10, 9, 5, 8, 8] distinct= 13 spectrum= [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] min gap between distinct d^2 at a point=0.268
+config17.txt n= 17 R= [8, 11, 11, 12, 6, 10, 14, 13, 10, 5, 4, 11, 16, 15, 12, 7, 9] distinct= 13 spectrum= [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16] min gap between distinct d^2 at a point=0.072
+config18.txt n= 18 R= [11, 4, 17, 6, 14, 8, 11, 13, 16, 10, 14, 12, 5, 7, 9, 8, 15, 9] distinct= 14 spectrum= [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17] min gap between distinct d^2 at a point=0.268
+config19.txt n= 19 R= [14, 14, 5, 11, 11, 6, 10, 9, 12, 13, 13, 17, 16, 4, 15, 7, 10, 18, 8] distinct= 15 spectrum= [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18] min gap between distinct d^2 at a point=0.072
+config20.txt n= 20 R= [11, 8, 18, 7, 9, 19, 10, 14, 15, 4, 13, 5, 17, 14, 6, 11, 12, 16, 10, 14] distinct= 16 spectrum= [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] min gap between distinct d^2 at a point=0.268

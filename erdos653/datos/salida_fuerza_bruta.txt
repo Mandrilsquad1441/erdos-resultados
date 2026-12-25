@@ -1,0 +1,6 @@
+universo: 55 puntos, 45 clases de distancia
+n=3: 26235 subconjuntos, maximo de valores distintos de R = 2, violaciones del lema A = 0
+n=4: 341055 subconjuntos, maximo de valores distintos de R = 3, violaciones del lema A = 0
+n=5: 3478761 subconjuntos, maximo de valores distintos de R = 4, violaciones del lema A = 0
+n=6: 28989675 subconjuntos, maximo de valores distintos de R = 4, violaciones del lema A = 0
+n=7: 202927725 subconjuntos, maximo de valores distintos de R = 5, violaciones del lema A = 0

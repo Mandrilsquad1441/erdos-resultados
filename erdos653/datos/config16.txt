@@ -1,0 +1,18 @@
+# 16 puntos de Z[zeta], zeta = exp(i*pi/6). Cada fila "a b c d" es el punto a + b*zeta + c*zeta^2 + d*zeta^3,
+# es decir (x, y) = (a + b*sqrt(3)/2 + c/2, b/2 + c*sqrt(3)/2 + d).
+0 0 0 0
+1 0 0 0
+0 -1 1 2
+1 -1 -2 0
+1 -1 -1 -1
+1 0 1 1
+-1 -1 0 0
+-1 -1 1 1
+0 -1 -1 0
+0 0 1 1
+1 0 -1 -1
+1 1 0 -1
+1 1 0 0
+0 -1 0 1
+0 0 1 0
+1 0 -1 0

@@ -1,0 +1,39 @@
+Busquedas con busca_celdas.c (p = origen, q con 0 <= arg q <= pi/m; ver cuerpo_envio.md, seccion 5).
+Ninguna es un certificado de inexistencia: solo recorren puntos del universo indicado.
+universo = genera_universo.py m B Rmax  (coeficientes en [-B,B], |z| <= Rmax)
+
+n=17, objetivo 14 valores
+  m=12 B=2 Rmax=3.2 ( 439 puntos)  estructura (3,4): 337860 estructuras, 88082413 subconjuntos, maximo 13
+  m=12 B=2 Rmax=6   ( 619 puntos)  estructura (3,4): 531677 estructuras, 114543304 subconjuntos, maximo 13
+  m=12 B=2 Rmax=6   ( 619 puntos)  estructura (2,4): 351 estructuras, 4851 subconjuntos, maximo 9
+  m=12 B=3 Rmax=5   (1889 puntos)  estructura (3,4): 7826897 estructuras, 1147742791 subconjuntos, maximo 13
+  m=12 B=3 Rmax=5   (1889 puntos)  estructura (2,4): 2334 estructuras, 32844 subconjuntos, maximo 9
+  m=8  B=3 Rmax=7   (2345 puntos)  estructura (3,4): 4005142 estructuras, 530370697 subconjuntos, maximo 12
+  m=8  B=3 Rmax=7   (2345 puntos)  estructura (2,4): 1483 estructuras, 22483 subconjuntos, maximo 8
+  m=10 B=2 Rmax=5   ( 607 puntos)  estructura (3,4): 76118 estructuras, 5379856 subconjuntos, maximo 12
+  m=10 B=2 Rmax=5   ( 607 puntos)  estructura (2,4): 29 estructuras, 344 subconjuntos, maximo 10
+
+n=18..25, objetivo n-3, m=12 B=2 Rmax=6 (619 puntos), estructura (3,4): maximo encontrado
+  n=18: 13   n=19: 13   n=20: 13   n=21: 13   n=22: 13   n=23: 13   n=24: 12   n=25: 10
+
+n=16, objetivo 13, m=12 B=2 Rmax=3.2 (439 puntos), estructura (3,4): 1572528 estructuras, 255439361 subconjuntos,
+  16 soluciones (fichero soluciones16_universo_pequeno.txt).
+
+Extension con celdas reales (extiende_celdas_reales.py, coma flotante, tolerancia 1e-7):
+  las 16 soluciones de n=16 mas 1 celda real libre: maximo 13 valores con 17 puntos
+  268 conjuntos de 15 puntos con 12 valores mas 2 celdas reales libres: maximo 13 valores con 17 puntos
+
+Recocido (busca_recocido.c, m=12 B=2 Rmax=6), objetivo n-4:
+  n=18: 14 (config18.txt)  n=19: 15 (config19.txt)  n=20: 16 (config20.txt)  n=21: 16 en 150 s (no llega a 17)
+  n=22: 17 y n=24: 18 en 35 s; n=26: 19 y n=27: 20 en 50 s (no llegan a n-4)
+
+Circunferencia libre (busca_circunferencia_libre.c, coma flotante; p=(0,0), q=(1,0); KA radios^2 fijos en p y KB en q,
+uno de los de q es un parametro real t; los radios^2 fijos son 1 y valores de radios19.txt; se evaluan los t en que
+coinciden >= 6 sucesos de equidistancia; para cada t, busqueda local sobre subconjuntos de celdas, 2 reinicios x 1500 pasos).
+Control: con radios {3,4}, n=11, (KA,KB)=(2,3) reencuentra t=(9+-sqrt33)/6 con 9 valores (la configuracion de jceumc);
+con n=16 reencuentra soluciones con 13 valores.
+n=17, objetivo 14:
+  (KA,KB)=(3,4): 29241 combinaciones, 264574 valores de t evaluados, maximo 13
+  (KA,KB)=(4,3): 18411 combinaciones, 176390 valores de t evaluados, maximo 13
+  (KA,KB)=(2,4):  3249 combinaciones,   2447 valores de t evaluados, maximo 10
+  (KA,KB)=(4,2):   969 combinaciones,    699 valores de t evaluados, maximo 10
