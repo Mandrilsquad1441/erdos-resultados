@@ -51,6 +51,7 @@ Author: Juan Beltran.
 | [#475](https://erdosproblemaday.com/problem/475) | [`erdos475/`](erdos475/) | queued | la conjetura de reordenación de Graham es cierta para $p=61$ |
 | [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | queued | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
 | [#539](https://erdosproblemaday.com/problem/539) | [`erdos539/`](erdos539/) | [vgv34j](https://erdosproblemaday.com/submission/vgv34j) | $h(14)=11$ por búsqueda exhaustiva exacta, y los dos tipos de conjuntos de 13 elementos con 10 cocientes |
+| [#568](https://erdosproblemaday.com/problem/568) | [`erdos568/`](erdos568/) | queued | censo de órdenes 6 y 7 y los menores casos en que la hipótesis está probada |
 | [#576](https://erdosproblemaday.com/problem/576) | [`erdos576/`](erdos576/) | [jmc5a4](https://erdosproblemaday.com/submission/jmc5a4) | cotas inferiores explícitas nuevas para $\mathrm{ex}(n;Q_3)$ en 16 valores de $n$ entre 43 y 60 |
 | [#589](https://erdosproblemaday.com/problem/589) | [`erdos589/`](erdos589/) | queued | $g(n)\ge g(\lfloor (n-1)/2\rfloor)+2$; por tanto $g(29)\ge 9$ y $g(41)\ge 10$ |
 | [#596](https://erdosproblemaday.com/problem/596) | [`erdos596/`](erdos596/) | queued | Erdős #596, par $(C_4,P_4)$: testigos explícitos para cualquier número de colores, orden $\Theta(r^2)$, y $17\le N_3\le 19$ |

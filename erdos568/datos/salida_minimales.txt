@@ -1,0 +1,31 @@
+certificados con algun G-e no certificado (debe ser 0): 0
+MINIMAL n=5 D]w e=7 tw=3 K4*⊂ aristas=02 12 03 13 04 14 24
+MINIMAL n=6 EElw e=9 tw<=2 K4*⊄ aristas=03 13 04 24 34 15 25 35 45
+MINIMAL n=6 EFz_ e=9 tw=3 K4*⊄ aristas=03 13 23 04 14 24 05 15 25
+MINIMAL n=6 EQzO e=8 tw<=2 K4*⊄ aristas=02 13 04 14 24 05 15 35
+MINIMAL n=6 EUZo e=9 tw=3 K4*⊄ aristas=02 03 13 14 24 05 15 25 35
+MINIMAL n=7 F?rv_ e=10 tw=3 K4*⊄ aristas=04 14 05 15 25 35 06 16 26 36
+MINIMAL n=7 F?q~_ e=10 tw=3 K4*⊄ aristas=04 14 05 25 35 45 06 16 26 36
+MINIMAL n=7 F?zV_ e=10 tw=3 K4*⊄ aristas=04 14 24 05 15 35 06 16 26 36
+MINIMAL n=7 F?zTo e=10 tw=3 K4*⊄ aristas=04 14 24 05 15 35 06 26 36 46
+MINIMAL n=7 F?zPw e=10 tw<=2 K4*⊄ aristas=04 14 24 05 15 35 26 36 46 56
+MINIMAL n=7 FCrf_ e=10 tw=3 K4*⊄ aristas=03 04 14 05 15 25 06 16 26 36
+MINIMAL n=7 FCrdo e=10 tw=3 K4*⊄ aristas=03 04 14 05 15 25 06 26 36 46
+MINIMAL n=7 FCrbo e=10 tw=3 K4*⊄ aristas=03 04 14 05 15 25 16 26 36 46
+MINIMAL n=7 FCpv_ e=10 tw=3 K4*⊄ aristas=03 04 14 15 25 35 06 16 26 36
+MINIMAL n=7 FCpvO e=10 tw=3 K4*⊄ aristas=03 04 14 15 25 35 06 16 26 46
+MINIMAL n=7 FCprg e=10 tw=3 K4*⊄ aristas=03 04 14 15 25 35 16 26 36 56
+MINIMAL n=7 FCqn_ e=10 tw=3 K4*⊄ aristas=03 04 14 05 25 45 06 16 26 36
+MINIMAL n=7 FCZco e=9 tw<=2 K4*⊄ aristas=03 14 24 05 15 25 06 36 46
+MINIMAL n=7 FCZV? e=9 tw<=2 K4*⊄ aristas=03 14 24 05 15 35 06 16 26
+MINIMAL n=7 FCZTO e=9 tw<=2 K4*⊄ aristas=03 14 24 05 15 35 06 26 46
+MINIMAL n=7 FCZJo e=10 tw=3 K4*⊄ aristas=03 14 24 05 15 45 16 26 36 46
+MINIMAL n=7 FCZHw e=10 tw<=2 K4*⊄ aristas=03 14 24 05 15 45 26 36 46 56
+MINIMAL n=7 FCxv? e=10 tw=3 K4*⊄ aristas=03 04 14 24 15 25 35 06 16 26
+MINIMAL n=7 FEhf_ e=10 tw=3 K4*⊄ aristas=03 13 04 24 15 25 06 16 26 36
+MINIMAL n=7 FEheo e=10 tw=3 K4*⊄ aristas=03 13 04 24 15 25 06 16 36 46
+MINIMAL n=7 FEhbo e=10 tw=3 K4*⊄ aristas=03 13 04 24 15 25 16 26 36 46
+n=5: 2-conexos no certificados=1, minimales=1, con tw<=2=0, minimales con tw<=2=0, que no contienen K4*=0
+n=6: 2-conexos no certificados=11, minimales=4, con tw<=2=3, minimales con tw<=2=2, que no contienen K4*=6
+n=7: 2-conexos no certificados=105, minimales=21, con tw<=2=18, minimales con tw<=2=5, que no contienen K4*=61
+TW2: EElw EQzO EQzW F?qzw F?zPw FCRvO FCRvW FCZco FCZeg FCZV? FCZTO FCZVO FCZVW FCZLo FCZLg FCZHw FCZLw FCY^O FCY^G FCY^W FQjVG

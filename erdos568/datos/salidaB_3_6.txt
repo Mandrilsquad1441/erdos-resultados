@@ -1,0 +1,14 @@
+n=3 etiquetados: con=4 eleg=4 open=0 open2c=0 open2c_tw2=0
+n=4 etiquetados: con=38 eleg=37 open=0 open2c=0 open2c_tw2=0
+n=5 etiquetados: con=728 eleg=652 open=30 open2c=30 open2c_tw2=0
+FIRMA 7 23333 2 0 30
+n=6 etiquetados: con=26704 eleg=19816 open=3700 open2c=2800 open2c_tw2=660
+FIRMA 8 223333 2 1 180
+FIRMA 9 222444 4 1 120
+FIRMA 9 223344 2 0 90
+FIRMA 9 223344 3 0 900
+FIRMA 9 223344 4 1 360
+FIRMA 9 233334 2 0 360
+FIRMA 9 233334 3 0 720
+FIRMA 9 333333 0 0 10
+FIRMA 9 333333 2 0 60
