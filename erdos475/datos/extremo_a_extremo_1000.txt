@@ -1,0 +1,5 @@
+fallback: |A|=3 |B|=31 B==N1: True
+fallback: |A|=4 |B|=31 B==N1: True
+fallback: |A|=5 |B|=31 B==N1: True
+tests=1030 invalid=0 search_failures=0 fallbacks=3
+done

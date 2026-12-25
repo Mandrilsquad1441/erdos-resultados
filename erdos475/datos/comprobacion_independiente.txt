@@ -1,0 +1,31 @@
+== lema finito: familias completas (comprobacion_independiente_lema.c, 24 trozos; agregado con comprobacion_independiente_agregado.py)
+family sizes {'A': 17602410, 'B': 35205289}
+A sets by number of partitions with a path: {3: 247, 4: 3370, 5: 17598793}
+B sets by number of partitions with a path: {2: 1, 3: 178, 4: 3358, 5: 35201752}
+violating key pairs (patternA, patternB): [(7, 24)]
+pair (7, 24) #A sets 40 sizes Counter({5: 16, 6: 11, 4: 8, 3: 3, 7: 2}) #B sets 1 B sizes [31]
+distinct A sets in violations: 40  distinct B sets: 1  B == N1: [True]
+A sets containing -1 (=60): 10
+
+== excepciones
+exceptional sets: theirs 40 mine 40 identical True | containing -1: 10
+direct orderings 30 valid 30
+B* walk in W_3: valid True
+B* walk in W_4: valid True
+ordering of F_61^* valid: True
+
+== capas densas (comprobacion_independiente_capas.c)
+k=1 part 0/1: orbits 1 (all parts), orbit size sum 60, failures 0, max restarts 9
+k=2 part 0/1: orbits 30 (all parts), orbit size sum 1770, failures 0, max restarts 24
+k=3 part 0/1: orbits 571 (all parts), orbit size sum 34220, failures 0, max restarts 33
+k=4 part 0/1: orbits 8135 (all parts), orbit size sum 487635, failures 0, max restarts 36
+k=5 part 0/1: orbits 91026 (all parts), orbit size sum 5461512, failures 0, max restarts 33
+k=6 part 6/8: orbits 834472 (all parts), orbit size sum 50063860, failures 0, max restarts 29
+k=6 part 4/8: orbits 834472 (all parts), orbit size sum 50063860, failures 0, max restarts 32
+k=6 part 1/8: orbits 834472 (all parts), orbit size sum 50063860, failures 0, max restarts 29
+k=6 part 0/8: orbits 834472 (all parts), orbit size sum 50063860, failures 0, max restarts 29
+k=6 part 2/8: orbits 834472 (all parts), orbit size sum 50063860, failures 0, max restarts 34
+k=6 part 3/8: orbits 834472 (all parts), orbit size sum 50063860, failures 0, max restarts 28
+k=6 part 5/8: orbits 834472 (all parts), orbit size sum 50063860, failures 0, max restarts 31
+k=6 part 7/8: orbits 834472 (all parts), orbit size sum 50063860, failures 0, max restarts 31
+elapsed 513 s
