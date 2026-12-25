@@ -28,6 +28,7 @@ Author: Juan Beltran.
 | [#162](https://erdosproblemaday.com/problem/162) | [`erdos162/`](erdos162/) | queued | $F(n,\alpha)\ge 1+\big\lfloor(\lfloor\log_2 n\rfloor+1)/\gamma(\alpha)\big\rfloor$ con $\gamma(\alpha)=1-\sqrt\alpha+\sqrt{1-\alpha}$, con un lema de cadenas que es óptimo |
 | [#236](https://erdosproblemaday.com/problem/236) | [`erdos236/`](erdos236/) | [bjmgbf](https://erdosproblemaday.com/submission/bjmgbf) | $f(n)$ para todo $n\le10^{12}$: máximo 25, y los menores $n$ con $f(n)=23,24,25$ |
 | [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | queued | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
+| [#256](https://erdosproblemaday.com/problem/256) | [`erdos256/`](erdos256/) | queued | el valor exacto de $f(6)$ y su único minimizador |
 | [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
 | [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | queued | valores exactos de $f(N)$ para $76\le N\le 100$ |
@@ -101,6 +102,7 @@ Author: Juan Beltran.
 | [#1108](https://erdosproblemaday.com/problem/1108) | [`erdos1108/`](erdos1108/) | queued | Erdős #1108 (ii): los números potentes que son suma de factoriales distintos, búsqueda exhaustiva hasta $33!$ |
 | [#1109](https://erdosproblemaday.com/problem/1109) | [`erdos1109/`](erdos1109/) | [qtekna](https://erdosproblemaday.com/submission/qtekna) | valores exactos $a(68)=3311$, $a(69)=3335$, $a(70)=3359$, $a(71)=3543$ y $a(72)=3623$ de OEIS A392165 |
 | [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | [zte5xf](https://erdosproblemaday.com/submission/zte5xf) | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
+| [#1157](https://erdosproblemaday.com/problem/1157) | [`erdos1157/`](erdos1157/) | queued | valores exactos que cierran los siete intervalos abiertos de la tabla 4-uniforme pública, y valores nuevos más allá |
 | [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | [m27szd](https://erdosproblemaday.com/submission/m27szd) | cotas inferiores nuevas para $f_3(n;7,4)$: $M(29)\ge54$ y $M(30)\ge58$ |
 | [#1186](https://erdosproblemaday.com/problem/1186) | [`erdos1186/`](erdos1186/) | [9bwr56](https://erdosproblemaday.com/submission/9bwr56) | $A(n;4)$ exacto hasta $n=64$ (nuevos: $n=44,45,46$ y $50\le n\le64$), mínimo de progresiones aritméticas monocromáticas de 4 términos |
 | [#1191](https://erdosproblemaday.com/problem/1191) | [`erdos1191/`](erdos1191/) | [hsaqfx](https://erdosproblemaday.com/submission/hsaqfx) | valores exactos $\rho_{30},\rho_{31},\rho_{32}$ del perfil cuadrático de reglas de Golomb (y confirmación independiente de $\rho_{28},\rho_{29}$) |
