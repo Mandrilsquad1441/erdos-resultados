@@ -1,0 +1,21 @@
+all 512 class colourings satisfy P_S(m) >= m^2+1 for every integer m >= 2
+colourings with P_S(m) = m^2+1 identically: 10
+  side 1: ['A1p', 'A2', 'A4p', 'a4', 'x']
+  side 1: ['A1p', 'a1', 'A4p', 'a4']
+  side 1: ['A1p', 'a1', 'A3', 'A4p', 'x']
+  side 1: ['A1p', 'a1', 'A3', 'A4p', 'a4']
+  side 1: ['A1p', 'a1', 'A2', 'A4p', 'a4']
+class-colouring minimum equals m^2+1 for m = 2..40
+G_m m=2 n=12 edges=25 triangle-free=yes D2=5 optimal_colourings(up to swap)=11  m^2+1=5
+C5-blowup m=2 n=12 edges=28 triangle-free=yes D2=4 optimal_colourings(up to swap)=1  m^2+1=5
+G_m m=3 n=17 edges=52 triangle-free=yes D2=10 optimal_colourings(up to swap)=17  m^2+1=10
+C5-blowup m=3 n=17 edges=57 triangle-free=yes D2=9 optimal_colourings(up to swap)=1  m^2+1=10
+G_m m=4 n=22 edges=89 triangle-free=yes D2=17 optimal_colourings(up to swap)=33  m^2+1=17
+C5-blowup m=4 n=22 edges=96 triangle-free=yes D2=16 optimal_colourings(up to swap)=1  m^2+1=17
+G_m m=5 n=27 edges=136 triangle-free=yes D2=26 optimal_colourings(up to swap)=65  m^2+1=26
+C5-blowup m=5 n=27 edges=145 triangle-free=yes D2=25 optimal_colourings(up to swap)=1  m^2+1=26
+G_m m=6 n=32 edges=193 triangle-free=yes D2=37 optimal_colourings(up to swap)=129  m^2+1=37
+C5-blowup m=6 n=32 edges=204 triangle-free=yes D2=36 optimal_colourings(up to swap)=1  m^2+1=37
+G_m m=7 n=37 edges=260 triangle-free=yes D2=50 optimal_colourings(up to swap)=257  m^2+1=50
+m=2 n=12 edges=25 D2=5 m^2+1=5
+m=3 n=17 edges=52 D2=10 m^2+1=10

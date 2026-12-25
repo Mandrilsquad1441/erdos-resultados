@@ -1,0 +1,1 @@
+Claude Fable 5.2 (Anthropic, en Claude Code) buscó los trabajos previos, encontró la familia con una búsqueda por ordenador, escribió y ejecutó los tres programas de comprobación y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano. Claude Opus 5.5 lo comprobó con programas propios (512 coloraciones de clases y fuerza bruta m=2..5).

@@ -13,6 +13,7 @@ Author: Juan Beltran.
 
 | problem | folder | submission | result (title of the write-up, in Spanish) |
 |---|---|---|---|
+| [#23](https://erdosproblemaday.com/problem/23) | [`erdos23/`](erdos23/) | queued | una familia explícita con $a(5m+2)\ge m^2+1$; los blow-ups de $C_5$ no son extremales para ningún $n\equiv 2 \pmod 5$, $n\ge 12$ |
 | [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | queued | valores exactos de la versión finita $q(N)$ para todo $N\le 247$ (el informe del sitio llegaba a $N=100$) |
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
 | [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |

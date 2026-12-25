@@ -1,0 +1,10 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos23
+https://erdosproblemaday.com/problem/23
+https://oeis.org/A389646
+https://oeis.org/A387954
+https://arxiv.org/abs/2103.14179
+https://arxiv.org/abs/2606.28041
+https://github.com/cxh1145147/Erdos23-Cert
+https://github.com/khanukov/erdos23
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/extremal_graph_theory/E0023/_index.md
+https://groups.google.com/g/seqfan/c/IVRAZqHGs3A
