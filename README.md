@@ -32,6 +32,7 @@ Author: Juan Beltran.
 | [#386](https://erdosproblemaday.com/problem/386) | [`erdos386/`](erdos386/) | [qvasut](https://erdosproblemaday.com/submission/qvasut) | ninguna solución nueva con $3\le k\le 32$ y $n\le 10^{10}$ |
 | [#417](https://erdosproblemaday.com/problem/417) | [`erdos417/`](erdos417/) | [wbnzj7](https://erdosproblemaday.com/submission/wbnzj7) | $V'(x)$ exacto hasta $10^{10}$ y extremos exactos de $V(x)/V'(x)$ en cada década hasta $10^{10}$ |
 | [#423](https://erdosproblemaday.com/problem/423) | [`erdos423/`](erdos423/) | queued | los enteros omitidos por la sucesión de Hofstadter, lista exacta de $2^{42}$ a $2^{44}$ |
+| [#425](https://erdosproblemaday.com/problem/425) | [`erdos425/`](erdos425/) | queued | $F_3(n)$ exacto para $98\le n\le 120$ y $F_4(n)$ exacto para $90\le n\le 109$ |
 | [#428](https://erdosproblemaday.com/problem/428) | [`erdos428/`](erdos428/) | queued | el cociente de dos testigos $R(H)$ del informe, exacto hasta $H=10^7$, y una cota inferior $R(H)\ge(e^\gamma-o(1))\log\log H/\log H$ |
 | [#454](https://erdosproblemaday.com/problem/454) | [`erdos454/`](erdos454/) | [f7m54h](https://erdosproblemaday.com/submission/f7m54h) | récords exactos de $M_n=f(n)-2p_n$ para todo $n\le 2\cdot10^{10}$ (tres récords nuevos: 298, 314 y 388) |
 | [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |

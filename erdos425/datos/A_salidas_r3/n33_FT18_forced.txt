@@ -1,0 +1,6 @@
+n=33 r=3 FT=18 forced=1 s=5 |S|=19 medium=3 large=5 VT=10 nR=5 patternForced p=11 c=3
+trie nodes=25 maxval=3
+SOS done t=0.0s
+RD: 9 8 8 8 7 7 7 7 6 6 6 6 5 5 5 4 3 2 1 0  t=0.0s
+NONE n=33 r=3 FT=18 forced=1 split=0/1: no r-good set of size 18
+stats nodes=3291 cands=1 exnodes=4 okcalls=38935 t=0.0s

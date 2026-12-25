@@ -1,0 +1,4 @@
+pfirst n=100 r=3 FT=38: s=10 core=46 medium=11 large=10 need V>=17 coremax=13
+core enumeration: 327737722 free cores, bits=27 (sos 27), KB=2, t=173.4s
+NONE: no set of size 38 (split 0/1)
+stats patternnodes=149604 corenodes=103174905 t=254.1s

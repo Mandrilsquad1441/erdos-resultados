@@ -1,0 +1,6 @@
+n=68 r=3 FT=29 forced=1 s=8 |S|=36 medium=7 large=8 VT=14 nR=11 patternForced p=17 c=4
+trie nodes=644 maxval=5
+SOS done t=0.0s
+RD: 12 11 11 11 11 11 11 10 10 10 10 10 10 10 9 9 9 9 8 8 8 8 8 7 7 7 7 7 6 6 5 5 4 3 2 1 0  t=0.0s
+FOUND n=68 r=3 size=29 defcheck=OK set: 1 5 7 21 23 25 26 29 31 37 38 40 41 43 44 47 49 51 53 54 55 57 59 61 63 64 65 67 68
+stats nodes=50934 cands=479 exnodes=3443 okcalls=833483 t=0.1s

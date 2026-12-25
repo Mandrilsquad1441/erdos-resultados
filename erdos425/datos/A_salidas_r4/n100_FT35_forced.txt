@@ -1,0 +1,6 @@
+n=100 r=4 FT=35 forced=1 s=10 |S|=46 medium=11 large=10 VT=14 nR=27 coreForced
+trie nodes=108389 maxval=8
+SOS done t=3.2s
+RD: 11 11 11 11 11 10 10 10 10 10 10 10 10 10 10 10 9 9 9 9 9 9 9 8 8 8 8 8 8 8 8 8 7 7 7 7 7 6 6 5 5 4 3 2 1 0  t=7.6s
+NONE n=100 r=4 FT=35 forced=1 split=0/1: no r-good set of size 35
+stats nodes=10142529 cands=449608 exnodes=29235336 okcalls=457624153 t=128.0s

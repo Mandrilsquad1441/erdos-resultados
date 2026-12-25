@@ -1,0 +1,6 @@
+n=32 r=3 FT=18 forced=1 s=5 |S|=19 medium=3 large=5 VT=10 nR=5 coreForced
+trie nodes=16 maxval=3
+SOS done t=0.0s
+RD: 8 7 7 6 6 6 6 6 6 6 6 5 5 5 4 3 2 1 0  t=0.0s
+NONE n=32 r=3 FT=18 forced=1 split=0/1: no r-good set of size 18
+stats nodes=1859 cands=0 exnodes=0 okcalls=27144 t=0.0s

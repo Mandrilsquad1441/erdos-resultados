@@ -1,0 +1,6 @@
+n=15 r=3 FT=10 forced=1 s=3 |S|=8 medium=2 large=2 VT=6 nR=3 patternForced p=5 c=3
+trie nodes=6 maxval=2
+SOS done t=0.0s
+RD: 5 5 4 4 4 3 2 1 0  t=0.0s
+NONE n=15 r=3 FT=10 forced=1 split=0/1: no r-good set of size 10
+stats nodes=39 cands=0 exnodes=0 okcalls=299 t=0.0s

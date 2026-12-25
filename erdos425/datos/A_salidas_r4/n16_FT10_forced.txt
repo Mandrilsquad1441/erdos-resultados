@@ -1,0 +1,6 @@
+n=16 r=4 FT=10 forced=1 s=4 |S|=9 medium=2 large=2 VT=6 nR=3 coreForced
+trie nodes=7 maxval=2
+SOS done t=0.0s
+RD: 5 5 4 4 4 3 2 1 0  t=0.0s
+FOUND n=16 r=4 size=10 defcheck=OK set: 1 4 5 7 8 9 11 12 13 16
+stats nodes=6 cands=1 exnodes=1 okcalls=150 t=0.0s

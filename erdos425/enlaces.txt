@@ -1,0 +1,9 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos425
+https://erdosproblemaday.com/problem/425
+https://erdosproblemaday.com/report/425
+https://erdosproblemaday.com/submission/fq6are
+https://erdosproblemaday.com/submission/q7bsjv
+https://github.com/jartox11/erdos-mining/tree/main/problems/425
+https://doi.org/10.5281/zenodo.25586694
+https://oeis.org/A400464
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/425.lean

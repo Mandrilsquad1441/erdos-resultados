@@ -1,0 +1,5 @@
+pfirst n=60 r=3 FT=27: s=7 core=34 medium=6 large=7 need V>=14 coremax=11
+pattern-only max value 4 -> cores of size < 10 are useless
+core enumeration: 5235039 free cores, bits=9 (sos 9), KB=2, t=1.2s
+NONE: no set of size 27 (split 0/1)
+stats patternnodes=91 corenodes=32520 t=1.2s

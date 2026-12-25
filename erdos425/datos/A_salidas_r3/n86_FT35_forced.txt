@@ -1,0 +1,3 @@
+n=86 r=3 FT=35 forced=1 s=9 |S|=42 medium=10 large=9 VT=16 nR=17 patternForced p=43 c=2
+trie nodes=11707 maxval=-1
+NONE (no valid pattern multiset)

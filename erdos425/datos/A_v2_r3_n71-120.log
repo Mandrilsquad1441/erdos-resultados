@@ -1,0 +1,50 @@
+71 30 prime
+72 30 flat 0.7s stats nodes=481491 cands=347 exnodes=1523 okcalls=14073936 t=0.7s
+73 31 prime
+74 31 flat 0.0s 
+75 31 flat 1.1s stats nodes=986812 cands=215 exnodes=809 okcalls=25394612 t=1.1s
+76 31 flat 2.0s stats nodes=1083320 cands=221 exnodes=817 okcalls=48737163 t=2.0s
+77 31 flat 6.1s stats nodes=3965127 cands=17577 exnodes=54303 okcalls=85827409 t=6.1s
+78 31 flat 5.6s stats nodes=3384233 cands=15408 exnodes=103059 okcalls=75823671 t=5.5s
+79 32 prime
+80 32 flat 1.6s stats nodes=1071798 cands=5541 exnodes=38339 okcalls=25881631 t=1.6s
+81 33 jump 1.7s stats nodes=433928 cands=32582 exnodes=328508 okcalls=45254259 t=1.7s
+82 33 flat 0.0s 
+83 34 prime
+84 34 flat 2.2s stats nodes=1198578 cands=667 exnodes=4798 okcalls=40721335 t=2.2s
+85 34 flat 12.6s stats nodes=7674126 cands=58920 exnodes=628349 okcalls=194059899 t=12.6s
+86 34 flat 0.0s 
+87 34 flat 7.0s stats nodes=2631688 cands=157769 exnodes=1115415 okcalls=132253476 t=7.0s
+88 34 flat 20.2s stats nodes=9532212 cands=239698 exnodes=1116443 okcalls=222803399 t=20.1s
+89 35 prime
+90 35 flat 4.3s stats nodes=1956693 cands=54877 exnodes=491419 okcalls=52970343 t=4.3s
+91 35 flat 28.1s stats nodes=12814944 cands=479582 exnodes=4539743 okcalls=295608519 t=27.7s
+92 35 flat 12.0s stats nodes=3943567 cands=133030 exnodes=1332397 okcalls=172562941 t=11.8s
+93 35 flat 0.1s 
+94 35 flat 0.0s 
+95 36 jump 8.7s stats nodes=1664255 cands=179602 exnodes=4361295 okcalls=165644443 t=8.7s
+96 36 flat 6.3s stats nodes=2766114 cands=24191 exnodes=298725 okcalls=80952430 t=6.2s
+97 37 prime
+98 37 flat 16.9s stats nodes=7236717 cands=128379 exnodes=1689029 okcalls=201924865 t=16.7s
+99 37 flat 65.7s stats nodes=21696397 cands=501983 exnodes=5229239 okcalls=557021147 t=62.2s
+100 37 flat 30.6s stats nodes=8240445 cands=384903 exnodes=8357726 okcalls=211476365 t=27.6s
+101 38 prime
+102 38 flat 100.4s stats nodes=26281065 cands=1420548 exnodes=19477623 okcalls=600531722 t=82.3s
+103 39 prime
+104 39 flat 114.5s stats nodes=32352914 cands=1690366 exnodes=21508799 okcalls=704831542 t=95.8s
+105 39 flat 29.9s stats nodes=6965904 cands=443938 exnodes=10558114 okcalls=207999395 t=26.7s
+106 39 flat 1.9s 
+107 40 prime
+108 40 flat 34.1s stats nodes=10056886 cands=388416 exnodes=7780171 okcalls=271370076 t=32.1s
+109 41 prime
+110 41 flat 251.1s stats nodes=68180328 cands=8701498 exnodes=53336295 okcalls=1409809193 t=205.1s
+111 41 flat 2.1s 
+112 41 flat 88.9s stats nodes=14877043 cands=1719419 exnodes=31376994 okcalls=418566421 t=58.9s
+113 42 prime
+114 42 flat 181.4s stats nodes=24306421 cands=3305177 exnodes=26492527 okcalls=802430143 t=99.0s
+115 43 jump 58.1s stats nodes=2201848 cands=287387 exnodes=6215333 okcalls=592222578 t=27.4s
+116 43 flat 315.2s stats nodes=32612498 cands=3878202 exnodes=47507841 okcalls=949758769 t=137.6s
+117 43 flat 352.8s stats nodes=57679852 cands=2403393 exnodes=17938944 okcalls=1283199665 t=174.3s
+118 43 flat 3.9s 
+119 43 flat 712.7s stats nodes=74461612 cands=8524959 exnodes=249903002 okcalls=1913501901 t=369.5s
+120 43 flat 124.8s stats nodes=11290399 cands=1122251 exnodes=34289361 okcalls=439009216 t=61.2s
