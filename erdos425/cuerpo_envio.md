@@ -89,7 +89,7 @@ Comprobaciones:
 5. `brute.py` coincide con las dos tablas para $n\le30$.
 
 Límites: no hay certificados SAT; las cotas superiores dependen de ejecutar A y B. Los dos los escribió el mismo modelo y comparten los lemas 1-3 y 4(a)-(b) (B usa 4(b) con $k\le2$ o $k\le3$). C y `brute.py` no usan los lemas 1, 3 y 4.
-6. **Tercer programa** (`datos/tercero_salidas.txt`). En los pasos publicados (todos los $n$ compuestos con $12\le n\le97$ para $r=3$ y $12\le n\le89$ para $r=4$) da el mismo resultado que las tablas de fq6are y q7bsjv en los 125 casos. En el rango nuevo da `NONE` en todos los $n$ compuestos de $90\le n\le109$ para $r=4$ y de $98\le n\le118$ para $r=3$, salvo $n=115$, donde encuentra el salto. Junto con $F(n)\le F(n-1)+1$ y los saltos en los primos, esto confirma de forma independiente los 20 valores de $F_4$ y los valores de $F_3$ para $98\le n\le118$. **No** terminó $r=3$, $n=119$ (más de 25 min): $F_3(119)$ y $F_3(120)$ se apoyan solo en A y B.
+6. **Tercer programa** (`datos/tercero_salidas.txt`). En los pasos publicados (todos los $n$ compuestos con $12\le n\le97$ para $r=3$ y $12\le n\le89$ para $r=4$) da el mismo resultado que las tablas de fq6are y q7bsjv en los 125 casos. En el rango nuevo da `NONE` en todos los $n$ compuestos de $90\le n\le109$ para $r=4$ y de $98\le n\le120$ para $r=3$, salvo $n=115$, donde encuentra el salto. Junto con $F(n)\le F(n-1)+1$ y los saltos en los primos, esto confirma de forma independiente los 20 valores de $F_4$ y los 23 valores de $F_3$. El caso más largo, $r=3$, $n=119$, necesitó $1{,}17\cdot10^{10}$ nodos.
 
 ## 6. Qué queda abierto
 
