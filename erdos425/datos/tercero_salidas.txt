@@ -1,0 +1,179 @@
+# Tercer programa (tercero.c): ./tercero n r T  -> FOUND/NONE para un conjunto libre de tamaño T que contiene a n
+# 1) pasos publicados (r=3, n<=97; r=4, n<=89), tope 60 s:
+FLAT :: n=20 r=3 T=13 NONE nodes=269 Dcore=6 Vt=7
+JUMP :: n=16 r=3 T=10 FOUND nodes=7 set: 16 12 9 8 4 1 5 7 11 13
+FLAT :: n=15 r=3 T=10 NONE nodes=80 Dcore=5 Vt=6
+FLAT :: n=18 r=3 T=12 NONE nodes=90 Dcore=6 Vt=7
+FLAT :: n=12 r=3 T=9 NONE nodes=22 Dcore=5 Vt=6
+FLAT :: n=14 r=3 T=10 NONE nodes=2 Dcore=5 Vt=6
+FLAT :: n=21 r=3 T=13 NONE nodes=235 Dcore=6 Vt=7
+FLAT :: n=22 r=3 T=13 NONE nodes=77 Dcore=6 Vt=7
+FLAT :: n=24 r=3 T=14 NONE nodes=301 Dcore=6 Vt=7
+JUMP :: n=25 r=3 T=14 FOUND nodes=9 set: 25 24 20 18 16 10 5 1 7 11 
+FLAT :: n=26 r=3 T=15 NONE nodes=7 Dcore=8 Vt=9
+FLAT :: n=27 r=3 T=15 NONE nodes=3045 Dcore=8 Vt=9
+FLAT :: n=28 r=3 T=15 NONE nodes=6370 Dcore=8 Vt=9
+JUMP :: n=30 r=3 T=16 FOUND nodes=4737 set: 30 21 28 11 22 27 25 16 
+FLAT :: n=34 r=3 T=18 NONE nodes=30 Dcore=9 Vt=10
+FLAT :: n=33 r=3 T=18 NONE nodes=5726 Dcore=9 Vt=10
+FLAT :: n=32 r=3 T=18 NONE nodes=5592 Dcore=9 Vt=10
+FLAT :: n=35 r=3 T=18 NONE nodes=24351 Dcore=9 Vt=10
+FLAT :: n=38 r=3 T=19 NONE nodes=93 Dcore=9 Vt=10
+FLAT :: n=36 r=3 T=18 NONE nodes=21057 Dcore=9 Vt=10
+JUMP :: n=40 r=3 T=19 FOUND nodes=16329 set: 40 14 35 22 33 13 39 36
+FLAT :: n=39 r=3 T=19 NONE nodes=2685 Dcore=9 Vt=10
+FLAT :: n=42 r=3 T=21 NONE nodes=15733 Dcore=9 Vt=11
+FLAT :: n=46 r=3 T=22 NONE nodes=372 Dcore=9 Vt=11
+FLAT :: n=44 r=3 T=22 NONE nodes=45643 Dcore=9 Vt=11
+FLAT :: n=45 r=3 T=22 NONE nodes=40132 Dcore=9 Vt=11
+FLAT :: n=48 r=3 T=23 NONE nodes=50236 Dcore=9 Vt=11
+JUMP :: n=49 r=3 T=23 FOUND nodes=221387 set: 49 22 33 13 39 40 36 3
+FLAT :: n=51 r=3 T=24 NONE nodes=20489 Dcore=11 Vt=13
+FLAT :: n=52 r=3 T=24 NONE nodes=73612 Dcore=11 Vt=13
+FLAT :: n=50 r=3 T=24 NONE nodes=318043 Dcore=11 Vt=13
+FLAT :: n=54 r=3 T=25 NONE nodes=446054 Dcore=11 Vt=13
+FLAT :: n=58 r=3 T=26 NONE nodes=241 Dcore=11 Vt=14
+FLAT :: n=57 r=3 T=26 NONE nodes=45364 Dcore=11 Vt=14
+JUMP :: n=55 r=3 T=25 FOUND nodes=574922 set: 11 55 39 52 34 51 54 4
+FLAT :: n=62 r=3 T=28 NONE nodes=241 Dcore=11 Vt=14
+FLAT :: n=56 r=3 T=26 NONE nodes=591229 Dcore=11 Vt=14
+FLAT :: n=60 r=3 T=27 NONE nodes=371532 Dcore=11 Vt=14
+FLAT :: n=69 r=3 T=30 NONE nodes=80673 Dcore=12 Vt=15
+JUMP :: n=68 r=3 T=29 FOUND nodes=385350 set: 22 55 13 65 51 68 38 5
+FLAT :: n=63 r=3 T=28 NONE nodes=1135998 Dcore=11 Vt=14
+FLAT :: n=65 r=3 T=28 NONE nodes=1676893 Dcore=12 Vt=14
+FLAT :: n=74 r=3 T=32 NONE nodes=951 Dcore=12 Vt=15
+FLAT :: n=64 r=3 T=28 NONE nodes=2747454 Dcore=12 Vt=14
+FLAT :: n=70 r=3 T=30 NONE nodes=2129677 Dcore=12 Vt=15
+FLAT :: n=76 r=3 T=32 NONE nodes=671547 Dcore=12 Vt=15
+FLAT :: n=72 r=3 T=31 NONE nodes=2699134 Dcore=12 Vt=15
+FLAT :: n=66 r=3 T=28 NONE nodes=6444329 Dcore=12 Vt=14
+FLAT :: n=75 r=3 T=32 NONE nodes=5738245 Dcore=12 Vt=15
+FLAT :: n=82 r=3 T=34 NONE nodes=6342 Dcore=12 Vt=16
+FLAT :: n=78 r=3 T=32 NONE nodes=18876986 Dcore=12 Vt=15
+FLAT :: n=84 r=3 T=35 NONE nodes=11364998 Dcore=12 Vt=16
+FLAT :: n=80 r=3 T=33 NONE nodes=20232530 Dcore=12 Vt=15
+FLAT :: n=86 r=3 T=35 NONE nodes=11707 Dcore=12 Vt=16
+FLAT :: n=87 r=3 T=35 NONE nodes=709408 Dcore=12 Vt=16
+FLAT :: n=77 r=3 T=32 NONE nodes=32387843 Dcore=12 Vt=15
+JUMP :: n=81 r=3 T=33 FOUND nodes=52453328 set: 81 33 77 39 65 51 68
+FLAT :: n=92 r=3 T=36 NONE nodes=14121502 Dcore=12 Vt=16
+FLAT :: n=93 r=3 T=36 NONE nodes=44765 Dcore=12 Vt=16
+FLAT :: n=94 r=3 T=36 NONE nodes=44765 Dcore=12 Vt=16
+FLAT :: n=85 r=3 T=35 NONE nodes=58452879 Dcore=12 Vt=16
+FLAT :: n=12 r=4 T=9 NONE nodes=22 Dcore=5 Vt=6
+FLAT :: n=14 r=4 T=10 NONE nodes=2 Dcore=5 Vt=6
+FLAT :: n=15 r=4 T=10 NONE nodes=80 Dcore=5 Vt=6
+JUMP :: n=16 r=4 T=10 FOUND nodes=7 set: 16 12 9 8 4 1 5 7 11 13
+FLAT :: n=90 r=3 T=36 NONE nodes=42451905 Dcore=12 Vt=16
+FLAT :: n=18 r=4 T=12 NONE nodes=90 Dcore=6 Vt=7
+FLAT :: n=20 r=4 T=13 NONE nodes=269 Dcore=6 Vt=7
+FLAT :: n=21 r=4 T=13 NONE nodes=233 Dcore=6 Vt=7
+FLAT :: n=22 r=4 T=13 NONE nodes=69 Dcore=6 Vt=7
+FLAT :: n=24 r=4 T=14 NONE nodes=299 Dcore=6 Vt=7
+JUMP :: n=25 r=4 T=14 FOUND nodes=9 set: 25 24 20 18 16 10 5 1 7 11 
+FLAT :: n=26 r=4 T=15 NONE nodes=7 Dcore=8 Vt=9
+FLAT :: n=27 r=4 T=15 NONE nodes=3013 Dcore=8 Vt=9
+FLAT :: n=28 r=4 T=15 NONE nodes=6275 Dcore=8 Vt=9
+FLAT :: n=30 r=4 T=16 NONE nodes=5263 Dcore=8 Vt=9
+JUMP :: n=32 r=4 T=17 FOUND nodes=8544 set: 32 7 14 21 30 27 25 24 6
+FLAT :: n=33 r=4 T=18 NONE nodes=5236 Dcore=8 Vt=10
+FLAT :: n=34 r=4 T=18 NONE nodes=30 Dcore=8 Vt=10
+FLAT :: n=35 r=4 T=18 NONE nodes=18087 Dcore=8 Vt=10
+FLAT :: n=36 r=4 T=18 NONE nodes=17818 Dcore=8 Vt=10
+FLAT :: n=38 r=4 T=19 NONE nodes=93 Dcore=8 Vt=10
+FLAT :: n=39 r=4 T=19 NONE nodes=1550 Dcore=8 Vt=10
+FLAT :: n=40 r=4 T=19 NONE nodes=18424 Dcore=8 Vt=10
+FLAT :: n=42 r=4 T=20 NONE nodes=31308 Dcore=8 Vt=10
+FLAT :: n=44 r=4 T=21 NONE nodes=59972 Dcore=8 Vt=10
+FLAT :: n=45 r=4 T=21 NONE nodes=57883 Dcore=8 Vt=10
+FLAT :: n=46 r=4 T=21 NONE nodes=372 Dcore=8 Vt=10
+FLAT :: n=48 r=4 T=22 NONE nodes=76794 Dcore=9 Vt=10
+JUMP :: n=49 r=4 T=22 FOUND nodes=1486 set: 49 48 45 42 36 32 27 25 
+FLAT :: n=51 r=4 T=23 NONE nodes=16995 Dcore=11 Vt=12
+FLAT :: n=52 r=4 T=23 NONE nodes=94766 Dcore=11 Vt=12
+FLAT :: n=50 r=4 T=23 NONE nodes=760636 Dcore=11 Vt=12
+FLAT :: n=54 r=4 T=24 NONE nodes=960206 Dcore=11 Vt=12
+FLAT :: n=56 r=4 T=24 NONE nodes=2002216 Dcore=11 Vt=12
+FLAT :: n=57 r=4 T=24 NONE nodes=20148 Dcore=11 Vt=12
+FLAT :: n=55 r=4 T=24 NONE nodes=3903127 Dcore=11 Vt=12
+FLAT :: n=58 r=4 T=24 NONE nodes=241 Dcore=11 Vt=12
+FLAT :: n=62 r=4 T=26 NONE nodes=241 Dcore=11 Vt=12
+FLAT :: n=60 r=4 T=25 NONE nodes=1662025 Dcore=11 Vt=12
+FLAT :: n=63 r=4 T=26 NONE nodes=3415791 Dcore=11 Vt=12
+JUMP :: n=64 r=4 T=26 FOUND nodes=5172080 set: 64 11 55 26 39 17 34 
+FLAT :: n=65 r=4 T=27 NONE nodes=1413715 Dcore=11 Vt=13
+FLAT :: n=68 r=4 T=28 NONE nodes=1718476 Dcore=11 Vt=13
+JUMP :: n=95 r=3 T=36 FOUND nodes=26070434 set: 44 77 26 91 68 85 38
+FLAT :: n=69 r=4 T=28 NONE nodes=2374 Dcore=11 Vt=13
+FLAT :: n=66 r=4 T=27 NONE nodes=7476577 Dcore=11 Vt=13
+FLAT :: n=74 r=4 T=30 NONE nodes=853 Dcore=11 Vt=13
+FLAT :: n=70 r=4 T=28 NONE nodes=4603353 Dcore=11 Vt=13
+FLAT :: n=72 r=4 T=29 NONE nodes=6152873 Dcore=11 Vt=13
+FLAT :: n=76 r=4 T=30 NONE nodes=97660 Dcore=11 Vt=13
+FLAT :: n=88 r=3 T=35 NONE nodes=76065039 Dcore=12 Vt=16
+FLAT :: n=75 r=4 T=30 NONE nodes=12664694 Dcore=11 Vt=13
+FLAT :: n=78 r=4 T=30 NONE nodes=22263842 Dcore=11 Vt=13
+FLAT :: n=80 r=4 T=31 NONE nodes=25896838 Dcore=11 Vt=13
+FLAT :: n=82 r=4 T=32 NONE nodes=5888 Dcore=11 Vt=14
+FLAT :: n=96 r=3 T=37 NONE nodes=66735720 Dcore=12 Vt=17
+JUMP :: n=81 r=4 T=31 FOUND nodes=31474999 set: 81 11 66 39 65 17 34
+FLAT :: n=86 r=4 T=33 NONE nodes=9827 Dcore=11 Vt=14
+FLAT :: n=77 r=4 T=30 NONE nodes=54224864 Dcore=11 Vt=13
+FLAT :: n=87 r=4 T=33 NONE nodes=13767 Dcore=11 Vt=14
+FLAT :: n=84 r=4 T=33 NONE nodes=17272245 Dcore=11 Vt=14
+FLAT :: TIMEOUT n=91 r=3
+FLAT :: n=85 r=4 T=33 NONE nodes=30249732 Dcore=11 Vt=14
+FLAT :: n=88 r=4 T=33 NONE nodes=82866887 Dcore=11 Vt=14
+# 2) pasos nuevos, tope 300 s:
+FLAT :: n=91 r=3 T=35 FOUND nodes=4569558 set: 22 77 13 91 34 85 57 76 46 69 29 87 84 81 80 64 50 49 45 5 1 31 37 41 43 47 53 59 61 67 71 73 79 83 89
+FLAT :: n=98 r=3 T=38 NONE nodes=195788472 Dcore=12 Vt=17
+FLAT :: n=106 r=3 T=40 NONE nodes=363972 Dcore=13 Vt=17
+FLAT :: n=100 r=3 T=38 NONE nodes=419596074 Dcore=13 Vt=17
+FLAT :: n=99 r=3 T=38 NONE nodes=512085685 Dcore=12 Vt=17
+FLAT :: n=111 r=3 T=42 NONE nodes=529563 Dcore=13 Vt=17
+FLAT :: TIMEOUT n=104 r=3 T=40
+FLAT :: TIMEOUT n=102 r=3 T=39
+FLAT :: TIMEOUT n=105 r=3 T=40
+FLAT :: TIMEOUT n=108 r=3 T=41
+FLAT :: n=114 r=3 T=43 NONE nodes=302957654 Dcore=13 Vt=17
+FLAT :: n=118 r=3 T=44 NONE nodes=858898 Dcore=13 Vt=18
+FLAT :: TIMEOUT n=110 r=3 T=42
+FLAT :: n=116 r=3 T=44 NONE nodes=294249416 Dcore=13 Vt=18
+FLAT :: n=90 r=4 T=34 NONE nodes=41919382 Dcore=11 Vt=14
+FLAT :: TIMEOUT n=112 r=3 T=42
+FLAT :: n=92 r=4 T=34 NONE nodes=982023 Dcore=11 Vt=14
+FLAT :: n=93 r=4 T=34 NONE nodes=33254 Dcore=11 Vt=14
+FLAT :: n=94 r=4 T=34 NONE nodes=33254 Dcore=11 Vt=14
+JUMP :: n=115 r=3 T=43 FOUND nodes=492268451 set: 44 55 99 13 91 104 17 102 38 95 23 115 58 87 31 93 112 105 81 72 64 50 49 2 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113
+FLAT :: n=95 r=4 T=34 NONE nodes=21563419 Dcore=11 Vt=14
+FLAT :: n=96 r=4 T=34 NONE nodes=106493780 Dcore=11 Vt=14
+FLAT :: n=91 r=4 T=34 NONE nodes=168469164 Dcore=11 Vt=14
+FLAT :: TIMEOUT n=117 r=3 T=44
+FLAT :: TIMEOUT n=119 r=3 T=44
+FLAT :: TIMEOUT n=120 r=3 T=44
+FLAT :: n=98 r=4 T=35 NONE nodes=295222604 Dcore=11 Vt=14
+FLAT :: n=106 r=4 T=37 NONE nodes=235995 Dcore=12 Vt=14
+FLAT :: TIMEOUT n=99 r=4 T=35
+FLAT :: TIMEOUT n=100 r=4 T=35
+FLAT :: TIMEOUT n=102 r=4 T=36
+FLAT :: TIMEOUT n=104 r=4 T=37
+FLAT :: TIMEOUT n=105 r=4 T=37
+FLAT :: TIMEOUT n=108 r=4 T=38
+# 3) pasos que agotaron el tope, repetidos con tope 1500 s:
+n=105 r=3 T=40 NONE nodes=699445569 Dcore=13 Vt=17
+n=102 r=3 T=39 NONE nodes=882101284 Dcore=13 Vt=17
+n=108 r=3 T=41 NONE nodes=914325134 Dcore=13 Vt=17
+n=104 r=3 T=40 NONE nodes=964436997 Dcore=13 Vt=17
+n=112 r=3 T=42 NONE nodes=1658716404 Dcore=13 Vt=17
+n=110 r=3 T=42 NONE nodes=2014407324 Dcore=13 Vt=17
+n=117 r=3 T=44 NONE nodes=1276863219 Dcore=13 Vt=18
+n=99 r=4 T=35 NONE nodes=847268631 Dcore=11 Vt=14
+n=100 r=4 T=35 NONE nodes=592956975 Dcore=12 Vt=14
+n=102 r=4 T=36 NONE nodes=410778569 Dcore=12 Vt=14
+n=105 r=4 T=37 NONE nodes=436133785 Dcore=12 Vt=14
+n=91 r=3 T=36 NONE nodes=248867353 Dcore=12 Vt=16
+n=120 r=3 T=44 NONE nodes=1821998129 Dcore=13 Vt=18
+n=104 r=4 T=37 NONE nodes=806292953 Dcore=12 Vt=14
+n=108 r=4 T=38 NONE nodes=691349571 Dcore=12 Vt=14
+TIMEOUT n=119 r=3 T=44
