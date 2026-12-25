@@ -1,0 +1,21 @@
+n=13 ruler OK (91 distinct differences), max b_k/k^2 = 145/144 = 1.006944, predecessor in S_n: 170/169
+n=14 ruler OK (105 distinct differences), max b_k/k^2 = 65/64 = 1.015625, predecessor in S_n: 199/196
+n=15 ruler OK (120 distinct differences), max b_k/k^2 = 51/49 = 1.040816, predecessor in S_n: 26/25
+n=16 ruler OK (136 distinct differences), max b_k/k^2 = 53/50 = 1.060000, predecessor in S_n: 179/169
+n=17 ruler OK (153 distinct differences), max b_k/k^2 = 52/49 = 1.061224, predecessor in S_n: 53/50
+n=18 ruler OK (171 distinct differences), max b_k/k^2 = 119/108 = 1.101852, predecessor in S_n: 141/128
+n=19 ruler OK (190 distinct differences), max b_k/k^2 = 10/9 = 1.111111, predecessor in S_n: 401/361
+n=20 ruler OK (210 distinct differences), max b_k/k^2 = 451/400 = 1.127500, predecessor in S_n: 407/361
+n=21 ruler OK (231 distinct differences), max b_k/k^2 = 147/128 = 1.148438, predecessor in S_n: 31/27
+n=22 ruler OK (253 distinct differences), max b_k/k^2 = 147/128 = 1.148438, predecessor in S_n: 31/27
+n=23 ruler OK (276 distinct differences), max b_k/k^2 = 94/81 = 1.160494, predecessor in S_n: 297/256
+n=24 ruler OK (300 distinct differences), max b_k/k^2 = 341/288 = 1.184028, predecessor in S_n: 573/484
+n=25 ruler OK (325 distinct differences), max b_k/k^2 = 695/576 = 1.206597, predecessor in S_n: 754/625
+n=26 ruler OK (351 distinct differences), max b_k/k^2 = 206/169 = 1.218935, predecessor in S_n: 440/361
+n=27 ruler OK (378 distinct differences), max b_k/k^2 = 149/121 = 1.231405, predecessor in S_n: 181/147
+n=28 ruler OK (406 distinct differences), max b_k/k^2 = 61/49 = 1.244898, predecessor in S_n: 778/625
+n=29 ruler OK (435 distinct differences), max b_k/k^2 = 495/392 = 1.262755, predecessor in S_n: 101/80
+n=30 ruler OK (465 distinct differences), max b_k/k^2 = 185/144 = 1.284722, predecessor in S_n: 289/225
+n=31 ruler OK (496 distinct differences), max b_k/k^2 = 1013/784 = 1.292092, predecessor in S_n: 31/24
+n=32 ruler OK (528 distinct differences), max b_k/k^2 = 885/676 = 1.309172, predecessor in S_n: 1101/841
+ALL OK

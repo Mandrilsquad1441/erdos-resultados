@@ -1,0 +1,5 @@
+UNSAT n=28 bound=61/49 mode=1 nodes=85415930
+UNSAT n=29 bound=495/392 mode=1 nodes=341376155
+UNSAT n=30 bound=185/144 mode=1 nodes=1478610157
+UNSAT n=31 bound=1013/784 mode=1 nodes=2390773375
+UNSAT n=32 bound=885/676 mode=1 nodes=7506935350
