@@ -32,6 +32,7 @@ Author: Juan Beltran.
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
 | [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | queued | valores exactos de $f(N)$ para $76\le N\le 100$ |
 | [#311](https://erdosproblemaday.com/problem/311) | [`erdos311/`](erdos311/) | queued | $\delta(N)$ exacto para $201\le N\le 220$ (20 valores de $N$ más allá de la tabla pública, que termina en $N=200$) |
+| [#317](https://erdosproblemaday.com/problem/317) | [`erdos317/`](erdos317/) | queued | $B(n)=\operatorname{mcm}(1,\dots,n)\,M(n)$ exacto para todo $n\le 172$, con un certificado por congruencias locales |
 | [#322](https://erdosproblemaday.com/problem/322) | [`erdos322/`](erdos322/) | queued | Erdős #322 ($k=4$): censo exacto de las representaciones como suma de cuatro bicuadrados positivos hasta $10^{13}$ |
 | [#338](https://erdosproblemaday.com/problem/338) | [`erdos338/`](erdos338/) | queued | una base de orden 3 con orden restringido 8, y bases periódicas de órdenes 4, 5 y 6 con órdenes restringidos 26, 39 y 47 |
 | [#354](https://erdosproblemaday.com/problem/354) | [`erdos354/`](erdos354/) | queued | el mayor entero no representable $G(\alpha,\beta)$ en todo el cuadrado $[14,15)\times[17,18)$, y el mínimo exacto de $G$ en 91 clases de partes enteras |
@@ -96,5 +97,5 @@ Author: Juan Beltran.
 | [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | [zte5xf](https://erdosproblemaday.com/submission/zte5xf) | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
 | [#1157](https://erdosproblemaday.com/problem/1157) | [`erdos1157/`](erdos1157/) | queued | valores exactos que cierran los siete intervalos abiertos de la tabla 4-uniforme pública, y valores nuevos más allá |
 | [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | [m27szd](https://erdosproblemaday.com/submission/m27szd) | cotas inferiores nuevas para $f_3(n;7,4)$: $M(29)\ge54$ y $M(30)\ge58$ |
-| [#1191](https://erdosproblemaday.com/problem/1191) | [`erdos1191/`](erdos1191/) | queued | valores exactos $\rho_{30},\rho_{31},\rho_{32}$ del perfil cuadrático de reglas de Golomb (y confirmación independiente de $\rho_{28},\rho_{29}$) |
+| [#1191](https://erdosproblemaday.com/problem/1191) | [`erdos1191/`](erdos1191/) | [hsaqfx](https://erdosproblemaday.com/submission/hsaqfx) | valores exactos $\rho_{30},\rho_{31},\rho_{32}$ del perfil cuadrático de reglas de Golomb (y confirmación independiente de $\rho_{28},\rho_{29}$) |
 | [#1194](https://erdosproblemaday.com/problem/1194) | [`erdos1194/`](erdos1194/) | queued | $R_{66}=403/33$ y $R_N=99/8$ para $67\le N\le71$, los seis primeros valores del cociente mínimo simultáneo más allá de la tabla pública, y $R_{72}>99/8$ |
