@@ -1,0 +1,20 @@
+M=114 k=17 -> NOT coverable (nodes=319514)
+  k=17 a=113  0s
+M=122 k=18 -> NOT coverable (nodes=877164)
+  k=18 a=121  2s
+M=135 k=19 -> NOT coverable (nodes=3406455)
+  k=19 a=134  7s
+M=145 k=20 -> NOT coverable (nodes=9897122)
+  k=20 a=144  21s
+M=161 k=21 -> NOT coverable (nodes=27142833)
+  k=21 a=160  69s
+M=170 k=22 -> NOT coverable (nodes=88343903)
+  k=22 a=169  265s
+M=188 k=23 -> NOT coverable (nodes=226165322)
+  k=23 a=187  723s
+M=199 k=24 -> NOT coverable (nodes=961907037)
+  k=24 a=198  3128s
+M=219 k=25 -> NOT coverable (nodes=2271358365)
+  k=25 a=218  8180s
+M=230 k=26 -> NOT coverable (nodes=9695554907)
+  k=26 a=229  16699s

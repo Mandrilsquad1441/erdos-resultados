@@ -114,6 +114,8 @@ Comprobaciones:
 5. H encuentra testigos justo en $a(k)$ para todo $k\le27$, y nunca más allá, lo que es coherente con A y B.
 6. Revisé que cada poda se apoya solo en el lema 2 y que las tablas estáticas de cada nodo no se vuelven a leer después de la llamada recursiva. También comprobé que el código entregado reproduce los recuentos de nodos de los binarios que usé. El registro `datos/A_umbrales_k1-25_y_k28_interrumpido.log` lo produjo el código entregado. Una versión anterior, que probaba todos los $N$ uno a uno, dio los mismos nodos de imposibilidad para todo $k\le25$.
 
+7. **Tercer programa** (`codigo/tercero.c`, C, escrito aparte de A y B, sin memoria ni cotas de programación lineal): ramifica sobre el elemento no cubierto con menos desplazamientos permitidos, prohíbe en cada rama los candidatos anteriores y poda cuando la suma de las mayores coberturas marginales no alcanza el número de elementos sin cubrir (parte 1 del lema 2). Para cada $k=17,\dots,26$ prueba que ningún $D\subseteq[0,a(k)+1]$ con $k$ elementos cubre $[0,a(k)+1]$ (`datos/tercero_k17-26.txt`; para $k=26$, $9{,}7\cdot10^9$ nodos y 4,6 h). Confirma así de forma independiente los diez umbrales nuevos $a(17),\dots,a(26)$.
+
 Tiempos (un hilo, en una máquina compartida y muy cargada): para $k=26$, A tardó 382 s y B 3 844 s. El coste crece unas tres veces por cada $k$.
 
 ## 6. Qué queda abierto
@@ -131,6 +133,7 @@ cc -O3 -march=native -DW=8 -DFAIR -DSAT -DTIEMX -o qa2 q33a.c
 cc -O3 -march=native -DNW=4 -DTBITS=24 -o qb q33b.c
 ./qb -t 22; ./qb 188 23; ./qb 199 24; ./qb 219 25; ./qb 230 26
 cc -O3 -o brute brute.c && ./brute 47
+cc -O3 -march=native -o tercero tercero.c && ./tercero 230 26   # NOT coverable; también 114 17, 122 18, …, 219 25
 python3 check_witnesses.py ../datos/witnesses.txt 26   # 27 si se acepta el resultado 2
 cc -O3 -o q33h q33h.c && ./hscan.sh 27 230
 ```
