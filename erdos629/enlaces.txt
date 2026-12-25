@@ -10,4 +10,4 @@ https://github.com/plasma-ai/erdos/blob/main/wiki/research/bipartite_four_list_s
 https://github.com/Ivaj1/erdos-629-lower-bounds
 https://arxiv.org/abs/1602.00218
 https://doi.org/10.1007/s00026-022-00633-z
-https://arxiv.org/abs/2612.00371
+https://arxiv.org/abs/2612.00371https://erdosproblemaday.com/submission/e5z9m4

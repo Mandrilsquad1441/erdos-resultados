@@ -19,7 +19,7 @@ Sigo la notación de nik190799 y rolottr. Sean $A$ y $B$ familias finitas de con
 - **Literatura:** $n(2)=6$, $n(3)=14$, $n(k)\le k\,n(k-2)+2^k$ y por tanto $n(4)\le40$, $n(5)\le102$ (Hanson, MacGillivray y Toft, 1996); $n(k)\le 2m(k)$ (Erdős, Rubin y Taylor, 1980), con las cotas de $m(k)$ de Abbott–Moser, Abbott–Hanson y Aglave et al. (arXiv:1602.00218).
 - **Este sitio:** el informe /report/629 (27-07-2026) trata $n(4)$; el único envío, 3yypha (Ivaj, 22-12-2026, VERIFIED), da cotas inferiores.
 - **nik190799/math-proofs** (`erdos-629/upper-bounds/proof.md`, 23-12-2026): las reglas 1–4 de abajo y $n(8)\le2176$, $n(11)\le45562$, $n(12)\le96040$, $n(13)\le327146$, $n(14)\le835942$, $n(16)\le6400000$, $n(17)\le16446766$. En `lists-3-4/` prueba $n(3,4)=25$ con pares de tipos $(14,11)$ y $(16,9)$.
-- **rolottr/erdos-629-bipartite-choosability-bounds** (24-12-2026): tres $(4,5)$-pares en 14 colores, de tipos $(33,32)$, $(23,56)$ y $(22,60)$, y con ellos $n(13)\le321002$, $n(14)\le815134$, $n(17)\le16443166$, **$n(19)\le120\,314\,316$** y $n(20)\le270608040$.
+- **rolottr/erdos-629-bipartite-choosability-bounds** (24-12-2026): tres $(4,5)$-pares en 14 colores, de tipos $(33,32)$, $(23,56)$ y $(22,60)$, y con ellos $n(13)\le321002$, $n(14)\le815134$, $n(17)\le16443166$, **$n(19)\le120\,314\,316$** y $n(20)\le270608040$. Los mismos valores están en el envío `e5z9m4` de este sitio (N. F. Martini, 24-12-2026, VERIFIED el 25-12-2026).
 - **Plasma AI** (wiki de plasma-ai/erdos, 2026): la «sustitución completa», de la que las reglas 1–3 son casos.
 - **No encontré** ninguna cota para $n(19)$ menor que la de rolottr. Busqué en los envíos de este sitio, en MathMining (un solo envío sobre #629, el de Ivaj), en GitHub (repositorios «erdos-629» y «erdos 629 choosability», ordenados por fecha; los dos repositorios citados, releídos el 25-12-2026; búsqueda de código de `118060850` y `59030425` junto a «erdos», «bipartite» o «choosability»: 0 resultados) y en la wiki de plasma-ai/erdos. No leí erdosproblems.com. No consulté la tabla completa de Aglave et al.; los valores $2m(k)$ que cito los tomo de los dos repositorios.
 
@@ -29,7 +29,7 @@ Sigo la notación de nik190799 y rolottr. Sean $A$ y $B$ familias finitas de con
 
 $$n(19)\le 118\,060\,850 .$$
 
-Mejora en $2\,253\,466$ (un 1,87 %) la cota $120\,314\,316$ de rolottr. El ejemplo es un $(19,19)$-par de tipo $(59\,030\,425,\ 59\,030\,425)$. Bloques (todos publicados antes): $F$, el plano de Fano en ambos lados, $(3,3)$-par de tipo $(7,7)$; $H$, el $(5,5)$-par de tipo $(51,51)$ que da la regla 4 a partir de $F$; $W$, un $(4,5)$-par de tipo $(33,32)$ (el tipo es de rolottr; el fichero que adjunto lo encontró mi propia búsqueda y puede no ser el mismo par). Con $W'$ la imagen especular de $W$:
+Mejora en $2\,253\,466$ (un 1,87 %) la cota $120\,314\,316$ de rolottr (envío `e5z9m4`). El ejemplo es un $(19,19)$-par de tipo $(59\,030\,425,\ 59\,030\,425)$. Bloques (todos publicados antes): $F$, el plano de Fano en ambos lados, $(3,3)$-par de tipo $(7,7)$; $H$, el $(5,5)$-par de tipo $(51,51)$ que da la regla 4 a partir de $F$; $W$, un $(4,5)$-par de tipo $(33,32)$ (el tipo es de rolottr; el fichero que adjunto lo encontró mi propia búsqueda y puede no ser el mismo par). Con $W'$ la imagen especular de $W$:
 
 | paso | par | tamaños | tipo |
 |---|---|---|---|
