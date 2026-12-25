@@ -1,0 +1,7 @@
+h=24 last=94649825706124769 increasing=True congruences=True MR13=True pocklington_chain=True public bound 102340420623911299 -> ratio 1.081
+h=25 last=693027787614237463 increasing=True congruences=True MR13=True pocklington_chain=True
+h=26 last=4609551154974565799 increasing=True congruences=True MR13=True pocklington_chain=True public bound 11989855155001502477 -> ratio 2.601
+h=27 last=82971920789542184383 increasing=True congruences=True MR13=True pocklington_chain=True public bound 167857972170021034679 -> ratio 2.023
+h=28 last=829719207895421843827 increasing=True congruences=True MR13=True pocklington_chain=True public bound 3506325202899107096567 -> ratio 4.226
+h=29 last=4076837189583346622663 increasing=True congruences=True MR13=True pocklington_chain=True
+h=30 last=8153674379166693245327 increasing=True congruences=True MR13=True pocklington_chain=True

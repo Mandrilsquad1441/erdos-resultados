@@ -1,0 +1,142 @@
+3 7 2 PASS witness ok q=7; enum(3 classes)=ok; direct=ok
+3 11 4 PASS witness ok q=11; enum(9 classes)=ok; direct=ok
+3 13 19 PASS witness ok q=13; enum(27 classes)=ok; direct=ok
+3 17 153 PASS witness ok q=17; enum(81 classes)=ok; direct=ok
+3 19 439 PASS witness ok q=19; enum(243 classes)=ok; direct=ok
+3 23 2923 PASS witness ok q=23; enum(729 classes)=ok; direct=ok
+3 29 10163 PASS witness ok q=29; enum(2187 classes)=ok; direct=ok
+3 31 342054 PASS witness ok q=31; enum(6561 classes)=ok
+3 37 2781503 PASS witness ok q=37; enum(19683 classes)=ok
+3 41 10631542 PASS witness ok q=41; enum(59049 classes)=ok
+3 43 163886798 PASS witness ok q=43; enum(177147 classes)=ok
+3 47 498936008 PASS witness ok q=47; enum(531441 classes)=ok
+3 53 5163068909 PASS witness ok q=53; enum(1594323 classes)=ok
+3 59 794010643698 PASS witness ok q=59
+3 61 17635639237578 PASS witness ok q=61
+3 67 353823355745572 PASS witness ok q=67
+3 71 16828233620277428 PASS witness ok q=71
+3 73 224220167903546527 PASS witness ok q=73
+3 79 11990471619719586783 PASS witness ok q=79
+3 83 113367767003198032478 PASS witness ok q=83
+3 89 4446177962278202834683 PASS witness ok q=89
+3 97 118332081735203144063617 PASS witness ok q=97
+4 97 56449530480168625797 PASS witness ok q=97
+4 101 7277888283998993018343 PASS witness ok q=101
+4 103 96734437194837272674268 PASS witness ok q=103
+5 83 421212704244119 PASS witness ok q=83
+5 89 21617291427294495 PASS witness ok q=89
+5 97 4626217651520230894 PASS witness ok q=97
+5 101 7360214086439879972 PASS witness ok q=101
+5 103 30731109031564727915 PASS witness ok q=103
+5 107 897603273430533709883 PASS witness ok q=107
+6 71 134980230500 PASS witness ok q=71
+6 73 2116472707959 PASS witness ok q=73
+6 79 17911698289340 PASS witness ok q=79
+6 83 45365834148268 PASS witness ok q=83
+6 89 791127570388229 PASS witness ok q=89
+6 97 4382741876767263 PASS witness ok q=97
+6 101 545549781974280940 PASS witness ok q=101
+6 103 17299907919504795957 PASS witness ok q=103
+6 107 55125804432334005498 PASS witness ok q=107
+6 109 224927230017616605708 PASS witness ok q=109
+7 13 4 PASS witness ok q=13; enum(7 classes)=ok; direct=ok
+7 17 6 PASS witness ok q=17; enum(49 classes)=ok; direct=ok
+7 19 10 PASS witness ok q=19; enum(343 classes)=ok; direct=ok
+7 23 32 PASS witness ok q=23; enum(2401 classes)=ok; direct=ok
+7 29 202 PASS witness ok q=31; enum(16807 classes)=ok; direct=ok
+7 31 202 PASS witness ok q=31; enum(117649 classes)=ok; direct=ok
+7 37 985 PASS witness ok q=37; enum(823543 classes)=ok; direct=ok
+7 41 15311 PASS witness ok q=41; direct=ok
+7 43 58459 PASS witness ok q=43; direct=ok
+7 47 138410 PASS witness ok q=53; direct=ok
+7 53 138410 PASS witness ok q=53; direct=ok
+7 59 587074 PASS witness ok q=59
+7 61 95142095 PASS witness ok q=61
+7 67 713377608 PASS witness ok q=73
+7 71 713377608 PASS witness ok q=73
+7 73 713377608 PASS witness ok q=73
+7 79 502620538559 PASS witness ok q=79
+7 83 11178063372447 PASS witness ok q=83
+7 89 195417659423707 PASS witness ok q=89
+7 97 525006321613715 PASS witness ok q=97
+7 101 54669748769870363 PASS witness ok q=101
+7 103 248834114906575391 PASS witness ok q=103
+7 107 6878884675459380153 PASS witness ok q=107
+7 109 14301822610971481866 PASS witness ok q=109
+7 113 21663913759996168216 PASS witness ok q=113
+8 13 3 PASS witness ok q=13; enum(8 classes)=ok; direct=ok
+8 17 5 PASS witness ok q=17; enum(64 classes)=ok; direct=ok
+8 19 9 PASS witness ok q=19; enum(512 classes)=ok; direct=ok
+8 23 31 PASS witness ok q=23; enum(4096 classes)=ok; direct=ok
+8 29 113 PASS witness ok q=31; enum(32768 classes)=ok; direct=ok
+8 31 113 PASS witness ok q=31; enum(262144 classes)=ok; direct=ok
+8 37 866 PASS witness ok q=37; direct=ok
+8 41 9359 PASS witness ok q=41; direct=ok
+8 43 43581 PASS witness ok q=43; direct=ok
+8 47 138409 PASS witness ok q=53; direct=ok
+8 53 138409 PASS witness ok q=53; direct=ok
+8 59 587073 PASS witness ok q=59
+8 61 16478756 PASS witness ok q=61
+8 67 95773165 PASS witness ok q=67
+8 71 444377432 PASS witness ok q=71
+8 73 713377607 PASS witness ok q=79
+8 79 713377607 PASS witness ok q=79
+8 83 714235312514 PASS witness ok q=83
+8 89 17734539164391 PASS witness ok q=89
+8 97 180919707572688 PASS witness ok q=97
+8 101 2845411263391707 PASS witness ok q=101
+8 103 7338757175490669 PASS witness ok q=107
+8 107 7338757175490669 PASS witness ok q=107
+8 109 2867899125907469504 PASS witness ok q=109
+8 113 21663913759996168215 PASS witness ok q=113
+9 13 2 PASS witness ok q=13; enum(9 classes)=ok; direct=ok
+9 17 4 PASS witness ok q=17; enum(81 classes)=ok; direct=ok
+9 19 8 PASS witness ok q=19; enum(729 classes)=ok; direct=ok
+9 23 10 PASS witness ok q=23; enum(6561 classes)=ok; direct=ok
+9 29 112 PASS witness ok q=31; enum(59049 classes)=ok; direct=ok
+9 31 112 PASS witness ok q=31; enum(531441 classes)=ok; direct=ok
+9 37 433 PASS witness ok q=37; direct=ok
+9 41 774 PASS witness ok q=43; direct=ok
+9 43 774 PASS witness ok q=43; direct=ok
+9 47 38656 PASS witness ok q=47; direct=ok
+9 53 138408 PASS witness ok q=53; direct=ok
+9 59 587072 PASS witness ok q=59
+9 61 7723741 PASS witness ok q=61
+9 67 11682410 PASS witness ok q=67
+9 71 222547999 PASS witness ok q=71
+9 73 713377606 PASS witness ok q=79
+9 79 713377606 PASS witness ok q=79
+9 83 38074605758 PASS witness ok q=83
+9 89 2895758851379 PASS witness ok q=89
+9 97 17478657384979 PASS witness ok q=97
+9 101 204325369691141 PASS witness ok q=101
+9 103 648552425428758 PASS witness ok q=103
+9 107 5257140384512662 PASS witness ok q=107
+9 109 193761700602107889 PASS witness ok q=109
+9 113 2562827078536990810 PASS witness ok q=113
+10 13 1 PASS witness ok q=13; enum(10 classes)=ok; direct=ok
+10 17 3 PASS witness ok q=17; enum(100 classes)=ok; direct=ok
+10 19 7 PASS witness ok q=19; enum(1000 classes)=ok; direct=ok
+10 23 9 PASS witness ok q=23; enum(10000 classes)=ok; direct=ok
+10 29 16 PASS witness ok q=29; enum(100000 classes)=ok; direct=ok
+10 31 109 PASS witness ok q=31; enum(1000000 classes)=ok; direct=ok
+10 37 432 PASS witness ok q=37; direct=ok
+10 41 773 PASS witness ok q=47; direct=ok
+10 43 773 PASS witness ok q=47; direct=ok
+10 47 773 PASS witness ok q=47; direct=ok
+10 53 21196 PASS witness ok q=59; direct=ok
+10 59 21196 PASS witness ok q=59; direct=ok
+10 61 1885630 PASS witness ok q=67
+10 67 1885630 PASS witness ok q=67
+10 71 53882396 PASS witness ok q=73
+10 73 53882396 PASS witness ok q=73
+10 79 713377605 PASS witness ok q=79
+10 83 32908359840 PASS witness ok q=83
+10 89 488711128779 PASS witness ok q=89
+10 97 844119942232 PASS witness ok q=97
+10 101 22936696239474 PASS witness ok q=101
+10 103 61775624287426 PASS witness ok q=103
+10 107 539127938838030 PASS witness ok q=107
+10 109 1129571017900558 PASS witness ok q=109
+10 113 85749359299938121 PASS witness ok q=113
+rows=141 enumerated=38 direct=52 -> ALL PASS
