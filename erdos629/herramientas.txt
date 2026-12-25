@@ -1,0 +1,1 @@
+Claude Fable 5.2 (Anthropic, en Claude Code) buscó los trabajos previos, escribió y ejecutó los programas (búsqueda local y optimizador en C; tres comprobadores y el verificador de árboles en Python y C), comparó los resultados y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

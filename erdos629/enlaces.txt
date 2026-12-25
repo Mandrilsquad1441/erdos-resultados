@@ -1,0 +1,13 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos629
+https://erdosproblemaday.com/problem/629
+https://erdosproblemaday.com/report/629
+https://erdosproblemaday.com/submission/3yypha
+https://github.com/rolottr/erdos-629-bipartite-choosability-bounds
+https://github.com/nik190799/math-proofs/tree/main/erdos-629
+https://github.com/nik190799/math-proofs/blob/main/erdos-629/upper-bounds/proof.md
+https://github.com/nik190799/math-proofs/blob/main/erdos-629/lists-3-4/proof.md
+https://github.com/plasma-ai/erdos/blob/main/wiki/research/bipartite_four_list_search/_index.md
+https://github.com/Ivaj1/erdos-629-lower-bounds
+https://arxiv.org/abs/1602.00218
+https://doi.org/10.1007/s00026-022-00633-z
+https://arxiv.org/abs/2612.00371

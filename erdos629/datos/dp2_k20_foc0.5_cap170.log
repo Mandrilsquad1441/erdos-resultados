@@ -1,0 +1,207 @@
+n(2) <= 6  (2,4)
+n(3) <= 14  (7,7)
+n(4) <= 40  (16,24)
+n(5) <= 102  (51,51)
+n(6) <= 294  (98,196)
+n(7) <= 842  (421,421)
+n(8) <= 2176  (1024,1152)
+n(9) <= 4802  (2401,2401)
+n(10) <= 15606  (5202,10404)
+n(11) <= 45562  (20367,25195)
+n(12) <= 96040  (38416,57624)
+n(13) <= 321002  (148451,172551)
+n(14) <= 815134  (407567,407567)
+n(15) <= 1714314  (857157,857157)
+n(16) <= 6400000  (2560000,3840000)
+n(17) <= 16443166  (8221583,8221583)
+n(18) <= 34588806  (11529602,23059204)
+n(19) <= 118393397  (58765123,59628274)
+n(20) <= 270608040  (108243216,162364824)
+(13,13) type (148451,172551) SW 
+  (4,8) type (32,576) OR 
+    (4,4) type (16,24) R4 
+      (2,2) type (2,4) OR 
+        (2,1) type (1,2) AND 
+          (1,1) type (1,1) prim p
+          (1,1) type (1,1) prim p
+        (2,1) type (1,2) AND 
+          (1,1) type (1,1) prim p
+          (1,1) type (1,1) prim p
+    (4,4) type (16,24) R4 
+      (2,2) type (2,4) OR 
+        (2,1) type (1,2) AND 
+          (1,1) type (1,1) prim p
+          (1,1) type (1,1) prim p
+        (2,1) type (1,2) AND 
+          (1,1) type (1,1) prim p
+          (1,1) type (1,1) prim p
+  (9,13) type (3745,93639) OR 
+    (9,4) type (1344,39) AND 
+      (4,4) type (24,16) R4 
+        (2,2) type (4,2) AND 
+          (1,2) type (2,1) OR 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+          (1,2) type (2,1) OR 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+      (5,4) type (56,23) prim rolW2356^T
+    (9,9) type (2401,2401) R3 
+      (3,3) type (7,7) prim Fano
+      (3,3) type (7,7) prim Fano
+  (13,5) type (28611,137) AND 
+    (3,5) type (11,35) OR 
+      (3,2) type (4,5) AND 
+        (1,2) type (2,1) OR 
+          (1,1) type (1,1) prim p
+          (1,1) type (1,1) prim p
+        (2,2) type (2,4) OR 
+          (2,1) type (1,2) AND 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+          (2,1) type (1,2) AND 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+      (3,3) type (7,7) prim Fano
+    (10,5) type (2601,102) AND 
+      (5,5) type (51,51) R4 
+        (3,3) type (7,7) prim Fano
+      (5,5) type (51,51) R4 
+        (3,3) type (7,7) prim Fano
+(15,15) type (857157,857157) R3 
+  (5,5) type (51,51) R4 
+    (3,3) type (7,7) prim Fano
+  (3,3) type (7,7) prim Fano
+(17,17) type (8221583,8221583) SW 
+  (5,5) type (51,51) R4 
+    (3,3) type (7,7) prim Fano
+  (12,17) type (82869,3995264) OR 
+    (12,5) type (25245,104) AND 
+      (3,5) type (15,21) OR 
+        (3,2) type (8,3) AND 
+          (1,2) type (2,1) OR 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+          (2,2) type (4,2) AND 
+            (1,2) type (2,1) OR 
+              (1,1) type (1,1) prim p
+              (1,1) type (1,1) prim p
+            (1,2) type (2,1) OR 
+              (1,1) type (1,1) prim p
+              (1,1) type (1,1) prim p
+        (3,3) type (7,7) prim Fano
+      (9,5) type (1683,83) AND 
+        (4,5) type (33,32) prim rolW3332
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+    (12,12) type (57624,38416) R3 
+      (4,4) type (24,16) R4 
+        (2,2) type (4,2) AND 
+          (1,2) type (2,1) OR 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+          (1,2) type (2,1) OR 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+      (3,3) type (7,7) prim Fano
+  (17,12) type (3995264,82869) AND 
+    (5,12) type (104,25245) OR 
+      (5,3) type (21,15) AND 
+        (2,3) type (3,8) OR 
+          (2,1) type (1,2) AND 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+          (2,2) type (2,4) OR 
+            (2,1) type (1,2) AND 
+              (1,1) type (1,1) prim p
+              (1,1) type (1,1) prim p
+            (2,1) type (1,2) AND 
+              (1,1) type (1,1) prim p
+              (1,1) type (1,1) prim p
+        (3,3) type (7,7) prim Fano
+      (5,9) type (83,1683) OR 
+        (5,4) type (32,33) prim rolW3332^T
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+    (12,12) type (38416,57624) R3 
+      (4,4) type (16,24) R4 
+        (2,2) type (2,4) OR 
+          (2,1) type (1,2) AND 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+          (2,1) type (1,2) AND 
+            (1,1) type (1,1) prim p
+            (1,1) type (1,1) prim p
+      (3,3) type (7,7) prim Fano
+(18,18) type (11529602,23059204) OR 
+  (18,9) type (5764801,4802) AND 
+    (9,9) type (2401,2401) R3 
+      (3,3) type (7,7) prim Fano
+      (3,3) type (7,7) prim Fano
+    (9,9) type (2401,2401) R3 
+      (3,3) type (7,7) prim Fano
+      (3,3) type (7,7) prim Fano
+  (18,9) type (5764801,4802) AND 
+    (9,9) type (2401,2401) R3 
+      (3,3) type (7,7) prim Fano
+      (3,3) type (7,7) prim Fano
+    (9,9) type (2401,2401) R3 
+      (3,3) type (7,7) prim Fano
+      (3,3) type (7,7) prim Fano
+(19,19) type (58765123,59628274) SW 
+  (9,9) type (2401,2401) R3 
+    (3,3) type (7,7) prim Fano
+    (3,3) type (7,7) prim Fano
+  (10,19) type (17293,17509932) OR 
+    (10,9) type (6889,3366) AND 
+      (5,9) type (83,1683) OR 
+        (5,4) type (32,33) prim rolW3332^T
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+      (5,9) type (83,1683) OR 
+        (5,4) type (32,33) prim rolW3332^T
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+    (10,10) type (10404,5202) AND 
+      (5,10) type (102,2601) OR 
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+      (5,10) type (102,2601) OR 
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+  (19,10) type (17244630,17542) AND 
+    (9,10) type (3315,7138) OR 
+      (9,5) type (1632,86) AND 
+        (4,5) type (32,35) prim z
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+      (9,5) type (1683,83) AND 
+        (4,5) type (33,32) prim rolW3332
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+    (10,10) type (5202,10404) OR 
+      (10,5) type (2601,102) AND 
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+      (10,5) type (2601,102) AND 
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+        (5,5) type (51,51) R4 
+          (3,3) type (7,7) prim Fano
+(20,20) type (108243216,162364824) R3 
+  (4,4) type (16,24) R4 
+    (2,2) type (2,4) OR 
+      (2,1) type (1,2) AND 
+        (1,1) type (1,1) prim p
+        (1,1) type (1,1) prim p
+      (2,1) type (1,2) AND 
+        (1,1) type (1,1) prim p
+        (1,1) type (1,1) prim p
+  (5,5) type (51,51) R4 
+    (3,3) type (7,7) prim Fano
