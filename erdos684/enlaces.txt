@@ -1,0 +1,15 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos684
+https://arxiv.org/abs/2603.29961
+https://arxiv.org/abs/2604.23784
+https://arxiv.org/abs/2606.08216
+https://erdosproblemaday.com/problem/684
+https://erdosproblemaday.com/report/684
+https://erdosproblemaday.com/submission/aztvzm
+https://erdosproblemaday.com/submission/qdxpxx
+https://github.com/plasma-ai/erdos/tree/main/wiki/problems/factorials_binomials/E0684
+https://github.com/gotrevor/binomial-thresholds
+https://github.com/AItoBit/erdos-684-elementary-bounds
+https://github.com/davidbp87-droid/erdos-684-f-table-5m
+https://oeis.org/A392019
+https://github.com/QuanyuTang/erdos-problem-684-note
+https://github.com/jidodat/erdos684-lean

@@ -1,0 +1,5 @@
+y=0 T=4000  S_T iguales exactamente: True   C_T=6.2045886105
+  control y=0: S_T == sum 1/(t+1)^2: True
+y=3/4 T=4000  S_T iguales exactamente: True   C_T=3.6951826310
+  C_T(3/4) < 36952/10000: True
+nice -n 15 python3 -I comparar_constantes.py  123.93s user 0.32s system 38% cpu 5:18.69 total

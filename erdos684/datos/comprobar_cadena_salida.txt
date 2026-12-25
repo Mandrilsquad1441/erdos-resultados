@@ -1,0 +1,17 @@
+Y=60 n~10^15  ok=True  media exacta=31.43  nivel1=21.98  paso3=4.62  cota B=0.00  2log n=72.11
+Y=60 n~10^15  ok=True  media exacta=24.02  nivel1=15.23  paso3=3.97  cota B=0.00  2log n=73.68
+Y=60 n~10^15  ok=True  media exacta=25.56  nivel1=14.01  paso3=4.32  cota B=0.00  2log n=73.48
+Y=60 n~10^18  ok=True  media exacta=18.63  nivel1=3.19  paso3=1.98  cota B=0.00  2log n=87.32
+Y=60 n~10^10  ok=True  media exacta=20.24  nivel1=12.73  paso3=3.37  cota B=0.00  2log n=46.21
+Y=120 n~10^15  ok=True  media exacta=49.57  nivel1=36.61  paso3=9.75  cota B=0.00  2log n=70.26
+Y=120 n~10^15  ok=True  media exacta=59.12  nivel1=41.71  paso3=10.12  cota B=0.00  2log n=73.21
+Y=120 n~10^15  ok=True  media exacta=50.68  nivel1=33.94  paso3=11.57  cota B=0.00  2log n=71.73
+Y=120 n~10^42  ok=True  media exacta=18.16  nivel1=3.72  paso3=2.80  cota B=0.00  2log n=193.52
+Y=120 n~10^22  ok=True  media exacta=37.78  nivel1=31.80  paso3=3.11  cota B=0.00  2log n=102.13
+Y=240 n~10^15  ok=True  media exacta=110.62  nivel1=97.86  paso3=27.21  cota B=1.16  2log n=72.90
+Y=240 n~10^15  ok=True  media exacta=106.40  nivel1=75.20  paso3=20.80  cota B=1.04  2log n=71.92
+Y=240 n~10^15  ok=True  media exacta=128.11  nivel1=94.44  paso3=25.50  cota B=1.06  2log n=71.46
+Y=240 n~10^86  ok=True  media exacta=32.29  nivel1=7.92  paso3=5.22  cota B=0.00  2log n=397.04
+Y=240 n~10^46  ok=True  media exacta=74.38  nivel1=62.71  paso3=4.95  cota B=0.00  2log n=213.08
+TODAS LAS DESIGUALDADES: OK
+nice -n 15 python3 -I comprobar_cadena.py  0.17s user 0.02s system 88% cpu 0.204 total

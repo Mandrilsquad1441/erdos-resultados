@@ -14,7 +14,7 @@ Author: Juan Beltran.
 | problem | folder | submission | result (title of the write-up, in Spanish) |
 |---|---|---|---|
 | [#23](https://erdosproblemaday.com/problem/23) | [`erdos23/`](erdos23/) | queued | una familia explícita con $a(5m+2)\ge m^2+1$; los blow-ups de $C_5$ no son extremales para ningún $n\equiv 2 \pmod 5$, $n\ge 12$ |
-| [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | queued | $a(28)=258$ exacto, es decir $q(N)$ exacto hasta $N=259$ (la tabla exacta pública llega a $N=258$) |
+| [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | [b8n53t](https://erdosproblemaday.com/submission/b8n53t) | $a(28)=258$ exacto, es decir $q(N)$ exacto hasta $N=259$ (la tabla exacta pública llega a $N=258$) |
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
 | [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
 | [#112](https://erdosproblemaday.com/problem/112) | [`erdos112/`](erdos112/) | queued | $k(11,3)\ge 79$ y los máximos exactos de los circulantes para $n=10$ y $n=11$ (67 y 78) |
@@ -28,7 +28,6 @@ Author: Juan Beltran.
 | [#162](https://erdosproblemaday.com/problem/162) | [`erdos162/`](erdos162/) | queued | $F(n,\alpha)\ge 1+\big\lfloor(\lfloor\log_2 n\rfloor+1)/\gamma(\alpha)\big\rfloor$ con $\gamma(\alpha)=1-\sqrt\alpha+\sqrt{1-\alpha}$, con un lema de cadenas que es óptimo |
 | [#236](https://erdosproblemaday.com/problem/236) | [`erdos236/`](erdos236/) | [bjmgbf](https://erdosproblemaday.com/submission/bjmgbf) | $f(n)$ para todo $n\le10^{12}$: máximo 25, y los menores $n$ con $f(n)=23,24,25$ |
 | [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | queued | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
-| [#256](https://erdosproblemaday.com/problem/256) | [`erdos256/`](erdos256/) | queued | el valor exacto de $f(6)$ y su único minimizador |
 | [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
 | [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | queued | valores exactos de $f(N)$ para $76\le N\le 100$ |
@@ -67,9 +66,10 @@ Author: Juan Beltran.
 | [#665](https://erdosproblemaday.com/problem/665) | [`erdos665/`](erdos665/) | queued | $f(n)$ en las ventanas sin plano proyectivo: exacto en $32\le n\le 41$ y en 13 de los 18 valores de $92\le n\le 109$ |
 | [#675](https://erdosproblemaday.com/problem/675) | [`erdos675/`](erdos675/) | [map8e6](https://erdosproblemaday.com/submission/map8e6) | Erdős #675 (pregunta sobre los libres de cuadrados): el menor desplazamiento $T(N)$ exacto para $289\le N\le 960$ (OEIS A401757) |
 | [#681](https://erdosproblemaday.com/problem/681) | [`erdos681/`](erdos681/) | [74swvv](https://erdosproblemaday.com/submission/74swvv) | ocho excepciones nuevas entre $2\cdot10^{13}$ y $4{,}14\cdot10^{13}$, con certificado completo, y recuentos exhaustivos en tres ventanas nuevas |
+| [#684](https://erdosproblemaday.com/problem/684) | [`erdos684/`](erdos684/) | queued | $f(n)\le(3{,}6952+o(1))(\log n)^2$, mejorando la constante $24/(\pi^2-6)\approx6{,}2022$ |
 | [#688](https://erdosproblemaday.com/problem/688) | [`erdos688/`](erdos688/) | [33p8j8](https://erdosproblemaday.com/submission/33p8j8) | $L(n)$ exacto para $230\le n\le 300$; el primer $n$ con $L(n)\ge 5$ es $n=239$ |
 | [#693](https://erdosproblemaday.com/problem/693) | [`erdos693/`](erdos693/) | queued | huecos máximos exactos $a_k(n)$ con una criba incremental — $k=2$ hasta $n=400\,000$, $k=3$ hasta $5000$, $k=4$ hasta $600$, $k=5$ hasta $160$ |
-| [#695](https://erdosproblemaday.com/problem/695) | [`erdos695/`](erdos695/) | queued | cadenas de primos que bajan las cotas superiores de $M_{24}$, $M_{26}$, $M_{27}$ y $M_{28}$, y primeras cotas para $M_{29}$ y $M_{30}$ |
+| [#695](https://erdosproblemaday.com/problem/695) | [`erdos695/`](erdos695/) | [gzjtp3](https://erdosproblemaday.com/submission/gzjtp3) | cadenas de primos que bajan las cotas superiores de $M_{24}$, $M_{26}$, $M_{27}$ y $M_{28}$, y primeras cotas para $M_{29}$ y $M_{30}$ |
 | [#709](https://erdosproblemaday.com/problem/709) | [`erdos709/`](erdos709/) | [5vnp72](https://erdosproblemaday.com/submission/5vnp72) | $f(n)\ge 4$ para todo $n\ge 17$, y $f(n)\ge 5,6,7,8$ para todo $n\ge 54,\ 190,\ 844,\ 3654$, con configuraciones explícitas |
 | [#711](https://erdosproblemaday.com/problem/711) | [`erdos711/`](erdos711/) | queued | valores exactos $M(27)=64$ y $M(28)=67$ |
 | [#714](https://erdosproblemaday.com/problem/714) | [`erdos714/`](erdos714/) | [ru8q54](https://erdosproblemaday.com/submission/ru8q54) | $\mathrm{ex}(2r+4;K_{r,r})$ exacto para $r=10,11,12$, $\mathrm{ex}(23;K_{9,9})=226$ y $\mathrm{ex}(20;K_{7,7})=160$ (y confirmación independiente de once casillas de Bitmatico) |
