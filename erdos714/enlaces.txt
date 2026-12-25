@@ -20,3 +20,4 @@ https://oeis.org/A006855
 https://users.cecs.anu.edu.au/~bdm/nauty/
 https://erdosproblemaday.com/submission/rswnjb
 https://doi.org/10.5281/zenodo.25608696
+https://github.com/rolottr/erdos-714-krr-exact-24-and-bounds

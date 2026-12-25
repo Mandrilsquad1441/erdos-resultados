@@ -1,0 +1,11 @@
+config_k2_N6_control.txt: k=2 N=6 steps distinct=True layers=[3, 2] points=5 deficient=True
+   certificate: {'q': 13, 'M': 481, 'L': 992, 'ratio': 2.0623700623700625, 'count': 5, 'N': 6, 'ok': True, 'digitsX': 15}
+config_k3_N17.txt: k=3 N=17 steps distinct=True layers=[6, 4, 6] points=16 deficient=True
+   certificate: {'q': 57, 'M': 1951951, 'L': 5885883, 'ratio': 3.0153846075029547, 'count': 16, 'N': 17, 'ok': True, 'digitsX': 106}
+config_k4_N54.txt: k=4 N=54 steps distinct=True layers=[13, 16, 12, 12] points=53 deficient=True
+   certificate: {'q': 276, 'M': 569137063645646941164721, 'L': 2278471014932741977297954, 'ratio': 4.003378378378378, 'count': 53, 'N': 54, 'ok': True, 'digitsX': 1281}
+config_k5_N190.txt: k=5 N=190 steps distinct=True layers=[41, 42, 23, 43, 40] points=189 deficient=True
+   certificate: {'q': 1343, 'M': 373564051032783716608487636644652170201490805725728424855311166993746619070669107169459234599119598071, 'L': 1868076296322954075651491293323771236319449567220640567336771949545151016271145857373800257460710478085, 'ratio': 5.000685400959561, 'count': 189, 'N': 190, 'ok': True, 'digitsX': 19292}
+config_k6_N844.txt: k=6 N=844 steps distinct=True layers=[180, 135, 128, 110, 131, 159] points=843 deficient=True
+config_k7_N3654.txt: k=7 N=3654 steps distinct=True layers=[592, 537, 685, 216, 672, 364, 587] points=3653 deficient=True
+example 2prime: |A|= 17 block length 1027 > 3*max(A)= 1011 : True  multiples in block: 16

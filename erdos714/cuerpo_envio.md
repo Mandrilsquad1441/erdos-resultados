@@ -14,6 +14,10 @@ Un grafo extremal de $\mathrm{ex}$ es el complementario de un $H$ $r$-unido con 
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026)
 
+- **rolottr, repositorio `rolottr/erdos-714-krr-exact-24-and-bounds`** (25-12-2026, 13:37 UTC; sin entrada en este sitio cuando miré). Lo creó cuatro horas después de que esta tabla se publicara en nuestro repositorio (09:16 UTC), y no lo cita.
+  - Da $\mathrm{ex}(24;K_{10,10})=251$, con una cota superior teórica para $n=2r+4$ y dos testigos. Es el mismo valor que el mío, obtenido por otro camino.
+  - Da también los intervalos $\mathrm{ex}(26;K_{11,11})\in\{298,299\}$, $\mathrm{ex}(28;K_{12,12})\in\{350,351\}$ y $\mathrm{ex}(23;K_{9,9})\in\{225,226\}$, más otros fuera de mi tabla.
+  - Mis tres valores exactos caen dentro de esos intervalos y los cierran. Para $\mathrm{ex}(20;K_{7,7})$ no da nada.
 - **Bitmatico, envío rswnjb** (24-12-2026, VERIFIED el 25-12; Zenodo 10.5281/zenodo.25608696; lo vi después de escribir esto). Publica nueve valores exactos con $5\le r\le9$ y $2r+4\le n\le2r+7$, con sus recuentos de grafos extremales. Publica además 73, 84 y 100, que ya estaban en el registro de su primer paquete (Zenodo 25545932, público desde el 22-12-2026). Son 11 de mis 16 casillas: $(r,h)=(6,4)$, $(7,4)$, $(8,4)$, $(9,4)$, $(5,5)$, $(6,5)$, $(7,5)$, $(8,5)$, $(5,6)$, $(6,6)$ y $(5,7)$. Mis valores coinciden en todas, y también mis recuentos donde él los da. No reclamo ninguna de ellas.
 - **$h\le1$:** informe de este sitio (/report/714, 28-07-2026).
 - **$h=2$ ($n=2r+2$), todo $r$:** backlands420 (kqf535), jartox11 (pmfrqk) y Fernando Moreno Ruiz (vrh5jp), todos del 22-12-2026.
@@ -50,7 +54,7 @@ La «cota de promediado» es $\lceil n\,m_{h-1}(r)/(n-2)\rceil$ (lema 3(ii)). Se
 
 Fila completa $n=2r+4$ para $3\le r\le12$, con los siete primeros valores ya publicados (Balsa y Bitmatico): $m_4(r)=15,17,18,20,21,23,24,25,27,28$, es decir $\mathrm{ex}(2r+4;K_{r,r})=30,49,73,100,132,167,207,251,298,350$.
 
-**Lo nuevo es** el valor exacto en las 5 casillas en negrita de la tabla: $\mathrm{ex}(24;K_{10,10})=251$, $\mathrm{ex}(26;K_{11,11})=298$, $\mathrm{ex}(28;K_{12,12})=350$, $\mathrm{ex}(23;K_{9,9})=226$ y $\mathrm{ex}(20;K_{7,7})=160$, con los recuentos de grafos extremales de esas casillas. Las otras 11 casillas son una comprobación independiente de las de Bitmatico (rswnjb). **Ya era público:** todo $h\le3$; $h=4$ con $r\le9$ (Balsa; Bitmatico); las casillas de Bitmatico con $h=5,6,7$; las columnas $r\le4$; la cota de promediado; la asintótica para $h$ fijo. Esos valores publicados solo los uso aquí como controles (sección 5).
+**Lo nuevo es** el valor exacto en las 5 casillas en negrita de la tabla. $\mathrm{ex}(24;K_{10,10})=251$ lo publicó también rolottr el mismo día, después que nosotros. En $\mathrm{ex}(26;K_{11,11})$, $\mathrm{ex}(28;K_{12,12})$ y $\mathrm{ex}(23;K_{9,9})$, rolottr deja un intervalo de dos valores y aquí se da el exacto. Las casillas son: $\mathrm{ex}(24;K_{10,10})=251$, $\mathrm{ex}(26;K_{11,11})=298$, $\mathrm{ex}(28;K_{12,12})=350$, $\mathrm{ex}(23;K_{9,9})=226$ y $\mathrm{ex}(20;K_{7,7})=160$, con los recuentos de grafos extremales de esas casillas. Las otras 11 casillas son una comprobación independiente de las de Bitmatico (rswnjb). **Ya era público:** todo $h\le3$; $h=4$ con $r\le9$ (Balsa; Bitmatico); las casillas de Bitmatico con $h=5,6,7$; las columnas $r\le4$; la cota de promediado; la asintótica para $h$ fijo. Esos valores publicados solo los uso aquí como controles (sección 5).
 
 ### Observación (c)
 

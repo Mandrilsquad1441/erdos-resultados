@@ -1,0 +1,8 @@
+# VDLT/Fuentes: rejilla 3x2, 6 progresiones de 2 terminos, 5 puntos (control: reproduce la obstruccion conocida bajo 3M)
+k=2
+0 0
+0 3
+1 -1
+1 2
+2 -2
+2 1

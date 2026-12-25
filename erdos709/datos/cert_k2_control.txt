@@ -1,0 +1,8 @@
+# Certificado Erdos 709 (modulos pequenos): bloque = enteros a+1, ..., a+L
+k=2
+h=2
+T=27
+a=197819504
+L=68
+M=33
+A=23 25 27 29 31 33

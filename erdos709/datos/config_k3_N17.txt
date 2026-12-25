@@ -1,0 +1,19 @@
+# 17 progresiones de 3 terminos, pasos distintos, 16 puntos (6+4+6). Formato: beta delta ; terminos beta+j*delta, j=0,1,2
+k=3
+16 -8
+14 -7
+14 -6
+16 -5
+8 -4
+14 -3
+6 -2
+8 -1
+8 0
+6 1
+2 2
+8 3
+0 4
+6 5
+2 6
+0 7
+0 8
