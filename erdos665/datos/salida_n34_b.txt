@@ -1,0 +1,24 @@
+modo=pg4 exigir_corte=0 nodos=17 soluciones=1 max bloques anadidos=16
+EXISTE
+modo=pg4 exigir_corte=0 nodos=1937153 soluciones=165888 max bloques anadidos=16
+EXISTE
+== exigir_corte=1 caso 0 1 19 28 33
+bloque forzado: 0 1 19 28 33
+modo=n34 exigir_corte=1 nodos=865 soluciones=0 max bloques anadidos=4
+NO EXISTE
+== exigir_corte=1 caso 0 1 19 28 15 17
+bloque forzado: 0 1 19 28 15 17
+modo=n34 exigir_corte=1 nodos=117 soluciones=0 max bloques anadidos=3
+NO EXISTE
+== exigir_corte=1 caso 0 1 2 19 28 33
+bloque forzado: 0 1 2 19 28 33
+modo=n34 exigir_corte=1 nodos=128504209 soluciones=0 max bloques anadidos=22
+NO EXISTE
+== exigir_corte=0 caso 0 1 19 28 33
+bloque forzado: 0 1 19 28 33
+modo=n34 exigir_corte=0 nodos=3169 soluciones=0 max bloques anadidos=4
+NO EXISTE
+== exigir_corte=0 caso 0 1 19 28 15 17
+bloque forzado: 0 1 19 28 15 17
+modo=n34 exigir_corte=0 nodos=201 soluciones=0 max bloques anadidos=3
+NO EXISTE

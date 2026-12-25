@@ -1,0 +1,11 @@
+n=32 bloque_min=4 tamanos={4: 22, 5: 28, 7: 4} bloques=54 pares_exactamente_una_vez=True propio=True OK
+n=33 bloque_min=4 tamanos={4: 19, 5: 27, 6: 4, 7: 4} bloques=54 pares_exactamente_una_vez=True propio=True OK
+n=34 bloque_min=4 tamanos={4: 16, 5: 27, 6: 6, 7: 5} bloques=54 pares_exactamente_una_vez=True propio=True OK
+n=35 bloque_min=5 tamanos={5: 49, 7: 5} bloques=54 pares_exactamente_una_vez=True propio=True OK
+n=36 bloque_min=5 tamanos={5: 42, 6: 7, 7: 5} bloques=54 pares_exactamente_una_vez=True propio=True OK
+n=37 bloque_min=5 tamanos={5: 36, 6: 12, 7: 6} bloques=54 pares_exactamente_una_vez=True propio=True OK
+n=38 bloque_min=5 tamanos={5: 30, 6: 18, 7: 5, 8: 1} bloques=54 pares_exactamente_una_vez=True propio=True OK
+n=39 bloque_min=5 tamanos={5: 21, 6: 27, 7: 6} bloques=54 pares_exactamente_una_vez=True propio=True OK
+n=40 bloque_min=5 tamanos={5: 15, 6: 35, 7: 5} bloques=55 pares_exactamente_una_vez=True propio=True OK
+n=41 bloque_min=5 tamanos={5: 13, 6: 32, 7: 10} bloques=55 pares_exactamente_una_vez=True propio=True OK
+TODO OK

@@ -1,0 +1,28 @@
+n=32: points=32 blocks=54 sizes=[4, 5, 7] proper PBD=True min=4 claimed=4 OK
+n=33: points=33 blocks=54 sizes=[4, 5, 6, 7] proper PBD=True min=4 claimed=4 OK
+n=34: points=34 blocks=54 sizes=[4, 5, 6, 7] proper PBD=True min=4 claimed=4 OK
+n=35: points=35 blocks=54 sizes=[5, 7] proper PBD=True min=5 claimed=5 OK
+n=36: points=36 blocks=54 sizes=[5, 6, 7] proper PBD=True min=5 claimed=5 OK
+n=37: points=37 blocks=54 sizes=[5, 6, 7] proper PBD=True min=5 claimed=5 OK
+n=38: points=38 blocks=54 sizes=[5, 6, 7, 8] proper PBD=True min=5 claimed=5 OK
+n=39: points=39 blocks=54 sizes=[5, 6, 7] proper PBD=True min=5 claimed=5 OK
+n=40: points=40 blocks=55 sizes=[5, 6, 7] proper PBD=True min=5 claimed=5 OK
+n=41: points=41 blocks=55 sizes=[5, 6, 7] proper PBD=True min=5 claimed=5 OK
+n=92: points=92 blocks=129 sizes=[8, 9, 11, 12] proper PBD=True min=8 claimed=8 OK
+n=93: points=93 blocks=129 sizes=[8, 9, 10, 11] proper PBD=True min=8 claimed=8 OK
+n=94: points=94 blocks=129 sizes=[8, 9, 10, 11] proper PBD=True min=8 claimed=8 OK
+n=95: points=95 blocks=129 sizes=[8, 9, 10, 11] proper PBD=True min=8 claimed=8 OK
+n=96: points=96 blocks=130 sizes=[8, 9, 11] proper PBD=True min=8 claimed=8 OK
+n=97: points=97 blocks=130 sizes=[8, 9, 10, 11] proper PBD=True min=8 claimed=8 OK
+n=98: points=98 blocks=130 sizes=[8, 9, 10, 11] proper PBD=True min=8 claimed=8 OK
+n=99: points=99 blocks=130 sizes=[9, 11] proper PBD=True min=9 claimed=9 OK
+n=100: points=100 blocks=130 sizes=[9, 10, 11] proper PBD=True min=9 claimed=9 OK
+n=101: points=101 blocks=130 sizes=[9, 10, 11] proper PBD=True min=9 claimed=9 OK
+n=102: points=102 blocks=130 sizes=[9, 10, 11, 12] proper PBD=True min=9 claimed=9 OK
+n=103: points=103 blocks=130 sizes=[9, 10, 11] proper PBD=True min=9 claimed=9 OK
+n=104: points=104 blocks=131 sizes=[8, 9, 10, 11] proper PBD=True min=8 claimed=8 OK
+n=105: points=105 blocks=131 sizes=[8, 9, 10, 11] proper PBD=True min=8 claimed=8 OK
+n=106: points=106 blocks=131 sizes=[8, 9, 10, 11, 12] proper PBD=True min=8 claimed=8 OK
+n=107: points=107 blocks=131 sizes=[8, 9, 10, 11, 12] proper PBD=True min=8 claimed=8 OK
+n=108: points=108 blocks=131 sizes=[9, 10, 11] proper PBD=True min=9 claimed=9 OK
+n=109: points=109 blocks=131 sizes=[9, 10, 11] proper PBD=True min=9 claimed=9 OK

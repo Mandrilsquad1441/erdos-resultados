@@ -1,0 +1,6 @@
+V=6 emparejamientos=15 pares de aristas disjuntas=45 nodos=15
+familias que cubren cada par exactamente una vez (con el emparejamiento fijo): 1; mayor familia parcial explorada: 15 de 15
+EXISTE una cobertura exacta: falta comprobar el reparto en 1-factorizaciones
+V=8 emparejamientos=105 pares de aristas disjuntas=210 nodos=17
+familias que cubren cada par exactamente una vez (con el emparejamiento fijo): 0; mayor familia parcial explorada: 7 de 35
+NO EXISTE

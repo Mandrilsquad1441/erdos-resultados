@@ -1,0 +1,31 @@
+n=32: puntos fuera de B = 25, pares = 300
+  tipos de punto (r,e): [(6, 7), (7, 3)]
+  y con r=6: partes (4, 4, 5, 6, 6), pares 52
+  y con r=6: partes (4, 5, 5, 5, 6), pares 51
+  y con r=6: partes (5, 5, 5, 5, 5), pares 50
+  y con r=7: partes (4, 4, 4, 4, 4, 5), pares 40
+  solucion: [(5, 5, 5, 5, 5), (5, 5, 5, 5, 5), (4, 4, 4, 4, 4, 5), (4, 4, 4, 4, 4, 5), (4, 4, 4, 4, 4, 5), (4, 4, 4, 4, 4, 5), (4, 4, 4, 4, 4, 5)]  d5=0 d6=0  SOBREVIVE
+  soluciones aritmeticas: 1; sobreviven: 1
+n=33: puntos fuera de B = 26, pares = 325
+  tipos de punto (r,e): [(6, 8), (7, 4), (8, 0)]
+  y con r=6: partes (4, 4, 6, 6, 6), pares 57
+  y con r=6: partes (4, 5, 5, 6, 6), pares 56
+  y con r=6: partes (5, 5, 5, 5, 6), pares 55
+  y con r=7: partes (4, 4, 4, 4, 4, 6), pares 45
+  y con r=7: partes (4, 4, 4, 4, 5, 5), pares 44
+  solucion: [(4, 4, 6, 6, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 5, 5), (4, 4, 4, 4, 5, 5)]  d5=0 d6=0  excluida por la regla
+  solucion: [(4, 5, 5, 6, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 5, 5)]  d5=0 d6=0  excluida por la regla
+  solucion: [(5, 5, 5, 5, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6)]  d5=0 d6=0  excluida por la regla
+  solucion: [(4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6), (4, 4, 4, 4, 4, 6)]  d5=1 d6=0  SOBREVIVE
+  soluciones aritmeticas: 4; sobreviven: 1
+n=34: puntos fuera de B = 27, pares = 351
+  tipos de punto (r,e): [(6, 9), (7, 5), (8, 1)]
+  y con r=6: partes (4, 5, 6, 6, 6), pares 61
+  y con r=6: partes (5, 5, 5, 6, 6), pares 60
+  y con r=7: partes (4, 4, 4, 4, 5, 6), pares 49
+  y con r=7: partes (4, 4, 4, 5, 5, 5), pares 48
+  solucion: [(4, 5, 6, 6, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5)]  d5=0 d6=0  excluida por la regla
+  solucion: [(5, 5, 5, 6, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5)]  d5=0 d6=0  excluida por la regla
+  solucion: [(4, 4, 4, 4, 5, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 4, 5, 6), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5)]  d5=1 d6=0  SOBREVIVE
+  solucion: [(4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5), (4, 4, 4, 5, 5, 5)]  d5=0 d6=1  SOBREVIVE
+  soluciones aritmeticas: 4; sobreviven: 2

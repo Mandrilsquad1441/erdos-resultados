@@ -1,0 +1,43 @@
+n=92: K <= 10; todos los bloques de 10 puntos: 9 | n-1 ? False
+n=93: K <= 10; todos los bloques de 10 puntos: 9 | n-1 ? False
+n=94: K <= 10; todos los bloques de 10 puntos: 9 | n-1 ? False
+n=95: K <= 10; todos los bloques de 10 puntos: 9 | n-1 ? False
+n=96: K <= 10; todos los bloques de 10 puntos: 9 | n-1 ? False
+n=97: K <= 10; todos los bloques de 10 puntos: 9 | n-1 ? False
+n=98: K <= 10; todos los bloques de 10 puntos: 9 | n-1 ? False
+n=99: K <= 10; todos los bloques de 10 puntos: 9 | n-1 ? False
+n=100: K <= 11; 
+    K=10: r=11, b=110.0 (entero: plano afin de orden 10, Lam)
+    K=11: tipos (r,e)=[(10, 9), (11, 0)]
+      K=11: los puntos de B serian (10,9), todos en los mismos 9 bloques de 11: imposible
+n=101: K <= 11; 
+    K=11: tipos (r,e)=[(10, 10), (11, 1)]
+      K=11: sin punto (10,10) cada punto esta en un unico bloque de 11: 11 | 101 ? False; con punto (10,10): TD(10,10)
+n=102: K <= 11; 
+    K=11: tipos (r,e)=[(11, 2)]
+      cada punto en e=2 bloques de 11: 11 | e*n=204 ? False
+n=103: K <= 11; 
+    K=11: tipos (r,e)=[(11, 3)]
+      cada punto en e=3 bloques de 11: 11 | e*n=309 ? False
+n=104: K <= 11; 
+    K=11: tipos (r,e)=[(11, 4)]
+      cada punto en e=4 bloques de 11: 11 | e*n=416 ? False
+n=105: K <= 11; 
+    K=11: tipos (r,e)=[(11, 5)]
+      cada punto en e=5 bloques de 11: 11 | e*n=525 ? False
+n=106: K <= 11; 
+    K=11: tipos (r,e)=[(11, 6)]
+      cada punto en e=6 bloques de 11: 11 | e*n=636 ? False
+n=107: K <= 11; 
+    K=11: tipos (r,e)=[(11, 7)]
+      cada punto en e=7 bloques de 11: 11 | e*n=749 ? False
+n=108: K <= 11; 
+    K=11: tipos (r,e)=[(11, 8)]
+      cada punto en e=8 bloques de 11: 11 | e*n=864 ? False
+n=109: K <= 12; 
+    K=10: r=12, b=130.8 (no entero)
+    K=11: tipos (r,e)=[(11, 9), (12, 0)]
+    K=12: tipos (r,e)=[(10, 18), (11, 9), (12, 0)]
+      K=12: fuera de B todo punto es (12,0); 9 | n-12=97 ? False
+      K=11: 45 b10 + 55 b11 = C(109,2) = 5886; 5 | ? False
+aritmetica del Teorema C: OK

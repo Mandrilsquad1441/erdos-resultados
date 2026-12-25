@@ -1,0 +1,20 @@
+conjunto de diferencias perfecto mod 133: 0 1 3 12 20 34 38 81 88 94 104 109
+n=99 puntos=99 bloques=130 min=9 max=11 OK
+n=100 puntos=100 bloques=130 min=9 max=11 OK
+n=101 puntos=101 bloques=130 min=9 max=11 OK
+n=102 puntos=102 bloques=130 min=9 max=11 OK
+n=108 puntos=108 bloques=131 min=9 max=11 OK
+n=109 puntos=109 bloques=131 min=9 max=11 OK
+n=103 puntos=103 bloques=130 min=9 max=11 OK
+n=92 puntos=92 bloques=129 min=8 max=11 OK
+n=96 puntos=96 bloques=130 min=8 max=11 OK
+n=97 puntos=97 bloques=130 min=8 max=11 OK
+n=98 puntos=98 bloques=130 min=8 max=11 OK
+n=104 puntos=104 bloques=131 min=8 max=11 OK
+n=105 puntos=105 bloques=131 min=8 max=11 OK
+n=106 puntos=106 bloques=131 min=8 max=11 OK
+n=107 puntos=107 bloques=131 min=8 max=11 OK
+n=93 puntos=93 bloques=129 min=8 max=10 OK
+n=94 puntos=94 bloques=129 min=8 max=10 OK
+n=95 puntos=95 bloques=129 min=8 max=11 OK
+TODO OK

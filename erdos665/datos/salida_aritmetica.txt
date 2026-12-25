@@ -1,0 +1,46 @@
+n=32
+  todos 6: 5 no divide a n-1: imposible
+  K>=7 posibles (5K<=n-1): []
+n=33
+  todos 6: 5 no divide a n-1: imposible
+  K>=7 posibles (5K<=n-1): []
+n=34
+  todos 6: 5 no divide a n-1: imposible
+  K>=7 posibles (5K<=n-1): []
+n=35
+  todos 6: 5 no divide a n-1: imposible
+  K>=7 posibles (5K<=n-1): []
+n=36
+  todos 6: r=7, b=n*r/6=42.0 (entero: 2-(36,6,1), plano afin de orden 6 -> Tarry)
+  K>=7 posibles (5K<=n-1): [7]
+  K=7: tipos (r,a) con n-1=5r+a, r>=6, 0<=a<=r: [(6, 5), (7, 0)]
+        C(n,2)=630, mod 3 = 0 (15*b6+21*t es multiplo de 3)
+n=37
+  todos 6: 5 no divide a n-1: imposible
+  K>=7 posibles (5K<=n-1): [7]
+  K=7: tipos (r,a) con n-1=5r+a, r>=6, 0<=a<=r: [(6, 6), (7, 1)]
+        C(n,2)=666, mod 3 = 0 (15*b6+21*t es multiplo de 3)
+n=38
+  todos 6: 5 no divide a n-1: imposible
+  K>=7 posibles (5K<=n-1): [7]
+  K=7: tipos (r,a) con n-1=5r+a, r>=6, 0<=a<=r: [(7, 2)]
+        C(n,2)=703, mod 3 = 1 (15*b6+21*t es multiplo de 3)
+        tipo unico: 7t = n*a = 76, mod 7 = 6
+n=39
+  todos 6: 5 no divide a n-1: imposible
+  K>=7 posibles (5K<=n-1): [7]
+  K=7: tipos (r,a) con n-1=5r+a, r>=6, 0<=a<=r: [(7, 3)]
+        C(n,2)=741, mod 3 = 0 (15*b6+21*t es multiplo de 3)
+        tipo unico: 7t = n*a = 117, mod 7 = 5
+n=40
+  todos 6: 5 no divide a n-1: imposible
+  K>=7 posibles (5K<=n-1): [7]
+  K=7: tipos (r,a) con n-1=5r+a, r>=6, 0<=a<=r: [(7, 4)]
+        C(n,2)=780, mod 3 = 0 (15*b6+21*t es multiplo de 3)
+        tipo unico: 7t = n*a = 160, mod 7 = 6
+n=41
+  todos 6: r=8, b=n*r/6=54.666666666666664 (no entero: imposible)
+  K>=7 posibles (5K<=n-1): [7, 8]
+  K=8: r_x=8 y n-1=40 para x fuera de B -> n=41; puntos fuera de B: 33, divisible por 5: False
+  K=7: tipos (r,a) con n-1=5r+a, r>=6, 0<=a<=r: [(7, 5), (8, 0)]
+        C(n,2)=820, mod 3 = 1 (15*b6+21*t es multiplo de 3)

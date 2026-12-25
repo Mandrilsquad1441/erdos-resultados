@@ -1,0 +1,4 @@
+emparejamientos perfectos de K8: 105; 1-factorizaciones: 6240
+F_1 con el emparejamiento 0: 416; pares compatibles (F_1,G): 1728 (max vecinos 240)
+cliques con F_1: de 3: 192, de 4: 0, de 5: 0; mayor familia compatible: 3
+NO EXISTE

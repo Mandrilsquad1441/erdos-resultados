@@ -1,0 +1,12 @@
+conjunto de diferencias perfecto mod 57: 0 1 3 13 32 36 43 52
+n=35 puntos=35 bloques=54 min=5 max=7 OK
+n=36 puntos=36 bloques=54 min=5 max=7 OK
+n=37 puntos=37 bloques=54 min=5 max=7 OK
+n=38 puntos=38 bloques=54 min=5 max=7 OK
+n=40 puntos=40 bloques=55 min=5 max=7 OK
+n=41 puntos=41 bloques=55 min=5 max=7 OK
+n=32 puntos=32 bloques=54 min=4 max=7 OK
+n=33 puntos=33 bloques=54 min=4 max=7 OK
+n=34 puntos=34 bloques=54 min=4 max=7 OK
+n=39 puntos=39 bloques=54 min=5 max=7 OK
+TODO OK

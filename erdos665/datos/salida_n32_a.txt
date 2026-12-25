@@ -1,0 +1,76 @@
+== orden 3
+tipos de particion de N^2 en partes {N-1,N,N+1} (numero de partes de cada tamano): [(0, 3, 0), (1, 1, 1), (3, 1, 0)] pares: {(0, 3, 0): 9, (1, 1, 1): 10, (3, 1, 0): 6}
+combinaciones de particiones compatibles con el numero de pares: [((0, 3, 0), (0, 3, 0), (3, 1, 0), (3, 1, 0), (3, 1, 0))]
+cuadrados latinos reducidos de orden 3: 1
+L#0 candidatos por simbolo=[3, 3, 3] soluciones=1 (max conjuntos colocados=9 de 9)
+TOTAL soluciones: 1  max colocados: 9
+== orden 4
+tipos de particion de N^2 en partes {N-1,N,N+1} (numero de partes de cada tamano): [(0, 4, 0), (1, 2, 1), (2, 0, 2), (4, 1, 0)] pares: {(0, 4, 0): 24, (1, 2, 1): 25, (2, 0, 2): 26, (4, 1, 0): 18}
+combinaciones de particiones compatibles con el numero de pares: [((0, 4, 0), (0, 4, 0), (4, 1, 0), (4, 1, 0), (4, 1, 0), (4, 1, 0))]
+cuadrados latinos reducidos de orden 4: 4
+L#0 candidatos por simbolo=[8, 8, 8, 8] soluciones=0 (max conjuntos colocados=8 de 16)
+L#1 candidatos por simbolo=[8, 8, 8, 8] soluciones=2 (max conjuntos colocados=16 de 16)
+L#2 candidatos por simbolo=[8, 8, 8, 8] soluciones=2 (max conjuntos colocados=16 de 16)
+L#3 candidatos por simbolo=[8, 8, 8, 8] soluciones=2 (max conjuntos colocados=16 de 16)
+TOTAL soluciones: 6  max colocados: 16
+== orden 5
+tipos de particion de N^2 en partes {N-1,N,N+1} (numero de partes de cada tamano): [(0, 5, 0), (1, 3, 1), (2, 1, 2), (5, 1, 0)] pares: {(0, 5, 0): 50, (1, 3, 1): 51, (2, 1, 2): 52, (5, 1, 0): 40}
+combinaciones de particiones compatibles con el numero de pares: [((0, 5, 0), (0, 5, 0), (5, 1, 0), (5, 1, 0), (5, 1, 0), (5, 1, 0), (5, 1, 0))]
+cuadrados latinos reducidos de orden 5: 56
+L#0 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#1 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#2 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#3 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#4 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#5 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#6 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#7 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#8 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#9 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#10 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#11 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#12 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#13 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#14 candidatos por simbolo=[15, 15, 15, 15, 15] soluciones=0 (max conjuntos colocados=15 de 25)
+L#15 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#16 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#17 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#18 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#19 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#20 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#21 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#22 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#23 candidatos por simbolo=[15, 15, 15, 15, 15] soluciones=0 (max conjuntos colocados=15 de 25)
+L#24 candidatos por simbolo=[15, 15, 15, 15, 15] soluciones=0 (max conjuntos colocados=15 de 25)
+L#25 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#26 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#27 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#28 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#29 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#30 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#31 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#32 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#33 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#34 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#35 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#36 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#37 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#38 candidatos por simbolo=[15, 15, 15, 15, 15] soluciones=0 (max conjuntos colocados=15 de 25)
+L#39 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#40 candidatos por simbolo=[15, 15, 15, 15, 15] soluciones=0 (max conjuntos colocados=15 de 25)
+L#41 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#42 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#43 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#44 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#45 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#46 candidatos por simbolo=[17, 17, 17, 17, 11] soluciones=0 (max conjuntos colocados=4 de 25)
+L#47 candidatos por simbolo=[11, 17, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#48 candidatos por simbolo=[17, 11, 17, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#49 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#50 candidatos por simbolo=[15, 15, 15, 15, 15] soluciones=0 (max conjuntos colocados=15 de 25)
+L#51 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#52 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#53 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#54 candidatos por simbolo=[17, 17, 11, 17, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+L#55 candidatos por simbolo=[17, 17, 17, 11, 17] soluciones=0 (max conjuntos colocados=4 de 25)
+TOTAL soluciones: 0  max colocados: 15

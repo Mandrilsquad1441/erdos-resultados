@@ -1,0 +1,19 @@
+n=92 bloque_min=8 tamanos={8: 80, 9: 40, 11: 8, 12: 1} bloques=129 pares_una_vez=True OK
+n=93 bloque_min=8 tamanos={8: 56, 9: 65, 10: 7, 11: 1} bloques=129 pares_una_vez=True OK
+n=94 bloque_min=8 tamanos={8: 48, 9: 72, 10: 6, 11: 3} bloques=129 pares_una_vez=True OK
+n=95 bloque_min=8 tamanos={8: 42, 9: 74, 10: 9, 11: 4} bloques=129 pares_una_vez=True OK
+n=96 bloque_min=8 tamanos={8: 34, 9: 88, 11: 8} bloques=130 pares_una_vez=True OK
+n=97 bloque_min=8 tamanos={8: 31, 9: 83, 10: 8, 11: 8} bloques=130 pares_una_vez=True OK
+n=98 bloque_min=8 tamanos={8: 28, 9: 79, 10: 14, 11: 9} bloques=130 pares_una_vez=True OK
+n=99 bloque_min=9 tamanos={9: 121, 11: 9} bloques=130 pares_una_vez=True OK
+n=100 bloque_min=9 tamanos={9: 110, 10: 11, 11: 9} bloques=130 pares_una_vez=True OK
+n=101 bloque_min=9 tamanos={9: 100, 10: 20, 11: 10} bloques=130 pares_una_vez=True OK
+n=102 bloque_min=9 tamanos={9: 90, 10: 30, 11: 9, 12: 1} bloques=130 pares_una_vez=True OK
+n=103 bloque_min=9 tamanos={9: 73, 10: 51, 11: 6} bloques=130 pares_una_vez=True OK
+n=104 bloque_min=8 tamanos={8: 11, 9: 48, 10: 64, 11: 8} bloques=131 pares_una_vez=True OK
+n=105 bloque_min=8 tamanos={8: 11, 9: 42, 10: 65, 11: 13} bloques=131 pares_una_vez=True OK
+n=106 bloque_min=8 tamanos={8: 10, 9: 39, 10: 64, 11: 17, 12: 1} bloques=131 pares_una_vez=True OK
+n=107 bloque_min=8 tamanos={8: 6, 9: 37, 10: 68, 11: 19, 12: 1} bloques=131 pares_una_vez=True OK
+n=108 bloque_min=9 tamanos={9: 23, 10: 99, 11: 9} bloques=131 pares_una_vez=True OK
+n=109 bloque_min=9 tamanos={9: 21, 10: 92, 11: 18} bloques=131 pares_una_vez=True OK
+TODO OK
