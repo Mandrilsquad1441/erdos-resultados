@@ -26,8 +26,10 @@ Author: Juan Beltran.
 | [#162](https://erdosproblemaday.com/problem/162) | [`erdos162/`](erdos162/) | queued | $F(n,\alpha)\ge 1+\big\lfloor(\lfloor\log_2 n\rfloor+1)/\gamma(\alpha)\big\rfloor$ con $\gamma(\alpha)=1-\sqrt\alpha+\sqrt{1-\alpha}$, con un lema de cadenas que es óptimo |
 | [#236](https://erdosproblemaday.com/problem/236) | [`erdos236/`](erdos236/) | [bjmgbf](https://erdosproblemaday.com/submission/bjmgbf) | $f(n)$ para todo $n\le10^{12}$: máximo 25, y los menores $n$ con $f(n)=23,24,25$ |
 | [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | queued | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
+| [#256](https://erdosproblemaday.com/problem/256) | [`erdos256/`](erdos256/) | queued | el valor exacto de $f(6)$ y su único minimizador |
 | [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
+| [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | queued | valores exactos de $f(N)$ para $76\le N\le 100$ |
 | [#322](https://erdosproblemaday.com/problem/322) | [`erdos322/`](erdos322/) | queued | Erdős #322 ($k=4$): censo exacto de las representaciones como suma de cuatro bicuadrados positivos hasta $10^{13}$ |
 | [#338](https://erdosproblemaday.com/problem/338) | [`erdos338/`](erdos338/) | queued | una base de orden 3 con orden restringido 8, y bases periódicas de órdenes 4, 5 y 6 con órdenes restringidos 26, 39 y 47 |
 | [#354](https://erdosproblemaday.com/problem/354) | [`erdos354/`](erdos354/) | queued | el mayor entero no representable $G(\alpha,\beta)$ en todo el cuadrado $[14,15)\times[17,18)$, y el mínimo exacto de $G$ en 91 clases de partes enteras |
@@ -57,6 +59,7 @@ Author: Juan Beltran.
 | [#681](https://erdosproblemaday.com/problem/681) | [`erdos681/`](erdos681/) | [74swvv](https://erdosproblemaday.com/submission/74swvv) | ocho excepciones nuevas entre $2\cdot10^{13}$ y $4{,}14\cdot10^{13}$, con certificado completo, y recuentos exhaustivos en tres ventanas nuevas |
 | [#688](https://erdosproblemaday.com/problem/688) | [`erdos688/`](erdos688/) | [33p8j8](https://erdosproblemaday.com/submission/33p8j8) | $L(n)$ exacto para $230\le n\le 300$; el primer $n$ con $L(n)\ge 5$ es $n=239$ |
 | [#693](https://erdosproblemaday.com/problem/693) | [`erdos693/`](erdos693/) | queued | huecos máximos exactos $a_k(n)$ con una criba incremental — $k=2$ hasta $n=400\,000$, $k=3$ hasta $5000$, $k=4$ hasta $600$, $k=5$ hasta $160$ |
+| [#711](https://erdosproblemaday.com/problem/711) | [`erdos711/`](erdos711/) | queued | valores exactos $M(27)=64$ y $M(28)=67$ |
 | [#714](https://erdosproblemaday.com/problem/714) | [`erdos714/`](erdos714/) | queued | $\mathrm{ex}(2r+4;K_{r,r})$ exacto para $6\le r\le 12$ (en particular $\mathrm{ex}(16;K_{6,6})=100$) y nueve casillas exactas más con $n=2r+5,\,2r+6,\,2r+7$ |
 | [#726](https://erdosproblemaday.com/problem/726) | [`erdos726/`](erdos726/) | [54phet](https://erdosproblemaday.com/submission/54phet) | extremos exactos de $2S(n)/H(n)$ en cada década hasta $10^{10}$, y dos lemas elementales sobre $S(n)-\tfrac12H(n)$ |
 | [#826](https://erdosproblemaday.com/problem/826) | [`erdos826/`](erdos826/) | queued | lista completa de los $n\le10^{12}$ con $\tau(n+k)\le3k$ para todo $k\ge1$ |

@@ -1,0 +1,4 @@
+n=27 m=37550594907 f(n,m)=64 ; in (m, m+63) max matching 26 < 27 ; Hall set S=[21, 22, 23, 24, 25, 26, 27] has multiples only at offsets [18, 19, 21, 42, 43, 45] (from m)
+n=28 m=421828 f(n,m)=67 ; in (m, m+66) max matching 27 < 28 ; Hall set S=[22, 24, 25, 26, 27, 28] has multiples only at offsets [20, 22, 44, 47, 48] (from m)
+n=17 m=485749 f(n,m)=34 ; in (m, m+33) max matching 16 < 17 ; Hall set S=[11, 12, 13, 14, 15, 17] has multiples only at offsets [9, 11, 22, 23, 26] (from m)
+n=17 m=256 f(n,m)=33 ; in (m, m+32) max matching 16 < 17 ; Hall set S=[16, 17] has multiples only at offsets [16] (from m)

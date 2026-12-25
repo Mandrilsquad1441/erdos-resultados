@@ -1,0 +1,23 @@
+ALLDONE elapsed 861 s
+DONE n=27 t1=62 t2=63 range [0,10039179150): greedy failures 39385282, deficient t1 161, deficient t2 0
+DONE n=27 t1=62 t2=63 range [10039179150,20078358300): greedy failures 39384154, deficient t1 162, deficient t2 0
+DONE n=27 t1=62 t2=63 range [20078358300,30117537450): greedy failures 39384343, deficient t1 162, deficient t2 0
+DONE n=27 t1=62 t2=63 range [30117537450,40156716600): greedy failures 39384442, deficient t1 161, deficient t2 0
+DONE n=27 t1=62 t2=63 range [40156716600,50195895750): greedy failures 39384699, deficient t1 161, deficient t2 0
+DONE n=27 t1=62 t2=63 range [50195895750,60235074900): greedy failures 39384250, deficient t1 162, deficient t2 0
+DONE n=27 t1=62 t2=63 range [60235074900,70274254050): greedy failures 39384371, deficient t1 162, deficient t2 0
+DONE n=27 t1=62 t2=63 range [70274254050,80313433200): greedy failures 39384966, deficient t1 161, deficient t2 0
+1300
+DONE n=28 t1=65 t2=66 range [0,10039179150): greedy failures 30689874, deficient t1 5168, deficient t2 0
+DONE n=28 t1=65 t2=66 range [10039179150,20078358300): greedy failures 30690806, deficient t1 5168, deficient t2 0
+DONE n=28 t1=65 t2=66 range [20078358300,30117537450): greedy failures 30690652, deficient t1 5168, deficient t2 0
+DONE n=28 t1=65 t2=66 range [30117537450,40156716600): greedy failures 30690686, deficient t1 5168, deficient t2 0
+DONE n=28 t1=65 t2=66 range [40156716600,50195895750): greedy failures 30690336, deficient t1 5168, deficient t2 0
+DONE n=28 t1=65 t2=66 range [50195895750,60235074900): greedy failures 30690466, deficient t1 5168, deficient t2 0
+DONE n=28 t1=65 t2=66 range [60235074900,70274254050): greedy failures 30690549, deficient t1 5168, deficient t2 0
+DONE n=28 t1=65 t2=66 range [70274254050,80313433200): greedy failures 30690671, deficient t1 5168, deficient t2 0
+41352
+
+deficient starts (sorted): n=27 t=62 ->     1292 ; n=28 t=65 ->    41344
+identical to the lists of program A (datos/A_n27_t62.txt, datos/A_n28_t65.txt): yes (cmp)
+closed under a -> 1-t-a mod Lambda: yes

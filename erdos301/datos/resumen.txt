@@ -1,0 +1,26 @@
+N=75 f(N)=55  no relation-free set of size 56: N=75 pool lines ok=1081 bad=0 distinct=1081; hs2 N=75 sets=1081 budget=19: NO HITTING SET OF THIS SIZE (nodes=320919)
+N=76 f(N)=56  witness of size 56, Python check: relation-free
+N=77 f(N)=56  no relation-free set of size 57: N=77 pool lines ok=1399 bad=0 distinct=1399; hs2 N=77 sets=1399 budget=20: NO HITTING SET OF THIS SIZE (nodes=761761)
+N=78 f(N)=56  no relation-free set of size 57: N=78 pool lines ok=1989 bad=0 distinct=1989; hs2 N=78 sets=1989 budget=21: NO HITTING SET OF THIS SIZE (nodes=1372391)
+N=79 f(N)=57  witness of size 57, Python check: relation-free
+N=80 f(N)=58  witness of size 58, Python check: relation-free
+N=81 f(N)=59  witness of size 59, Python check: relation-free
+N=82 f(N)=60  witness of size 60, Python check: relation-free
+N=83 f(N)=61  witness of size 61, Python check: relation-free
+N=84 f(N)=61  no relation-free set of size 62: N=84 pool lines ok=2332 bad=0 distinct=2332; hs2 N=84 sets=2332 budget=22: NO HITTING SET OF THIS SIZE (nodes=1778207)
+N=85 f(N)=62  witness of size 62, Python check: relation-free
+N=86 f(N)=63  witness of size 63, Python check: relation-free
+N=87 f(N)=64  witness of size 64, Python check: relation-free
+N=88 f(N)=65  witness of size 65, Python check: relation-free
+N=89 f(N)=66  witness of size 66, Python check: relation-free
+N=90 f(N)=66  no relation-free set of size 67: N=90 pool lines ok=2912 bad=0 distinct=2912; hs2 N=90 sets=2912 budget=23: NO HITTING SET OF THIS SIZE (nodes=2269641)
+N=91 f(N)=67  witness of size 67, Python check: relation-free
+N=92 f(N)=68  witness of size 68, Python check: relation-free
+N=93 f(N)=69  witness of size 69, Python check: relation-free
+N=94 f(N)=70  witness of size 70, Python check: relation-free
+N=95 f(N)=71  witness of size 71, Python check: relation-free
+N=96 f(N)=71  no relation-free set of size 72: N=96 pool lines ok=3085 bad=0 distinct=3085; hs2 N=96 sets=3085 budget=24: NO HITTING SET OF THIS SIZE (nodes=2502293)
+N=97 f(N)=72  witness of size 72, Python check: relation-free
+N=98 f(N)=73  witness of size 73, Python check: relation-free
+N=99 f(N)=73  no relation-free set of size 74: N=99 pool lines ok=4261 bad=0 distinct=4261; hs2 N=99 sets=4261 budget=25: NO HITTING SET OF THIS SIZE (nodes=6813741)
+N=100 f(N)=74  witness of size 74, Python check: relation-free

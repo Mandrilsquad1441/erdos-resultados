@@ -1,0 +1,1 @@
+DONE n=16 t=30 L=720720 range=[720704,1081067) deficient=0 exact_calls=10622

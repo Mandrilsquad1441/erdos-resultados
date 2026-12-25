@@ -1,0 +1,1 @@
+UNSAT N=90 K=67: no relation-free subset of size 67; pool=2912 rounds=32 last_bb_nodes=564242

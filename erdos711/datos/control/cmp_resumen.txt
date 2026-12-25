@@ -1,0 +1,7 @@
+n=17 t=32 A: 32 B(closed): 32 equal: True
+n=18 t=33 A: 40252 B(closed): 40252 equal: True
+n=19 t=38 A: 264 B(closed): 264 equal: True
+n=22 t=47 A: 624 B(closed): 624 equal: True
+n=22 t=47 (B 128-bit) A: 624 B(closed): 624 equal: True
+n=16 t=30 (B 128-bit) A: 0 B(closed): 0 equal: True
+n=16 t=29 (B 128-bit) A: 3021 B(closed): 3021 equal: True

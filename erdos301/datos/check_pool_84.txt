@@ -1,0 +1,1 @@
+N=84 pool lines ok=2332 bad=0 distinct=2332

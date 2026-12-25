@@ -1,0 +1,2 @@
+windows: 1292  f(n,a-1) values: {64: 1292}
+Hall set [21, 22, 23, 24, 25, 26, 27] -> 6 positions : 1292 windows

@@ -1,0 +1,1 @@
+hs2 N=96 sets=3085 budget=24: NO HITTING SET OF THIS SIZE (nodes=2502293)

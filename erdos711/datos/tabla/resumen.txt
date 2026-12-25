@@ -1,0 +1,13 @@
+n=14 M=27: deficient=0 at t=M-1, deficient=2000 at t=M-2
+n=15 M=29: deficient=0 at t=M-1, deficient=1716 at t=M-2
+n=16 M=31: deficient=0 at t=M-1, deficient=3021 at t=M-2
+n=17 M=34: deficient=0 at t=M-1, deficient=32 at t=M-2
+n=18 M=35: deficient=0 at t=M-1, deficient=40252 at t=M-2
+n=19 M=40: deficient=0 at t=M-1, deficient=264 at t=M-2
+n=20 M=43: deficient=0 at t=M-1, deficient=286 at t=M-2
+n=21 M=43: deficient=0 at t=M-1, deficient=286 at t=M-2
+n=22 M=49: deficient=0 at t=M-1, deficient=624 at t=M-2
+n=23 M=52: deficient=0 at t=M-1, deficient=1664 at t=M-2
+n=24 M=52: deficient=0 at t=M-1, deficient=11596 at t=M-2
+n=25 M=58: deficient=0 at t=M-1, deficient=2652 at t=M-2
+n=26 M=61: deficient=0 at t=M-1, deficient=19380 at t=M-2

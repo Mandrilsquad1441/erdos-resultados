@@ -1,0 +1,1 @@
+N=76 |A|=56 elements_with_a_solution=0 -> RELATION-FREE

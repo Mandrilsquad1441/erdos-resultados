@@ -1,0 +1,39 @@
+== testigos (comprobacion_independiente_testigos.py)
+N=76 K=56: |A|=56, elements with a relation: none -> RELATION-FREE
+N=79 K=57: |A|=57, elements with a relation: none -> RELATION-FREE
+N=80 K=58: |A|=58, elements with a relation: none -> RELATION-FREE
+N=81 K=59: |A|=59, elements with a relation: none -> RELATION-FREE
+N=82 K=60: |A|=60, elements with a relation: none -> RELATION-FREE
+N=83 K=61: |A|=61, elements with a relation: none -> RELATION-FREE
+N=85 K=62: |A|=62, elements with a relation: none -> RELATION-FREE
+N=86 K=63: |A|=63, elements with a relation: none -> RELATION-FREE
+N=87 K=64: |A|=64, elements with a relation: none -> RELATION-FREE
+N=88 K=65: |A|=65, elements with a relation: none -> RELATION-FREE
+N=89 K=66: |A|=66, elements with a relation: none -> RELATION-FREE
+N=91 K=67: |A|=67, elements with a relation: none -> RELATION-FREE
+N=92 K=68: |A|=68, elements with a relation: none -> RELATION-FREE
+N=93 K=69: |A|=69, elements with a relation: none -> RELATION-FREE
+N=94 K=70: |A|=70, elements with a relation: none -> RELATION-FREE
+N=95 K=71: |A|=71, elements with a relation: none -> RELATION-FREE
+N=97 K=72: |A|=72, elements with a relation: none -> RELATION-FREE
+N=98 K=73: |A|=73, elements with a relation: none -> RELATION-FREE
+N=100 K=74: |A|=74, elements with a relation: none -> RELATION-FREE
+autoprueba contra fuerza bruta literal: casos 4616, discrepancias 0, relaciones encontradas 741
+
+== relaciones de los certificados (comprobacion_independiente_relaciones.py)
+pool_75.txt N=75: genuine 1081, bad 0, distinct 1081
+pool_77.txt N=77: genuine 1399, bad 0, distinct 1399
+pool_78.txt N=78: genuine 1989, bad 0, distinct 1989
+pool_84.txt N=84: genuine 2332, bad 0, distinct 2332
+pool_90.txt N=90: genuine 2912, bad 0, distinct 2912
+pool_96.txt N=96: genuine 3085, bad 0, distinct 3085
+pool_99.txt N=99: genuine 4261, bad 0, distinct 4261
+
+== conjuntos de corte (comprobacion_independiente_certificados.c)
+N=75 K=56 budget=19: pool_75.txt: sets=1081 budget=19 NONE (no hitting set of size <= budget)  nodes=190824 [1 s]
+N=77 K=57 budget=20: pool_77.txt: sets=1399 budget=20 NONE (no hitting set of size <= budget)  nodes=330836 [1 s]
+N=78 K=57 budget=21: pool_78.txt: sets=1989 budget=21 NONE (no hitting set of size <= budget)  nodes=514005 [2 s]
+N=84 K=62 budget=22: pool_84.txt: sets=2332 budget=22 NONE (no hitting set of size <= budget)  nodes=661325 [3 s]
+N=90 K=67 budget=23: pool_90.txt: sets=2912 budget=23 NONE (no hitting set of size <= budget)  nodes=564242 [3 s]
+N=96 K=72 budget=24: pool_96.txt: sets=3085 budget=24 NONE (no hitting set of size <= budget)  nodes=660696 [4 s]
+N=99 K=74 budget=25: pool_99.txt: sets=4261 budget=25 NONE (no hitting set of size <= budget)  nodes=1575016 [12 s]

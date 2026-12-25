@@ -1,0 +1,1 @@
+DONE n=26 t=60 a0=0 a1=26771144400 deficient=0 augment_calls=3128718433
