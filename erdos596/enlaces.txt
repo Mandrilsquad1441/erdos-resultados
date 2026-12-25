@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos596
+https://erdosproblemaday.com/problem/596
+https://erdosproblemaday.com/report/596
+https://arxiv.org/abs/1312.5698
+https://doi.org/10.1016/0012-365X(92)90605-F
+https://en.wikipedia.org/wiki/Robertson_graph
+https://en.wikipedia.org/wiki/Hoffman%E2%80%93Singleton_graph
+https://pallini.di.uniroma1.it/
+https://github.com/vibemathing/problem-um-ep-596-erd-s-problem-596-036f2f21
+https://oeis.org/A077269
+https://oeis.org/A126757

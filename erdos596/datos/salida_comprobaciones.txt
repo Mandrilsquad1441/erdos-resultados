@@ -1,0 +1,95 @@
+# Salida de las comprobaciones (25-12-2026, nauty 2.8.9 geng; un núcleo)
+## r=2, sin C4, n=9 (informe del sitio: 10 grafos)
+H?`DBRQ
+H?`DBRU
+H?`DEdk
+H?bBDHY
+H?bBDhY
+H?b@dHi
+H?b@aUe
+H?bDJaX
+H?`eKot
+HCQ`e`k
+## r=2, cintura>=5, n=10: 10 grafos
+I?AADBOQO
+I?`@Cb_HO
+I?`D@bOD_
+I?`D@`goO
+I?`DB_kd?
+I?`@f?kU?
+I?`@f?kQ_
+I?bB@`Wc_
+I?`acgwg_
+ICOf@pSb?
+## r=3: todos los conexos sin C4, n=4..12
+n=4 r=3 graphs=3 tested=3 ramsey=0 maxnodes=4
+n=5 r=3 graphs=8 tested=8 ramsey=0 maxnodes=6
+n=6 r=3 graphs=19 tested=19 ramsey=0 maxnodes=7
+n=7 r=3 graphs=57 tested=57 ramsey=0 maxnodes=9
+n=8 r=3 graphs=186 tested=186 ramsey=0 maxnodes=11
+n=9 r=3 graphs=740 tested=740 ramsey=0 maxnodes=13
+n=10 r=3 graphs=3389 tested=3389 ramsey=0 maxnodes=25
+n=11 r=3 graphs=18502 tested=18502 ramsey=0 maxnodes=230
+n=12 r=3 graphs=120221 tested=120221 ramsey=0 maxnodes=303
+## maxc4 (conexos sin C4 -> maximales)
+n=13 read=932260 maximal=3012
+n=14 read=8596844 maximal=14150
+n=15 read=93762704 maximal=79240
+n=16 read=1201732437 maximal=522613
+cintura>=5 n=17 read=179593823 maximal=117194
+## ram / ram2 sobre maximales, r=3
+max12: r=3 graphs=769 tested=769 ramsey=0 maxnodes=269 | ram2 r=3 graphs=769 ramsey=0
+max13: r=3 graphs=3012 tested=3012 ramsey=0 maxnodes=1481 | ram2 r=3 graphs=3012 ramsey=0
+max14: r=3 graphs=14150 tested=14150 ramsey=0 maxnodes=9590 | ram2 r=3 graphs=14150 ramsey=0
+max15: r=3 graphs=79240 tested=79240 ramsey=0 maxnodes=34355 | ram2 r=3 graphs=79240 ramsey=0
+max16: r=3 graphs=522613 tested=522613 ramsey=0 maxnodes=181529 | ram2 r=3 graphs=522613 ramsey=0
+g5max17: r=3 graphs=117194 tested=117194 ramsey=0 maxnodes=91604 | ram2 r=3 graphs=117194 ramsey=0
+## cintura>=5, todos los conexos, r=3
+n=13 r=3 graphs=43645 tested=43645 ramsey=0 maxnodes=62
+n=14 r=3 graphs=275480 tested=275480 ramsey=0 maxnodes=682
+n=15 r=3 graphs=2045279 tested=2045279 ramsey=0 maxnodes=4262
+n=16 r=3 graphs=17772647 tested=17772647 ramsey=0 maxnodes=23682 (ejecución anterior)
+## certcheck.py
+r=3 certificates verified=769 ramsey_lines=0 ; graph set equals reference (769)
+r=3 certificates verified=3012 ramsey_lines=0 ; graph set equals reference (3012)
+r=3 certificates verified=14150 ramsey_lines=0 ; graph set equals reference (14150)
+r=3 certificates verified=79240 ramsey_lines=0 ; graph set equals reference (79240)
+r=3 certificates verified=522613 ramsey_lines=0 ; graph set equals reference (522613)
+r=3 certificates verified=117194 ramsey_lines=0 ; graph set equals reference (117194)
+r=3 certificates verified=57 ramsey_lines=0 ; graph set equals reference (57)
+## Robertson
+R???C@_E?KI_I`bGCi?f?ocAoGAQO?
+r=3 graphs=1 tested=1 ramsey=1 maxnodes=32792728
+R???C@_E?KI_I`bGCi?f?ocAoGAQO?
+proper 3-colourings with f(v0)=0: 8  satisfying the unicyclic condition: 0
+Robertson graph is 3-colour Ramsey for P4
+## hs_check.py
+Hoffman-Singleton: n=50 m=175 7-regular, triangle-free, C4-free, connected: OK
+HS - N[v] for all 50 choices of v: 42 vertices, 126 edges, 6-regular, triangle-free, C4-free, connected: OK
+42 mod 4 = 2 => Theorem C with r=4 applies
+## acuerdo ram / ram2 / lit
+r=2 n=5 (<=14 aristas) grafos=34 positivos: 5 5 5 iguales: si
+r=2 n=6 (<=14 aristas) grafos=155 positivos: 59 59 59 iguales: si
+r=2 n=7 (<=14 aristas) grafos=963 positivos: 620 620 620 iguales: si
+r=3 n=6 todos: positivos 2 2 2 iguales: si
+r=3 n=7: ram 47 ram2 47 iguales: si
+r=3 n=8: ram 1367 ram2 1367 iguales: si
+## thmcheck.py
+r=2 graphs=1 ramsey=1 covered_by_B=1 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=2 graphs=1 ramsey=1 covered_by_B=1 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=2 graphs=8 ramsey=8 covered_by_B=8 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=2 graphs=23 ramsey=23 covered_by_B=23 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=2 graphs=209 ramsey=209 covered_by_B=209 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=2 graphs=2052 ramsey=2052 covered_by_B=2052 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=2 graphs=36223 ramsey=36223 covered_by_B=36223 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=3 graphs=1 ramsey=1 covered_by_B=0 covered_by_C=1 violations=0 ramsey_not_covered=0
+r=3 graphs=1 ramsey=1 covered_by_B=1 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=3 graphs=8 ramsey=8 covered_by_B=6 covered_by_C=2 violations=0 ramsey_not_covered=0
+r=3 graphs=24 ramsey=24 covered_by_B=22 covered_by_C=2 violations=0 ramsey_not_covered=0
+r=3 graphs=292 ramsey=290 covered_by_B=280 covered_by_C=0 violations=0 ramsey_not_covered=10
+r=3 graphs=4626 ramsey=4626 covered_by_B=4595 covered_by_C=31 violations=0 ramsey_not_covered=0
+r=4 graphs=1 ramsey=0 covered_by_B=0 covered_by_C=0 violations=0 ramsey_not_covered=0
+r=4 graphs=1 ramsey=1 covered_by_B=0 covered_by_C=0 violations=0 ramsey_not_covered=1
+r=4 graphs=8 ramsey=5 covered_by_B=0 covered_by_C=0 violations=0 ramsey_not_covered=5
+r=4 graphs=21 ramsey=18 covered_by_B=5 covered_by_C=0 violations=0 ramsey_not_covered=13
+## maxcheck.py vs maxc4 (n=9,10,11): hashes iguales (34/84/231 modo f; 18/33/64 modo tf)

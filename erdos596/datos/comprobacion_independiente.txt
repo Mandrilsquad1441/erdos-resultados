@@ -1,0 +1,20 @@
+== certificados (c596 cert)
+certificados3_maximales_n12.txt: cert: 769 lines, failures 0, non-maximal 0, disconnected 0, valid in order0 0 order1 769
+certificados3_maximales_n13.txt: cert: 3012 lines, failures 0, non-maximal 0, disconnected 0, valid in order0 1 order1 3011
+certificados3_maximales_n14: cert: 14150 lines, failures 0, non-maximal 0, disconnected 0, valid in order0 0 order1 14150
+certificados3_maximales_n15: cert: 79240 lines, failures 0, non-maximal 0, disconnected 0, valid in order0 1 order1 79239
+certificados3_maximales_n16: cert: 522613 lines, failures 0, non-maximal 0, disconnected 0, valid in order0 1 order1 522612
+certificados3_cintura5_maximales_n17: cert: 117194 lines, failures 0, non-maximal 117130, disconnected 0, valid in order0 9 order1 117185
+robertson-1: cert: 57 lines, failures 0, non-maximal 42, disconnected 0, valid in order0 0 order1 57
+== regeneracion geng -f -c + filtro propio, comparada en forma canonica (labelg)
+n=12 mine=     769 theirs=     769 identical=yes
+n=13 mine=    3012 theirs=    3012 identical=yes
+n=14 mine=   14150 theirs=   14150 identical=yes
+n=15 max: read 93762704, not C4-free 0 mine=   79240 theirs=   79240 uniq_theirs=   79240 identical=yes [86 s]
+n=16 max: read 1201732437, not C4-free 0 mine=  522613 theirs=  522613 uniq_theirs=  522613 identical=yes [1033 s]
+girth5 n=17 g5max: read 179593823, not girth>=5 0, maximal 117194 mine=  117194 theirs=  117194 identical=yes [212 s]
+== Robertson
+n=19 m=38 degrees 4..4 triangle=0 C4=0 r=3: colouring without mono P4 does NOT exist (nodes 438065145)
+n=19 m=38 degrees 4..4 triangle=0 C4=0 r=4: colouring without mono P4 EXISTS (nodes 58)
+HS: vertices 50 edges 175 degrees {7} lambda {0} mu {1}
+HS - N[v] over all 50 v: (vertices, edges, degrees, girth) = {(42, 126, (6,), 5)} | 42 mod 4 = 2
