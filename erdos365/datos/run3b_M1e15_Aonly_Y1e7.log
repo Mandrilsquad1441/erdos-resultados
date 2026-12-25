@@ -1,0 +1,10 @@
+M=1000000000000000 Y0=10000000 which=2
+A-side: X0=31622
+FOUND A  m=682 x=61 y=5
+FOUND A  m=682 x=61 y=5
+A-side done: (A,c) pairs=233514655
+TOTAL FOUND lines=2
+
+real	1m12.658s
+user	0m41.210s
+sys	0m0.186s

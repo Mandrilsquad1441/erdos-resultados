@@ -1,0 +1,7 @@
+POWERFUL m=682
+POWERFUL m=1268860318
+checked all m in [1,4200000000]: 2 values with m^2+1 powerful
+
+real	0m56.843s
+user	0m37.004s
+sys	0m0.057s

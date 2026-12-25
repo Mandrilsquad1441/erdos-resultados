@@ -1,0 +1,10 @@
+hyb2 M=10000000000000000000 Y0=20000000000 which=2
+G-side: X0=3535
+FOUND G m=682 x=61 y=5  A=6+5i B=-2+1i
+FOUND G m=682 x=61 y=5  A=5+6i B=-2-1i
+G-side done: (A,d) cases=1147632593
+TOTAL FOUND lines=2
+
+real	9m21.555s
+user	7m41.510s
+sys	0m0.777s

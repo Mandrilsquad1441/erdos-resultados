@@ -36,6 +36,7 @@ Author: Juan Beltran.
 | [#338](https://erdosproblemaday.com/problem/338) | [`erdos338/`](erdos338/) | queued | una base de orden 3 con orden restringido 8, y bases periódicas de órdenes 4, 5 y 6 con órdenes restringidos 26, 39 y 47 |
 | [#354](https://erdosproblemaday.com/problem/354) | [`erdos354/`](erdos354/) | queued | el mayor entero no representable $G(\alpha,\beta)$ en todo el cuadrado $[14,15)\times[17,18)$, y el mínimo exacto de $G$ en 91 clases de partes enteras |
 | [#357](https://erdosproblemaday.com/problem/357) | [`erdos357/`](erdos357/) | [mj996t](https://erdosproblemaday.com/submission/mj996t) | $A364132(32)=89$, es decir $f(87)=f(88)=31$ y $f(89)=32$ |
+| [#365](https://erdosproblemaday.com/problem/365) | [`erdos365/`](erdos365/) | queued | los $m\le 10^{19}$ con $m^2+1$ potente son exactamente cuatro (la lista OEIS A175155, «no demostrada completa», lo es hasta $10^{19}$) |
 | [#376](https://erdosproblemaday.com/problem/376) | [`erdos376/`](erdos376/) | queued | mapa exacto de décadas y de desiertos hasta $10^{2000}$, un desierto récord de 31 órdenes de magnitud y la menor solución por encima de $10^{10000}$ |
 | [#377](https://erdosproblemaday.com/problem/377) | [`erdos377/`](erdos377/) | queued | máximo exacto de $f(n)$ para $n\le 10^{11}$; nuevo maximizador $n=45\,775\,397\,187$ con $f(n)=1{,}19833\ldots$ |
 | [#382](https://erdosproblemaday.com/problem/382) | [`erdos382/`](erdos382/) | queued | infinitos intervalos de anchura 2, sin hipótesis, a partir de la ecuación de Pell $x^2-2y^2=\pm1$ |

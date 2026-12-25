@@ -1,0 +1,7 @@
+M=1000000000000  y<=100000000  runs=12984418
+FOUND m=682 y=5 x=61  check True
+FOUND m=1268860318 y=5 x=113490317  check True
+
+real	3m13.327s
+user	2m16.500s
+sys	0m0.189s

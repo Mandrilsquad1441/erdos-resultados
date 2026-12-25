@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos365
+https://erdosproblemaday.com/report/365
+https://erdosproblemaday.com/submission/2hw4be
+https://oeis.org/A175155
+https://oeis.org/A175155/b175155.txt
+https://oeis.org/A060355
+https://oeis.org/A060859
+https://github.com/berkay-yueksel-sayim/erdos-364-365-powerful-numbers-pell
+https://github.com/openai/math/tree/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026
+https://github.com/IulianRobert94/erdos938-consecutive-powerful-ap
+https://github.com/CheyLoveday/erdos-365-subfifth-preprint
+https://github.com/AItoBit/erdos365-golomb

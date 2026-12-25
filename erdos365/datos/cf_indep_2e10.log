@@ -1,0 +1,4 @@
+M=20000000000  y<=7368062  runs=956187
+FOUND m=682 y=5 x=61  check True
+FOUND m=1268860318 y=5 x=113490317  check True
+nice -n 10 python3 -I cf_indep.py 2e10  9.06s user 0.02s system 67% cpu 13.526 total
