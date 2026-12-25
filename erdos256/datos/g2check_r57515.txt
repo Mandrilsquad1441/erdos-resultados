@@ -1,0 +1,8 @@
+k 0 ratio None
+k 10 ratio 53.87377560459892
+k 20 ratio 56.76521405141251
+least k with S_{k+1} > r S_k: 26  ratio = 57.52513402360058
+lines to check: 31962
+lines not settled by probes q<=60: 68
+BAD lines (sorted tuples): Counter({(1, 4, 5, 9, 13, 14): 6})
+nice -n 10 python3 g2check.py 57515 1000  0.96s user 0.02s system 94% cpu 1.034 total

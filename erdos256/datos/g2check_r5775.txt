@@ -1,0 +1,8 @@
+k 0 ratio None
+k 10 ratio 53.87377560459892
+k 20 ratio 56.76521405141251
+k 30 ratio 57.743032190177544
+least k with S_{k+1} > r S_k: 30  ratio = 57.80635773017324
+lines to check: 42170
+lines not settled by probes q<=60: 516
+BAD lines (sorted tuples): Counter({(3, 7, 10, 13, 16, 23): 6, (1, 4, 5, 9, 13, 14): 6})

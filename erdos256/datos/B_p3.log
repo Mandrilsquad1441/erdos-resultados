@@ -1,0 +1,6 @@
+level d=6: nodes=1 stuck=0 children_dirs=364 next=5  k-hist: 1 0 0 0 0 0 0 0 0 0
+level d=5: nodes=5 stuck=0 children_dirs=4641 next=91  k-hist: 4 1 0 0 0 0 0 0 0 0
+level d=4: nodes=91 stuck=0 children_dirs=169609 next=19028  k-hist: 21 70 0 0 0 0 0 0 0 0
+level d=3: nodes=19028 stuck=0 children_dirs=28627920 next=0  k-hist: 449 18579 0 0 0 0 0 0 0 0
+pass 3/8: 2-tori processed=690446 stuck2=0 bigR=0 maxR=0.0 lines_cov=0 lines_direct=496648526 checked=492896440 zero=3752086 bad=381
+leaf k-hist: 7571 682875 0 0 0 0 0 0 0 0

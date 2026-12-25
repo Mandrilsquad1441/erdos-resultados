@@ -1,0 +1,27 @@
+decompositions OK
+t= 2 n= 5 A(construction)=1 formula=1 trivial=1 direct_t-uniform_min=1 OK
+t= 3 n= 6 A(construction)=2 formula=2 trivial=2 direct_t-uniform_min=2 OK
+t= 4 n= 7 A(construction)=2 formula=2 trivial=2 direct_t-uniform_min=2 OK
+t= 5 n= 8 A(construction)=2 formula=2 trivial=3 direct_t-uniform_min=2 OK
+t= 6 n= 9 A(construction)=3 formula=3 trivial=3 direct_t-uniform_min=3 OK
+t= 7 n=10 A(construction)=4 formula=4 trivial=4 direct_t-uniform_min=4 OK
+t= 8 n=11 A(construction)=4 formula=4 trivial=4 direct_t-uniform_min=4 OK
+t= 9 n=12 A(construction)=4 formula=4 trivial=5 direct_t-uniform_min=4 OK
+t=10 n=13 A(construction)=5 formula=5 trivial=5 direct_t-uniform_min=5 OK
+t=11 n=14 A(construction)=6 formula=6 trivial=6 direct_t-uniform_min=6 OK
+t=12 n=15 A(construction)=6 formula=6 trivial=6 OK
+t=13 n=16 A(construction)=6 formula=6 trivial=7 OK
+t=14 n=17 A(construction)=7 formula=7 trivial=7 OK
+t=15 n=18 A(construction)=8 formula=8 trivial=8 OK
+t=16 n=19 A(construction)=8 formula=8 trivial=8 OK
+t=17 n=20 A(construction)=8 formula=8 trivial=9 OK
+t=18 n=21 A(construction)=9 formula=9 trivial=9 OK
+t=19 n=22 A(construction)=10 formula=10 trivial=10 OK
+t=20 n=23 A(construction)=10 formula=10 trivial=10 OK
+t=21 n=24 A(construction)=10 formula=10 trivial=11 OK
+t=22 n=25 A(construction)=11 formula=11 trivial=11 OK
+t=23 n=26 A(construction)=12 formula=12 trivial=12 OK
+t=24 n=27 A(construction)=12 formula=12 trivial=12 OK
+t=25 n=28 A(construction)=12 formula=12 trivial=13 OK
+t=26 n=29 A(construction)=13 formula=13 trivial=13 OK
+ALL OK

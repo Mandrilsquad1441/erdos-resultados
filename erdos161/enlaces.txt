@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos161
+https://erdosproblemaday.com/problem/161
+https://erdosproblemaday.com/report/161
+https://erdosproblemaday.com/submission/7whgfz
+https://erdosproblemaday.com/submission/fq74c6
+https://erdosproblemaday.com/submission/a69xy8
+https://github.com/jartox11/erdos-mining/tree/main/problems/161
+https://github.com/backlands420/erdos-161-triples
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/161.lean
+https://arxiv.org/abs/2611.33108
+https://zenodo.org/records/25582571

@@ -1,0 +1,12 @@
+witness lines 73 failures 0
+Theorem 1 cells in file (t, n=t+3, m=t+1):  [(4, 2, 2), (5, 2, 2), (6, 3, 3), (7, 4, 4), (8, 4, 4)]
+identity (4, 9, 5) True 550 550
+identity (4, 9, 5) True 614 614
+identity (4, 10, 6) True 2562 2562
+identity (4, 10, 6) True 3482 3482
+identity (4, 12, 8) True 46748 46748
+identity (4, 12, 8) True 29804 29804
+identity (3, 8, 6) True 584 584
+identity (3, 8, 6) True 256 256
+identity (5, 11, 7) True 6522 6522
+identity (5, 11, 7) True 6938 6938

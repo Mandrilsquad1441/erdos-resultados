@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos256
+https://erdosproblemaday.com/problem/256
+https://erdosproblemaday.com/report/256
+https://erdosproblemaday.com/submission/tvs2we
+https://erdosproblemaday.com/submission/ffcxdj
+https://github.com/jartox11/erdos-mining/tree/main/problems/256
+https://arxiv.org/abs/2509.14182
+https://lubinsky.math.gatech.edu/SelectedPapers_files/ErdosSzekeresSurveyPaperMay2023.pdf
+https://lubinsky.math.gatech.edu/Research%20papers/ErdosSzekeresProductsNovember30.pdf
+https://eudml.org/doc/207062
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/256.lean
+https://zenodo.org/records/25497556

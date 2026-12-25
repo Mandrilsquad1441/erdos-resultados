@@ -1,0 +1,66 @@
+== n r = 3 1927 100 (r = num/den), leaves A
+level d=3: nodes=1 stuck=0 children_dirs=49 next=0  k-hist: 0 1 0 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=5 stuck2=0 bigR=0 maxR=38.0 lines_cov=2271 lines_direct=421 checked=421 zero=13 bad=0
+bad lines:
+== n r = 3 1927 100 (r = num/den), leaves B
+level d=3: nodes=1 stuck=0 children_dirs=49 next=0  k-hist: 0 1 0 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=5 stuck2=0 bigR=0 maxR=0.0 lines_cov=0 lines_direct=146 checked=133 zero=13 bad=0
+bad lines:
+== n r = 3 1928 100 (r = num/den), leaves A
+level d=3: nodes=1 stuck=0 children_dirs=49 next=0  k-hist: 0 1 0 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=5 stuck2=0 bigR=0 maxR=38.0 lines_cov=2271 lines_direct=421 checked=421 zero=13 bad=10
+bad lines:
+  10 BAD 1 2 3
+== n r = 3 1928 100 (r = num/den), leaves B
+level d=3: nodes=1 stuck=0 children_dirs=49 next=0  k-hist: 0 1 0 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=5 stuck2=0 bigR=0 maxR=0.0 lines_cov=0 lines_direct=146 checked=133 zero=13 bad=10
+bad lines:
+  10 BAD 1 2 3
+== n r = 4 3241 100 (r = num/den), leaves A
+level d=4: nodes=1 stuck=0 children_dirs=272 next=9  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=3: nodes=9 stuck=0 children_dirs=1357 next=0  k-hist: 0 9 0 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=141 stuck2=0 bigR=0 maxR=127.3 lines_cov=68726 lines_direct=11028 checked=11028 zero=460 bad=0
+bad lines:
+== n r = 4 3241 100 (r = num/den), leaves B
+level d=4: nodes=1 stuck=0 children_dirs=272 next=9  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=3: nodes=9 stuck=0 children_dirs=1357 next=0  k-hist: 0 9 0 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=141 stuck2=0 bigR=0 maxR=0.0 lines_cov=0 lines_direct=9938 checked=9478 zero=460 bad=0
+bad lines:
+== n r = 4 32411 1000 (r = num/den), leaves A
+level d=4: nodes=1 stuck=0 children_dirs=272 next=9  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=3: nodes=9 stuck=0 children_dirs=1357 next=0  k-hist: 0 9 0 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=141 stuck2=0 bigR=0 maxR=127.4 lines_cov=68730 lines_direct=11028 checked=11028 zero=460 bad=12
+bad lines:
+  12 BAD 1 3 4 7
+== n r = 4 32411 1000 (r = num/den), leaves B
+level d=4: nodes=1 stuck=0 children_dirs=272 next=9  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=3: nodes=9 stuck=0 children_dirs=1357 next=0  k-hist: 0 9 0 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=141 stuck2=0 bigR=0 maxR=0.0 lines_cov=0 lines_direct=9938 checked=9478 zero=460 bad=12
+bad lines:
+  12 BAD 1 3 4 7
+== n r = 5 6322 100 (r = num/den), leaves A
+level d=5: nodes=1 stuck=0 children_dirs=1441 next=14  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=4: nodes=14 stuck=0 children_dirs=13148 next=671  k-hist: 0 14 0 0 0 0 0 0 0 0
+level d=3: nodes=671 stuck=0 children_dirs=404355 next=0  k-hist: 2 668 1 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=57404 stuck2=0 bigR=0 maxR=207.7 lines_cov=71748659 lines_direct=4259124 checked=4259124 zero=250970 bad=0
+bad lines:
+== n r = 5 6322 100 (r = num/den), leaves B
+level d=5: nodes=1 stuck=0 children_dirs=1441 next=14  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=4: nodes=14 stuck=0 children_dirs=13148 next=671  k-hist: 0 14 0 0 0 0 0 0 0 0
+level d=3: nodes=671 stuck=0 children_dirs=404355 next=0  k-hist: 2 668 1 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=57404 stuck2=0 bigR=0 maxR=0.0 lines_cov=0 lines_direct=16695975 checked=16445005 zero=250970 bad=0
+bad lines:
+== n r = 5 6323 100 (r = num/den), leaves A
+level d=5: nodes=1 stuck=0 children_dirs=1441 next=14  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=4: nodes=14 stuck=0 children_dirs=13148 next=671  k-hist: 0 14 0 0 0 0 0 0 0 0
+level d=3: nodes=671 stuck=0 children_dirs=404355 next=0  k-hist: 2 668 1 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=57404 stuck2=0 bigR=0 maxR=207.8 lines_cov=71757369 lines_direct=4259784 checked=4259784 zero=250970 bad=668
+bad lines:
+ 668 BAD 1 3 4 5 7
+== n r = 5 6323 100 (r = num/den), leaves B
+level d=5: nodes=1 stuck=0 children_dirs=1441 next=14  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=4: nodes=14 stuck=0 children_dirs=13148 next=671  k-hist: 0 14 0 0 0 0 0 0 0 0
+level d=3: nodes=671 stuck=0 children_dirs=404355 next=0  k-hist: 2 668 1 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=57404 stuck2=0 bigR=0 maxR=0.0 lines_cov=0 lines_direct=16695975 checked=16445005 zero=250970 bad=668
+bad lines:
+ 668 BAD 1 3 4 5 7
