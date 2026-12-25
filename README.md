@@ -61,7 +61,7 @@ Author: Juan Beltran.
 | [#600](https://erdosproblemaday.com/problem/600) | [`erdos600/`](erdos600/) | [2sdyr9](https://erdosproblemaday.com/submission/2sdyr9) | $e(13,3)=40$, con los cinco grafos extremales (uno es el grafo de Paley de orden 13) |
 | [#629](https://erdosproblemaday.com/problem/629) | [`erdos629/`](erdos629/) | queued | $n(19)\le 118\,060\,850$ por una recomposición de bloques ya publicados, y 16 pares $(a,b)$ explícitos nuevos que no bajan ninguna otra cota |
 | [#653](https://erdosproblemaday.com/problem/653) | [`erdos653/`](erdos653/) | [ahuq3b](https://erdosproblemaday.com/submission/ahuq3b) | $g(16)=13$, con una configuración exacta de 16 puntos, y $n-4\le g(n)\le n-3$ para $17\le n\le 20$ |
-| [#660](https://erdosproblemaday.com/problem/660) | [`erdos660/`](erdos660/) | queued | poliedros convexos explícitos con pocas distancias para $n=92,102,120,132,140,150,180$ vértices (más allá de la tabla pública, que acaba en $n=90$) |
+| [#660](https://erdosproblemaday.com/problem/660) | [`erdos660/`](erdos660/) | [wr5me3](https://erdosproblemaday.com/submission/wr5me3) | poliedros convexos explícitos con pocas distancias para $n=92,102,120,132,140,150,180$ vértices (más allá de la tabla pública, que acaba en $n=90$) |
 | [#661](https://erdosproblemaday.com/problem/661) | [`erdos661/`](erdos661/) | queued | valores exactos $F(5)=F(6)=3$ y una cota inferior explícita para $F(n)$ con $n$ pequeño |
 | [#663](https://erdosproblemaday.com/problem/663) | [`erdos663/`](erdos663/) | queued | $M_k(Q)$ exacto para $k=7,8,9,10$ y todo primo $Q\le113$, y nuevas filas para $k=4,5,6$ |
 | [#665](https://erdosproblemaday.com/problem/665) | [`erdos665/`](erdos665/) | queued | $f(n)$ en las ventanas sin plano proyectivo: exacto en $32\le n\le 41$ y en 13 de los 18 valores de $92\le n\le 109$ |
@@ -79,6 +79,7 @@ Author: Juan Beltran.
 | [#826](https://erdosproblemaday.com/problem/826) | [`erdos826/`](erdos826/) | queued | lista completa de los $n\le10^{12}$ con $\tau(n+k)\le3k$ para todo $k\ge1$ |
 | [#828](https://erdosproblemaday.com/problem/828) | [`erdos828/`](erdos828/) | [337fn5](https://erdosproblemaday.com/submission/337fn5) | todos los $n$ con $\phi(n)\mid n+a$ y $\omega(n)\le7$, para cada $1\le a\le100$ |
 | [#864](https://erdosproblemaday.com/problem/864) | [`erdos864/`](erdos864/) | [xa63rk](https://erdosproblemaday.com/submission/xa63rk) | $F(N)$ exacto para $159\le N\le169$, con $F(168)=20$ y $F(169)=21$ |
+| [#879](https://erdosproblemaday.com/problem/879) | [`erdos879/`](erdos879/) | queued | valores exactos certificados de $G(n)$ hasta $10^{11}$, tabla completa hasta $10^7$ y umbral explícito del teorema de estructura |
 | [#891](https://erdosproblemaday.com/problem/891) | [`erdos891/`](erdos891/) | queued | todos los comienzos malos hasta $10^{30}$ para $k=5,\dots,10$ (primeros datos para $k=9,10$; $k=8$ de $10^{18}$ a $10^{30}$) |
 | [#902](https://erdosproblemaday.com/problem/902) | [`erdos902/`](erdos902/) | queued | ningún torneo con $S_4$ y a lo sumo 66 vértices tiene un automorfismo formado por dos ciclos iguales, con o sin un punto fijo |
 | [#913](https://erdosproblemaday.com/problem/913) | [`erdos913/`](erdos913/) | queued | censo exacto hasta $10^{18}$ de los $n$ con todos los exponentes de $n(n+1)$ distintos |

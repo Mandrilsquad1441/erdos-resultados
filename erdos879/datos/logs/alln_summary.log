@@ -1,0 +1,5 @@
+range [1,1000000]: fails=0 retries=0 min_slack2=2 at n=50 nonpositive_slack2=0
+range [1000001,4000000]: fails=0 retries=0 min_slack2=883146 at n=1147828 nonpositive_slack2=0
+range [4000001,6500000]: fails=0 retries=0 min_slack2=3606392 at n=4016068 nonpositive_slack2=0
+range [6500001,8500000]: fails=0 retries=0 min_slack2=5574930 at n=6798732 nonpositive_slack2=0
+range [8500001,10000000]: fails=0 retries=3842 min_slack2=6603690 at n=8510370 nonpositive_slack2=0

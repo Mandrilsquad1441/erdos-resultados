@@ -1,0 +1,6 @@
+N=10000000 primes_small=446 primes_large=664133 pairs=446
+primal_sum=3207771163479
+dual_bound=3207771163479
+violations=0 min_slack_omega3>=9798564 min_slack_two_small>=9528423
+H=3207784994356 H-G=13830877
+CERTIFIED G(10000000)=3207771163479

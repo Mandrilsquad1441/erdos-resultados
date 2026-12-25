@@ -1,0 +1,116 @@
+# c879 (17 certificados)
+N=100000 R=316 small=65 beta=9 pairs=63  checksB=731 minslack(p^b*q)=0 minslack(two small primes)>=86726
+  sum_primes<=N=454396537
+  primal=460762887
+  dual  =460762887
+  CERTIFIED G(N)=primal=dual  problems=0
+N=200000 R=447 small=86 beta=10 pairs=85  checksB=1051 minslack(p^b*q)=0 minslack(two small primes)>=174394
+  sum_primes<=N=1709600813
+  primal=1726545007
+  dual  =1726545007
+  CERTIFIED G(N)=primal=dual  problems=0
+N=500000 R=707 small=126 beta=18 pairs=126  checksB=2360 minslack(p^b*q)=0 minslack(two small primes)>=452586
+  sum_primes<=N=9914236195
+  primal=9976565608
+  dual  =9976565608
+  CERTIFIED G(N)=primal=dual  problems=0
+N=1000000 R=1000 small=168 beta=17 pairs=167  checksB=2962 minslack(p^b*q)=0 minslack(two small primes)>=928504
+  sum_primes<=N=37550402023
+  primal=37717171223
+  dual  =37717171223
+  CERTIFIED G(N)=primal=dual  problems=0
+N=2000000 R=1414 small=223 beta=40 pairs=222  checksB=8856 minslack(p^b*q)=0 minslack(two small primes)>=1787734
+  sum_primes<=N=142913828922
+  primal=143356988329
+  dual  =143356988329
+  CERTIFIED G(N)=primal=dual  problems=0
+N=5000000 R=2236 small=331 beta=52 pairs=331  checksB=16334 minslack(p^b*q)=0 minslack(two small primes)>=4431874
+  sum_primes<=N=838596693108
+  primal=840244670076
+  dual  =840244670076
+  CERTIFIED G(N)=primal=dual  problems=0
+N=10000000 R=3162 small=446 beta=76 pairs=446  checksB=31234 minslack(p^b*q)=0 minslack(two small primes)>=9189280
+  sum_primes<=N=3203324994356
+  primal=3207771163479
+  dual  =3207771163479
+  CERTIFIED G(N)=primal=dual  problems=0
+N=20000000 R=4472 small=607 beta=118 pairs=605  checksB=64069 minslack(p^b*q)=0 minslack(two small primes)>=19028292
+  sum_primes<=N=12272577818052
+  primal=12284688015016
+  dual  =12284688015016
+  CERTIFIED G(N)=primal=dual  problems=0
+N=50000000 R=7071 small=908 beta=190 pairs=898  checksB=152411 minslack(p^b*q)=0 minslack(two small primes)>=43467692
+  sum_primes<=N=72619548630277
+  primal=72664860143438
+  dual  =72664860143438
+  CERTIFIED G(N)=primal=dual  problems=0
+N=100000000 R=10000 small=1229 beta=256 pairs=1228  checksB=275677 minslack(p^b*q)=0 minslack(two small primes)>=94818708
+  sum_primes<=N=279209790387276
+  primal=279332542770589
+  dual  =279332542770589
+  CERTIFIED G(N)=primal=dual  problems=0
+N=200000000 R=14142 small=1663 beta=345 pairs=1661  checksB=494164 minslack(p^b*q)=0 minslack(two small primes)>=185366992
+  sum_primes<=N=1075207199997334
+  primal=1075539486054752
+  dual  =1075539486054752
+  CERTIFIED G(N)=primal=dual  problems=0
+N=500000000 R=22360 small=2502 beta=527 pairs=2499  checksB=1118019 minslack(p^b*q)=0 minslack(two small primes)>=483169132
+  sum_primes<=N=6404774487532576
+  primal=6406024702715532
+  dual  =6406024702715532
+  CERTIFIED G(N)=primal=dual  problems=0
+N=1000000000 R=31622 small=3401 beta=726 pairs=3396  checksB=2083729 minslack(p^b*q)=0 minslack(two small primes)>=966115514
+  sum_primes<=N=24739512092254535
+  primal=24742911473313288
+  dual  =24742911473313288
+  CERTIFIED G(N)=primal=dual  problems=0
+N=2000000000 R=44721 small=4648 beta=976 pairs=4640  checksB=3812704 minslack(p^b*q)=0 minslack(two small primes)>=1910136202
+  sum_primes<=N=95673602693282040
+  primal=95682895451490013
+  dual  =95682895451490013
+  CERTIFIED G(N)=primal=dual  problems=0
+N=5000000000 R=70710 small=7004 beta=1517 pairs=6999  checksB=8856302 minslack(p^b*q)=0 minslack(two small primes)>=4896396914
+  sum_primes<=N=572840944428163514
+  primal=572875956503107112
+  dual  =572875956503107112
+  CERTIFIED G(N)=primal=dual  problems=0
+N=10000000000 R=100000 small=9592 beta=2138 pairs=9581  checksB=17101023 minslack(p^b*q)=0 minslack(two small primes)>=9733725538
+  sum_primes<=N=2220822432581729238
+  primal=2220918335365310454
+  dual  =2220918335365310454
+  CERTIFIED G(N)=primal=dual  problems=0
+N=100000000000 R=316227 small=27293 beta=6358 pairs=27289  checksB=141564737 minslack(p^b*q)=0 minslack(two small primes)>=98990647994
+  sum_primes<=N=201467077743744681014
+  primal=201469806875191934368
+  dual  =201469806875191934368
+  CERTIFIED G(N)=primal=dual  problems=0
+
+# controles negativos (restar 1 a un u_p o a un beta)
+N=100000: u_p-1 perturbations caught 65/65 ; beta-1 perturbations caught 9/9
+N=1000000: u_p-1 perturbations caught 168/168 ; beta-1 perturbations caught 17/17
+N=10000000: u_p-1 perturbations caught 223/223 ; beta-1 perturbations caught 76/76
+N=1000000000: u_p-1 perturbations caught 201/201 ; beta-1 perturbations caught 242/242
+N=10000000000: u_p-1 perturbations caught 205/205 ; beta-1 perturbations caught 214/214
+
+# lit879 (todos los m <= N)
+N=100000 literal check of 99999 values of m: violations=0 min slack=0
+N=200000 literal check of 199999 values of m: violations=0 min slack=0
+N=500000 literal check of 499999 values of m: violations=0 min slack=0
+N=1000000 literal check of 999999 values of m: violations=0 min slack=0
+N=2000000 literal check of 1999999 values of m: violations=0 min slack=0
+N=5000000 literal check of 4999999 values of m: violations=0 min slack=0
+N=10000000 literal check of 9999999 values of m: violations=0 min slack=0
+N=20000000 literal check of 19999999 values of m: violations=0 min slack=0
+N=50000000 literal check of 49999999 values of m: violations=0 min slack=0
+N=100000000 literal check of 99999999 values of m: violations=0 min slack=0
+
+# sup879
+self-test: pi(10^6)=78498 pi(10^7)=664579 pi(10^8)=5761455 pi(1000000000)=50847534
+C(5,9,6;t) for 1<=t<999999999: 474 failures, last failure t=946
+C(12,13,48;t) for 1<=t<999999999: 323 failures, last failure t=1446
+literal Supply(5,9,6,n) for 100000<=n<=400000: 1330 failures, last failure n=136956
+literal Supply(12,13,48,n) for 100000<=n<=400000: 0 failures, last failure n=0
+
+# tail879.py
+(u,v,K)=(5,9,6): a=(5/9,3/10), max d=1.204, sum a(d+c)=1.7796 (>=1 needed), phi(ln 1e9)=0.1009, min a*1e9=3e+08; direct margin/(y/L) at 10^e: 9:0.101, 12:0.113, 15:0.120, 18:0.124, 21:0.127, 24:0.130, 27:0.131, 30:0.133
+(u,v,K)=(12,13,48): a=(12/13,13/576), max d=3.791, sum a(d+c)=1.3663 (>=1 needed), phi(ln 1e9)=0.0346, min a*1e9=2.257e+07; direct margin/(y/L) at 10^e: 9:0.035, 12:0.040, 15:0.043, 18:0.045, 21:0.046, 24:0.047, 27:0.048, 30:0.049

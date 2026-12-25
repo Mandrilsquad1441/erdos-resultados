@@ -1,0 +1,10 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos879
+https://erdosproblemaday.com/problem/879
+https://erdosproblemaday.com/report/879
+https://oeis.org/A186736
+https://oeis.org/A046731
+https://github.com/rolottr/erdos-879-exact-a186736
+https://github.com/tunaovul/erdos879-coprime-structure-lean
+https://github.com/KitaKen1/erdos-879-lean
+https://github.com/0143g/erdos-879
+https://doi.org/10.1007/s11139-016-9839-4

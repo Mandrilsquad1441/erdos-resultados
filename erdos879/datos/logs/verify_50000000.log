@@ -1,0 +1,6 @@
+N=50000000 primes_small=908 primes_large=3000226 pairs=898
+primal_sum=72664860143438
+dual_bound=72664860143438
+violations=0 min_slack_omega3>=48800664 min_slack_two_small>=47992511
+H=72664948630277 H-G=88486839
+CERTIFIED G(50000000)=72664860143438

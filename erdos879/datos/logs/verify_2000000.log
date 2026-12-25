@@ -1,0 +1,6 @@
+N=2000000 primes_small=223 primes_large=148710 pairs=222
+primal_sum=143356988329
+dual_bound=143356988329
+violations=0 min_slack_omega3>=1941786 min_slack_two_small>=1932875
+H=143359828922 H-G=2840593
+CERTIFIED G(2000000)=143356988329

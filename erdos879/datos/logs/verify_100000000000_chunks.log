@@ -1,0 +1,5 @@
+PARTIAL N=100000000000 lo=2 hi=20000000000 large_prime_sum=8617752109511676827 large_prime_count=882179423 violations=0 min_slack_omega3>=179800785126 min_slack_two_small>=179493125423
+PARTIAL N=100000000000 lo=20000000001 hi=40000000000 large_prime_sum=24853255672622560287 large_prime_count=829748717 violations=0 min_slack_omega3>=159801641126 min_slack_two_small>=159494779983
+PARTIAL N=100000000000 lo=40000000001 hi=60000000000 large_prime_sum=40581976930905295228 large_prime_count=812082722 violations=0 min_slack_omega3>=139804099422 min_slack_two_small>=139490245551
+PARTIAL N=100000000000 lo=60000000001 hi=80000000000 large_prime_sum=56056153594837948851 large_prime_count=801021091 violations=0 min_slack_omega3>=119802447846 min_slack_two_small>=119485473807
+PARTIAL N=100000000000 lo=80000000001 hi=100000000000 large_prime_sum=71357939431758450089 large_prime_count=792995567 violations=0 min_slack_omega3>=99758977392 min_slack_two_small>=99337432807

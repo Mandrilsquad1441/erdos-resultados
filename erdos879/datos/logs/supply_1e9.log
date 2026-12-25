@@ -1,0 +1,5 @@
+T=1000000000 pi(T)=50847534
+C(5,9,6;t) holds for all 946 < t < T ; last failure t=946
+C(12,13,48;t) holds for all 1446 < t < T ; last failure t=1446
+literal Supply check for 100000 <= n <= 400000 (300001 values): Supply(5,9,6) fails for 1330 n (last 136956); Supply(12,13,48) fails for 0 n (last 0)
+nice -n 15 ./supply879 1000000000 100000 400000  7.92s user 0.02s system 97% cpu 8.136 total

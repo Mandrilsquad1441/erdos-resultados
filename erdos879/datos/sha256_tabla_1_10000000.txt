@@ -1,0 +1,1 @@
+sha256 de las lineas "n G(n)\n" para n=1..10^7 (salida de alln879, columnas 1 y 2): 77f4dd0f0f4a9cb1561c2be78623f2142f8d19689bcfbc189b26429295c2d2a3
