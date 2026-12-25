@@ -1,0 +1,10 @@
+k 13 n 10 g= 27 witness 1 2 11 12 13 14 15 25 26 27 t=0.0
+k 13 n 11 TIMEOUT at N 55 (all N<55 excluded)
+k 14 n 10 g= 27 witness 1 2 11 12 13 14 15 25 26 27 t=0.1
+k 14 n 11 TIMEOUT at N 54 (all N<54 excluded)
+k 15 n 10 g= 27 witness 1 2 11 12 13 14 15 25 26 27 t=0.1
+k 15 n 11 g= 35 witness 1 2 14 15 16 17 18 32 33 34 35 t=1.0
+k 15 n 12 TIMEOUT at N 52 (all N<52 excluded)
+k 16 n 10 g= 27 witness 1 2 11 12 13 14 15 25 26 27 t=0.1
+k 16 n 11 g= 35 witness 1 2 3 15 16 17 18 19 33 34 35 t=1.2
+k 16 n 12 g= 45 witness 1 6 7 12 13 19 25 26 32 38 44 45 t=18.6

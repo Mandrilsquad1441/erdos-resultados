@@ -1,0 +1,36 @@
+k 13 n 1 g= 1 witness 1 t=0.0
+k 13 n 2 g= 2 witness 1 2 t=0.0
+k 13 n 3 g= 3 witness 1 2 3 t=0.0
+k 13 n 4 g= 4 witness 1 2 3 4 t=0.0
+k 13 n 5 g= 7 witness 1 2 5 6 7 t=0.0
+k 13 n 6 g= 10 witness 1 2 7 8 9 10 t=0.0
+k 13 n 7 g= 13 witness 1 2 9 10 11 12 13 t=0.0
+k 13 n 8 g= 20 witness 1 2 8 9 10 18 19 20 t=0.0
+k 13 n 9 g= 23 witness 1 2 9 10 11 12 21 22 23 t=0.0
+k 14 n 1 g= 1 witness 1 t=0.0
+k 14 n 2 g= 2 witness 1 2 t=0.0
+k 14 n 3 g= 3 witness 1 2 3 t=0.0
+k 14 n 4 g= 4 witness 1 2 3 4 t=0.0
+k 14 n 5 g= 7 witness 1 2 5 6 7 t=0.0
+k 14 n 6 g= 10 witness 1 2 7 8 9 10 t=0.0
+k 14 n 7 g= 13 witness 1 2 9 10 11 12 13 t=0.0
+k 14 n 8 g= 17 witness 1 2 3 13 14 15 16 17 t=0.0
+k 14 n 9 g= 23 witness 1 2 9 10 11 12 21 22 23 t=0.0
+k 15 n 1 g= 1 witness 1 t=0.0
+k 15 n 2 g= 2 witness 1 2 t=0.0
+k 15 n 3 g= 3 witness 1 2 3 t=0.0
+k 15 n 4 g= 4 witness 1 2 3 4 t=0.0
+k 15 n 5 g= 6 witness 1 3 4 5 6 t=0.0
+k 15 n 6 g= 10 witness 1 2 7 8 9 10 t=0.0
+k 15 n 7 g= 13 witness 1 2 9 10 11 12 13 t=0.0
+k 15 n 8 g= 16 witness 1 2 3 12 13 14 15 16 t=0.0
+k 15 n 9 g= 23 witness 1 2 9 10 11 12 21 22 23 t=0.0
+k 16 n 1 g= 1 witness 1 t=0.0
+k 16 n 2 g= 2 witness 1 2 t=0.0
+k 16 n 3 g= 3 witness 1 2 3 t=0.0
+k 16 n 4 g= 4 witness 1 2 3 4 t=0.0
+k 16 n 5 g= 6 witness 1 3 4 5 6 t=0.0
+k 16 n 6 g= 10 witness 1 2 7 8 9 10 t=0.0
+k 16 n 7 g= 13 witness 1 2 9 10 11 12 13 t=0.0
+k 16 n 8 g= 16 witness 1 2 3 12 13 14 15 16 t=0.0
+k 16 n 9 g= 23 witness 1 2 9 10 11 12 21 22 23 t=0.0

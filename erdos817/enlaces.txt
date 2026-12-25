@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos817
+https://erdosproblemaday.com/problem/817
+https://erdosproblemaday.com/submission/xz76eq
+https://oeis.org/A399720
+https://arxiv.org/abs/2606.24139
+https://arxiv.org/abs/2609.06303
+https://github.com/rb06716/erdos-817
+https://doi.org/10.5281/zenodo.22925445
+https://github.com/firesh/erdos817-subset-sum-progressions-audit
+https://github.com/KokunoYumeto/erdos-problem-817-workbench
+https://github.com/backlands420/erdos-817-k8-k9-upper-bounds
