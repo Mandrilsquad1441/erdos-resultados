@@ -1,0 +1,99 @@
+u=1 P=2 M=2 range=[0,2)
+L=5 F=2 first_s=1
+L=5 F=2 first_s=1
+L=6 F=3 first_s=0
+L=8 F=4 first_s=0
+L=10 F=5 first_s=0
+L=12 F=6 first_s=0
+L=16 F=8 first_s=0
+L=20 F=10 first_s=0
+u=2 P=3 M=6 range=[0,6)
+L=7 F=4 first_s=1
+L=7 F=4 first_s=1
+L=9 F=5 first_s=5
+L=12 F=8 first_s=0
+L=15 F=9 first_s=5
+L=18 F=12 first_s=0
+L=24 F=16 first_s=0
+L=30 F=20 first_s=0
+u=3 P=5 M=30 range=[0,30)
+L=11 F=7 first_s=7
+L=12 F=8 first_s=6
+L=15 F=10 first_s=5
+L=20 F=14 first_s=0
+L=25 F=17 first_s=7
+L=30 F=22 first_s=0
+L=40 F=28 first_s=10
+L=50 F=36 first_s=0
+u=4 P=7 M=210 range=[0,210)
+L=15 F=10 first_s=9
+L=17 F=11 first_s=97
+L=21 F=14 first_s=11
+L=28 F=20 first_s=10
+L=35 F=25 first_s=9
+L=42 F=31 first_s=6
+L=56 F=42 first_s=6
+L=70 F=52 first_s=10
+u=5 P=11 M=2310 range=[0,2310)
+L=23 F=16 first_s=219
+L=27 F=19 first_s=17
+L=33 F=23 first_s=587
+L=44 F=32 first_s=996
+L=55 F=41 first_s=13
+L=66 F=50 first_s=8
+L=88 F=67 first_s=16
+L=110 F=84 first_s=988
+u=6 P=13 M=30030 range=[0,30030)
+L=27 F=19 first_s=17
+L=32 F=23 first_s=16
+L=39 F=28 first_s=1269
+L=52 F=38 first_s=14848
+L=65 F=49 first_s=15
+L=78 F=59 first_s=36
+L=104 F=80 first_s=10
+L=130 F=102 first_s=10
+u=7 P=17 M=510510 range=[0,510510)
+L=35 F=25 first_s=1269
+L=42 F=31 first_s=1266
+L=51 F=37 first_s=14849
+L=68 F=51 first_s=36972
+L=85 F=64 first_s=29
+L=102 F=78 first_s=108456
+L=136 F=107 first_s=16
+L=170 F=133 first_s=14730
+u=8 P=19 M=9699690 range=[0,9699690)
+L=39 F=28 first_s=14861
+L=47 F=35 first_s=27
+L=57 F=42 first_s=14843
+L=76 F=58 first_s=28
+L=95 F=72 first_s=510529
+L=114 F=89 first_s=26
+L=152 F=120 first_s=22
+L=190 F=149 first_s=14710
+u=9 P=23 M=223092870 range=[0,223092870)
+L=47 F=35 first_s=27
+L=57 F=42 first_s=147437
+L=69 F=52 first_s=41
+L=92 F=70 first_s=4083966
+L=115 F=89 first_s=15934267
+L=138 F=108 first_s=36990192
+L=184 F=145 first_s=19384480
+L=230 F=183 first_s=10750624
+u=10 P=29 M=6469693230 range=[0,6469693230)
+L=59 F=44 first_s=147435
+L=72 F=54 first_s=623616
+L=87 F=66 first_s=10720595
+L=116 F=90 first_s=15934266
+L=145 F=114 first_s=37
+L=174 F=137 first_s=89834876
+L=232 F=185 first_s=79084120
+L=290 F=232 first_s=1710193600
+u=11 P=31 M=200560490130 range=[0,200560490130)
+L=63 F=47 first_s=258101
+L=77 F=58 first_s=37
+L=93 F=71 first_s=8809727
+L=124 F=97 first_s=8809726
+L=155 F=122 first_s=118088419
+L=186 F=147 first_s=1710193598
+L=248 F=198 first_s=36
+L=310 F=250 first_s=1710193600

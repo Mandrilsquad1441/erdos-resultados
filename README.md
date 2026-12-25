@@ -17,7 +17,7 @@ Author: Juan Beltran.
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
 | [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
 | [#158](https://erdosproblemaday.com/problem/158) | [`erdos158/`](erdos158/) | [sx2k5f](https://erdosproblemaday.com/submission/sx2k5f) | $L_{2,2}(18)=75$ exacto (conjuntos $B_2[2]$ de 18 puntos), sus 3 óptimos canónicos y $77\le L_{2,2}(19)\le 88$ |
-| [#160](https://erdosproblemaday.com/problem/160) | [`erdos160/`](erdos160/) | queued | $h(102)\le 8$, $h(130)\le 9$ y $h(155)\le 10$, es decir $M(8)\ge 102$, $M(9)\ge 130$ y $M(10)\ge155$, con coloraciones explícitas |
+| [#160](https://erdosproblemaday.com/problem/160) | [`erdos160/`](erdos160/) | [uyqwtm](https://erdosproblemaday.com/submission/uyqwtm) | $h(102)\le 8$, $h(130)\le 9$ y $h(155)\le 10$, es decir $M(8)\ge 102$, $M(9)\ge 130$ y $M(10)\ge155$, con coloraciones explícitas |
 | [#162](https://erdosproblemaday.com/problem/162) | [`erdos162/`](erdos162/) | queued | $F(n,\alpha)\ge 1+\big\lfloor(\lfloor\log_2 n\rfloor+1)/\gamma(\alpha)\big\rfloor$ con $\gamma(\alpha)=1-\sqrt\alpha+\sqrt{1-\alpha}$, con un lema de cadenas que es óptimo |
 | [#236](https://erdosproblemaday.com/problem/236) | [`erdos236/`](erdos236/) | [bjmgbf](https://erdosproblemaday.com/submission/bjmgbf) | $f(n)$ para todo $n\le10^{12}$: máximo 25, y los menores $n$ con $f(n)=23,24,25$ |
 | [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | queued | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
@@ -35,6 +35,8 @@ Author: Juan Beltran.
 | [#454](https://erdosproblemaday.com/problem/454) | [`erdos454/`](erdos454/) | [f7m54h](https://erdosproblemaday.com/submission/f7m54h) | récords exactos de $M_n=f(n)-2p_n$ para todo $n\le 2\cdot10^{10}$ (tres récords nuevos: 298, 314 y 388) |
 | [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |
 | [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | queued | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
+| [#539](https://erdosproblemaday.com/problem/539) | [`erdos539/`](erdos539/) | queued | $h(14)=11$ por búsqueda exhaustiva exacta, y los dos tipos de conjuntos de 13 elementos con 10 cocientes |
+| [#576](https://erdosproblemaday.com/problem/576) | [`erdos576/`](erdos576/) | queued | cotas inferiores explícitas nuevas para $\mathrm{ex}(n;Q_3)$ en 16 valores de $n$ entre 43 y 60 |
 | [#589](https://erdosproblemaday.com/problem/589) | [`erdos589/`](erdos589/) | queued | $g(n)\ge g(\lfloor (n-1)/2\rfloor)+2$; por tanto $g(29)\ge 9$ y $g(41)\ge 10$ |
 | [#600](https://erdosproblemaday.com/problem/600) | [`erdos600/`](erdos600/) | queued | $e(13,3)=40$, con los cinco grafos extremales (uno es el grafo de Paley de orden 13) |
 | [#629](https://erdosproblemaday.com/problem/629) | [`erdos629/`](erdos629/) | queued | $n(19)\le 118\,060\,850$ por una recomposición de bloques ya publicados, y 16 pares $(a,b)$ explícitos nuevos que no bajan ninguna otra cota |
@@ -55,4 +57,5 @@ Author: Juan Beltran.
 | [#1100](https://erdosproblemaday.com/problem/1100) | [`erdos1100/`](erdos1100/) | queued | Erdős #1100 (iii): nuevas cotas inferiores $g(14)\ge 1020$, $g(15)\ge 1622$, $g(16)\ge 2638$, $g(17)\ge 4166$, con certificados de pesos enteros |
 | [#1104](https://erdosproblemaday.com/problem/1104) | [`erdos1104/`](erdos1104/) | [eqz2r9](https://erdosproblemaday.com/submission/eqz2r9) | $f(42)=6$, $h_3(7)\ge 43$ y $h_3(8)\ge 54$ con un lema de Ramsey de una línea |
 | [#1107](https://erdosproblemaday.com/problem/1107) | [`erdos1107/`](erdos1107/) | queued | para $r=3$ no hay más excepciones hasta $10^{13}$, y para $r=4$ no las hay hasta $10^{12}$ |
+| [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | queued | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
 | [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | queued | cotas inferiores nuevas para $f_3(n;7,4)$: $M(26)\ge44$, $M(28)\ge51$, $M(29)\ge54$, $M(30)\ge58$ |
