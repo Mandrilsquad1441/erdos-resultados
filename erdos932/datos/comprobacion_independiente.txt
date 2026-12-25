@@ -1,0 +1,31 @@
+# Comprobación independiente de Erdős #932 (Claude Opus 5.5), 25-12-2026.
+# Ejecutar: python3 -I codigo/comprobacion_independiente/c932.py datos/testigos.txt
+527 distinct p; good and matching the lane's q, g and count: 527; failures: 0
+primality proofs: {'mr13': 1044, 'pocklington': 10}
+above 1.01e14: 276 ; smallest of them: 101458419039503
+  decade 10^12: 153 found, smallest 1021490233273
+  decade 10^13:  98 found, smallest 10099753916029
+  decade 10^14:  39 found, smallest 101458419039503
+  decade 10^15:  15 found, smallest 1006087982831909
+  decade 10^16:  44 found, smallest 10075424688251929
+  decade 10^17:  14 found, smallest 100912078920891209
+  decade 10^18:  36 found, smallest 1018555164116803487
+  decade 10^19:   5 found, smallest 10040928853856670509
+  decade 10^20:  89 found, smallest 100784551375241562893
+  decade 10^21:  16 found, smallest 1012987710506642850653
+  decade 10^22:   7 found, smallest 10586051918289403654771
+  decade 10^23:   1 found, smallest 102096774206706505498219
+  decade 10^24:   5 found, smallest 1013689212320514384863881
+  decade 10^25:   1 found, smallest 10491631410704166065716367
+  decade 10^26:   3 found, smallest 104705293221080914711024763
+  decade 10^27:   1 found, smallest 1012534567766419515696070063
+largest p: 1012534567766419515696070063
+
+## Control negativo: tres líneas falsas (recuento equivocado, q que no es el primo siguiente, primo que no es bueno)
+W p=1021490233273 q=1021490233399 g=126 count=3
+W p=1021490233275 q=1021490233409 g=134 count=2
+W p=1000000000039 q=1000000000061 g=22 count=2
+FAIL count 1000000000039 0 2
+FAIL count 1021490233273 2 3
+FAIL primes/gap 1021490233275
+3 distinct p; good and matching the lane's q, g and count: 0; failures: 3

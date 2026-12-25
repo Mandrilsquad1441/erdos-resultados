@@ -1,0 +1,50 @@
+== dec_12.err
+done centers=2162278 smooth=497559 cand=1084434 witnesses=155
+== dec_13.err
+done centers=3000000 smooth=561787 cand=796828 witnesses=98
+== dec_14.err
+done centers=3000000 smooth=445404 cand=390473 witnesses=40
+== dec_15.err
+done centers=3000000 smooth=337062 cand=166810 witnesses=15
+== dec_16.err
+done centers=30000000 smooth=2390256 cand=594638 witnesses=44
+== dec_17.err
+done centers=30000000 smooth=1754822 cand=233906 witnesses=14
+== dec_18.err
+done centers=300000000 smooth=12064042 cand=747764 witnesses=36
+== dec_19.err
+done centers=300000000 smooth=8684923 cand=273771 witnesses=5
+== dec_21.err
+done centers=3000000000 smooth=41225355 cand=282699 witnesses=16
+== dec_22.err
+done centers=10000000000 smooth=93031608 cand=287936 witnesses=7
+== dec_23.err
+done centers=10000000000 smooth=63139096 cand=88013 witnesses=1
+== run_big1.err
+done centers=250000000000 smooth=454300813 cand=48167 witnesses=1
+== run_big2.err
+done centers=250000000000 smooth=450194815 cand=46669 witnesses=2
+== run_c181e10.err
+done centers=11000000000 smooth=37528741 cand=14608 witnesses=0
+== run_c1e10.err
+done centers=10000000000 smooth=179922551 cand=2165780 witnesses=89
+== run_c1e12.err
+done centers=10000000000 smooth=42185576 cand=25577 witnesses=1
+== run_d25a.err
+done centers=40000000000 smooth=111331207 cand=28709 witnesses=0
+== run_d25b.err
+done centers=40000000000 smooth=110826074 cand=27891 witnesses=1
+== run_d25c.err
+done centers=40000000000 smooth=110328372 cand=27622 witnesses=0
+== run_d27a.err
+done centers=300000000000 smooth=354758650 cand=15427 witnesses=1
+== run_d27b.err
+done centers=300000000000 smooth=353497240 cand=15143 witnesses=0
+== run_d28a.err
+done centers=300000000000 smooth=228686659 cand=4125 witnesses=0
+== run_top1.err
+done centers=36700000000 smooth=127719030 cand=51527 witnesses=1
+== run_top2.err
+done centers=36600000000 smooth=126405368 cand=50366 witnesses=0
+== run_top3.err
+done centers=36700000000 smooth=125808342 cand=49165 witnesses=3

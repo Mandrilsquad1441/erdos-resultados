@@ -1,0 +1,13 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos932
+https://erdosproblemaday.com/problem/932
+https://erdosproblemaday.com/report/932
+https://erdosproblemaday.com/submission/5c96ef
+https://erdosproblemaday.com/submission/3xqnac
+https://github.com/backlands420/erdos-932-census-1e12
+https://oeis.org/A387863
+https://oeis.org/A387864
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/932.lean
+https://github.com/przchojecki/agentic-erdos/blob/main/notes/ep932.md
+https://arxiv.org/abs/1509.00864
+https://zenodo.org/records/5914768
+https://github.com/davidbp87-droid/erdos-932-smooth-prime-gaps-1e9

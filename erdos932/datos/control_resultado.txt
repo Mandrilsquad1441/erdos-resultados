@@ -1,0 +1,1 @@
+search s932ap 50 999950 1000 40: 612 distinct good p found; in backlands420 census: 612; missing: 0; g/count mismatches: 0; census size 166597
