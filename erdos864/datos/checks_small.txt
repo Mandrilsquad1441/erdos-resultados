@@ -1,0 +1,27 @@
+m=6 L=10 brute=3 core1=3 core1b=3 core2=3 core2b=3
+m=6 L=12 brute=13 core1=13 core1b=13 core2=13 core2b=13
+m=6 L=14 brute=72 core1=72 core1b=72 core2=72 core2b=72
+m=7 L=14 brute=2 core1=2 core1b=2 core2=2 core2b=2
+m=7 L=16 brute=9 core1=9 core1b=9 core2=9 core2b=9
+m=7 L=20 brute=211 core1=211 core1b=211 core2=211 core2b=211
+m=8 L=19 brute=3 core1=3 core1b=3 core2=3 core2b=3
+m=8 L=22 brute=32 core1=32 core1b=32 core2=32 core2b=32
+m=8 L=25 brute=141 core1=141 core1b=141 core2=141 core2b=141
+m=9 L=24 brute=1 core1=1 core1b=1 core2=1 core2b=1
+m=9 L=28 brute=15 core1=15 core1b=15 core2=15 core2b=15
+m=10 L=30 brute=1 core1=1 core1b=1 core2=1 core2b=1
+m=10 L=33 brute=14 core1=14 core1b=14 core2=14 core2b=14
+m=4 N_m=5 (L=N-2 / L=N-1): core1:0/1 core1b:0/1 core2:0/1 core2b:0/1
+m=5 N_m=7 (L=N-2 / L=N-1): core1:0/1 core1b:0/1 core2:0/1 core2b:0/1
+m=6 N_m=11 (L=N-2 / L=N-1): core1:0/3 core1b:0/3 core2:0/3 core2b:0/3
+m=7 N_m=15 (L=N-2 / L=N-1): core1:0/2 core1b:0/2 core2:0/2 core2b:0/2
+m=8 N_m=20 (L=N-2 / L=N-1): core1:0/3 core1b:0/3 core2:0/3 core2b:0/3
+m=9 N_m=25 (L=N-2 / L=N-1): core1:0/1 core1b:0/1 core2:0/1 core2b:0/1
+m=10 N_m=31 (L=N-2 / L=N-1): core1:0/1 core1b:0/1 core2:0/1 core2b:0/1
+m=11 N_m=39 (L=N-2 / L=N-1): core1:0/1 core1b:0/1 core2:0/1 core2b:0/1
+m=12 N_m=49 (L=N-2 / L=N-1): core1:0/8 core1b:0/8 core2:0/8 core2b:0/8
+m=13 N_m=59 (L=N-2 / L=N-1): core1:0/6 core1b:0/6 core2:0/6 core2b:0/6
+m=14 N_m=69 (L=N-2 / L=N-1): core1:0/3 core1b:0/3 core2:0/3 core2b:0/3
+m=15 N_m=81 (L=N-2 / L=N-1): core1:0/1 core1b:0/1 core2:0/1 core2b:0/1
+m=16 N_m=86 (L=N-2 / L=N-1): core1:0/1 core1b:0/1 core2:0/1 core2b:0/1
+m=17 N_m=107 (L=N-2 / L=N-1): core1:0/3 core1b:0/3 core2:0/3 core2b:0/3
