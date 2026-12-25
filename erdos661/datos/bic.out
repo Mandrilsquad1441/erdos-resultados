@@ -1,0 +1,6 @@
+form (1,0,1) W=6 n=5 k=2 maxnorm=72: norm-sets tested=325 with K_{n,n}: 0 (nn=26)
+form (1,1,1) W=6 n=5 k=2 maxnorm=72: norm-sets tested=253 with K_{n,n}: 0 (nn=23)
+form (1,0,2) W=6 n=5 k=2 maxnorm=72: norm-sets tested=525 with K_{n,n}: 0 (nn=34)
+form (1,0,1) W=6 n=7 k=3 maxnorm=72: norm-sets tested=2600 with K_{n,n}: 0 (nn=26)
+form (1,1,1) W=6 n=7 k=3 maxnorm=72: norm-sets tested=1771 with K_{n,n}: 0 (nn=23)
+form (1,0,2) W=6 n=7 k=3 maxnorm=72: norm-sets tested=5900 with K_{n,n}: 0 (nn=34)

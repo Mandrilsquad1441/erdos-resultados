@@ -1,0 +1,18 @@
+n=2: squared cross-distances [2] -> 1 distinct
+n=4: squared cross-distances [5, 17] -> 2 distinct
+n=6: squared cross-distances [1, 5, 9] -> 3 distinct
+n=8: squared cross-distances [2, 10, 18, 26] -> 4 distinct
+2n-gon: ceil(n/2) cross-distances checked for n<=20
+k  N_k = max n with n*g(n,k) <= C(n,3)   (so F(n) >= k+1 for n > N_k)
+1 2 k^2+2k-..: 3 failures below N_k: []
+2 7 k^2+2k-..: 8 failures below N_k: []
+3 15 k^2+2k-..: 15 failures below N_k: []
+4 24 k^2+2k-..: 24 failures below N_k: []
+5 36 k^2+2k-..: 35 failures below N_k: []
+6 50 k^2+2k-..: 48 failures below N_k: []
+7 65 k^2+2k-..: 63 failures below N_k: []
+8 83 k^2+2k-..: 80 failures below N_k: []
+9 103 k^2+2k-..: 99 failures below N_k: []
+10 125 k^2+2k-..: 120 failures below N_k: []
+11 149 k^2+2k-..: 143 failures below N_k: []
+12 175 k^2+2k-..: 168 failures below N_k: []

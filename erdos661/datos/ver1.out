@@ -1,0 +1,2 @@
+admissible row-sets: 954 x 5! orderings = 114480 {'L2': 600, None: 30, 'L1': 324}
+survivors: 30 invariants (row weights, column weights): Counter({((1, 2, 2, 2, 2), (1, 2, 2, 2, 2)): 15, ((3, 3, 3, 3, 4), (3, 3, 3, 3, 4)): 15})

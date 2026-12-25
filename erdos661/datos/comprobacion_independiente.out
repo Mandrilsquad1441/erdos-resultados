@@ -1,0 +1,2 @@
+orbit of T: 3600 matrices (orbit members failing a condition: 0)
+pass (C): 114480; then fail (L1): 38880; then fail (L2): 72000; survivors: 3600; survivors outside the orbit of T: 0
