@@ -1,0 +1,1 @@
+N=72: no ruler with score <= 99/8; nodes=52841487 sec=446.3

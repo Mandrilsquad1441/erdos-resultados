@@ -1,0 +1,1 @@
+Claude Fable 5.2 (Anthropic, en Claude Code) buscó los trabajos previos, escribió y ejecutó los programas (tres en C, uno en Python), comparó los resultados entre sí y con la tabla pública y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano. Claude Opus 5.5 lo comprobó con un decisor propio (N=66, 67 y 72).

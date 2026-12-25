@@ -1,0 +1,29 @@
+== comprobacion_independiente.c (decision: hay regla con puntuacion <= o < p/q?)
+controles contra la tabla publica:
+N=14 bound <= 45/14: YES  nodes=8  ruler: 0 1 3 7 12 20 30 44  score=45/14 recheck=ok
+N=14 bound < 45/14: NO  nodes=7
+N=35 bound <= 86/11: YES  nodes=25459  ruler: 0 4 5 7 17 26 32 40 56 74 85 129 149 190 221  score=86/11 recheck=ok
+N=35 bound < 86/11: NO  nodes=29085
+N=45 bound <= 8/1: YES  nodes=48201  ruler: 0 4 6 7 19 30 35 44 52 62 121 141 162 201 237 271 313  score=8/1 recheck=ok
+N=45 bound < 8/1: NO  nodes=36033
+N=50 bound <= 421/47: YES  nodes=187789  ruler: 0 4 6 7 19 30 35 44 52 62 101 122 142 176 226 262 331 373 420  score=421/47 recheck=ok
+N=50 bound < 421/47: NO  nodes=189132
+
+decisiones:
+N=56 bound < 285/28: NO  nodes=1619760  [7 s]
+N=60 bound < 11/1: NO  nodes=5276648  [24 s]
+N=66 bound <= 806/66: YES  nodes=10392418  ruler: 0 1 4 11 17 19 39 44 53 65 94 124 182 219 242 266 298 329 374 425 620 677 739 805  score=806/66 recheck=ok  [51 s]
+N=66 bound < 806/66: NO  nodes=40940927  [205 s]
+N=67 bound <= 99/8: YES  nodes=45761110  ruler: 0 2 8 9 13 29 32 47 57 69 83 100 135 197 230 276 341 383 446 487 545 595 654 727 791  score=792/64 recheck=ok  [233 s]
+N=67 bound < 99/8: NO  nodes=53018232  [266 s]
+N=72 bound <= 99/8: NO  nodes=53489530  [269 s]
+
+== regla de R_67..R_71, comprobada con fracciones exactas
+Golomb ruler: yes, marks 25 , first missing difference 72
+N=67: covers 1..N, score 99/8 attained at d=[64]
+N=68: covers 1..N, score 99/8 attained at d=[64]
+N=69: covers 1..N, score 99/8 attained at d=[64]
+N=70: covers 1..N, score 99/8 attained at d=[64]
+N=71: covers 1..N, score 99/8 attained at d=[64]
+N=72: does not cover
+R66 ruler: covers 1..66: True  score 403/33

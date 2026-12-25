@@ -1,0 +1,7 @@
+N=66 bound <= 11/1 : NO calls=7625052 sec=12.4
+N=66 bound <= 23/2 : NO calls=16071227 sec=28.7
+N=66 bound <= 12/1 : NO calls=39462171 sec=78.3
+N=66 bound < 806/66 : NO calls=52162615 sec=108.7
+N=67 bound <= 806/66 : NO calls=52259379 sec=107.5
+N=68 bound <= 792/64 : YES calls=58523734 sec=123.2 set: 0 2 8 9 13 29 32 47 57 69 83 100 135 197 230 276 341 383 446 487 545 595 654 727 791
+N=72 bound <= 99/8 : NO calls=68315742 sec=146.4

@@ -84,3 +84,4 @@ Author: Juan Beltran.
 | [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | [zte5xf](https://erdosproblemaday.com/submission/zte5xf) | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
 | [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | [m27szd](https://erdosproblemaday.com/submission/m27szd) | cotas inferiores nuevas para $f_3(n;7,4)$: $M(29)\ge54$ y $M(30)\ge58$ |
 | [#1191](https://erdosproblemaday.com/problem/1191) | [`erdos1191/`](erdos1191/) | queued | valores exactos $\rho_{30},\rho_{31},\rho_{32}$ del perfil cuadrático de reglas de Golomb (y confirmación independiente de $\rho_{28},\rho_{29}$) |
+| [#1194](https://erdosproblemaday.com/problem/1194) | [`erdos1194/`](erdos1194/) | queued | $R_{66}=403/33$ y $R_N=99/8$ para $67\le N\le71$, los seis primeros valores del cociente mínimo simultáneo más allá de la tabla pública, y $R_{72}>99/8$ |
