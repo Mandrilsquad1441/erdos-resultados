@@ -1,0 +1,24 @@
+  ruler k=3 L=3: 0 1 3
+OGR(3) = 3  nodes=1  cpu=0.0s
+  ruler k=4 L=6: 0 1 4 6
+OGR(4) = 6  nodes=2  cpu=0.0s
+  ruler k=5 L=11: 0 1 4 9 11
+OGR(5) = 11  nodes=16  cpu=0.0s
+  ruler k=6 L=17: 0 1 4 10 12 17
+OGR(6) = 17  nodes=138  cpu=0.0s
+  ruler k=7 L=25: 0 1 4 10 18 23 25
+OGR(7) = 25  nodes=1414  cpu=0.0s
+  ruler k=8 L=34: 0 1 4 9 15 22 32 34
+OGR(8) = 34  nodes=10845  cpu=0.0s
+  ruler k=9 L=44: 0 1 5 12 25 27 35 41 44
+OGR(9) = 44  nodes=71132  cpu=0.0s
+  ruler k=10 L=55: 0 1 6 10 23 26 34 41 53 55
+OGR(10) = 55  nodes=431591  cpu=0.0s
+  ruler k=11 L=72: 0 1 4 13 28 33 47 54 64 70 72
+OGR(11) = 72  nodes=9290361  cpu=0.2s
+  ruler k=12 L=85: 0 2 6 24 29 40 43 55 68 75 76 85
+OGR(12) = 85  nodes=41530856  cpu=1.4s
+  ruler k=13 L=106: 0 2 5 25 37 43 59 70 85 89 98 99 106
+OGR(13) = 106  nodes=946535245  cpu=29.7s
+  ruler k=14 L=127: 0 4 6 20 35 52 59 77 78 86 89 99 122 127
+OGR(14) = 127  nodes=12093143840  cpu=401.3s

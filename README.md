@@ -16,6 +16,7 @@ Author: Juan Beltran.
 | [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | queued | valores exactos de la versión finita $q(N)$ para todo $N\le 247$ (el informe del sitio llegaba a $N=100$) |
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
 | [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
+| [#153](https://erdosproblemaday.com/problem/153) | [`erdos153/`](erdos153/) | queued | valor exacto para conjuntos de Sidon de 14 elementos, $S_{\min}(14)=1014$ y $f(14)=338/35$ |
 | [#158](https://erdosproblemaday.com/problem/158) | [`erdos158/`](erdos158/) | [sx2k5f](https://erdosproblemaday.com/submission/sx2k5f) | $L_{2,2}(18)=75$ exacto (conjuntos $B_2[2]$ de 18 puntos), sus 3 óptimos canónicos y $77\le L_{2,2}(19)\le 88$ |
 | [#160](https://erdosproblemaday.com/problem/160) | [`erdos160/`](erdos160/) | [uyqwtm](https://erdosproblemaday.com/submission/uyqwtm) | $h(102)\le 8$, $h(130)\le 9$ y $h(155)\le 10$, es decir $M(8)\ge 102$, $M(9)\ge 130$ y $M(10)\ge155$, con coloraciones explícitas |
 | [#162](https://erdosproblemaday.com/problem/162) | [`erdos162/`](erdos162/) | queued | $F(n,\alpha)\ge 1+\big\lfloor(\lfloor\log_2 n\rfloor+1)/\gamma(\alpha)\big\rfloor$ con $\gamma(\alpha)=1-\sqrt\alpha+\sqrt{1-\alpha}$, con un lema de cadenas que es óptimo |
@@ -25,7 +26,7 @@ Author: Juan Beltran.
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
 | [#338](https://erdosproblemaday.com/problem/338) | [`erdos338/`](erdos338/) | queued | una base de orden 3 con orden restringido 8, y bases periódicas de órdenes 4, 5 y 6 con órdenes restringidos 26, 39 y 47 |
 | [#354](https://erdosproblemaday.com/problem/354) | [`erdos354/`](erdos354/) | queued | el mayor entero no representable $G(\alpha,\beta)$ en todo el cuadrado $[14,15)\times[17,18)$, y el mínimo exacto de $G$ en 91 clases de partes enteras |
-| [#357](https://erdosproblemaday.com/problem/357) | [`erdos357/`](erdos357/) | queued | $A364132(32)=89$, es decir $f(87)=f(88)=31$ y $f(89)=32$ |
+| [#357](https://erdosproblemaday.com/problem/357) | [`erdos357/`](erdos357/) | [mj996t](https://erdosproblemaday.com/submission/mj996t) | $A364132(32)=89$, es decir $f(87)=f(88)=31$ y $f(89)=32$ |
 | [#376](https://erdosproblemaday.com/problem/376) | [`erdos376/`](erdos376/) | queued | mapa exacto de décadas y de desiertos hasta $10^{2000}$, un desierto récord de 31 órdenes de magnitud y la menor solución por encima de $10^{10000}$ |
 | [#377](https://erdosproblemaday.com/problem/377) | [`erdos377/`](erdos377/) | queued | máximo exacto de $f(n)$ para $n\le 10^{11}$; nuevo maximizador $n=45\,775\,397\,187$ con $f(n)=1{,}19833\ldots$ |
 | [#386](https://erdosproblemaday.com/problem/386) | [`erdos386/`](erdos386/) | [qvasut](https://erdosproblemaday.com/submission/qvasut) | ninguna solución nueva con $3\le k\le 32$ y $n\le 10^{10}$ |
@@ -57,5 +58,5 @@ Author: Juan Beltran.
 | [#1100](https://erdosproblemaday.com/problem/1100) | [`erdos1100/`](erdos1100/) | queued | Erdős #1100 (iii): nuevas cotas inferiores $g(14)\ge 1020$, $g(15)\ge 1622$, $g(16)\ge 2638$, $g(17)\ge 4166$, con certificados de pesos enteros |
 | [#1104](https://erdosproblemaday.com/problem/1104) | [`erdos1104/`](erdos1104/) | [eqz2r9](https://erdosproblemaday.com/submission/eqz2r9) | $f(42)=6$, $h_3(7)\ge 43$ y $h_3(8)\ge 54$ con un lema de Ramsey de una línea |
 | [#1107](https://erdosproblemaday.com/problem/1107) | [`erdos1107/`](erdos1107/) | queued | para $r=3$ no hay más excepciones hasta $10^{13}$, y para $r=4$ no las hay hasta $10^{12}$ |
-| [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | queued | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
+| [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | [zte5xf](https://erdosproblemaday.com/submission/zte5xf) | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
 | [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | queued | cotas inferiores nuevas para $f_3(n;7,4)$: $M(26)\ge44$, $M(28)\ge51$, $M(29)\ge54$, $M(30)\ge58$ |

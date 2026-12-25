@@ -1,0 +1,35 @@
+D=55 done nodes=1 cum=1 U=100000 sec=0.0
+D=56 done nodes=25366 cum=25367 U=100000 sec=0.0
+D=57 done nodes=54777 cum=80144 U=100000 sec=0.0
+D=58 done nodes=85077 cum=165221 U=100000 sec=0.0
+D=59 done nodes=127744 cum=292965 U=100000 sec=0.1
+D=60 done nodes=168425 cum=461390 U=100000 sec=0.1
+D=61 done nodes=231238 cum=692628 U=100000 sec=0.1
+D=62 done nodes=286623 cum=979251 U=100000 sec=0.2
+D=63 done nodes=384869 cum=1364120 U=100000 sec=0.3
+D=64 done nodes=466534 cum=1830654 U=100000 sec=0.4
+D=65 done nodes=603309 cum=2433963 U=100000 sec=0.5
+D=66 done nodes=714141 cum=3148104 U=100000 sec=0.7
+D=67 done nodes=928334 cum=4076438 U=100000 sec=0.9
+D=68 done nodes=1103882 cum=5180320 U=100000 sec=1.1
+D=69 done nodes=1408709 cum=6589029 U=100000 sec=1.4
+D=70 done nodes=1622515 cum=8211544 U=100000 sec=1.7
+D=71 done nodes=2077481 cum=10289025 U=100000 sec=2.2
+new best S=480 D=72 A=0 1 4 13 28 33 47 54 64 70 72
+D=72 done nodes=292394 cum=10581419 U=480 sec=2.2
+D=73 done nodes=267611 cum=10849030 U=480 sec=2.3
+D=74 done nodes=233183 cum=11082213 U=480 sec=2.4
+D=75 done nodes=199436 cum=11281649 U=480 sec=2.5
+new best S=476 D=76 A=0 3 7 21 23 33 48 57 65 70 76
+D=76 done nodes=148212 cum=11429861 U=476 sec=2.5
+D=77 done nodes=102871 cum=11532732 U=476 sec=2.6
+D=78 done nodes=70772 cum=11603504 U=476 sec=2.6
+D=79 done nodes=44344 cum=11647848 U=476 sec=2.6
+D=80 done nodes=24532 cum=11672380 U=476 sec=2.6
+D=81 done nodes=12027 cum=11684407 U=476 sec=2.6
+D=82 done nodes=4965 cum=11689372 U=476 sec=2.6
+D=83 done nodes=1767 cum=11691139 U=476 sec=2.6
+D=84 done nodes=505 cum=11691644 U=476 sec=2.6
+D=85 done nodes=99 cum=11691743 U=476 sec=2.6
+D=86 done nodes=13 cum=11691756 U=476 sec=2.6
+DONE n=11 D=55..86 U=476 found=2 leaves=48 nodes=11691756

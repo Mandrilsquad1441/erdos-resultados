@@ -1,0 +1,17 @@
+D=72 done nodes=280240 cum=280240 U=476 sec=0.1
+D=73 done nodes=256139 cum=536379 U=476 sec=0.2
+D=74 done nodes=221833 cum=758212 U=476 sec=0.3
+D=75 done nodes=188603 cum=946815 U=476 sec=0.3
+set S=476 D=76 A=0 3 7 21 23 33 48 57 65 70 76
+D=76 done nodes=148487 cum=1095302 U=476 sec=0.4
+D=77 done nodes=111266 cum=1206568 U=476 sec=0.4
+D=78 done nodes=77579 cum=1284147 U=476 sec=0.5
+D=79 done nodes=49473 cum=1333620 U=476 sec=0.5
+D=80 done nodes=28012 cum=1361632 U=476 sec=0.5
+D=81 done nodes=14000 cum=1375632 U=476 sec=0.5
+D=82 done nodes=5914 cum=1381546 U=476 sec=0.5
+D=83 done nodes=2168 cum=1383714 U=476 sec=0.5
+D=84 done nodes=656 cum=1384370 U=476 sec=0.5
+D=85 done nodes=146 cum=1384516 U=476 sec=0.5
+D=86 done nodes=20 cum=1384536 U=476 sec=0.5
+DONE n=11 D=72..86 U=476 found=1 leaves=52 nodes=1384536

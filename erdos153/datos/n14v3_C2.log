@@ -1,0 +1,64 @@
+START D=142 U=1014
+D=142 done nodes=32377490 cum=32377490 U=1014 sec=25.1
+DONE n=14 D=142..142 U=1014 found=0 leaves=15 nodes=32377490
+START D=143 U=1014
+D=143 done nodes=23987984 cum=23987984 U=1014 sec=19.8
+DONE n=14 D=143..143 U=1014 found=0 leaves=18 nodes=23987984
+START D=144 U=1014
+D=144 done nodes=17271503 cum=17271503 U=1014 sec=15.4
+DONE n=14 D=144..144 U=1014 found=0 leaves=5 nodes=17271503
+START D=145 U=1014
+D=145 done nodes=12028512 cum=12028512 U=1014 sec=11.7
+DONE n=14 D=145..145 U=1014 found=0 leaves=7 nodes=12028512
+START D=146 U=1014
+D=146 done nodes=8111924 cum=8111924 U=1014 sec=8.7
+DONE n=14 D=146..146 U=1014 found=0 leaves=0 nodes=8111924
+START D=147 U=1014
+D=147 done nodes=5269350 cum=5269350 U=1014 sec=6.0
+DONE n=14 D=147..147 U=1014 found=0 leaves=0 nodes=5269350
+START D=148 U=1014
+D=148 done nodes=3313294 cum=3313294 U=1014 sec=4.0
+DONE n=14 D=148..148 U=1014 found=0 leaves=0 nodes=3313294
+START D=149 U=1014
+D=149 done nodes=2008459 cum=2008459 U=1014 sec=2.7
+DONE n=14 D=149..149 U=1014 found=0 leaves=0 nodes=2008459
+START D=150 U=1014
+D=150 done nodes=1170827 cum=1170827 U=1014 sec=1.6
+DONE n=14 D=150..150 U=1014 found=0 leaves=0 nodes=1170827
+START D=151 U=1014
+D=151 done nodes=658393 cum=658393 U=1014 sec=1.0
+DONE n=14 D=151..151 U=1014 found=0 leaves=0 nodes=658393
+START D=152 U=1014
+D=152 done nodes=354998 cum=354998 U=1014 sec=0.5
+DONE n=14 D=152..152 U=1014 found=0 leaves=0 nodes=354998
+START D=153 U=1014
+D=153 done nodes=182377 cum=182377 U=1014 sec=0.2
+DONE n=14 D=153..153 U=1014 found=0 leaves=0 nodes=182377
+START D=154 U=1014
+D=154 done nodes=88293 cum=88293 U=1014 sec=0.1
+DONE n=14 D=154..154 U=1014 found=0 leaves=0 nodes=88293
+START D=155 U=1014
+D=155 done nodes=38604 cum=38604 U=1014 sec=0.0
+DONE n=14 D=155..155 U=1014 found=0 leaves=0 nodes=38604
+START D=156 U=1014
+D=156 done nodes=15100 cum=15100 U=1014 sec=0.0
+DONE n=14 D=156..156 U=1014 found=0 leaves=0 nodes=15100
+START D=157 U=1014
+D=157 done nodes=5212 cum=5212 U=1014 sec=0.0
+DONE n=14 D=157..157 U=1014 found=0 leaves=0 nodes=5212
+START D=158 U=1014
+D=158 done nodes=1640 cum=1640 U=1014 sec=0.0
+DONE n=14 D=158..158 U=1014 found=0 leaves=0 nodes=1640
+START D=159 U=1014
+D=159 done nodes=375 cum=375 U=1014 sec=0.0
+DONE n=14 D=159..159 U=1014 found=0 leaves=0 nodes=375
+START D=160 U=1014
+D=160 done nodes=68 cum=68 U=1014 sec=0.0
+DONE n=14 D=160..160 U=1014 found=0 leaves=0 nodes=68
+START D=161 U=1014
+D=161 done nodes=10 cum=10 U=1014 sec=0.0
+DONE n=14 D=161..161 U=1014 found=0 leaves=0 nodes=10
+START D=162 U=1014
+D=162 skipped: L(t-1,2D)=1020 vs U=1014
+DONE n=14 D=162..162 U=1014 found=0 leaves=0 nodes=0
+ALLDONE

@@ -1,0 +1,8 @@
+D=139 done nodes=100740813 cum=100740813 U=1032 sec=61.4
+DONE n=14 D=139..139 U=1032 found=0 leaves=50 nodes=100740813
+D=140 done nodes=83092112 cum=83092112 U=1032 sec=53.1
+DONE n=14 D=140..140 U=1032 found=0 leaves=59 nodes=83092112
+D=141 done nodes=67220667 cum=67220667 U=1032 sec=45.3
+DONE n=14 D=141..141 U=1032 found=0 leaves=57 nodes=67220667
+D=142 done nodes=52948116 cum=52948116 U=1032 sec=37.8
+DONE n=14 D=142..142 U=1032 found=0 leaves=41 nodes=52948116

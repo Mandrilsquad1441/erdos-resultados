@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos153
+https://erdosproblemaday.com/problem/153
+https://erdosproblemaday.com/submission/zzdge4
+https://erdosproblemaday.com/submission/mgnd6v
+https://github.com/itsfinidi/erdos-153-sidon-gaps
+https://github.com/davidbp87-droid/erdos-153-sidon-gaps
+https://oeis.org/A003022
+https://github.com/plasma-ai/erdos/tree/HEAD/wiki/problems/additive_bases/E0153
+https://github.com/1337isnot1337/solved-conjectures/tree/HEAD/results/erdos-153-sidon-gaps
+https://github.com/jsprieto10/erdos-sidon-bounds
+https://github.com/mrm-vdb/sidon-gap-bounds
+https://doi.org/10.5281/zenodo.24701351
