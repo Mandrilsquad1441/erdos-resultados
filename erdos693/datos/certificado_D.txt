@@ -1,0 +1,4 @@
+k=2: OK rows=399999 distinct_consecutive_(s,a)_groups=335 rows_with_a=0:1
+k=3: OK rows=4999 distinct_consecutive_(s,a)_groups=156 rows_with_a=0:0
+k=4: OK rows=599 distinct_consecutive_(s,a)_groups=137 rows_with_a=0:0
+k=5: OK rows=159 distinct_consecutive_(s,a)_groups=97 rows_with_a=0:0
