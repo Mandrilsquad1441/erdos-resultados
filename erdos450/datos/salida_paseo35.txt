@@ -1,0 +1,13 @@
+n=2 eps=3/5 P=3 marcas_por_periodo=1 densidad=0.333333 D=4 G=2  Lmax=0 Y=0  testigo: x=0 y=1 marcados=0 (k>eps*y OK)  cota_larga:OK periodos=1001
+n=3 eps=3/5 P=20 marcas_por_periodo=8 densidad=0.400000 D=20 G=4  Lmax=2 Y=4  testigo: x=3 y=3 marcados=2 (k>eps*y OK)  cota_larga:OK periodos=151
+n=4 eps=3/5 P=210 marcas_por_periodo=90 densidad=0.428571 D=180 G=6  Lmax=3 Y=5  testigo: x=4 y=4 marcados=3 (k>eps*y OK)  cota_larga:OK periodos=15
+n=5 eps=3/5 P=504 marcas_por_periodo=204 densidad=0.404762 D=492 G=8  Lmax=7 Y=9  testigo: x=5 y=8 marcados=5 (k>eps*y OK)  cota_larga:OK periodos=6
+n=6 eps=3/5 P=27720 marcas_por_periodo=12360 densidad=0.445887 D=21360 G=10  Lmax=30 Y=32  testigo: x=6 y=31 marcados=19 (k>eps*y OK)  cota_larga:OK periodos=3
+n=7 eps=3/5 P=51480 marcas_por_periodo=21720 densidad=0.421911 D=45840 G=12  Lmax=20 Y=22  testigo: x=7 y=21 marcados=13 (k>eps*y OK)  cota_larga:OK periodos=3
+n=8 eps=3/5 P=180180 marcas_por_periodo=76020 densidad=0.421911 D=160440 G=14  Lmax=27 Y=29  testigo: x=55405 y=28 marcados=17 (k>eps*y OK)  cota_larga:OK periodos=3
+n=9 eps=3/5 P=4084080 marcas_por_periodo=1749360 densidad=0.428336 D=3505440 G=16  Lmax=47 Y=49  testigo: x=9 y=48 marcados=29 (k>eps*y OK)  cota_larga:OK periodos=3
+n=10 eps=3/5 P=232792560 marcas_por_periodo=101326320 densidad=0.435264 D=191746080 G=18  Lmax=50 Y=52  testigo: x=10 y=51 marcados=31 (k>eps*y OK)  cota_larga:OK periodos=3
+n=11 eps=3/5 P=21162960 marcas_por_periodo=8721360 densidad=0.412105 D=19882080 G=20  Lmax=37 Y=39  testigo: x=11 y=38 marcados=23 (k>eps*y OK)  cota_larga:OK periodos=3
+n=13 eps=3/5 P=2059318800 marcas_por_periodo=849497616 densidad=0.412514 D=1930468320 G=24  Lmax=63 Y=65  testigo: x=13 y=64 marcados=39 (k>eps*y OK)  cota_larga:OK periodos=3
+n=12 eps=3/5 P=5354228880 marcas_por_periodo=2336062608 densidad=0.436302 D=4382373600 G=22  Lmax=80 Y=82  testigo: x=12 y=81 marcados=49 (k>eps*y OK)  cota_larga:OK periodos=3
+FIN35

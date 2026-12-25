@@ -1,0 +1,4 @@
+n=14 P=80313433200 H=33206439024 J=320
+n=14 eps=1/2 Y=200 ultima_j_mala=100 J0=102 (cierre por subaditividad OK)
+nice -n 15 ../huecos450 14 320 1 2  943.66s user 2.38s system 78% cpu 20:03.99 total
+FINH14

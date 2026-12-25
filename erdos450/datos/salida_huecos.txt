@@ -1,0 +1,63 @@
+n=2 P=3 H=1 J=1024
+n=2 eps=1/2 Y=0 ultima_j_mala=0 J0=2 (cierre por subaditividad OK)
+n=2 eps=3/5 Y=0 ultima_j_mala=0 J0=2 (cierre por subaditividad OK)
+n=2 eps=2/3 Y=0 ultima_j_mala=0 J0=2 (cierre por subaditividad OK)
+n=2 eps=3/4 Y=0 ultima_j_mala=0 J0=2 (cierre por subaditividad OK)
+n=3 P=20 H=8 J=1024
+n=3 eps=1/2 Y=4 ultima_j_mala=2 J0=8 (cierre por subaditividad OK)
+n=3 eps=3/5 Y=4 ultima_j_mala=2 J0=3 (cierre por subaditividad OK)
+n=3 eps=2/3 Y=0 ultima_j_mala=0 J0=3 (cierre por subaditividad OK)
+n=3 eps=3/4 Y=0 ultima_j_mala=0 J0=3 (cierre por subaditividad OK)
+n=4 P=210 H=90 J=1024
+n=4 eps=1/2 Y=28 ultima_j_mala=14 J0=15 (cierre por subaditividad OK)
+n=4 eps=3/5 Y=5 ultima_j_mala=3 J0=8 (cierre por subaditividad OK)
+n=4 eps=2/3 Y=5 ultima_j_mala=3 J0=4 (cierre por subaditividad OK)
+n=4 eps=3/4 Y=0 ultima_j_mala=0 J0=4 (cierre por subaditividad OK)
+n=5 P=504 H=204 J=1024
+n=5 eps=1/2 Y=18 ultima_j_mala=9 J0=17 (cierre por subaditividad OK)
+n=5 eps=3/5 Y=9 ultima_j_mala=5 J0=9 (cierre por subaditividad OK)
+n=5 eps=2/3 Y=6 ultima_j_mala=4 J0=6 (cierre por subaditividad OK)
+n=5 eps=3/4 Y=6 ultima_j_mala=4 J0=5 (cierre por subaditividad OK)
+n=6 P=27720 H=12360 J=1024
+n=6 eps=1/2 Y=126 ultima_j_mala=63 J0=68 (cierre por subaditividad OK)
+n=6 eps=3/5 Y=32 ultima_j_mala=19 J0=20 (cierre por subaditividad OK)
+n=6 eps=2/3 Y=8 ultima_j_mala=5 J0=12 (cierre por subaditividad OK)
+n=6 eps=3/4 Y=7 ultima_j_mala=5 J0=6 (cierre por subaditividad OK)
+n=7 P=51480 H=21720 J=1024
+n=7 eps=1/2 Y=76 ultima_j_mala=38 J0=40 (cierre por subaditividad OK)
+n=7 eps=3/5 Y=22 ultima_j_mala=13 J0=17 (cierre por subaditividad OK)
+n=7 eps=2/3 Y=11 ultima_j_mala=7 J0=10 (cierre por subaditividad OK)
+n=7 eps=3/4 Y=8 ultima_j_mala=6 J0=8 (cierre por subaditividad OK)
+n=8 P=180180 H=76020 J=1024
+n=8 eps=1/2 Y=94 ultima_j_mala=47 J0=58 (cierre por subaditividad OK)
+n=8 eps=3/5 Y=29 ultima_j_mala=17 J0=19 (cierre por subaditividad OK)
+n=8 eps=2/3 Y=17 ultima_j_mala=11 J0=16 (cierre por subaditividad OK)
+n=8 eps=3/4 Y=10 ultima_j_mala=7 J0=11 (cierre por subaditividad OK)
+n=9 P=4084080 H=1749360 J=1024
+n=9 eps=1/2 Y=164 ultima_j_mala=82 J0=86 (cierre por subaditividad OK)
+n=9 eps=3/5 Y=49 ultima_j_mala=29 J0=30 (cierre por subaditividad OK)
+n=9 eps=2/3 Y=17 ultima_j_mala=11 J0=18 (cierre por subaditividad OK)
+n=9 eps=3/4 Y=11 ultima_j_mala=8 J0=11 (cierre por subaditividad OK)
+n=10 P=232792560 H=101326320 J=1024
+n=10 eps=1/2 Y=284 ultima_j_mala=142 J0=148 (cierre por subaditividad OK)
+n=10 eps=3/5 Y=52 ultima_j_mala=31 J0=42 (cierre por subaditividad OK)
+n=10 eps=2/3 Y=29 ultima_j_mala=19 J0=21 (cierre por subaditividad OK)
+n=10 eps=3/4 Y=14 ultima_j_mala=10 J0=14 (cierre por subaditividad OK)
+n=11 P=21162960 H=8721360 J=1024
+n=11 eps=1/2 Y=112 ultima_j_mala=56 J0=67 (cierre por subaditividad OK)
+n=11 eps=3/5 Y=39 ultima_j_mala=23 J0=29 (cierre por subaditividad OK)
+n=11 eps=2/3 Y=23 ultima_j_mala=15 J0=22 (cierre por subaditividad OK)
+n=11 eps=3/4 Y=15 ultima_j_mala=11 J0=14 (cierre por subaditividad OK)
+n=13 P=2059318800 H=849497616 J=1024
+n=13 eps=1/2 Y=164 ultima_j_mala=82 J0=91 (cierre por subaditividad OK)
+n=13 eps=3/5 Y=65 ultima_j_mala=39 J0=40 (cierre por subaditividad OK)
+n=13 eps=2/3 Y=35 ultima_j_mala=23 J0=27 (cierre por subaditividad OK)
+n=13 eps=3/4 Y=19 ultima_j_mala=14 J0=17 (cierre por subaditividad OK)
+FINH13
+n=12 P=5354228880 H=2336062608 J=1024
+n=12 eps=1/2 Y=426 ultima_j_mala=213 J0=215 (cierre por subaditividad OK)
+n=12 eps=3/5 Y=82 ultima_j_mala=49 J0=57 (cierre por subaditividad OK)
+n=12 eps=2/3 Y=39 ultima_j_mala=26 J0=30 (cierre por subaditividad OK)
+n=12 eps=3/4 Y=19 ultima_j_mala=14 J0=17 (cierre por subaditividad OK)
+nice -n 15 ./huecos450 12 1024 1 2 3 5 2 3 3 4  255.08s user 0.55s system 96% cpu 4:25.10 total
+FINH12

@@ -28,7 +28,6 @@ Author: Juan Beltran.
 | [#162](https://erdosproblemaday.com/problem/162) | [`erdos162/`](erdos162/) | queued | $F(n,\alpha)\ge 1+\big\lfloor(\lfloor\log_2 n\rfloor+1)/\gamma(\alpha)\big\rfloor$ con $\gamma(\alpha)=1-\sqrt\alpha+\sqrt{1-\alpha}$, con un lema de cadenas que es óptimo |
 | [#236](https://erdosproblemaday.com/problem/236) | [`erdos236/`](erdos236/) | [bjmgbf](https://erdosproblemaday.com/submission/bjmgbf) | $f(n)$ para todo $n\le10^{12}$: máximo 25, y los menores $n$ con $f(n)=23,24,25$ |
 | [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | queued | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
-| [#256](https://erdosproblemaday.com/problem/256) | [`erdos256/`](erdos256/) | queued | el valor exacto de $f(6)$ y su único minimizador |
 | [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
 | [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | queued | valores exactos de $f(N)$ para $76\le N\le 100$ |
@@ -49,7 +48,8 @@ Author: Juan Beltran.
 | [#423](https://erdosproblemaday.com/problem/423) | [`erdos423/`](erdos423/) | queued | los enteros omitidos por la sucesión de Hofstadter, lista exacta de $2^{42}$ a $2^{44}$ |
 | [#425](https://erdosproblemaday.com/problem/425) | [`erdos425/`](erdos425/) | queued | $F_3(n)$ exacto para $98\le n\le 120$ y $F_4(n)$ exacto para $90\le n\le 109$ |
 | [#428](https://erdosproblemaday.com/problem/428) | [`erdos428/`](erdos428/) | queued | el cociente de dos testigos $R(H)$ del informe, exacto hasta $H=10^7$, y una cota inferior $R(H)\ge(e^\gamma-o(1))\log\log H/\log H$ |
-| [#445](https://erdosproblemaday.com/problem/445) | [`erdos445/`](erdos445/) | queued | el exponente explícito válido para todo primo impar baja de $0{,}822$ a $0{,}805$ |
+| [#445](https://erdosproblemaday.com/problem/445) | [`erdos445/`](erdos445/) | [5n2vtr](https://erdosproblemaday.com/submission/5n2vtr) | el exponente explícito válido para todo primo impar baja de $0{,}822$ a $0{,}805$ |
+| [#450](https://erdosproblemaday.com/problem/450) | [`erdos450/`](erdos450/) | queued | umbrales exactos $Y(\varepsilon,n)$ para $n\le 14$ y perfil exacto de la peor ventana |
 | [#454](https://erdosproblemaday.com/problem/454) | [`erdos454/`](erdos454/) | [f7m54h](https://erdosproblemaday.com/submission/f7m54h) | récords exactos de $M_n=f(n)-2p_n$ para todo $n\le 2\cdot10^{10}$ (tres récords nuevos: 298, 314 y 388) |
 | [#460](https://erdosproblemaday.com/problem/460) | [`erdos460/`](erdos460/) | queued | mínimos exactos de las sumas truncadas en cada bloque diádico hasta $n<2^{22}$ (suma total en las dos convenciones y parte rugosa) |
 | [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |
@@ -81,7 +81,7 @@ Author: Juan Beltran.
 | [#826](https://erdosproblemaday.com/problem/826) | [`erdos826/`](erdos826/) | queued | lista completa de los $n\le10^{12}$ con $\tau(n+k)\le3k$ para todo $k\ge1$ |
 | [#828](https://erdosproblemaday.com/problem/828) | [`erdos828/`](erdos828/) | [337fn5](https://erdosproblemaday.com/submission/337fn5) | todos los $n$ con $\phi(n)\mid n+a$ y $\omega(n)\le7$, para cada $1\le a\le100$ |
 | [#864](https://erdosproblemaday.com/problem/864) | [`erdos864/`](erdos864/) | [xa63rk](https://erdosproblemaday.com/submission/xa63rk) | $F(N)$ exacto para $159\le N\le169$, con $F(168)=20$ y $F(169)=21$ |
-| [#879](https://erdosproblemaday.com/problem/879) | [`erdos879/`](erdos879/) | queued | valores exactos certificados de $G(n)$ hasta $10^{11}$, tabla completa hasta $10^7$ y umbral explícito del teorema de estructura |
+| [#879](https://erdosproblemaday.com/problem/879) | [`erdos879/`](erdos879/) | [dgf5k9](https://erdosproblemaday.com/submission/dgf5k9) | valores exactos certificados de $G(n)$ hasta $10^{11}$, tabla completa hasta $10^7$ y umbral explícito del teorema de estructura |
 | [#891](https://erdosproblemaday.com/problem/891) | [`erdos891/`](erdos891/) | queued | todos los comienzos malos hasta $10^{30}$ para $k=5,\dots,10$ (primeros datos para $k=9,10$; $k=8$ de $10^{18}$ a $10^{30}$) |
 | [#902](https://erdosproblemaday.com/problem/902) | [`erdos902/`](erdos902/) | queued | ningún torneo con $S_4$ y a lo sumo 66 vértices tiene un automorfismo formado por dos ciclos iguales, con o sin un punto fijo |
 | [#913](https://erdosproblemaday.com/problem/913) | [`erdos913/`](erdos913/) | queued | censo exacto hasta $10^{18}$ de los $n$ con todos los exponentes de $n(n+1)$ distintos |
@@ -102,7 +102,6 @@ Author: Juan Beltran.
 | [#1108](https://erdosproblemaday.com/problem/1108) | [`erdos1108/`](erdos1108/) | queued | Erdős #1108 (ii): los números potentes que son suma de factoriales distintos, búsqueda exhaustiva hasta $33!$ |
 | [#1109](https://erdosproblemaday.com/problem/1109) | [`erdos1109/`](erdos1109/) | [qtekna](https://erdosproblemaday.com/submission/qtekna) | valores exactos $a(68)=3311$, $a(69)=3335$, $a(70)=3359$, $a(71)=3543$ y $a(72)=3623$ de OEIS A392165 |
 | [#1143](https://erdosproblemaday.com/problem/1143) | [`erdos1143/`](erdos1143/) | [zte5xf](https://erdosproblemaday.com/submission/zte5xf) | filas $u=9,\dots,25$ de la tabla exacta de $F_L(2,3,\dots,p_u)$ (todos los primos menores que 100) |
-| [#1157](https://erdosproblemaday.com/problem/1157) | [`erdos1157/`](erdos1157/) | queued | valores exactos que cierran los siete intervalos abiertos de la tabla 4-uniforme pública, y valores nuevos más allá |
 | [#1178](https://erdosproblemaday.com/problem/1178) | [`erdos1178/`](erdos1178/) | [m27szd](https://erdosproblemaday.com/submission/m27szd) | cotas inferiores nuevas para $f_3(n;7,4)$: $M(29)\ge54$ y $M(30)\ge58$ |
 | [#1186](https://erdosproblemaday.com/problem/1186) | [`erdos1186/`](erdos1186/) | [9bwr56](https://erdosproblemaday.com/submission/9bwr56) | $A(n;4)$ exacto hasta $n=64$ (nuevos: $n=44,45,46$ y $50\le n\le64$), mínimo de progresiones aritméticas monocromáticas de 4 términos |
 | [#1191](https://erdosproblemaday.com/problem/1191) | [`erdos1191/`](erdos1191/) | [hsaqfx](https://erdosproblemaday.com/submission/hsaqfx) | valores exactos $\rho_{30},\rho_{31},\rho_{32}$ del perfil cuadrático de reglas de Golomb (y confirmación independiente de $\rho_{28},\rho_{29}$) |

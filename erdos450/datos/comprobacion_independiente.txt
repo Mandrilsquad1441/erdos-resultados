@@ -1,0 +1,80 @@
+# Comprobación independiente de Erdős #450 (Claude Opus 5.5), 25-12-2026
+# Compilar: cc -O2 -o c450 c450.c ; ejecutar: ./c450 n 300 (n<=13 en segundos o minutos; n=14 unos 26 min)
+
+## small
+n=2 P=3 marked/period=1 rho=0.3333 J=300 d_J=898
+  eps=1/2: Y=0  (tail certified with w0=3, Q=0: no bad y with y-1>=0; table covers y-1<898)
+  eps=3/5: Y=0  (tail certified with w0=2, Q=0: no bad y with y-1>=0; table covers y-1<898)
+  eps=2/3: Y=0  (tail certified with w0=2, Q=0: no bad y with y-1>=0; table covers y-1<898)
+  eps=3/4: Y=0  (tail certified with w0=2, Q=0: no bad y with y-1>=0; table covers y-1<898)
+n=3 P=20 marked/period=8 rho=0.4000 J=300 d_J=747
+  eps=1/2: Y=4  (tail certified with w0=11, Q=1: no bad y with y-1>=11; table covers y-1<747)
+  eps=3/5: Y=4  (tail certified with w0=4, Q=1: no bad y with y-1>=4; table covers y-1<747)
+  eps=2/3: Y=0  (tail certified with w0=4, Q=0: no bad y with y-1>=0; table covers y-1<747)
+  eps=3/4: Y=0  (tail certified with w0=3, Q=0: no bad y with y-1>=0; table covers y-1<747)
+n=4 P=210 marked/period=90 rho=0.4286 J=300 d_J=695
+  eps=1/2: Y=28  (tail certified with w0=30, Q=1: no bad y with y-1>=30; table covers y-1<695)
+  eps=3/5: Y=5  (tail certified with w0=13, Q=1: no bad y with y-1>=13; table covers y-1<695)
+  eps=2/3: Y=5  (tail certified with w0=5, Q=1: no bad y with y-1>=5; table covers y-1<695)
+  eps=3/4: Y=0  (tail certified with w0=5, Q=0: no bad y with y-1>=0; table covers y-1<695)
+n=5 P=504 marked/period=204 rho=0.4048 J=300 d_J=736
+  eps=1/2: Y=18  (tail certified with w0=39, Q=1: no bad y with y-1>=39; table covers y-1<736)
+  eps=3/5: Y=9  (tail certified with w0=15, Q=1: no bad y with y-1>=15; table covers y-1<736)
+  eps=2/3: Y=6  (tail certified with w0=10, Q=1: no bad y with y-1>=10; table covers y-1<736)
+  eps=3/4: Y=6  (tail certified with w0=6, Q=1: no bad y with y-1>=6; table covers y-1<736)
+n=6 P=27720 marked/period=12360 rho=0.4459 J=300 d_J=661
+  eps=1/2: Y=126  (tail certified with w0=159, Q=1: no bad y with y-1>=159; table covers y-1<661)
+  eps=3/5: Y=32  (tail certified with w0=41, Q=1: no bad y with y-1>=41; table covers y-1<661)
+  eps=2/3: Y=8  (tail certified with w0=21, Q=1: no bad y with y-1>=21; table covers y-1<661)
+  eps=3/4: Y=7  (tail certified with w0=9, Q=1: no bad y with y-1>=9; table covers y-1<661)
+n=7 P=51480 marked/period=21720 rho=0.4219 J=300 d_J=697
+  eps=1/2: Y=76  (tail certified with w0=105, Q=1: no bad y with y-1>=105; table covers y-1<697)
+  eps=3/5: Y=22  (tail certified with w0=35, Q=1: no bad y with y-1>=35; table covers y-1<697)
+  eps=2/3: Y=11  (tail certified with w0=22, Q=1: no bad y with y-1>=22; table covers y-1<697)
+  eps=3/4: Y=8  (tail certified with w0=12, Q=1: no bad y with y-1>=12; table covers y-1<697)
+n=8 P=180180 marked/period=76020 rho=0.4219 J=300 d_J=695
+  eps=1/2: Y=94  (tail certified with w0=153, Q=1: no bad y with y-1>=153; table covers y-1<695)
+  eps=3/5: Y=29  (tail certified with w0=51, Q=1: no bad y with y-1>=51; table covers y-1<695)
+  eps=2/3: Y=17  (tail certified with w0=28, Q=1: no bad y with y-1>=28; table covers y-1<695)
+  eps=3/4: Y=10  (tail certified with w0=16, Q=1: no bad y with y-1>=16; table covers y-1<695)
+n=9 P=4084080 marked/period=1749360 rho=0.4283 J=300 d_J=675
+  eps=1/2: Y=164  (tail certified with w0=256, Q=1: no bad y with y-1>=256; table covers y-1<675)
+  eps=3/5: Y=49  (tail certified with w0=65, Q=1: no bad y with y-1>=65; table covers y-1<675)
+  eps=2/3: Y=17  (tail certified with w0=39, Q=1: no bad y with y-1>=39; table covers y-1<675)
+  eps=3/4: Y=11  (tail certified with w0=18, Q=1: no bad y with y-1>=18; table covers y-1<675)
+
+## n10
+n=10 P=232792560 marked/period=101326320 rho=0.4353 J=400 d_J=888
+  eps=1/2: Y=284  (tail certified with w0=357, Q=1: no bad y with y-1>=357; table covers y-1<888)
+  eps=3/5: Y=52  (tail certified with w0=84, Q=1: no bad y with y-1>=84; table covers y-1<888)
+  eps=2/3: Y=29  (tail certified with w0=43, Q=1: no bad y with y-1>=43; table covers y-1<888)
+  eps=3/4: Y=14  (tail certified with w0=22, Q=1: no bad y with y-1>=22; table covers y-1<888)
+
+## n11
+n=11 P=21162960 marked/period=8721360 rho=0.4121 J=300 d_J=700
+  eps=1/2: Y=112  (tail certified with w0=196, Q=1: no bad y with y-1>=196; table covers y-1<700)
+  eps=3/5: Y=39  (tail certified with w0=71, Q=1: no bad y with y-1>=71; table covers y-1<700)
+  eps=2/3: Y=23  (tail certified with w0=40, Q=1: no bad y with y-1>=40; table covers y-1<700)
+  eps=3/4: Y=15  (tail certified with w0=24, Q=1: no bad y with y-1>=24; table covers y-1<700)
+nice -n 10 ./c450 11 300  0.47s user 0.02s system 92% cpu 0.526 total
+
+## n12
+n=12 P=5354228880 marked/period=2336062608 rho=0.4363 J=400 d_J=874
+  eps=1/2: Y=426  (tail certified with w0=507, Q=1: no bad y with y-1>=507; table covers y-1<874)
+  eps=3/5: Y=82  (tail certified with w0=113, Q=1: no bad y with y-1>=113; table covers y-1<874)
+  eps=2/3: Y=39  (tail certified with w0=69, Q=1: no bad y with y-1>=69; table covers y-1<874)
+  eps=3/4: Y=19  (tail certified with w0=32, Q=1: no bad y with y-1>=32; table covers y-1<874)
+
+## n13
+n=13 P=2059318800 marked/period=849497616 rho=0.4125 J=300 d_J=687
+  eps=1/2: Y=164  (tail certified with w0=290, Q=1: no bad y with y-1>=290; table covers y-1<687)
+  eps=3/5: Y=65  (tail certified with w0=91, Q=1: no bad y with y-1>=91; table covers y-1<687)
+  eps=2/3: Y=35  (tail certified with w0=61, Q=1: no bad y with y-1>=61; table covers y-1<687)
+  eps=3/4: Y=19  (tail certified with w0=30, Q=1: no bad y with y-1>=30; table covers y-1<687)
+
+## n14
+n=14 P=80313433200 marked/period=33206439024 rho=0.4135 J=300 d_J=675
+  eps=1/2: Y=200  (tail certified with w0=371, Q=1: no bad y with y-1>=371; table covers y-1<675)
+  eps=3/5: Y=69  (tail certified with w0=103, Q=1: no bad y with y-1>=103; table covers y-1<675)
+  eps=2/3: Y=42  (tail certified with w0=60, Q=1: no bad y with y-1>=60; table covers y-1<675)
+  eps=3/4: Y=23  (tail certified with w0=41, Q=1: no bad y with y-1>=41; table covers y-1<675)

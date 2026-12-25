@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos450
+https://erdosproblemaday.com/problem/450
+https://erdosproblemaday.com/report/450
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/450.lean
+https://github.com/adkn-ox/erdos-number-theory-preprints/blob/47a81628bd5b3e09309c3fa13199d28c908edf21/erdos-450/Erdos-450-divisor-windows.pdf
+https://zenodo.org/records/24964119
+https://github.com/TheJustinSunPrize/awards/pull/5728
+https://github.com/hamiltoneyeinc/erdos450-lean
+https://github.com/mrigankswork/erdos-450-divisor-windows
+https://annals.math.princeton.edu/2008/168-2/p01
+https://github.com/ApacheWang/erdos-450-linear-scale-audit
