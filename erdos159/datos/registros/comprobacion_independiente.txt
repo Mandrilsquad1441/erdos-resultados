@@ -1,0 +1,27 @@
+C4_K19_N78 m=19: N=78 edges=348 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 19: none (nodes 145799) ||  independent set of size 18: EXISTS [verified] (nodes 18) [1s]
+C4_K20_N82 m=20: N=82 edges=372 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 20: none (nodes 146027) ||  independent set of size 19: EXISTS [verified] (nodes 236) [0s]
+C4_K21_N88 m=21: N=88 edges=423 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 21: none (nodes 373653) ||  independent set of size 20: EXISTS [verified] (nodes 2962) [0s]
+C4_K22_N90 m=22: N=90 edges=441 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 22: none (nodes 322849) ||  independent set of size 21: EXISTS [verified] (nodes 196875) [0s]
+C4_K22_N91 m=22: N=91 edges=426 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 22: none (nodes 373653) ||  independent set of size 21: EXISTS [verified] (nodes 2963) [0s]
+C4_K23_N91 m=23: N=91 edges=450 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 23: none (nodes 213275) ||  independent set of size 22: EXISTS [verified] (nodes 132262) [0s]
+C4_K23_N94 m=23: N=94 edges=429 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 23: none (nodes 373653) ||  independent set of size 22: EXISTS [verified] (nodes 2964) [1s]
+C4_K24_N97 m=24: N=97 edges=454 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 24: none (nodes 681171) ||  independent set of size 23: EXISTS [verified] (nodes 901) [0s]
+C4_K25_N104 m=25: N=104 edges=512 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 25: none (nodes 1648945) ||  independent set of size 24: EXISTS [verified] (nodes 18840) [1s]
+C4_K26_N111 m=26: N=111 edges=574 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 26: none (nodes 3710285) ||  independent set of size 25: EXISTS [verified] (nodes 25026) [3s]
+C4_K27_N117 m=27: N=117 edges=627 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 27: none (nodes 7414771) ||  independent set of size 26: EXISTS [verified] (nodes 47115) [5s]
+C4_K28_N125 m=28: N=125 edges=706 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 28: none (nodes 23012029) ||  independent set of size 27: EXISTS [verified] (nodes 363914) [15s]
+C4_K29_N132 m=29: N=132 edges=781 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 29: none (nodes 50379199) ||  independent set of size 28: EXISTS [verified] (nodes 180104) [36s]
+C4_K30_N133 m=30: N=133 edges=792 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 30: none (nodes 33663153) ||  independent set of size 29: EXISTS [verified] (nodes 2519185) [26s]
+C4_K30_N135 m=30: N=135 edges=784 loops=0 dup=0 max_common_nbrs=1 C4free=yes | independent set of size 30: none (nodes 50379199) ||  independent set of size 29: EXISTS [verified] (nodes 180105) [42s]
+C4_K19_N78: my ER_9 minus 13 pts + 0 K3 -> n=78, edges=348; isomorphic to witness: True deleted = points with all coords in GF(3): True
+C4_K20_N82: my ER_9 minus 9 pts + 0 K3 -> n=82, edges=372; isomorphic to witness: True
+C4_K21_N88: my ER_9 minus 3 pts + 0 K3 -> n=88, edges=423; isomorphic to witness: True deleted points absolute: True (|conic|=10)
+C4_K22_N91: my ER_9 minus 3 pts + 1 K3 -> n=91, edges=426; isomorphic to witness: True
+C4_K23_N94: my ER_9 minus 3 pts + 2 K3 -> n=94, edges=429; isomorphic to witness: True
+C4_K24_N97: my ER_11 minus 36 pts + 0 K3 -> n=97, edges=454; isomorphic to witness: True
+C4_K25_N104: my ER_11 minus 29 pts + 0 K3 -> n=104, edges=512; isomorphic to witness: True
+C4_K26_N111: my ER_11 minus 22 pts + 0 K3 -> n=111, edges=574; isomorphic to witness: True
+C4_K27_N117: my ER_11 minus 16 pts + 0 K3 -> n=117, edges=627; isomorphic to witness: True
+C4_K28_N125: my ER_11 minus 8 pts + 0 K3 -> n=125, edges=706; isomorphic to witness: True
+C4_K29_N132: my ER_11 minus 1 pts + 0 K3 -> n=132, edges=781; isomorphic to witness: True deleted points absolute: True (|conic|=12)
+C4_K30_N135: my ER_11 minus 1 pts + 1 K3 -> n=135, edges=784; isomorphic to witness: True

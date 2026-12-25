@@ -1,0 +1,11 @@
+step 0: kept 91 alpha 22 maxsets 60
+   delete [3]
+step 1: kept 90 alpha 21 maxsets 96
+   delete [6, 10]
+step 2: kept 88 alpha 20 maxsets 1716
+   delete [2, 27, 19, 54, 81, 84]
+step 3: kept 82 alpha 19 maxsets 3160
+   delete [11, 1, 29, 87, 56]
+step 4: kept 77 alpha 18 maxsets 29408
+   delete [39, 51, 55, 75, 28, 69]
+step 5: kept 71 alpha 17 maxsets 3250

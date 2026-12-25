@@ -1,0 +1,7 @@
+# brute_er.py (literal brute force), then checkA on the same graphs
+ER_2: n=7 edges=9 C4=False alpha=3
+ER_3: n=13 edges=24 C4=False alpha=5
+ER_4: n=21 edges=50 C4=False alpha=7
+OK N=7 M=9 max_common_neighbours=1 C4free=yes alpha=3 (nodes 3) => R(C4,K4) >= 8
+OK N=13 M=24 max_common_neighbours=1 C4free=yes alpha=5 (nodes 8) => R(C4,K6) >= 14
+OK N=21 M=50 max_common_neighbours=1 C4free=yes alpha=7 (nodes 17) => R(C4,K8) >= 22

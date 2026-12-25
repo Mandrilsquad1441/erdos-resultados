@@ -1,0 +1,2 @@
+OK N=14 M=27 max_common_neighbours=1 C4free=yes alpha=5 (nodes 7) => R(C4,K6) >= 15
+N=14 M=27 C4-free=yes  no independent 6-set: True (nodes 15)  independent 5-set exists: True

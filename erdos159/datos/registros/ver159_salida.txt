@@ -1,0 +1,19 @@
+m=19 ER_9 minus 13 points + 0 triangle(s): N=78 edges=348 C4-free=yes alpha=18 -> R(C4,K19) >= 79 OK
+m=20 ER_9 minus 9 points + 0 triangle(s): N=82 edges=372 C4-free=yes alpha=19 -> R(C4,K20) >= 83 OK
+m=21 ER_9 minus 3 points + 0 triangle(s): N=88 edges=423 C4-free=yes alpha=20 -> R(C4,K21) >= 89 OK
+m=22 ER_9 minus 3 points + 1 triangle(s): N=91 edges=426 C4-free=yes alpha=21 -> R(C4,K22) >= 92 OK
+m=23 ER_9 minus 3 points + 2 triangle(s): N=94 edges=429 C4-free=yes alpha=22 -> R(C4,K23) >= 95 OK
+m=24 ER_11 minus 36 points + 0 triangle(s): N=97 edges=454 C4-free=yes alpha=23 -> R(C4,K24) >= 98 OK
+m=25 ER_11 minus 29 points + 0 triangle(s): N=104 edges=512 C4-free=yes alpha=24 -> R(C4,K25) >= 105 OK
+m=26 ER_11 minus 22 points + 0 triangle(s): N=111 edges=574 C4-free=yes alpha=25 -> R(C4,K26) >= 112 OK
+m=27 ER_11 minus 16 points + 0 triangle(s): N=117 edges=627 C4-free=yes alpha=26 -> R(C4,K27) >= 118 OK
+m=28 ER_11 minus 8 points + 0 triangle(s): N=125 edges=706 C4-free=yes alpha=27 -> R(C4,K28) >= 126 OK
+m=29 ER_11 minus 1 points + 0 triangle(s): N=132 edges=781 C4-free=yes alpha=28 -> R(C4,K29) >= 133 OK
+m=30 ER_11 minus 1 points + 1 triangle(s): N=135 edges=784 C4-free=yes alpha=29 -> R(C4,K30) >= 136 OK
+m=22 ER_9 minus 1 points + 0 triangle(s): N=90 edges=441 C4-free=yes alpha=21 -> R(C4,K22) >= 91 OK
+m=23 ER_9 minus 0 points + 0 triangle(s): N=91 edges=450 C4-free=yes alpha=22 -> R(C4,K23) >= 92 OK
+m=30 ER_11 minus 0 points + 0 triangle(s): N=133 edges=792 C4-free=yes alpha=29 -> R(C4,K30) >= 134 OK
+nice -n 10 ./ver159  108.89s user 0.13s system 67% cpu 2:42.26 total
+exit=0
+
+[exited with code 0]

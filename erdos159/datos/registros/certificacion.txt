@@ -1,0 +1,114 @@
+=== m=19: induced subgraph of ER_9, kept=78, plus 0 disjoint triangle(s); deleted ids: [0, 1, 2, 9, 10, 11, 18, 19, 20, 81, 82, 83, 90]
+   deleted points: (1,0,0) (1,0,1) (1,0,2) (1,1,0) (1,1,1) (1,1,2) (1,2,0) (1,2,1) (1,2,2) (0,1,0) (0,1,1) (0,1,2) (0,0,1)
+OK N=78 M=348 max_common_neighbours=1 C4free=yes alpha=18 (nodes 216372) => R(C4,K19) >= 79
+B(C): N=78 M=348 C4-free=yes no independent 19-set: True (nodes 376049) independent 18-set exists: True
+B(Python): N=78 M=348 C4-free=yes  no independent 19-set: True (nodes 376049)  independent 18-set exists: True
+negative control A ok: rejected for K18
+negative control B ok: independent 18-set found
+c81beb188af175f74d0af9920f72abe4bb491b4af44ec8a7c3b8cf60bae175a8  testigos/C4_K19_N78.txt
+=== m=20: induced subgraph of ER_9, kept=82, plus 0 disjoint triangle(s); deleted ids: [2, 3, 6, 10, 19, 27, 54, 81, 84]
+   deleted points: (1,0,2) (1,0,3) (1,0,6) (1,1,1) (1,2,1) (1,3,0) (1,6,0) (0,1,0) (0,1,3)
+OK N=82 M=372 max_common_neighbours=1 C4free=yes alpha=19 (nodes 220975) => R(C4,K20) >= 83
+B(C): N=82 M=372 C4-free=yes no independent 20-set: True (nodes 471177) independent 19-set exists: True
+B(Python): N=82 M=372 C4-free=yes  no independent 20-set: True (nodes 471177)  independent 19-set exists: True
+negative control A ok: rejected for K19
+negative control B ok: independent 19-set found
+a19e283ddb5d78aab4bc3e40e1ec02904da7e609fbb9d567c5954c5fdf6d6fa7  testigos/C4_K20_N82.txt
+=== m=21: induced subgraph of ER_9, kept=88, plus 0 disjoint triangle(s); deleted ids: [3, 6, 10]
+   deleted points: (1,0,3) (1,0,6) (1,1,1)
+OK N=88 M=423 max_common_neighbours=1 C4free=yes alpha=20 (nodes 535113) => R(C4,K21) >= 89
+B(C): N=88 M=423 C4-free=yes no independent 21-set: True (nodes 910107) independent 20-set exists: True
+B(Python): N=88 M=423 C4-free=yes  no independent 21-set: True (nodes 910107)  independent 20-set exists: True
+negative control A ok: rejected for K20
+negative control B ok: independent 20-set found
+0f9454a2fa3cb185718354a7bafa70178c08d03ea91921c09799c9dcf0721e06  testigos/C4_K21_N88.txt
+=== m=22: induced subgraph of ER_9, kept=88, plus 1 disjoint triangle(s); deleted ids: [3, 6, 10]
+   deleted points: (1,0,3) (1,0,6) (1,1,1)
+OK N=91 M=426 max_common_neighbours=1 C4free=yes alpha=21 (nodes 1781944) => R(C4,K22) >= 92
+B(C): N=91 M=426 C4-free=yes no independent 22-set: True (nodes 2267003) independent 21-set exists: True
+B(Python): N=91 M=426 C4-free=yes  no independent 22-set: True (nodes 2267003)  independent 21-set exists: True
+negative control A ok: rejected for K21
+negative control B ok: independent 21-set found
+8a1f1e824edd833bc3305bd6450bab825f42652d4d136580e630cf1938493819  testigos/C4_K22_N91.txt
+=== m=23: induced subgraph of ER_9, kept=88, plus 2 disjoint triangle(s); deleted ids: [3, 6, 10]
+   deleted points: (1,0,3) (1,0,6) (1,1,1)
+OK N=94 M=429 max_common_neighbours=1 C4free=yes alpha=22 (nodes 5946878) => R(C4,K23) >= 95
+B(C): N=94 M=429 C4-free=yes no independent 23-set: True (nodes 7494956) independent 22-set exists: True
+B(Python): N=94 M=429 C4-free=yes  no independent 23-set: True (nodes 7494956)  independent 22-set exists: True
+negative control A ok: rejected for K22
+negative control B ok: independent 22-set found
+7bb3a654b5cb92d5f2e618fb442f90638c735b9423c14700914eaf0c3163df26  testigos/C4_K23_N94.txt
+=== m=24: induced subgraph of ER_11, kept=97, plus 0 disjoint triangle(s); deleted ids: [2, 4, 6, 12, 19, 23, 29, 30, 31, 42, 43, 44, 46, 52, 54, 55, 60, 70, 72, 74, 84, 89, 91, 92, 93, 95, 96, 97, 102, 103, 108, 112, 118, 120, 125, 131]
+   deleted points: (1,0,2) (1,0,4) (1,0,6) (1,1,1) (1,1,8) (1,2,1) (1,2,7) (1,2,8) (1,2,9) (1,3,9) (1,3,10) (1,4,0) (1,4,2) (1,4,8) (1,4,10) (1,5,0) (1,5,5) (1,6,4) (1,6,6) (1,6,8) (1,7,7) (1,8,1) (1,8,3) (1,8,4) (1,8,5) (1,8,7) (1,8,8) (1,8,9) (1,9,3) (1,9,4) (1,9,9) (1,10,2) (1,10,8) (1,10,10) (0,1,4) (0,1,10)
+OK N=97 M=454 max_common_neighbours=1 C4free=yes alpha=23 (nodes 1160099) => R(C4,K24) >= 98
+B(C): N=97 M=454 C4-free=yes no independent 24-set: True (nodes 2134692) independent 23-set exists: True
+B(Python): N=97 M=454 C4-free=yes  no independent 24-set: True (nodes 2134692)  independent 23-set exists: True
+negative control A ok: rejected for K23
+negative control B ok: independent 23-set found
+6f7c37f4be0edfffa0385b5f83bf7be1a883aecae537e1fab0407ed5011fec1d  testigos/C4_K24_N97.txt
+=== m=25: induced subgraph of ER_11, kept=104, plus 0 disjoint triangle(s); deleted ids: [2, 4, 6, 19, 23, 29, 30, 31, 42, 43, 44, 46, 54, 55, 70, 72, 74, 84, 91, 92, 93, 95, 96, 97, 102, 118, 120, 125, 131]
+   deleted points: (1,0,2) (1,0,4) (1,0,6) (1,1,8) (1,2,1) (1,2,7) (1,2,8) (1,2,9) (1,3,9) (1,3,10) (1,4,0) (1,4,2) (1,4,10) (1,5,0) (1,6,4) (1,6,6) (1,6,8) (1,7,7) (1,8,3) (1,8,4) (1,8,5) (1,8,7) (1,8,8) (1,8,9) (1,9,3) (1,10,8) (1,10,10) (0,1,4) (0,1,10)
+OK N=104 M=512 max_common_neighbours=1 C4free=yes alpha=24 (nodes 3214534) => R(C4,K25) >= 105
+B(C): N=104 M=512 C4-free=yes no independent 25-set: True (nodes 5292670) independent 24-set exists: True
+B(Python): N=104 M=512 C4-free=yes  no independent 25-set: True (nodes 5292670)  independent 24-set exists: True
+negative control A ok: rejected for K24
+negative control B ok: independent 24-set found
+7603b01d9023971b6484a0305dad1d047fa79d2b9f61adef77c1b32b74b47582  testigos/C4_K25_N104.txt
+=== m=26: induced subgraph of ER_11, kept=111, plus 0 disjoint triangle(s); deleted ids: [4, 6, 19, 23, 29, 30, 31, 42, 43, 46, 55, 70, 72, 74, 84, 91, 93, 95, 97, 102, 118, 120]
+   deleted points: (1,0,4) (1,0,6) (1,1,8) (1,2,1) (1,2,7) (1,2,8) (1,2,9) (1,3,9) (1,3,10) (1,4,2) (1,5,0) (1,6,4) (1,6,6) (1,6,8) (1,7,7) (1,8,3) (1,8,5) (1,8,7) (1,8,9) (1,9,3) (1,10,8) (1,10,10)
+OK N=111 M=574 max_common_neighbours=1 C4free=yes alpha=25 (nodes 7204434) => R(C4,K26) >= 112
+B(C): N=111 M=574 C4-free=yes no independent 26-set: True (nodes 10681244) independent 25-set exists: True
+negative control A ok: rejected for K25
+negative control B ok: independent 25-set found
+e159818cd5fef00596f57cd1708f21e5efbdfa27173e7c52f6c45e49587ff9ec  testigos/C4_K26_N111.txt
+=== m=27: induced subgraph of ER_11, kept=117, plus 0 disjoint triangle(s); deleted ids: [6, 19, 23, 29, 30, 31, 42, 46, 55, 70, 93, 95, 97, 102, 118, 120]
+   deleted points: (1,0,6) (1,1,8) (1,2,1) (1,2,7) (1,2,8) (1,2,9) (1,3,9) (1,4,2) (1,5,0) (1,6,4) (1,8,5) (1,8,7) (1,8,9) (1,9,3) (1,10,8) (1,10,10)
+OK N=117 M=627 max_common_neighbours=1 C4free=yes alpha=26 (nodes 12728427) => R(C4,K27) >= 118
+B(C): N=117 M=627 C4-free=yes no independent 27-set: True (nodes 20212645) independent 26-set exists: True
+negative control A ok: rejected for K26
+negative control B ok: independent 26-set found
+bfcde49bdd3bcb28f22f1bcea2f249cc187ff8a516d347f7f006a8c26531b037  testigos/C4_K27_N117.txt
+=== m=28: induced subgraph of ER_11, kept=125, plus 0 disjoint triangle(s); deleted ids: [6, 19, 31, 42, 70, 95, 102, 120]
+   deleted points: (1,0,6) (1,1,8) (1,2,9) (1,3,9) (1,6,4) (1,8,7) (1,9,3) (1,10,10)
+OK N=125 M=706 max_common_neighbours=1 C4free=yes alpha=27 (nodes 38366756) => R(C4,K28) >= 126
+B(C): N=125 M=706 C4-free=yes no independent 28-set: True (nodes 55147595) independent 27-set exists: True
+negative control A ok: rejected for K27
+negative control B ok: independent 27-set found
+cdad186142ab4e2911f2ac4b161e6a9e15be0aa1f9c90a3ff20d40a0263b3ab1  testigos/C4_K28_N125.txt
+=== m=29: induced subgraph of ER_11, kept=132, plus 0 disjoint triangle(s); deleted ids: [19]
+   deleted points: (1,1,8)
+OK N=132 M=781 max_common_neighbours=1 C4free=yes alpha=28 (nodes 63779985) => R(C4,K29) >= 133
+B(C): N=132 M=781 C4-free=yes no independent 29-set: True (nodes 113925082) independent 28-set exists: True
+negative control A ok: rejected for K28
+negative control B ok: independent 28-set found
+bd81a71b151f5cda053f27a55a1136d50cdcd85c813a3e84bf676fc418e8e5e8  testigos/C4_K29_N132.txt
+=== m=30: induced subgraph of ER_11, kept=132, plus 1 disjoint triangle(s); deleted ids: [19]
+   deleted points: (1,1,8)
+OK N=135 M=784 max_common_neighbours=1 C4free=yes alpha=29 (nodes 218169652) => R(C4,K30) >= 136
+B(C): N=135 M=784 C4-free=yes no independent 30-set: True (nodes 237174308) independent 29-set exists: True
+negative control A ok: rejected for K29
+negative control B ok: independent 29-set found
+12ca93e6c3731d86a3eac09b606283a83131456a688bb095f18bf07674131e1d  testigos/C4_K30_N135.txt
+=== m=22: induced subgraph of ER_9, kept=90, plus 0 disjoint triangle(s); deleted ids: [3]
+   deleted points: (1,0,3)
+OK N=90 M=441 max_common_neighbours=1 C4free=yes alpha=21 (nodes 316621) => R(C4,K22) >= 91
+B(C): N=90 M=441 C4-free=yes no independent 22-set: True (nodes 668475) independent 21-set exists: True
+B(Python): N=90 M=441 C4-free=yes  no independent 22-set: True (nodes 668475)  independent 21-set exists: True
+negative control A ok: rejected for K21
+negative control B ok: independent 21-set found
+6584951efc710e1372ed2ef1c5e1f41cf8858f3773443fd80578d8449d908f98  testigos/C4_K22_N90.txt
+=== m=23: induced subgraph of ER_9, kept=91, plus 0 disjoint triangle(s); deleted ids: []
+   deleted points: 
+OK N=91 M=450 max_common_neighbours=1 C4free=yes alpha=22 (nodes 165208) => R(C4,K23) >= 92
+B(C): N=91 M=450 C4-free=yes no independent 23-set: True (nodes 416199) independent 22-set exists: True
+B(Python): N=91 M=450 C4-free=yes  no independent 23-set: True (nodes 416199)  independent 22-set exists: True
+negative control A ok: rejected for K22
+negative control B ok: independent 22-set found
+7d5c925465bc91b02ec5a55f0c0dbc783722aaf04e409a5af55deb2e211195e9  testigos/C4_K23_N91.txt
+=== m=30: induced subgraph of ER_11, kept=133, plus 0 disjoint triangle(s); deleted ids: []
+   deleted points: 
+OK N=133 M=792 max_common_neighbours=1 C4free=yes alpha=29 (nodes 36798817) => R(C4,K30) >= 134
+B(C): N=133 M=792 C4-free=yes no independent 30-set: True (nodes 71833656) independent 29-set exists: True
+negative control A ok: rejected for K29
+negative control B ok: independent 29-set found
+19aabe19f868a08e80ad3ef0015e275737b3868977fa23904431407205867931  testigos/C4_K30_N133.txt
