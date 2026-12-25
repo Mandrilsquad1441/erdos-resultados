@@ -1,0 +1,6 @@
+GEhf~{ fail 5.66e-02
+GEnbv{ fail 6.83e-02
+GQyuv{ fail 6.50e-02
+GQyuz{ fail 4.00e-02
+GUZuv[ fail 4.00e-02
+GUxvuw fail 5.66e-02

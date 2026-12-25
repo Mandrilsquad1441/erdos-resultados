@@ -1,0 +1,59 @@
+G?z\z{ REALIZED exactly 
+GCpf~{ REALIZED exactly 
+GCpv^{ REALIZED exactly 
+GCZV^{ REALIZED exactly 
+GCZL~{ REALIZED exactly 
+GCZm|{ REALIZED exactly 
+GCfvZ{ UNDECIDED (stuck state with 5 points) 
+GCxu~w no K4 [numericamente realizable, flexible]
+GCxu|{ REALIZED exactly 
+GCvbv{ REALIZED exactly 
+GCvdn{ REALIZED exactly 
+GCvbn{ UNDECIDED (stuck state with 4 points) 
+GCuvZ{ UNDECIDED (stuck state with 4 points) 
+GEhfv{ REALIZED exactly 
+GEhf~w no K4 
+GEjbv{ UNDECIDED (stuck state with 4 points) 
+GEirv{ UNDECIDED (stuck state with 4 points) 
+GEhvV{ UNDECIDED (stuck state with 5 points) 
+GEhuv{ EXCLUDED (exact stage, K4 (0, 3, 6, 7)) 
+GEhtv{ REALIZED exactly 
+GEhtn{ REALIZED exactly 
+GEhvv[ UNDECIDED (stuck state with 5 points) 
+GEhvu{ REALIZED exactly 
+GEhvt{ REALIZED exactly 
+GEhvl{ REALIZED exactly 
+GEhu|{ REALIZED exactly 
+GEht~w UNDECIDED (stuck state with 4 points) [numericamente realizable, flexible]
+GEjuv[ UNDECIDED (stuck state with 4 points) 
+GEj\r{ UNDECIDED (stuck state with 4 points) 
+GEh~f[ UNDECIDED (stuck state with 4 points) 
+GEh~e{ REALIZED exactly 
+GEh~d{ UNDECIDED (stuck state with 4 points) 
+GEnbvw UNDECIDED (stuck state with 4 points) 
+GEnbvs REALIZED exactly 
+GEnbu{ REALIZED exactly 
+GEnb~g no K4 
+GEnvRw UNDECIDED (stuck state with 4 points) 
+GQhV~w UNDECIDED (stuck state with 5 points) [numericamente realizable, flexible]
+GQjez{ UNDECIDED (stuck state with 5 points) 
+GQjRv{ UNDECIDED (stuck state with 5 points) 
+GQjVN{ REALIZED exactly 
+GQjVr{ UNDECIDED (stuck state with 5 points) 
+GQjVn[ REALIZED exactly 
+GQjuv[ REALIZED exactly 
+GQjur{ UNDECIDED (stuck state with 5 points) 
+GQzTvw UNDECIDED (stuck state with 5 points) [numericamente realizable, flexible]
+GQzTu{ UNDECIDED (stuck state with 5 points) 
+GQzV]w UNDECIDED (stuck state with 4 points) 
+GQyuvw UNDECIDED (stuck state with 5 points) 
+GQyuvs REALIZED exactly 
+GQyuvk UNDECIDED (stuck state with 4 points) [numericamente realizable, flexible]
+GQyuu{ REALIZED exactly 
+GQyuzw no K4 
+GQz^ds UNDECIDED (stuck state with 5 points) 
+GQy~ew UNDECIDED (stuck state with 5 points) 
+GQy~es UNDECIDED (stuck state with 4 points) 
+GUZuvW UNDECIDED (stuck state with 4 points) 
+GUZurw UNDECIDED (stuck state with 4 points) 
+GUZuvK UNDECIDED (stuck state with 4 points) 

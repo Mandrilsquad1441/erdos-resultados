@@ -1,0 +1,5 @@
+n= 8  unit pairs = 18   (distinct points: True; min squared distance / unit = 162/162)
+n= 9  unit pairs = 22   (distinct points: True; min squared distance / unit = 1584/2178)
+n=10  unit pairs = 27   (distinct points: True; min squared distance / unit = 6/18)
+n=11  unit pairs = 31   (distinct points: True; min squared distance / unit = 6/18)
+n=12  unit pairs = 35   (distinct points: True; min squared distance / unit = 6/18)

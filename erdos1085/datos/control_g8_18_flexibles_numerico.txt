@@ -1,0 +1,28 @@
+GCxu~w REAL 7.85e-16 mind 0.618
+GCvbn{ fail 4.00e-02
+GEhf~w fail 2.53e-02
+GEjbv{ fail 4.70e-04
+GEirv{ fail 4.00e-02
+GEhvV{ fail 3.36e-02
+GEhuv{ fail 4.00e-02
+GEhvv[ fail 4.00e-02
+GEht~w REAL 4.71e-16 mind 0.582
+GEh~f[ fail 4.00e-02
+GEh~d{ fail 4.00e-02
+GEnbvw fail 2.00e-02
+GEnb~g fail 4.00e-02
+GEnvRw fail 3.89e-04
+GQhV~w REAL 3.17e-15 mind 0.307
+GQjRv{ fail 2.86e-02
+GQjVr{ fail 4.00e-02
+GQjur{ fail 4.00e-02
+GQzTvw REAL 9.81e-14 mind 0.577
+GQzTu{ fail 4.00e-02
+GQyuvw fail 1.07e-02
+GQyuvk REAL 5.66e-16 mind 0.387
+GQyuzw fail 4.00e-02
+GQz^ds fail 2.83e-02
+GQy~ew fail 1.63e-02
+GQy~es fail 3.46e-02
+GUZuvW fail 7.73e-03
+GUZurw fail 4.00e-02

@@ -48,6 +48,7 @@ Author: Juan Beltran.
 | [#425](https://erdosproblemaday.com/problem/425) | [`erdos425/`](erdos425/) | queued | $F_3(n)$ exacto para $98\le n\le 120$ y $F_4(n)$ exacto para $90\le n\le 109$ |
 | [#428](https://erdosproblemaday.com/problem/428) | [`erdos428/`](erdos428/) | queued | el cociente de dos testigos $R(H)$ del informe, exacto hasta $H=10^7$, y una cota inferior $R(H)\ge(e^\gamma-o(1))\log\log H/\log H$ |
 | [#454](https://erdosproblemaday.com/problem/454) | [`erdos454/`](erdos454/) | [f7m54h](https://erdosproblemaday.com/submission/f7m54h) | récords exactos de $M_n=f(n)-2p_n$ para todo $n\le 2\cdot10^{10}$ (tres récords nuevos: 298, 314 y 388) |
+| [#460](https://erdosproblemaday.com/problem/460) | [`erdos460/`](erdos460/) | queued | mínimos exactos de las sumas truncadas en cada bloque diádico hasta $n<2^{22}$ (suma total en las dos convenciones y parte rugosa) |
 | [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |
 | [#475](https://erdosproblemaday.com/problem/475) | [`erdos475/`](erdos475/) | queued | la conjetura de reordenación de Graham es cierta para $p=61$ |
 | [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | queued | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
@@ -84,6 +85,7 @@ Author: Juan Beltran.
 | [#979](https://erdosproblemaday.com/problem/979) | [`erdos979/`](erdos979/) | queued | $\limsup F_k(n)\ge 2$ para $k=4,5,6,7,8$ con un lema elemental de relleno (sin Green–Tao–Ziegler) |
 | [#1065](https://erdosproblemaday.com/problem/1065) | [`erdos1065/`](erdos1065/) | queued | recuentos exactos de $\mathcal A_1$ y $\mathcal A_2$ en seis ventanas $(10^k,\,10^k+10^9]$, $k=13,\dots,18$ |
 | [#1072](https://erdosproblemaday.com/problem/1072) | [`erdos1072/`](erdos1072/) | queued | $f(p)$ exacto para todo primo $p\le3\cdot10^7$ |
+| [#1085](https://erdosproblemaday.com/problem/1085) | [`erdos1085/`](erdos1085/) | queued | valores exactos $f_3(8)=18$, $f_3(9)=22$, $f_3(10)=27$ y $f_3(11)=31$ |
 | [#1086](https://erdosproblemaday.com/problem/1086) | [`erdos1086/`](erdos1086/) | queued | cotas inferiores explícitas de $g(n)$ para $17\le n\le 30$ y máximos exactos sobre todos los subconjuntos de las rejillas $5\times5$ y $5\times6$ |
 | [#1088](https://erdosproblemaday.com/problem/1088) | [`erdos1088/`](erdos1088/) | queued | primeras cotas inferiores explícitas en el plano para cinco, seis y siete puntos: $f_2(5)\ge 25$, $f_2(6)\ge 38$, $f_2(7)\ge 62$ |
 | [#1100](https://erdosproblemaday.com/problem/1100) | [`erdos1100/`](erdos1100/) | queued | Erdős #1100 (iii): nuevas cotas inferiores $g(14)\ge 1020$, $g(15)\ge 1622$, $g(16)\ge 2638$, $g(17)\ge 4166$, con certificados de pesos enteros |

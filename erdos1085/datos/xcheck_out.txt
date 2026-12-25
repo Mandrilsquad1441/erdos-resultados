@@ -1,0 +1,5 @@
+-d5 10 28:28 graphs 11649 python survivors 0 C survivors 0 AGREE
+-d5 10 27:27 graphs 4419 python survivors 69 C survivors 69 AGREE
+-d6 -D6 11 33:33 graphs 266 python survivors 3 C survivors 3 AGREE
+-d5 11 32:32 0/100 graphs 23237 python survivors 2 C survivors 2 AGREE
+-d5 11 32:32 37/100 graphs 47341 python survivors 0 C survivors 0 AGREE

@@ -1,0 +1,20 @@
+n=8 t=9 unit pairs=18 claimed=18 min squared distance/unit=162/162 OK
+n=9 t=33 unit pairs=22 claimed=22 min squared distance/unit=1584/2178 OK
+n=10 t=3 unit pairs=27 claimed=27 min squared distance/unit=6/18 OK
+n=11 t=3 unit pairs=31 claimed=31 min squared distance/unit=6/18 OK
+n=12 t=3 unit pairs=35 claimed=35 min squared distance/unit=6/18 OK
+n=8: floor(n*f(n-1)/(n-2)) = 20
+n=9: floor(n*f(n-1)/(n-2)) = 23
+n=10: floor(n*f(n-1)/(n-2)) = 27
+n=11: floor(n*f(n-1)/(n-2)) = 33
+n=12: floor(n*f(n-1)/(n-2)) = 37
+
+# Repetición desde una copia de codigo/:
+n8 e19:      402 graphs, survivors        6; identical to datos: yes
+n8 e20:      221 graphs, survivors        0
+n11 filter survivors: 61; identical to the 61: yes
+
+[exited with code 0]
+method B n8: 6 excluded of 6 (identical EXCLUDED lines to datos/n8_19_metodoB_extension.txt)
+g9_23.g6.surv [10 s] excluded=3 of 3
+g8_19.g6.surv [10 s] excluded=4 of 6

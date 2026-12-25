@@ -1,0 +1,6 @@
+GEhf~{ EXCLUDED (exact stage, K4 (0, 3, 6, 7))
+GEnbv{ EXCLUDED (exact stage, K4 (0, 3, 4, 7))
+GQyuv{ EXCLUDED (exact stage, K4 (0, 2, 4, 7))
+GQyuz{ EXCLUDED (exact stage, K4 (1, 3, 6, 7))
+GUZuv[ UNDECIDED (stuck state with 4 points)
+GUxvuw UNDECIDED (stuck state with 4 points)

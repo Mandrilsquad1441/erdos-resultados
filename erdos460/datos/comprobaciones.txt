@@ -1,0 +1,16 @@
+1. A vs B, todo 2<=n<=4194304: max|R_A-R_B| = 1.199e-14
+   k=13 argmin A=14280 B=14280  min=1.715770193551  hueco al segundo=6.219e-02
+   k=14 argmin A=30030 B=30030  min=1.809063045138  hueco al segundo=6.237e-03
+   k=15 argmin A=38640 B=38640  min=1.825899811780  hueco al segundo=1.813e-02
+   k=16 argmin A=98280 B=98280  min=1.876236177592  hueco al segundo=9.721e-03
+   k=17 argmin A=132090 B=132090  min=1.885083587464  hueco al segundo=3.917e-03
+   k=18 argmin A=308910 B=308910  min=1.923918622431  hueco al segundo=4.278e-03
+   k=19 argmin A=524790 B=524790  min=1.936959345202  hueco al segundo=1.228e-03
+   k=20 argmin A=1689870 B=1689870  min=1.953787032497  hueco al segundo=1.415e-02
+   k=21 argmin A=2107560 B=2107560  min=1.996448362229  hueco al segundo=2.363e-03
+2. C literal (fracciones, mcd) vs A, n<=1000: 8.882e-16
+   C literal vs D (totales B y A), n<=1000: 1.332e-15 1.332e-15
+3. D (greedy) parte rugosa vs A, n<=50000: 3.109e-15 (conv B) 3.109e-15 (conv A)
+4. cota E (T=1000) <= S exacto (D) para todo n<=50000: min(S-LB) = -8.882e-16 (B) -1.332e-15 (A)
+5. muestra aleatoria (semilla 460) de 2000 n en [65536,4194303]: min(S-LB)= 0.0664 (B) 0.0664 (A); max|rugosa_D - R_A| = 5.045e-13
+6. F (Python, fsum) vs D/A en los 18 minimizadores nuevos: max diferencia 4.783e-13

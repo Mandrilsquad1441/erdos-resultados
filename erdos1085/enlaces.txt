@@ -1,0 +1,15 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1085
+https://erdosproblemaday.com/problem/1085
+https://erdosproblemaday.com/report/1085
+https://erdosproblemaday.com/submission/yknhcq
+https://erdosproblemaday.com/submission/ek652s
+https://erdosproblemaday.com/submission/2bxc3a
+https://demonstrations.wolfram.com/MaximalUnitLengthsIn3D/
+https://github.com/f3rnandomoreno/erdos-1085-unit-distances-finite-band
+https://github.com/f3rnandomoreno/erdos-1085-unit-distances-2d-plus-1
+https://arxiv.org/abs/0707.0213
+https://arxiv.org/abs/1706.05118
+https://oeis.org/A186705
+https://pallini.di.uniroma1.it/
+https://github.com/rbethencourt/erdos-1085-unit-distances-proof
+https://github.com/BeaconLight-Research/palomar-erdos-1085
