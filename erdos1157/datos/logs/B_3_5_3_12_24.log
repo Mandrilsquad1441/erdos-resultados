@@ -1,0 +1,16 @@
+n=1 >=0: 1 classes (children 1)  max=0  by m: 0:1
+n=2 >=0: 1 classes (children 1)  max=0  by m: 0:1
+n=3 >=1: 1 classes (children 1)  max=1  by m: 1:1
+n=4 >=1: 2 classes (children 4)  max=2  by m: 1:1 2:1
+n=5 >=2: 2 classes (children 4)  max=2  by m: 2:2
+n=6 >=3: 5 classes (children 18)  max=4  by m: 3:3 4:2
+n=7 >=5: 8 classes (children 49)  max=7  by m: 5:5 6:2 7:1
+n=8 >=7: 42 classes (children 278)  max=10  by m: 7:28 8:11 9:2 10:1
+n=9 >=10: 162 classes (children 1005)  max=12  by m: 10:137 11:22 12:3
+n=10 >=14: 318 classes (children 1567)  max=16  by m: 14:285 15:30 16:3
+n=11 >=18: 835 classes (children 3357)  max=19  by m: 18:833 19:2
+n=12 >=24: 3 classes (children 4)  max=24  by m: 24:3
+witness: 012 013 245 345 067 467 168 568 269 369 789 27a 37a 08a 48a 19a 59a 17b 57b 28b 38b 09b 49b 6ab
+real 0.54
+user 0.41
+sys 0.00

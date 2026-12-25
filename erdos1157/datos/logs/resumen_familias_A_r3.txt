@@ -1,0 +1,9 @@
+[3 9 7] n=10 f=8 (ub 8, final M=8, 0s) : n=10 >=8: 4598 classes (leaves 42817)  max=8  by m: 8:4598
+[3 9 7] n=11 f=11 (ub 11, final M=11, 0s) : n=11 >=11: 31 classes (leaves 280)  max=11  by m: 11:31
+[3 9 7] n=12 f=13 (ub 14, final M=13, 1s) : n=12 >=13: 387 classes (leaves 2907)  max=13  by m: 13:387
+[3 9 7] n=13 f=16 (ub 16, final M=16, 1s) : n=13 >=16: 8 classes (leaves 24)  max=16  by m: 16:8
+[3 9 7] n=14 f=20 (ub 20, final M=20, 1s) : n=14 >=20: 1 classes (leaves 1)  max=20  by m: 20:1
+[3 9 7] n=15 f=22 (ub 25, final M=22, 218s) : n=15 >=22: 6 classes (leaves 34)  max=22  by m: 22:6
+[3 10 8] n=11 f=9 (ub 9, final M=9, 2s) : n=11 >=9: 68367 classes (leaves 605764)  max=9  by m: 9:68367
+[3 10 8] n=12 f=12 (ub 12, final M=12, 3s) : n=12 >=12: 229 classes (leaves 2477)  max=12  by m: 12:229
+[3 10 8] n=13 f=14 (ub 15, final M=14, 48s) : n=13 >=14: 3312 classes (leaves 29402)  max=14  by m: 14:3312

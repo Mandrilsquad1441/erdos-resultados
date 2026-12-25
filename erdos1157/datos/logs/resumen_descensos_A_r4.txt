@@ -1,0 +1,22 @@
+[4 8 5 12] M=25 0s : n=12 >=25: 0 classes
+[4 8 5 12] M=24 0s : n=12 >=24: 0 classes (leaves 0)
+[4 8 5 12] M=23 0s : n=12 >=23: 0 classes (leaves 0)
+[4 8 5 12] M=22 735s : n=12 >=22: 0 classes (leaves 0)
+[4 8 5 12] M=21 15s : 
+[4 7 3 12] M=18 0s : n=12 >=18: 0 classes (leaves 0)
+[4 7 3 12] M=17 1s : n=12 >=17: 0 classes (leaves 0)
+[4 7 3 12] M=16 0s : n=12 >=16: 0 classes (leaves 0)
+[4 7 3 12] M=15 0s : n=12 >=15: 1 classes (leaves 1)  max=15  by m: 15:1
+[4 8 3 14] M=18 0s : n=14 >=18: 0 classes (leaves 0)
+[4 8 3 14] M=17 0s : n=14 >=17: 0 classes (leaves 0)
+[4 8 3 14] M=16 0s : n=14 >=16: 0 classes (leaves 0)
+[4 8 3 14] M=15 0s : n=14 >=15: 0 classes (leaves 0)
+[4 8 3 14] M=14 0s : n=14 >=14: 1 classes (leaves 1)  max=14  by m: 14:1
+[4 7 4 11] M=23 0s : n=11 >=23: 0 classes (leaves 0)
+[4 7 4 11] M=22 4s : n=11 >=22: 0 classes (leaves 0)
+[4 7 4 11] M=21 6s : n=11 >=21: 14 classes (leaves 117)  max=21  by m: 21:14
+[4 8 4 13] M=21 0s : n=13 >=21: 0 classes (leaves 0)
+[4 8 4 13] M=20 2s : n=13 >=20: 0 classes (leaves 0)
+[4 8 4 13] M=19 3s : n=13 >=19: 3 classes (leaves 5)  max=19  by m: 19:3
+[4 6 3 12] M=48 23s : n=12 >=48: 1 classes (leaves 2)  max=48  by m: 48:1
+BATCHDONE

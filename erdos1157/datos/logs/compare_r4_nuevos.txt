@@ -1,0 +1,16 @@
+AGREE  [4 7 3 12 15]  tA=0.11 tB=0.05  | n=12 >=15: 1 classes  max=15  by m: 15:1
+AGREE  [4 8 3 14 14]  tA=0.09 tB=0.14  | n=14 >=14: 1 classes  max=14  by m: 14:1
+AGREE  [4 8 3 14 15]  tA=0.01 tB=0.07  | n=14 >=15: 0 classes
+AGREE  [4 7 4 11 21]  tA=8.61 tB=10.69  | n=11 >=21: 14 classes  max=21  by m: 21:14
+AGREE  [4 7 4 11 22]  tA=4.63 tB=5.31  | n=11 >=22: 0 classes
+AGREE  [4 8 4 13 19]  tA=3.12 tB=4.52  | n=13 >=19: 3 classes  max=19  by m: 19:3
+AGREE  [4 8 4 13 20]  tA=2.03 tB=2.87  | n=13 >=20: 0 classes
+AGREE  [4 6 3 12 48]  tA=29.18 tB=34.65  | n=12 >=48: 1 classes  max=48  by m: 48:1
+AGREE  [4 6 3 12 49]  tA=3.25 tB=4.20  | n=12 >=49: 0 classes
+AGREE  [4 6 3 10 22]  tA=0.08 tB=0.07  | n=10 >=22: 3 classes  max=22  by m: 22:3
+AGREE  [4 7 4 10 15]  tA=0.17 tB=0.22  | n=10 >=15: 6 classes  max=15  by m: 15:6
+AGREE  [4 7 3 11 12]  tA=0.18 tB=0.13  | n=11 >=12: 1 classes  max=12  by m: 12:1
+AGREE  [4 8 4 12 15]  tA=0.61 tB=0.80  | n=12 >=15: 2 classes  max=15  by m: 15:2
+AGREE  [4 8 5 11 16]  tA=0.12 tB=0.25  | n=11 >=16: 1 classes  max=16  by m: 16:1
+AGREE  [4 6 3 11 32]  tA=6.32 tB=6.90  | n=11 >=32: 33 classes  max=32  by m: 32:33
+BATCH3DONE

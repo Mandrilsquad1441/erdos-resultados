@@ -1,0 +1,9 @@
+AGREE  [3 9 7 10 8]  tA=0.07 tB=0.40  | n=10 >=8: 4598 classes  max=8  by m: 8:4598
+AGREE  [3 9 7 11 11]  tA=0.12 tB=0.58  | n=11 >=11: 31 classes  max=11  by m: 11:31
+AGREE  [3 9 7 12 13]  tA=1.71 tB=3.21  | n=12 >=13: 387 classes  max=13  by m: 13:387
+AGREE  [3 9 7 13 16]  tA=1.59 tB=2.98  | n=13 >=16: 8 classes  max=16  by m: 16:8
+AGREE  [3 9 7 14 20]  tA=1.42 tB=2.73  | n=14 >=20: 1 classes  max=20  by m: 20:1
+AGREE  [3 9 7 15 22]  tA=226.48 tB=281.54  | n=15 >=22: 6 classes  max=22  by m: 22:6
+AGREE  [3 10 8 11 9]  tA=1.63 tB=8.18  | n=11 >=9: 68367 classes  max=9  by m: 9:68367
+AGREE  [3 10 8 12 12]  tA=2.14 tB=9.30  | n=12 >=12: 229 classes  max=12  by m: 12:229
+AGREE  [3 10 8 13 14]  tA=42.88 tB=61.33  | n=13 >=14: 3312 classes  max=14  by m: 14:3312

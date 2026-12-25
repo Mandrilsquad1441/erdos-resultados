@@ -1,0 +1,14 @@
+n=1 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=2 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=3 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=4 >=1: 1 classes (leaves 1)  max=1  by m: 1:1
+n=5 >=1: 2 classes (leaves 5)  max=2  by m: 1:1 2:1
+n=6 >=2: 2 classes (leaves 7)  max=2  by m: 2:2
+n=7 >=4: 6 classes (leaves 64)  max=4  by m: 4:6
+n=8 >=8: 8 classes (leaves 53)  max=8  by m: 8:8
+n=9 >=13: 37 classes (leaves 736)  max=14  by m: 13:33 14:4
+n=10 >=21: 46 classes (leaves 962)  max=22  by m: 21:43 22:3
+n=11 >=33: 0 classes (leaves 0)
+real 2.40
+user 1.94
+sys 0.00

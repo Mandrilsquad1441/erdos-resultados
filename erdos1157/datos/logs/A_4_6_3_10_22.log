@@ -1,0 +1,14 @@
+n=1 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=2 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=3 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=4 >=1: 1 classes (leaves 1)  max=1  by m: 1:1
+n=5 >=1: 2 classes (leaves 5)  max=2  by m: 1:1 2:1
+n=6 >=2: 2 classes (leaves 7)  max=2  by m: 2:2
+n=7 >=4: 6 classes (leaves 64)  max=4  by m: 4:6
+n=8 >=8: 8 classes (leaves 53)  max=8  by m: 8:8
+n=9 >=14: 4 classes (leaves 10)  max=14  by m: 14:4
+n=10 >=22: 3 classes (leaves 84)  max=22  by m: 22:3
+witness: 1356 2356 2347 0457 1457 0367 1348 0358 0468 2468 2578 1678 0129 0349 2459 1469 0569 1379 2679 2389 1589 0789
+real 0.08
+user 0.01
+sys 0.00

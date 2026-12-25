@@ -1,0 +1,82 @@
+# u1157 (cotas superiores): runall.log, run2.log y la ejecución larga de f4(12;8,5)
+RESULT r=4 k=7 s=3 N=11: systems with >= 12 edges: 2   [0 s]
+RESULT r=4 k=7 s=3 N=11: systems with >= 13 edges: 0   [0 s]
+RESULT r=4 k=7 s=3 N=12: systems with >= 15 edges: 1   [1 s]
+RESULT r=4 k=7 s=3 N=12: systems with >= 16 edges: 0   [0 s]
+RESULT r=4 k=7 s=4 N=11: systems with >= 21 edges: 14   [39 s]
+RESULT r=4 k=7 s=4 N=11: systems with >= 22 edges: 0   [38 s]
+RESULT r=4 k=8 s=3 N=13: systems with >= 13 edges: 6   [0 s]
+RESULT r=4 k=8 s=3 N=13: systems with >= 14 edges: 0   [0 s]
+RESULT r=4 k=8 s=3 N=14: systems with >= 14 edges: 2   [0 s]
+RESULT r=4 k=8 s=3 N=14: systems with >= 15 edges: 0   [0 s]
+RESULT r=4 k=8 s=4 N=12: systems with >= 15 edges: 2   [5 s]
+RESULT r=4 k=8 s=4 N=12: systems with >= 16 edges: 0   [0 s]
+RESULT r=4 k=8 s=4 N=13: systems with >= 19 edges: 5   [19 s]
+RESULT r=4 k=8 s=4 N=13: systems with >= 20 edges: 0   [18 s]
+RESULT r=4 k=8 s=5 N=11: systems with >= 16 edges: 1   [1 s]
+RESULT r=4 k=8 s=5 N=11: systems with >= 17 edges: 0   [0 s]
+RESULT r=4 k=6 s=3 N=11: systems with >= 32 edges: 33   [113 s]
+RESULT r=4 k=6 s=3 N=11: systems with >= 33 edges: 0   [90 s]
+RESULT r=4 k=6 s=3 N=12: systems with >= 48 edges: 2   [897 s]
+RESULT r=4 k=6 s=3 N=12: systems with >= 49 edges: 0   [118 s]
+RESULT r=3 k=7 s=5 N=12: systems with >= 17 edges: 33   [4 s]
+RESULT r=3 k=7 s=5 N=12: systems with >= 18 edges: 0   [0 s]
+RESULT r=3 k=9 s=7 N=11: systems with >= 11 edges: 280   [1 s]
+RESULT r=3 k=9 s=7 N=11: systems with >= 12 edges: 0   [0 s]
+RESULT r=3 k=9 s=7 N=12: systems with >= 13 edges: 501   [6 s]
+RESULT r=3 k=9 s=7 N=12: systems with >= 14 edges: 0   [0 s]
+RESULT r=3 k=9 s=7 N=13: systems with >= 16 edges: 26   [6 s]
+RESULT r=3 k=9 s=7 N=13: systems with >= 17 edges: 0   [1 s]
+RESULT r=3 k=9 s=7 N=14: systems with >= 20 edges: 1   [6 s]
+RESULT r=3 k=9 s=7 N=14: systems with >= 21 edges: 0   [0 s]
+RESULT r=3 k=9 s=7 N=15: systems with >= 22 edges: 9   [1609 s]
+RESULT r=3 k=9 s=7 N=15: systems with >= 23 edges: 0   [1085 s]
+RESULT r=3 k=10 s=8 N=11: systems with >= 9 edges: 68375   [3 s]
+RESULT r=3 k=10 s=8 N=11: systems with >= 10 edges: 0   [1 s]
+RESULT r=3 k=10 s=8 N=12: systems with >= 12 edges: 2477   [6 s]
+RESULT r=3 k=10 s=8 N=12: systems with >= 13 edges: 0   [0 s]
+RESULT r=3 k=10 s=8 N=13: systems with >= 14 edges: 3594   [84 s]
+RESULT r=3 k=10 s=8 N=13: systems with >= 15 edges: 0   [7 s]
+n=11 >=15: 25691 systems kept (max edges 16)   [1800 s]
+RESULT r=4 k=6 s=3 N=10: systems with >= 22 edges: 3   [0 s]
+RESULT r=4 k=6 s=3 N=10: systems with >= 23 edges: 0   [0 s]
+RESULT r=4 k=7 s=4 N=10: systems with >= 15 edges: 64   [3 s]
+RESULT r=4 k=7 s=4 N=10: systems with >= 16 edges: 0   [0 s]
+RESULT r=3 k=9 s=7 N=10: systems with >= 8 edges: 4649   [1 s]
+RESULT r=3 k=9 s=7 N=10: systems with >= 9 edges: 0   [0 s]
+RUN2DONE
+n=4 >=1: 1 systems kept (max edges 1)
+n=5 >=1: 4 systems kept (max edges 4)
+n=6 >=1: 17 systems kept (max edges 4)
+n=7 >=2: 51 systems kept (max edges 4)
+n=8 >=4: 104 systems kept (max edges 4)
+n=9 >=6: 2907 systems kept (max edges 7)
+n=10 >=10: 85014 systems kept (max edges 11)
+n=11 >=15: 25691 systems kept (max edges 16)
+n=12 >=22: 0 systems kept (max edges 0)
+RESULT r=4 k=8 s=5 N=12: systems with >= 22 edges: 0
+exit 0 [7553 s]
+
+# w1157.py (testigos y listas de extremales)
+ext_r4_k6_s3_n10_m22.txt: 3 systems, failures 0
+ext_r4_k6_s3_n11_m32.txt: 33 systems, failures 0
+ext_r4_k6_s3_n12_m48.txt: 1 systems, failures 0
+ext_r4_k7_s3_n11_m12.txt: 1 systems, failures 0
+ext_r4_k7_s3_n12_m15.txt: 1 systems, failures 0
+ext_r4_k7_s4_n10_m15.txt: 6 systems, failures 0
+ext_r4_k7_s4_n11_m21.txt: 14 systems, failures 0
+ext_r4_k8_s3_n14_m14.txt: 1 systems, failures 0
+ext_r4_k8_s4_n12_m15.txt: 2 systems, failures 0
+ext_r4_k8_s4_n13_m19.txt: 3 systems, failures 0
+ext_r4_k8_s5_n11_m16.txt: 1 systems, failures 0
+wit_r3_k10_s8_n11_m9.txt: 1 systems, failures 0
+wit_r3_k10_s8_n12_m12.txt: 1 systems, failures 0
+wit_r3_k10_s8_n13_m14.txt: 1 systems, failures 0
+wit_r3_k9_s7_n10_m8.txt: 1 systems, failures 0
+wit_r3_k9_s7_n11_m11.txt: 1 systems, failures 0
+wit_r3_k9_s7_n12_m13.txt: 1 systems, failures 0
+wit_r3_k9_s7_n13_m16.txt: 1 systems, failures 0
+wit_r3_k9_s7_n14_m20.txt: 1 systems, failures 0
+wit_r3_k9_s7_n15_m22.txt: 1 systems, failures 0
+wit_r4_k8_s5_n12_m21_rolottr.txt: 1 systems, failures 0
+TOTAL systems 76 failures 0

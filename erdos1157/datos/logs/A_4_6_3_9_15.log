@@ -1,0 +1,12 @@
+n=1 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=2 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=3 >=0: 1 classes (leaves 1)  max=0  by m: 0:1
+n=4 >=1: 1 classes (leaves 1)  max=1  by m: 1:1
+n=5 >=1: 2 classes (leaves 5)  max=2  by m: 1:1 2:1
+n=6 >=3: 0 classes (leaves 0)
+n=7 >=5: 0 classes
+n=8 >=9: 0 classes
+n=9 >=15: 0 classes
+real 0.00
+user 0.00
+sys 0.00

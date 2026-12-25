@@ -1,0 +1,40 @@
+r=4 (6,3) n=7: f=4 avg-bound=4 ATTAINED [known] OK
+r=4 (6,3) n=8: f=8 avg-bound=8 ATTAINED [known] OK
+r=4 (6,3) n=9: f=14 avg-bound=14 ATTAINED [known] OK
+r=4 (6,3) n=10: f=22 avg-bound=23  [new] OK
+r=4 (6,3) n=11: f=32 avg-bound=34  [new] OK
+r=4 (6,3) n=12: f=48 avg-bound=48 ATTAINED [new] OK
+r=4 (7,3) n=8: f=4 avg-bound=4 ATTAINED [known] OK
+r=4 (7,3) n=9: f=6 avg-bound=7  [known] OK
+r=4 (7,3) n=10: f=10 avg-bound=10 ATTAINED [known] OK
+r=4 (7,3) n=11: f=12 avg-bound=15  [new] OK
+r=4 (7,3) n=12: f=15 avg-bound=18  [new] OK
+r=4 (7,4) n=8: f=6 avg-bound=6 ATTAINED [known] OK
+r=4 (7,4) n=9: f=10 avg-bound=10 ATTAINED [known] OK
+r=4 (7,4) n=10: f=15 avg-bound=16  [new] OK
+r=4 (7,4) n=11: f=21 avg-bound=23  [new] OK
+r=4 (8,3) n=9: f=3 avg-bound=3 ATTAINED [known] OK
+r=4 (8,3) n=10: f=5 avg-bound=5 ATTAINED [known] OK
+r=4 (8,3) n=11: f=6 avg-bound=7  [known] OK
+r=4 (8,3) n=12: f=9 avg-bound=9 ATTAINED [known] OK
+r=4 (8,3) n=13: f=13 avg-bound=13 ATTAINED [known] OK
+r=4 (8,3) n=14: f=14 avg-bound=18  [new] OK
+r=4 (8,4) n=9: f=5 avg-bound=5 ATTAINED [known] OK
+r=4 (8,4) n=10: f=8 avg-bound=8 ATTAINED [known] OK
+r=4 (8,4) n=11: f=12 avg-bound=12 ATTAINED [known] OK
+r=4 (8,4) n=12: f=15 avg-bound=18  [new] OK
+r=4 (8,4) n=13: f=19 avg-bound=21  [new] OK
+r=4 (8,5) n=9: f=7 avg-bound=7 ATTAINED [known] OK
+r=4 (8,5) n=10: f=11 avg-bound=11 ATTAINED [known] OK
+r=4 (8,5) n=11: f=16 avg-bound=17  [new] OK
+r=4 (8,5) n=12: f=21 avg-bound=24  [new] OK
+r=3 (9,7) n=10: f=8 avg-bound=8 ATTAINED [new] OK
+r=3 (9,7) n=11: f=11 avg-bound=11 ATTAINED [new] OK
+r=3 (9,7) n=12: f=13 avg-bound=14  [new] OK
+r=3 (9,7) n=13: f=16 avg-bound=16 ATTAINED [new] OK
+r=3 (9,7) n=14: f=20 avg-bound=20 ATTAINED [new] OK
+r=3 (9,7) n=15: f=22 avg-bound=25  [new] OK
+r=3 (10,8) n=11: f=9 avg-bound=9 ATTAINED [new] OK
+r=3 (10,8) n=12: f=12 avg-bound=12 ATTAINED [new] OK
+r=3 (10,8) n=13: f=14 avg-bound=15  [new] OK
+FAILURES 0
