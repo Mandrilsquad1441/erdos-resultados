@@ -1,0 +1,13 @@
+N=26 delta=319/608435100 side=over forced=[] {'L': 144, 'E': [7], 'ncand': 3, 'n1': 1280, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=27 delta=1/12209400 side=over forced=[] {'L': 432, 'E': [7], 'ncand': 5, 'n1': 1280, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=28 delta=1/12209400 side=over forced=[] {'L': 432, 'E': [7], 'ncand': 2, 'n1': 1280, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=29 delta=1/12209400 side=over forced=[] {'L': 432, 'E': [7], 'ncand': 3, 'n1': 2560, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=30 delta=1/12209400 side=over forced=[] {'L': 432, 'E': [7], 'ncand': 3, 'n1': 2560, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=31 delta=1/12209400 side=over forced=[] {'L': 432, 'E': [7], 'ncand': 5, 'n1': 5120, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=32 delta=7/125215200 side=under forced=[] {'L': 864, 'E': [7], 'ncand': 6, 'n1': 5120, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=33 delta=1/33599412 side=under forced=[] {'L': 864, 'E': [7], 'ncand': 6, 'n1': 8960, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=34 delta=1/33599412 side=under forced=[] {'L': 864, 'E': [7], 'ncand': 5, 'n1': 17920, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=35 delta=1/33599412 side=under forced=[] {'L': 864, 'E': [7], 'ncand': 5, 'n1': 17920, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=36 delta=1/33599412 side=under forced=[] {'L': 864, 'E': [7], 'ncand': 5, 'n1': 17920, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=37 delta=353/79242587424 side=under forced=[] {'L': 864, 'E': [7], 'ncand': 13, 'n1': 35840, 'n2': 1, 'valid': True, 'secs': 0.0}
+N=38 delta=1891/1188638811360 side=under forced=[] {'L': 864, 'E': [7], 'ncand': 4, 'n1': 71680, 'n2': 1, 'valid': True, 'secs': 0.0}

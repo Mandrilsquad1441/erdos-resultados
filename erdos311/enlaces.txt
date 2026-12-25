@@ -1,0 +1,16 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos311
+https://erdosproblemaday.com/problem/311
+https://erdosproblemaday.com/report/311
+https://erdosproblemaday.com/submission/fqh6fc
+https://isitsolved.com/journal/b1c669a232fb
+https://isitsolved.com/journal/e5164241fc40
+https://github.com/isitsolved/journal/tree/main/papers/iis-2612-00596-a-local-to-global-criterion-for-reciprocal-subset-sums-with
+https://github.com/isitsolved/lean-receipts/blob/main/receipts/2e164bd52734-erdos311-moving-targets-cofactor-mul/project/minima-1-200.jsonl
+https://github.com/Cameron-Lyons/formal-math-lab/tree/main/erdos/311-unit-fractions
+https://github.com/rolottr/erdos-311-delta-frontier
+https://github.com/backlands420/erdos-311-delta-table
+https://github.com/backlands420/erdos-311-delta-67-70
+https://github.com/arhancanli/quantavane-erdos-results
+https://github.com/QuanyuTang/erdos-problem-311-note
+https://github.com/BarkaszPeter/erdos-311-reciprocal-subset-sums
+https://arxiv.org/abs/2404.07113

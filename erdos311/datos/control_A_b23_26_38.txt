@@ -1,0 +1,30 @@
+# N=26 forced=[] error=319/608435100
+N=26 side=over approx=5.242958534115e-07 mlogd/N=0.556200 t=0s L=144 np=7 ne=0 nmt=1 log2prod=13.13 sz1=8960 sz2=1 ncand=3 tested=1 A=7,8,9,12,13,14,15,17,19,21,23,24,25,26
+# N=27 forced=[] error=1/12209400
+N=27 side=over approx=8.190410667191e-08 mlogd/N=0.604360 t=0s L=432 np=7 ne=0 nmt=1 log2prod=13.13 sz1=8960 sz2=1 ncand=5 tested=2 A=3,4,12,17,18,19,21,24,25,27
+# N=28 forced=[] error=1/12209400
+N=28 side=over approx=8.190410667191e-08 mlogd/N=0.582776 t=0s L=432 np=7 ne=0 nmt=1 log2prod=13.13 sz1=8960 sz2=1 ncand=2 tested=2 A=3,4,12,17,18,19,21,24,25,27
+# N=29 forced=[] error=1/12209400
+N=29 side=over approx=8.190410667191e-08 mlogd/N=0.562680 t=0s L=432 np=8 ne=0 nmt=1 log2prod=14.13 sz1=17920 sz2=1 ncand=3 tested=3 A=3,4,12,17,18,19,21,24,25,27
+# N=30 forced=[] error=1/12209400
+N=30 side=over approx=8.190410667191e-08 mlogd/N=0.543924 t=0s L=432 np=8 ne=0 nmt=1 log2prod=14.13 sz1=17920 sz2=1 ncand=3 tested=3 A=3,4,12,17,18,19,21,24,25,27
+# N=31 forced=[] error=1/12209400
+N=31 side=over approx=8.190410667191e-08 mlogd/N=0.526378 t=0s L=432 np=9 ne=0 nmt=1 log2prod=15.13 sz1=35840 sz2=1 ncand=5 tested=5 A=3,4,12,17,18,19,21,24,25,27
+# N=32 forced=[] error=7/125215200
+N=32 side=under approx=5.590375609351e-08 mlogd/N=0.521864 t=0s L=864 np=9 ne=0 nmt=1 log2prod=15.13 sz1=35840 sz2=1 ncand=6 tested=3 A=4,6,11,12,16,17,18,20,24,25,27,31,32
+# N=33 forced=[] error=1/33599412
+N=33 side=under approx=2.976242560435e-08 mlogd/N=0.525152 t=0s L=864 np=9 ne=0 nmt=1 log2prod=15.94 sz1=62720 sz2=1 ncand=6 tested=3 A=4,7,8,9,12,17,22,23,24,28,31,33
+# N=34 forced=[] error=1/33599412
+N=34 side=under approx=2.976242560435e-08 mlogd/N=0.509706 t=0s L=864 np=9 ne=0 nmt=1 log2prod=16.94 sz1=125440 sz2=1 ncand=5 tested=5 A=4,7,8,9,12,17,22,23,24,28,31,33
+# N=35 forced=[] error=1/33599412
+# N=35 forced=[35] error=1/33599412
+N=35 side=under approx=2.976242560435e-08 mlogd/N=0.495143 t=0s L=864 np=9 ne=0 nmt=1 log2prod=16.94 sz1=125440 sz2=1 ncand=5 tested=5 A=4,7,8,9,12,17,22,23,24,28,31,33
+# N=36 forced=[] error=1/33599412
+# N=36 forced=[35] error=1/33599412
+N=36 side=under approx=2.976242560435e-08 mlogd/N=0.481389 t=0s L=864 np=9 ne=0 nmt=1 log2prod=16.94 sz1=125440 sz2=1 ncand=5 tested=5 A=6,7,8,9,12,17,18,22,23,24,28,31,33,36
+# N=37 forced=[] error=353/79242587424
+# N=37 forced=[35] error=353/79242587424
+N=37 side=under approx=4.454675339047e-09 mlogd/N=0.519711 t=0s L=864 np=10 ne=0 nmt=1 log2prod=17.94 sz1=250880 sz2=1 ncand=13 tested=2 A=4,9,12,13,16,17,18,19,21,23,24,32,33,36,37
+# N=38 forced=[] error=1891/1188638811360
+# N=38 forced=[35] error=1891/1188638811360
+N=38 side=under approx=1.590895385484e-09 mlogd/N=0.533131 t=0s L=864 np=10 ne=0 nmt=1 log2prod=18.94 sz1=501760 sz2=1 ncand=4 tested=1 A=8,9,13,14,15,16,18,19,22,23,24,26,27,32,33,34,36,37,38

@@ -1,0 +1,6 @@
+table rows 130 N=91..220: witness errors exact and equal to delta, distinct in [2,N], nonincreasing; failures=0
+iis minima: compared 110 mismatches 0 range 91 200
+Cameron-Lyons: compared 110 mismatches 0
+delta(201) < delta(200)? True  delta(200) public == table True
+A has 20 of 20; B has 20 of 20
+A==table True  B==table True
