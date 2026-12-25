@@ -18,6 +18,8 @@ Para un primo $p$, $f(p)=\min\{n\ge1:\ p\mid n!+1\}$. Por el teorema de Wilson, 
 - OEIS A073944 (b-file: los primeros 10 000 primos) y A154554 (1000 términos).
 - **No encontré** $f(p)$ para ningún primo $p>10^7$. Busqué en los envíos de este sitio sobre #1072 (solo hs8nb3), en MathMining (solo esa fila), en la wiki de plasma-ai/erdos (#1072 abierto y sin reclamaciones), en los issues de teorth/erdosproblems (solo el #233, que añade enlaces a OEIS), en GitHub (repositorios «erdos 1072» y código con «A154554», «erdos1072» y «"1072" factorial "f(p)"»), en Zenodo, en OEIS y en arXiv.
 
+**Lo nuevo es** el valor exacto de $f(p)$ para los $1\,193\,280$ primos $10^7<p\le3\cdot10^7$, calculado por dos programas que coinciden (resultado 1), los recuentos acumulados por encima de $10^7$ (resultado 2) y los extremos del tramo nuevo (resultado 3). **Ya era público**: $f(p)$ para todo $p\le10^7$ (Yi Yu; backlands420), y antes hasta $10^6$ (Bitmatico) y $5\cdot10^5$ (informe), que aquí solo reproduzco como control; la reflexión de Wilson y la fórmula de media pasada (informe y Yi Yu); y el modelo aleatorio de Beeren, Harvey y Trudgian.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): la tabla

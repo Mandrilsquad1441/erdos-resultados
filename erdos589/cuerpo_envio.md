@@ -29,6 +29,8 @@ Para $v\in P$, los *pares de $v$* son los pares $\{x,y\}$ con $\{v,x,y\}\in H(P)
   - arXiv, por la API: «general position subset», «no four collinear», «no four on a line»;
   - OEIS A003035 y una búsqueda web general.
 
+**Lo nuevo es** el teorema 1, $g(n)\ge g(\lfloor (n-1)/2\rfloor)+2$, y sus dos consecuencias que mejoran lo publicado: $g(29)\ge9$ y $g(41)\ge10$, una unidad por encima de lo que se deduce hoy (8 y 9). **Ya era público**: $g(n)$ para $n\le15$ y $g(20)=g(21)=8$ (Bitmatico, 2zjdeg; el informe para $n\le9$), sus lemas 1 y 2, de los que el lema A es copia y el lema B una variante, y las cotas para $30\le n\le36$ y $42\le n\le45$, que ya se seguían de esos lemas y aquí no reclamo.
+
 ## 3. Resultados
 
 **Teorema 1 (b, módulo Sylvester–Gallai).** Todo conjunto $P$ de $n\ge 4$ puntos del plano real sin 4 alineados contiene un subconjunto $B'$ con $|B'|\ge\lfloor (n-1)/2\rfloor$ y $\alpha(P)\ge\alpha(B')+2$. En consecuencia, para todo $n\ge 4$,

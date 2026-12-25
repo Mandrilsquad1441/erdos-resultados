@@ -19,6 +19,8 @@ Con $p=m-a$ y $d=n-m$, $N(m,n)$ es el número de primos $p\in[\lceil m/2\rceil,m
 - **No encontré** ningún valor de $R(H)$ con $H>10^4$ ni ninguna cota inferior de $R(H)$. La cota superior del Teorema 2 sale del mismo argumento (3.3)–(3.5) del informe; la escribo por completitud y no la presento como nueva.
 - Dónde busqué: la página del problema en este sitio (solo el informe propio, sin envíos de lectores); MathMining (0 filas para #428); plasma-ai/erdos (abierto, sin reclamaciones); GitHub, repositorios y código («erdos 428», `erdos428`, `erdos_428`, el maximizador `10332 12642`): solo hay enunciados y reducciones en Lean (formal-conjectures, open-math-agents y otros), una plantilla vacía (vibemathing), un dossier y unas notas sin cálculos (oneski, przchojecki/agentic-erdos) y la nota de mnn31; los issues de teorth/erdosproblems; y arXiv. Una búsqueda sin resultados no prueba que no exista nada.
 
+**Lo nuevo es** la tabla exacta de $R(H)$ para $H$ entre $2\cdot10^4$ y $10^7$, con maximizador (resultado 1); la cota inferior $R(H)\ge(e^\gamma-o(1))\log\log H/\log H$ del teorema 1, que con la superior fija el orden de magnitud (resultado 2); las cotas inferiores explícitas de $R(10^8),\dots,R(10^{11})$ (resultado 3); y la observación de que Hardy–Littlewood acierta el maximizador. **Ya era público**: $R(H)$ hasta $H=10^4$, que aquí reproduzco, la definición de $R(H)$ y la cota superior del teorema 2, que sale del argumento del informe del sitio; y las cotas de Fan, Sawin y Gupta sobre la densidad, que no tratan $R(H)$.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): tabla exacta de $R(H)$

@@ -20,6 +20,8 @@ $D(k)$ es el menor diámetro $\max A-\min A$ de un conjunto $B_3$ de $k$ element
 - **Dónde busqué:** la página del problema en erdosproblemaday.com y sus 7 envíos (el informe /report/241 no existe); OEIS A227358 y A387704 (datos, b-files, comentarios, enlaces); arXiv 2308.12406v2 y la página del JIS; el registro de Zenodo de Kwaczyński; GitHub, buscando repositorios «B3 set» y «erdos 241» y leyendo los árboles y README de `itsfinidi/erdos-241-b3-sets`, `shanjiushanben-bit/erdos-241-b3-lean4-`, `cobybAI/erdos-241-autoconvolution`, `Svyable/green-b3`, `laughingbear/erdos-241-lean` y `vibemathing`; los issues de teorth/erdosproblems; la wiki de plasma-ai/erdos (E0241); MathMining (filas de #241, ninguna de Juan Beltran); y una búsqueda web general.
 - **Lo que no leí:** erdosproblems.com ni su foro. No puedo descartar que allí haya tablas que no encontré.
 
+**Lo nuevo es** la tabla de cotas superiores $D(k)$ con testigos explícitos para $k=29,\dots,48$ (resultado 1): mejora las dos últimas filas de la tabla 2 de O'Bryant ($k=29$ y $30$) y da los primeros valores concretos para $31\le k\le48$. **Ya era público**: los valores exactos $D(k)$ para $k\le11$, las cotas para $k=12,\dots,28$ (O'Bryant; neoazazel para $k=12$) y el método (ventanas de dilataciones de conjuntos de Bose–Chowla y de Singer), que es el de O'Bryant con $q$ más grandes; la tabla de control del resultado 2 solo reproduce valores publicados.
+
 ## 3. Resultados
 
 ### Resultado 1 (d, comprobable por (a)): cotas nuevas

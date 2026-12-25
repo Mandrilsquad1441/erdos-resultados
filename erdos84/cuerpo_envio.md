@@ -18,6 +18,8 @@ Codifico un conjunto como una máscara: el bit $\ell$ está a 1 si y solo si $\e
 - **Asintótica.** Botsford (Zenodo, noviembre de 2026) afirma $f(n)\ge 37{,}18\cdot2^{n/2}$ para $n\ge1024$. No es un valor para $n$ pequeño.
 - **Dónde busqué:** la página /problem/84 del sitio y sus tres envíos (8djm0k, jb2exp, jxdpxt); el informe /report/84 (27-07-2026: tabla hasta $n=10$ y $f(11)\ge247$); los datos de MathMining (3 filas para #84, ninguna de Juan Beltran); la wiki de plasma-ai/erdos (E0084, sin cotas para $n$ pequeño) y sus commits desde el 01-12-2026; los issues de teorth/erdosproblems (#290, el hilo de valores); GitHub (repositorios «erdos 84 cycle», y código con «A399654», «f(19)» y «f(20)»); OEIS A399654 (llega a $a(16)$); y DataCite («number of cycle sets», «problem 84» erdos, «cycle-length sets»).
 
+**Lo nuevo es** la cota $f(19)\ge 40\,431$ (antes $28\,941$, envío 8djm0k) y la cota $f(20)\ge 76\,436$, la primera que conozco para $n=20$, cada una con un grafo testigo explícito para cada conjunto de ciclos (resultados 1 y 2). **Ya era público**: los valores exactos $f(n)$ para $n\le18$ (OEIS A399654; jb2exp y jxdpxt), que aquí solo uso como calibración del método (resultado 3); la cota de Balsa para $f(19)$; y los resultados asintóticos citados.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): $f(19)\ge 40\,431$

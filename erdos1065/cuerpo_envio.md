@@ -16,6 +16,8 @@ $\mathcal A_1=\{p \text{ primo}: p=2^kq+1,\ q \text{ primo},\ k\ge0\}$ y $\mathc
 - OEIS A074781 ($\mathcal A_1$; b-file de 2000 términos) y A339465 (la parte nueva de $\mathcal A_2$; b-file de 10 000 términos).
 - **No encontré** recuentos exactos de $\mathcal A_1$ o $\mathcal A_2$ en ningún intervalo por encima de $10^{12}$. Busqué en los envíos de este sitio sobre #1065 (solo m7kqt7 y 2bsg8l), en MathMining (solo esas dos filas), en la wiki de plasma-ai/erdos (#1065 abierto y sin reclamaciones), en los issues de teorth/erdosproblems (solo el #132, que enlaza las dos sucesiones de OEIS), en GitHub (repositorios «erdos 1065» y los dos repositorios de arriba, cuyos ficheros llegan a $10^{12}$), en Zenodo y en OEIS.
 
+**Lo nuevo es** el recuento exacto de primos, de elementos de $\mathcal A_1$ y de elementos de $\mathcal A_2$ en las seis ventanas $(10^k,\,10^k+10^9]$, $k=13,\dots,18$ (resultado 1), por encima de $10^{12}$, donde termina el censo completo publicado; y la comparación de esos recuentos con Bateman–Horn en ese rango (observación (c)). **Ya era público**: el censo completo hasta $10^{12}$ (backlands420, m7kqt7) y hasta $10^{11}$ (Balsa, 2bsg8l), con su comparación con BH; las caracterizaciones de los lemas 1 y 2 y la predicción BH, que son del informe del sitio.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): recuentos exactos en seis ventanas de longitud $10^9$

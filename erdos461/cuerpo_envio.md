@@ -18,6 +18,8 @@ $s_t(m)=\prod_{p<t}p^{v_p(m)}$ es la parte $t$-lisa de $m$ y $f(n,t)$ es el núm
 - OEIS A401328 es la tabla de $f(n,k)$; no encontré en OEIS la sucesión de mínimos (busqué el tramo $20,21,21,22,22,22,23,23,23,24,24,25,25,26,27$). La página de plasma-ai/erdos (#461 abierto, sin reclamaciones) solo da $t=2,3$.
 - **No encontré $m(t)$ para ningún $t\ge65$.** Busqué en GitHub (repositorios «erdos 461», código «erdos 461 minimum f(n,t) exhaustive» y «461 min_n f(n,t)», issues), en teorth/erdosproblems (sus issues sobre #461 solo enlazan OEIS), en plasma-ai/erdos, en OEIS, en la web (solo aparecen quantavane, el informe del sitio y trabajos teóricos) y en los envíos de este sitio; repetí la búsqueda de repositorios e issues al terminar.
 
+**Lo nuevo es** el valor exacto de $m(t)$ para $t=65,\dots,69$: $m(65)=m(66)=m(67)=32$ y $m(68)=m(69)=33$ (resultados 1 y 2), con lo que la regla $m(t)=\lfloor(t-1)/2\rfloor$ falla en $t=67$ y $t=69$; y la confirmación con dos programas de los $t$ impares $55,\dots,63$, que quantavane había obtenido con uno solo y no daba por resultado (resultado 3). **Ya era público**: $m(t)$ para $t\le54$ y para los $t$ pares hasta $64$ (quantavane; Foundation-0 hasta $56$; backlands420 y el informe para $t$ pequeños), los valores de un programa en $t=55,\dots,63$ y las cotas superiores para $t$ grandes.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): $m(65)=32$, $m(66)=32$ y $m(68)=33$

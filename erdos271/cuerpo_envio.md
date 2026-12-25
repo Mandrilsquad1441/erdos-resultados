@@ -26,6 +26,8 @@ de modo que $y$ acotado equivale a $a=\Theta(n^2/\log n)$.
 
 Marcas: **\*** = valor con $j>2\,068\,908$, fuera de todo dato público que encontré. **†** = calculado por mí sobre términos que ya eran públicos (los de Kok), sin encontrar el valor publicado. Sin marca = ya publicado, o comprobación.
 
+**Lo nuevo es** el prefijo exacto y certificado $a_0,\dots,a_{3\,500\,000}$ de $S(0,4)$ (resultado 1), más allá de los $2\,068\,909$ términos de Kok, y lo que solo se ve con él: el siguiente salto gigante (resultado 2), la siguiente ráfaga completa y el salto récord en $j=3\,374\,478$ (resultado 3), y los valores marcados con * en las tablas de extremos de $q_j$ (resultado 4). Los valores con † los calculé sobre términos que ya eran públicos sin encontrarlos publicados. **Ya era público**, y aquí solo lo reproduzco o lo uso: los primeros $2\,068\,909$ términos (Kok; antes OEIS, Sothanaphan, el informe del sitio, segno-seerinx y Balsa con prefijos más cortos), la definición de las ráfagas y las ráfagas hasta $n=463\,854$ (segno-seerinx), y las conjeturas y rectas de Sothanaphan.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): el prefijo exacto $a_0,\dots,a_{3\,500\,000}$

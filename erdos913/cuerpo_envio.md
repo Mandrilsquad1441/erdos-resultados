@@ -39,6 +39,8 @@ Estas son las fuentes donde busqué:
 
 **No encontré** ningún valor por encima de $10^{16}$.
 
+**Lo nuevo es** el censo exacto para $X=10^{17}$ y $X=10^{18}$: $C(X)$, la última solución, el reparto por $\omega$ y los 181 $n$ con $\omega=7$ hasta $10^{18}$. **Ya era público**, y aquí solo lo reproduzco como control: $C(X)$ hasta $10^{12}$ (gaa9jo; también Aleznox/erdos-913 hasta $10^{12}$) y hasta $10^{16}$ con su reparto por $\omega$ (rolottr), la clasificación del caso $\omega=2$ y la cota $O(\sqrt X)$ del informe.
+
 ## 3. Resultados
 
 **Resultado (d).** Censo exacto de las soluciones $1\le n\le X$ para $X=10^{13},\dots,10^{18}$. Las filas $10^{13}$ a $10^{16}$ coinciden en todo con rolottr; las filas $10^{17}$ y $10^{18}$ son nuevas.
