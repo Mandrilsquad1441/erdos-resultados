@@ -1,0 +1,6 @@
+# Program A (sq1) runs launched by hand on 25-12-2026 (output lines copied from the terminal; time = wall clock, 1 thread, nice 10 where noted)
+sq1 2070 55 : NONE N=2070 T=55 nodes=175436 profiles=131072 runs=131072   (1.85 s)
+sq1 2992 65 : NONE N=2992 T=65 nodes=19325935 profiles=131072 runs=131072 (16.86 s)
+sq1 3064 66 : NONE N=3064 T=66 nodes=26723537 profiles=131072 runs=131072 (22.63 s)
+sq1 3172 67 : NONE N=3172 T=67 nodes=52791997 profiles=131072 runs=131072 (42.05 s)
+sq1 3310 68 : NONE N=3310 T=68 nodes=128930803 profiles=131072 runs=131072 (102.83 s)

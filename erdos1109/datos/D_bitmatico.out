@@ -1,0 +1,4 @@
+k=70 N=3359 size=70 max=3359 sums=2485 nonsquarefree=0 control_rejected=True -> OK
+k=71 N=3543 size=71 max=3543 sums=2556 nonsquarefree=0 control_rejected=True -> OK
+k=72 N=3623 size=72 max=3623 sums=2628 nonsquarefree=0 control_rejected=True -> OK
+ALL OK

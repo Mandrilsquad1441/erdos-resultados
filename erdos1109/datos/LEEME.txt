@@ -1,0 +1,11 @@
+Contenido de datos/ (Erdős #1109, 25-12-2026)
+A_driver_log.txt      consultas de A (progA_sq1.c) para k=69..72: "query N=a-1" (NONE) y "witness at N=a" (FOUND).
+                      La búsqueda de A del 72-conjunto en N=3623 se detuvo a propósito; el 72-conjunto de Bitmatico
+                      (máximo 3623) se comprobó con D (D_bitmatico.out).
+A_runs_manual.txt     ejecuciones de A lanzadas a mano (k=55, 65, 66, 67, 68).
+A_oeis_k2-54.txt, A_oeis_k55-66.txt   A frente al b-file de A392165.
+B_log.txt, B_sq2a_*.out               ejecuciones de B (progB_sq2.c); "sq2 3310 68" es la ejecución sin anclar.
+B_oeis_k2-54.txt      B frente a A392165.
+brute_140.txt, small_check.txt, AB_vs_brute_N1-140.txt   C (fuerza bruta) y su comparación con A y B.
+testigos.txt          conjuntos k=67..71 (formato: k N elementos); D_testigos.out es la salida de D.
+bitmatico_70_71_72.txt  conjuntos de Bitmatico (envío htpmhe) leídos como datos; D_bitmatico.out.

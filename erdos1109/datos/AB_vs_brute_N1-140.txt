@@ -1,0 +1,1 @@
+final small-N check (sq1, sq2a vs brute, N<=140): bad=0

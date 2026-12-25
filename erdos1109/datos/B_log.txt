@@ -1,0 +1,18 @@
+sq2 3310 68 (1035 s): class 1 done: pieces=9584640 searched=3914291 nodes=117244288
+class 3 done: pieces=19218432 searched=7831977 nodes=237156112
+NONE N=3310 T=68 pieces=19218432 pruned7=4889766 pruned11=52465 searched=7831977 nodes=237156112
+sq2 3311 68 (1 s): 
+sq2 3334 69 (0 s): 
+sq2 3358 70 (1 s): 
+DONE
+sq2a 3172 67 3069 (284 s): class 1 done: pieces=360448 searched=360448 nodes=30277210 class 3 done: pieces=720896 searched=720896 nodes=65393785 NONE N=3172 T=67 amin=3069 pieces=720896 pruned7=0 pruned11=0 searched=720896 nodes=65393785 
+sq2a 3173 67 3069 (139 s): FOUND class=1 anchor=3173 bad=0 : 33 69 73 109 213 249 385 393 429 573 609 645 709 745 753 789 869 933 1013 1069 1113 1193 1229 1249 1285 1293 1333 1373 1393 1409 1429 1473 1513 1553 1589 1653 1689 1693 1733 1769 1833 1913 2013 2049 2085 2149 2193 2229 2273 2373 2409 2453 2473 2485 2509 2633 2689 28
+sq2a 3310 68 3177 (724 s): class 1 done: pieces=458752 searched=458752 nodes=88703082 class 3 done: pieces=868352 searched=868352 nodes=177969013 NONE N=3310 T=68 amin=3177 pieces=868352 pruned7=0 pruned11=0 searched=868352 nodes=177969013 
+sq2a 3334 69 3315 (132 s): class 1 done: pieces=49152 searched=49152 nodes=10362172 class 3 done: pieces=131072 searched=131072 nodes=32476035 NONE N=3334 T=69 amin=3315 pieces=131072 pruned7=0 pruned11=0 searched=131072 nodes=32476035 
+sq2a 3358 70 3339 (107 s): class 1 done: pieces=65536 searched=65536 nodes=14682843 class 3 done: pieces=131072 searched=131072 nodes=24735418 NONE N=3358 T=70 amin=3339 pieces=131072 pruned7=0 pruned11=0 searched=131072 nodes=24735418 
+watch: stopped q3 at 3542 job Fri Dec 25 06:25:30 CET 2026
+sq2a 3542 71 3363 (1959 s): class 1 done: pieces=573440 searched=573440 nodes=205693896 class 3 done: pieces=1196032 searched=1196032 nodes=470512163 NONE N=3542 T=71 amin=3363 pieces=1196032 pruned7=0 pruned11=0 searched=1196032 nodes=470512163 
+watch: resumed driver Fri Dec 25 07:05:41 CET 2026
+watch2: stopping driver child 86209 ./sq1 3623 72
+sq2a 3622 72 3547 (1712 s): class 1 done: pieces=245760 searched=245760 nodes=170623684 class 3 done: pieces=507904 searched=507904 nodes=390387693 NONE N=3622 T=72 amin=3547 pieces=507904 pruned7=0 pruned11=0 searched=507904 nodes=390387693 
+watch2: done Fri Dec 25 07:39:04 CET 2026

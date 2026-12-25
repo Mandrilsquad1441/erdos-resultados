@@ -1,0 +1,3 @@
+class 1 done: pieces=360448 searched=360448 nodes=30277210
+class 3 done: pieces=720896 searched=720896 nodes=65393785
+NONE N=3172 T=67 amin=3069 pieces=720896 pruned7=0 pruned11=0 searched=720896 nodes=65393785

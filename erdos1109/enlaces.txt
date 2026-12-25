@@ -1,0 +1,14 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1109
+https://erdosproblemaday.com/problem/1109
+https://erdosproblemaday.com/day/1109-squarefree-sumset
+https://erdosproblemaday.com/submission/a9nfdd
+https://erdosproblemaday.com/submission/tiw6gy
+https://erdosproblemaday.com/submission/htpmhe
+https://oeis.org/A392165
+https://oeis.org/A392164
+https://github.com/nicogarrr/erdos-1109-squarefree/tree/main/exact-3173
+https://github.com/davidbp87-droid/erdos-1109-squarefree-68-witness
+https://doi.org/10.5281/zenodo.25579424
+https://github.com/leandrejack-afk/erdos-computations/tree/main/e1109
+https://github.com/techno-optimist/erdos-frontier-atlas/tree/main/certificates/erdos-1109
+https://doi.org/10.5281/zenodo.25014738
