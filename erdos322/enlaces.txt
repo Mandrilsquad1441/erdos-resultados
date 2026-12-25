@@ -1,0 +1,13 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos322
+https://erdosproblemaday.com/problem/322
+https://erdosproblemaday.com/report/322
+https://erdosproblemaday.com/submission/qb4529
+https://github.com/davidbp87-droid/erdos-322-r4-census-1e10
+https://oeis.org/A344928
+https://oeis.org/A344929
+https://oeis.org/A344904
+https://oeis.org/A344921
+https://oeis.org/A374696
+https://oeis.org/A025456
+https://github.com/flost21/erdos-322-review
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/diophantine_problems/E0322/_index.md

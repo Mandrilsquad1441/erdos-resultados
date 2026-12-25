@@ -1,0 +1,56 @@
+OK   totals X=10^1 (sum u, sum r, represented n)
+OK   u-histogram X=10^1
+OK   max u, max r and where, X=10^1
+OK   totals X=10^2 (sum u, sum r, represented n)
+OK   u-histogram X=10^2
+OK   max u, max r and where, X=10^2
+OK   totals X=10^3 (sum u, sum r, represented n)
+OK   u-histogram X=10^3
+OK   max u, max r and where, X=10^3
+OK   totals X=10^4 (sum u, sum r, represented n)
+OK   u-histogram X=10^4
+OK   max u, max r and where, X=10^4
+OK   totals X=10^5 (sum u, sum r, represented n)
+OK   u-histogram X=10^5
+OK   max u, max r and where, X=10^5
+OK   totals X=10^6 (sum u, sum r, represented n)
+OK   u-histogram X=10^6
+OK   max u, max r and where, X=10^6
+OK   totals X=10^7 (sum u, sum r, represented n)
+OK   u-histogram X=10^7
+OK   max u, max r and where, X=10^7
+OK   totals X=10^8 (sum u, sum r, represented n)
+OK   u-histogram X=10^8
+OK   max u, max r and where, X=10^8
+OK   totals X=10^9 (sum u, sum r, represented n)
+OK   u-histogram X=10^9
+OK   max u, max r and where, X=10^9
+OK   totals X=10^10 (sum u, sum r, represented n)
+OK   u-histogram X=10^10
+OK   max u, max r and where, X=10^10
+OK   totals X=10^11 (sum u, sum r, represented n)
+OK   u-histogram X=10^11
+OK   max u, max r and where, X=10^11
+OK   totals X=10^12 (sum u, sum r, represented n)
+OK   u-histogram X=10^12
+OK   max u, max r and where, X=10^12
+OK   totals X=10^13 (sum u, sum r, represented n)
+OK   u-histogram X=10^13
+OK   max u, max r and where, X=10^13
+OK   r-histogram X=10^13
+OK   first n with u(n)=m, every m
+OK   first n with r(n)=v, every v
+OK   records of r
+OK   records of u
+OK   all n with u>=20 (mine 149, lane 149)
+pair-partition increments: 843532577645
+ALL MATCH
+
+tiempo: 7 procesos en paralelo, 1965 s de reloj
+RANGE 0 1428571428571 increments 120488708878
+RANGE 1428571428571 2857142857143 increments 120501167395
+RANGE 2857142857143 4285714285714 increments 120504782139
+RANGE 4285714285714 5714285714286 increments 120507454324
+RANGE 5714285714286 7142857142857 increments 120508238877
+RANGE 7142857142857 8571428571429 increments 120509043530
+RANGE 8571428571429 10000000000001 increments 120513182502
