@@ -1,0 +1,5 @@
+r=6 |F0|=393 |S2|=70231 |S3|=7645540 shifts<=D: 2767
+r=6 range [1000000001,20000000000] D=2^24 W=2^27 residual_checked=9946 (quick 0) exceptions=208 largest=4589244431
+  exceptions with 10 digits: 208 (cum 208)
+r=6 |F0|=457 |S2|=95019 |S3|=12065421 shifts<=D: 2767
+r=6 range [20000000001,40000000000] D=2^24 W=2^27 residual_checked=5097 (quick 0) exceptions=0 largest=0

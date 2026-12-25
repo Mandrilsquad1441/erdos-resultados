@@ -1,0 +1,33 @@
+r=6 X=40000000000 #r-full(incl 1)=456
+#S2=95019
+N=10000000000 exceptions=0 last=0
+window L=9663676416 done: exceptions so far 0 last 0 candidates 0
+window L=10737418240 done: exceptions so far 0 last 0 candidates 0
+window L=11811160064 done: exceptions so far 0 last 0 candidates 0
+window L=12884901888 done: exceptions so far 0 last 0 candidates 0
+window L=13958643712 done: exceptions so far 0 last 0 candidates 0
+window L=15032385536 done: exceptions so far 0 last 0 candidates 0
+window L=16106127360 done: exceptions so far 0 last 0 candidates 0
+window L=17179869184 done: exceptions so far 0 last 0 candidates 0
+window L=18253611008 done: exceptions so far 0 last 0 candidates 0
+window L=19327352832 done: exceptions so far 0 last 0 candidates 0
+window L=20401094656 done: exceptions so far 0 last 0 candidates 0
+window L=21474836480 done: exceptions so far 0 last 0 candidates 0
+window L=22548578304 done: exceptions so far 0 last 0 candidates 0
+window L=23622320128 done: exceptions so far 0 last 0 candidates 0
+window L=24696061952 done: exceptions so far 0 last 0 candidates 0
+window L=25769803776 done: exceptions so far 0 last 0 candidates 0
+window L=26843545600 done: exceptions so far 0 last 0 candidates 0
+window L=27917287424 done: exceptions so far 0 last 0 candidates 0
+window L=28991029248 done: exceptions so far 0 last 0 candidates 0
+window L=30064771072 done: exceptions so far 0 last 0 candidates 0
+window L=31138512896 done: exceptions so far 0 last 0 candidates 0
+window L=32212254720 done: exceptions so far 0 last 0 candidates 0
+window L=33285996544 done: exceptions so far 0 last 0 candidates 0
+window L=34359738368 done: exceptions so far 0 last 0 candidates 0
+window L=35433480192 done: exceptions so far 0 last 0 candidates 0
+window L=36507222016 done: exceptions so far 0 last 0 candidates 0
+window L=37580963840 done: exceptions so far 0 last 0 candidates 0
+window L=38654705664 done: exceptions so far 0 last 0 candidates 0
+window L=39728447488 done: exceptions so far 0 last 0 candidates 0
+FINAL r=6 X=40000000000 exceptions=0 last=0

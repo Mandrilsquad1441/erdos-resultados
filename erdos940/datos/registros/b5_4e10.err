@@ -1,0 +1,88 @@
+X=40000000000 #5-full(incl 1)=927
+#S3=98366454
+N=10 exceptions=5 last=10
+N=100 exceptions=81 last=100
+N=1000 exceptions=750 last=997
+N=10000 exceptions=5673 last=10000
+N=100000 exceptions=36406 last=99999
+N=1000000 exceptions=142007 last=999965
+N=10000000 exceptions=273425 last=9999919
+N=100000000 exceptions=352434 last=99927272
+window L=0: exceptions 353852 last 534457021 candidates 353852
+N=1000000000 exceptions=353872 last=881539510
+window L=536870912: exceptions 353875 last 1061825758 candidates 353875
+window L=1073741824: exceptions 353877 last 1190422724 candidates 353877
+window L=1610612736: exceptions 353877 last 1190422724 candidates 353877
+window L=2147483648: exceptions 353877 last 1190422724 candidates 353877
+window L=2684354560: exceptions 353877 last 1190422724 candidates 353877
+window L=3221225472: exceptions 353877 last 1190422724 candidates 353877
+window L=3758096384: exceptions 353877 last 1190422724 candidates 353877
+window L=4294967296: exceptions 353877 last 1190422724 candidates 353877
+window L=4831838208: exceptions 353877 last 1190422724 candidates 353877
+window L=5368709120: exceptions 353877 last 1190422724 candidates 353877
+window L=5905580032: exceptions 353877 last 1190422724 candidates 353877
+window L=6442450944: exceptions 353877 last 1190422724 candidates 353877
+window L=6979321856: exceptions 353877 last 1190422724 candidates 353877
+window L=7516192768: exceptions 353877 last 1190422724 candidates 353877
+window L=8053063680: exceptions 353877 last 1190422724 candidates 353877
+window L=8589934592: exceptions 353877 last 1190422724 candidates 353877
+window L=9126805504: exceptions 353877 last 1190422724 candidates 353877
+N=10000000000 exceptions=353877 last=1190422724
+window L=9663676416: exceptions 353877 last 1190422724 candidates 353877
+window L=10200547328: exceptions 353877 last 1190422724 candidates 353877
+window L=10737418240: exceptions 353877 last 1190422724 candidates 353877
+window L=11274289152: exceptions 353877 last 1190422724 candidates 353877
+window L=11811160064: exceptions 353877 last 1190422724 candidates 353877
+window L=12348030976: exceptions 353877 last 1190422724 candidates 353877
+window L=12884901888: exceptions 353877 last 1190422724 candidates 353877
+window L=13421772800: exceptions 353877 last 1190422724 candidates 353877
+window L=13958643712: exceptions 353877 last 1190422724 candidates 353877
+window L=14495514624: exceptions 353877 last 1190422724 candidates 353877
+window L=15032385536: exceptions 353877 last 1190422724 candidates 353877
+window L=15569256448: exceptions 353877 last 1190422724 candidates 353877
+window L=16106127360: exceptions 353877 last 1190422724 candidates 353877
+window L=16642998272: exceptions 353877 last 1190422724 candidates 353877
+window L=17179869184: exceptions 353877 last 1190422724 candidates 353877
+window L=17716740096: exceptions 353877 last 1190422724 candidates 353877
+window L=18253611008: exceptions 353877 last 1190422724 candidates 353877
+window L=18790481920: exceptions 353877 last 1190422724 candidates 353877
+window L=19327352832: exceptions 353877 last 1190422724 candidates 353877
+window L=19864223744: exceptions 353877 last 1190422724 candidates 353877
+window L=20401094656: exceptions 353877 last 1190422724 candidates 353877
+window L=20937965568: exceptions 353877 last 1190422724 candidates 353877
+window L=21474836480: exceptions 353877 last 1190422724 candidates 353877
+window L=22011707392: exceptions 353877 last 1190422724 candidates 353877
+window L=22548578304: exceptions 353877 last 1190422724 candidates 353877
+window L=23085449216: exceptions 353877 last 1190422724 candidates 353877
+window L=23622320128: exceptions 353877 last 1190422724 candidates 353877
+window L=24159191040: exceptions 353877 last 1190422724 candidates 353877
+window L=24696061952: exceptions 353877 last 1190422724 candidates 353877
+window L=25232932864: exceptions 353877 last 1190422724 candidates 353877
+window L=25769803776: exceptions 353877 last 1190422724 candidates 353877
+window L=26306674688: exceptions 353877 last 1190422724 candidates 353877
+window L=26843545600: exceptions 353877 last 1190422724 candidates 353877
+window L=27380416512: exceptions 353877 last 1190422724 candidates 353877
+window L=27917287424: exceptions 353877 last 1190422724 candidates 353877
+window L=28454158336: exceptions 353877 last 1190422724 candidates 353877
+window L=28991029248: exceptions 353877 last 1190422724 candidates 353877
+window L=29527900160: exceptions 353877 last 1190422724 candidates 353877
+window L=30064771072: exceptions 353877 last 1190422724 candidates 353877
+window L=30601641984: exceptions 353877 last 1190422724 candidates 353877
+window L=31138512896: exceptions 353877 last 1190422724 candidates 353877
+window L=31675383808: exceptions 353877 last 1190422724 candidates 353877
+window L=32212254720: exceptions 353877 last 1190422724 candidates 353877
+window L=32749125632: exceptions 353877 last 1190422724 candidates 353877
+window L=33285996544: exceptions 353877 last 1190422724 candidates 353877
+window L=33822867456: exceptions 353877 last 1190422724 candidates 353877
+window L=34359738368: exceptions 353877 last 1190422724 candidates 353877
+window L=34896609280: exceptions 353877 last 1190422724 candidates 353877
+window L=35433480192: exceptions 353877 last 1190422724 candidates 353877
+window L=35970351104: exceptions 353877 last 1190422724 candidates 353877
+window L=36507222016: exceptions 353877 last 1190422724 candidates 353877
+window L=37044092928: exceptions 353877 last 1190422724 candidates 353877
+window L=37580963840: exceptions 353877 last 1190422724 candidates 353877
+window L=38117834752: exceptions 353877 last 1190422724 candidates 353877
+window L=38654705664: exceptions 353877 last 1190422724 candidates 353877
+window L=39191576576: exceptions 353877 last 1190422724 candidates 353877
+window L=39728447488: exceptions 353877 last 1190422724 candidates 353877
+FINAL X=40000000000 exceptions=353877 last=1190422724

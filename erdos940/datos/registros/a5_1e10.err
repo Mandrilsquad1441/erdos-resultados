@@ -1,0 +1,23 @@
+r=5 X=10000000000 #r-full(incl 1)=659
+#S2=197524
+N=10 exceptions=5 last=10
+N=100 exceptions=81 last=100
+N=1000 exceptions=750 last=997
+N=10000 exceptions=5673 last=10000
+N=100000 exceptions=36406 last=99999
+N=1000000 exceptions=142007 last=999965
+N=10000000 exceptions=273425 last=9999919
+N=100000000 exceptions=352434 last=99927272
+N=1000000000 exceptions=353872 last=881539510
+window L=0 done: exceptions so far 353875 last 1061825758 candidates 353875
+window L=1073741824 done: exceptions so far 353877 last 1190422724 candidates 353877
+window L=2147483648 done: exceptions so far 353877 last 1190422724 candidates 353877
+window L=3221225472 done: exceptions so far 353877 last 1190422724 candidates 353877
+window L=4294967296 done: exceptions so far 353877 last 1190422724 candidates 353877
+window L=5368709120 done: exceptions so far 353877 last 1190422724 candidates 353877
+window L=6442450944 done: exceptions so far 353877 last 1190422724 candidates 353877
+window L=7516192768 done: exceptions so far 353877 last 1190422724 candidates 353877
+window L=8589934592 done: exceptions so far 353877 last 1190422724 candidates 353877
+N=10000000000 exceptions=353877 last=1190422724
+window L=9663676416 done: exceptions so far 353877 last 1190422724 candidates 353877
+FINAL r=5 X=10000000000 exceptions=353877 last=1190422724

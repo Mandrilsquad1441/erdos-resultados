@@ -1,0 +1,14 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos940
+https://erdosproblemaday.com/report/1107
+https://erdosproblemaday.com/submission/egskac
+https://github.com/backlands420/erdos-940-sumset-density
+https://github.com/backlands420/erdos-940-sumset-density-2
+https://github.com/leandrejack-afk/erdos-computations/blob/main/e1107/review/out/dp_5_1e9_tail1e10.log
+https://github.com/leandrejack-afk/erdos-computations/blob/main/e1107/review/out/dp_6_1e9_tail1e10.log
+https://github.com/backlands420/erdos-1107-r-full-exceptions
+https://oeis.org/A401477
+https://oeis.org/A401478
+https://arxiv.org/abs/2609.35772
+https://github.com/plasma-ai/erdos-940
+https://github.com/plasma-ai/erdos/tree/main/wiki/problems/diophantine_problems/E0940
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/940.lean

@@ -1,0 +1,2 @@
+ba41e7e896a11d2a995cc87c17fe414a3cce940990b0b29f87a9c83aca78c749  excepciones_r5_hasta_4e10.txt (descomprimido)
+1756d9bf5ab3da3a9f2713443afeb984b77216f9c7c7a2cb5cf898a98ffa6a8b  excepciones_r6_hasta_4e10.txt (descomprimido)

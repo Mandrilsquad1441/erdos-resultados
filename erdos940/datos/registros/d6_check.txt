@@ -1,0 +1,6 @@
+r=6 X=4589244432  #r-full (incl 1)=285  #S2=36986
+3482878655 NOT a sum of at most 6 6-full numbers
+4572823871 NOT a sum of at most 6 6-full numbers
+4589244430 = 4586471424 + 1594323 + 1000000 + 177147 + 1024 + 512
+4589244431 NOT a sum of at most 6 6-full numbers
+4589244432 = 2293235712 + 1977326743 + 308915776 + 9765625 + 512 + 64

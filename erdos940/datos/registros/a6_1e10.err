@@ -1,0 +1,23 @@
+r=6 X=10000000000 #r-full(incl 1)=335
+#S2=51361
+N=10 exceptions=4 last=10
+N=100 exceptions=88 last=100
+N=1000 exceptions=896 last=1000
+N=10000 exceptions=7564 last=10000
+N=100000 exceptions=55029 last=100000
+N=1000000 exceptions=283917 last=999993
+N=10000000 exceptions=945852 last=9999960
+N=100000000 exceptions=1517550 last=99999421
+N=1000000000 exceptions=1572382 last=999454527
+window L=0 done: exceptions so far 1572413 last 1073167375 candidates 1572413
+window L=1073741824 done: exceptions so far 1572584 last 2091785407 candidates 1572584
+window L=2147483648 done: exceptions so far 1572587 last 2799667087 candidates 1572587
+window L=3221225472 done: exceptions so far 1572588 last 3482878655 candidates 1572588
+window L=4294967296 done: exceptions so far 1572590 last 4589244431 candidates 1572590
+window L=5368709120 done: exceptions so far 1572590 last 4589244431 candidates 1572590
+window L=6442450944 done: exceptions so far 1572590 last 4589244431 candidates 1572590
+window L=7516192768 done: exceptions so far 1572590 last 4589244431 candidates 1572590
+window L=8589934592 done: exceptions so far 1572590 last 4589244431 candidates 1572590
+N=10000000000 exceptions=1572590 last=4589244431
+window L=9663676416 done: exceptions so far 1572590 last 4589244431 candidates 1572590
+FINAL r=6 X=10000000000 exceptions=1572590 last=4589244431
