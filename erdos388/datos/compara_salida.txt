@@ -1,0 +1,7 @@
+A : coverage complete for all 1485 pairs, k1 = 5 .. 58 , blocks = 10021823516510127
+B : coverage complete for all 1485 pairs, k1 = 5 .. 58 , blocks = 10021823516510127
+A stats {'progs': 14917735532, 't': 17135263912486, 'surv': 67}
+B stats {'progs': 14924630562, 't': 17128359837311, 'surv': 67}
+hits A 67 hits B 67 identical True
+disjoint: [(17297280, 8, 7, 63, 4, 'DISJOINT')]
+nontrivial overlaps: [(1, 7, 7, 10), (1, 23, 5, 24), (2, 7, 7, 10), (2, 23, 5, 24), (3, 11, 5, 12), (3, 59, 6, 60), (4, 19, 6, 20), (5, 13, 8, 15), (5, 29, 7, 30), (6, 41, 8, 42), (7, 55, 9, 56), (19, 54, 23, 57)]

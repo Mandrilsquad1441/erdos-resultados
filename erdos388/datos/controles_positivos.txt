@@ -1,0 +1,106 @@
+# positive controls: pairs with k2 in {2,3} that have known solutions (x = first factor of the longer block)
+== 3 2 1 100000000 4 40
+S 5
+S 1
+END k1=3 k2=2 Xlo=1 Xhi=100000000 M1=5005 nwheel=4 nsieve=38 lastprime=199 progs=1024 tcount=20459537 surv=2
+C 5
+C 1
+FIN k1=3 k2=2 Xlo=1 Xhi=100000000 wheel=5005 W=4 S=40 maxprime=199 progressions=1024 tvalues=20459537 survivors=2
+== 4 3 1 100000000 4 40
+S 40143037
+S 1
+S 25035176
+S 2
+S 19
+S 75439890
+END k1=4 k2=3 Xlo=1 Xhi=100000000 M1=46189 nwheel=4 nsieve=38 lastprime=223 progs=14520 tcount=31436051 surv=6
+C 40143037
+C 1
+C 25035176
+C 2
+C 19
+C 75439890
+FIN k1=4 k2=3 Xlo=1 Xhi=100000000 wheel=46189 W=4 S=40 maxprime=223 progressions=14520 tvalues=31436051 survivors=6
+== 5 3 1 100000000 4 40
+S 1
+S 2
+S 75627659
+S 68762987
+S 79481370
+S 51410717
+S 21944919
+S 43163949
+S 96354723
+S 42782023
+S 86727341
+S 47281298
+END k1=5 k2=3 Xlo=1 Xhi=100000000 M1=96577 nwheel=4 nsieve=38 lastprime=227 progs=27885 tcount=28873332 surv=12
+C 1
+C 2
+C 75627659
+C 79481370
+C 51410717
+C 68762987
+C 21944919
+C 96354723
+C 43163949
+C 42782023
+C 86727341
+C 47281298
+FIN k1=5 k2=3 Xlo=1 Xhi=100000000 wheel=96577 W=4 S=40 maxprime=227 progressions=27885 tvalues=28873332 survivors=12
+== 6 3 1 100000000 4 40
+S 26300846
+S 90583141
+S 1
+S 31343611
+S 92859230
+S 43996869
+S 46781277
+S 47559550
+S 47976308
+S 6085834
+S 63345751
+S 32202628
+S 84488840
+S 57204848
+S 23009688
+S 49417498
+S 51144663
+S 65893783
+S 82254897
+END k1=6 k2=3 Xlo=1 Xhi=100000000 M1=46189 nwheel=4 nsieve=38 lastprime=223 progs=22100 tcount=47846891 surv=19
+C 26300846
+C 90583141
+C 1
+C 31343611
+C 92859230
+C 43996869
+C 46781277
+C 47559550
+C 47976308
+C 84488840
+C 32202628
+C 6085834
+C 63345751
+C 57204848
+C 49417498
+C 23009688
+C 51144663
+C 82254897
+C 65893783
+FIN k1=6 k2=3 Xlo=1 Xhi=100000000 wheel=46189 W=4 S=40 maxprime=223 progressions=22100 tvalues=47846891 survivors=19
+== 4 2 1 100000000 4 40
+END k1=4 k2=2 Xlo=1 Xhi=100000000 M1=5005 nwheel=4 nsieve=38 lastprime=199 progs=896 tcount=17902096 surv=0
+FIN k1=4 k2=2 Xlo=1 Xhi=100000000 wheel=5005 W=4 S=40 maxprime=199 progressions=896 tvalues=17902096 survivors=0
+== 7 4 1 100000000 4 40
+S 1
+S 8
+END k1=7 k2=4 Xlo=1 Xhi=100000000 M1=46189 nwheel=4 nsieve=38 lastprime=223 progs=7680 tcount=16627328 surv=2
+C 1
+C 8
+FIN k1=7 k2=4 Xlo=1 Xhi=100000000 wheel=46189 W=4 S=40 maxprime=223 progressions=7680 tvalues=16627328 survivors=2
+== 6 4 1 100000000 4 40
+S 2
+END k1=6 k2=4 Xlo=1 Xhi=100000000 M1=17017 nwheel=4 nsieve=38 lastprime=211 progs=4752 tcount=27925013 surv=1
+C 2
+FIN k1=6 k2=4 Xlo=1 Xhi=100000000 wheel=17017 W=4 S=40 maxprime=211 progressions=4752 tvalues=27925013 survivors=1
