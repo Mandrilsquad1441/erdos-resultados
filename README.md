@@ -11,6 +11,8 @@ AI-assisted work (Anthropic's Claude models, through Claude Code). `herramientas
 
 Author: Juan Beltran.
 
+**Model-name correction (25 Dec 2026).** The "tools" field of seven submissions names "Claude Opus 5.6", but the agents that did that work actually ran on Claude Opus 5.5: #155 (avu9n6), #357 (mj996t), #660 (wr5me3), #684 (s5b3wv), #695 (gzjtp3), #1157 (v7n6zh), #256 (8vpvr9). The `herramientas.txt` files in this repository have been corrected; the text on the site cannot be edited. Nothing else in those submissions changes.
+
 | problem | folder | submission | result (title of the write-up, in Spanish) |
 |---|---|---|---|
 | [#23](https://erdosproblemaday.com/problem/23) | [`erdos23/`](erdos23/) | queued | una familia explícita con $a(5m+2)\ge m^2+1$; los blow-ups de $C_5$ no son extremales para ningún $n\equiv 2 \pmod 5$, $n\ge 12$ |
