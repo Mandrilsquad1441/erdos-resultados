@@ -1,0 +1,57 @@
+#   N=1 nmod=0 ncand=607926 idx=0
+# JUMP N=1 T=1 enumerated=1000000 time=1s
+#   N=3 nmod=0 ncand=125476 idx=0
+# JUMP N=3 T=4 enumerated=1000000 time=1s
+#   N=5 nmod=1 ncand=94632 idx=0
+# JUMP N=5 T=12 enumerated=250000 time=1s
+#   N=6 nmod=1 ncand=68334 idx=0
+# JUMP N=6 T=28 enumerated=250000 time=1s
+#   N=9 nmod=2 ncand=46147 idx=1
+# JUMP N=9 T=36 enumerated=83333 time=1s
+#   N=13 nmod=2 ncand=21932 idx=1
+# JUMP N=13 T=180 enumerated=55555 time=1s
+#   N=25 nmod=3 ncand=4057 idx=4
+# JUMP N=25 T=900 enumerated=10000 time=1s
+#   N=31 nmod=3 ncand=2749 idx=2
+# JUMP N=31 T=2376 enumerated=8888 time=1s
+#   N=50 nmod=4 ncand=458 idx=20
+# JUMP N=50 T=44100 enumerated=1222 time=1s
+#   N=65 nmod=4 ncand=239 idx=7
+# JUMP N=65 T=88200 enumerated=882 time=1s
+#   N=105 nmod=4 ncand=9 idx=2
+# JUMP N=105 T=485100 enumerated=68 time=1s
+#   N=110 nmod=4 ncand=8 idx=0
+# JUMP N=110 T=573300 enumerated=68 time=1s
+#   N=119 nmod=4 ncand=6 idx=5
+# JUMP N=119 T=1455300 enumerated=68 time=1s
+#   N=121 nmod=5 ncand=91 idx=6
+# JUMP N=121 T=25886700 enumerated=1350 time=1s
+#   N=161 nmod=5 ncand=25 idx=12
+# JUMP N=161 T=37352700 enumerated=340 time=1s
+#   N=169 nmod=5 ncand=217 idx=112
+# JUMP N=169 T=450481500 enumerated=6930 time=1s
+#   N=186 nmod=6 ncand=830 idx=0
+# JUMP N=186 T=3609452700 enumerated=17331 time=1s
+#   N=242 nmod=6 ncand=123 idx=16
+# JUMP N=242 T=4108797000 enumerated=2064 time=1s
+#   N=289 nmod=7 ncand=4427 idx=935
+# JUMP N=289 T=639926456400 enumerated=174664 time=1s
+#   N=337 nmod=7 ncand=6774 idx=1470
+# JUMP N=337 T=6211604599200 enumerated=309954 time=1s
+#   N=361 nmod=7 ncand=27119 idx=5557
+# JUMP N=361 T=59729880810600 enumerated=1595923 time=1s
+#   N=411 nmod=8 ncand=53080 idx=9757
+# JUMP N=411 T=282903058538100 enumerated=2184675 time=1s
+#   N=529 nmod=8 ncand=31951 idx=10556
+# JUMP N=529 T=24078855069769500 enumerated=3267349 time=2s
+#   N=578 nmod=8 ncand=35542 idx=8183
+# JUMP N=578 T=59178827254446900 enumerated=4053955 time=2s
+#   N=766 nmod=9 ncand=8030 idx=818
+# JUMP N=766 T=520284443111433000 enumerated=1506334 time=2s
+#   N=807 nmod=9 ncand=9018 idx=8189
+# JUMP N=807 T=1985548442572094400 enumerated=1881661 time=3s
+#   N=851 nmod=10 ncand=467752 idx=35164
+# JUMP N=851 T=136665081027389514600 enumerated=94042053 time=67s
+#   N=898 nmod=10 ncand=657339 idx=157464
+# JUMP N=898 T=677677355283626497800 enumerated=112150135 time=214s
+nice -n 10 ./t675w 960 > clean960.txt  213.66s user 0.10s system 99% cpu 3:34.08 total

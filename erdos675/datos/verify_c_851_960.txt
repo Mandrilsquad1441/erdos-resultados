@@ -1,0 +1,3 @@
+plateau 851-897 T=136665081027389514600 : OK (enumerated 36299444, survivors refuted 496679, 238s)
+plateau 898-960 T=677677355283626497800 : OK (enumerated 63423703, survivors refuted 650259, 582s)
+ALL OK

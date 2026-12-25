@@ -1,0 +1,10 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos675
+https://erdosproblemaday.com/problem/675
+https://oeis.org/A401757
+https://oeis.org/A401757/b401757.txt
+https://boonsuan.github.io/erdos675_squarefree.pdf
+https://boonsuan.github.io/erdos675_squarefree_old.pdf
+https://www.alphaxiv.org/abs/2612.squarefree-arithmetic-progressions-returns.pdf
+https://erdosproblemaday.com/submission/uatxpn
+https://github.com/jrusakie/erdos-675
+https://github.com/teorth/erdosproblems/issues/521

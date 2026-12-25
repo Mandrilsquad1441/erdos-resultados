@@ -1,0 +1,24 @@
+plateau 186-241 V=3609452700: VALID (largest least-square prime needed for a non-squarefree j: 13)
+   j=b+1=242: sqf(j)=False sqf(j+V)=True -> V fails at N=242
+plateau 242-288 V=4108797000: VALID (largest least-square prime needed for a non-squarefree j: 29)
+   j=b+1=289: sqf(j)=False sqf(j+V)=True -> V fails at N=289
+plateau 289-336 V=639926456400: VALID (largest least-square prime needed for a non-squarefree j: 37)
+   j=b+1=337: sqf(j)=True sqf(j+V)=False -> V fails at N=337
+plateau 337-360 V=6211604599200: VALID (largest least-square prime needed for a non-squarefree j: 31)
+   j=b+1=361: sqf(j)=False sqf(j+V)=True -> V fails at N=361
+plateau 361-410 V=59729880810600: VALID (largest least-square prime needed for a non-squarefree j: 37)
+   j=b+1=411: sqf(j)=True sqf(j+V)=False -> V fails at N=411
+plateau 411-528 V=282903058538100: VALID (largest least-square prime needed for a non-squarefree j: 71)
+   j=b+1=529: sqf(j)=False sqf(j+V)=True -> V fails at N=529
+plateau 529-577 V=24078855069769500: VALID (largest least-square prime needed for a non-squarefree j: 23)
+   j=b+1=578: sqf(j)=False sqf(j+V)=True -> V fails at N=578
+plateau 578-765 V=59178827254446900: VALID (largest least-square prime needed for a non-squarefree j: 29)
+   j=b+1=766: sqf(j)=True sqf(j+V)=False -> V fails at N=766
+plateau 766-806 V=520284443111433000: VALID (largest least-square prime needed for a non-squarefree j: 43)
+   j=b+1=807: sqf(j)=True sqf(j+V)=False -> V fails at N=807
+plateau 807-850 V=1985548442572094400: VALID (largest least-square prime needed for a non-squarefree j: 139)
+   j=b+1=851: sqf(j)=True sqf(j+V)=False -> V fails at N=851
+plateau 851-897 V=136665081027389514600: VALID (largest least-square prime needed for a non-squarefree j: 661)
+   j=b+1=898: sqf(j)=True sqf(j+V)=False -> V fails at N=898
+plateau 898-960 V=677677355283626497800: VALID (largest least-square prime needed for a non-squarefree j: 41)
+   j=b+1=961: sqf(j)=False sqf(j+V)=True -> V fails at N=961

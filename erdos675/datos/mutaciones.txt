@@ -1,0 +1,9 @@
+plateau 242-288 T=639926456400 : NOT MINIMAL: t=4108797000 is valid for N=242  (enumerated 364092, survivors refuted 19808, 0.6s)
+FAILURES
+plateau 186-241 T=3609496800 : INVALID: mismatch at j=113  (enumerated 0, survivors refuted 0, 0.0s)
+FAILURES
+  smaller valid t = 4108797000
+plateau 242-288 T=639926456400 : NOT MINIMAL (enumerated 364092, survivors refuted 19690, 0s)
+FAILURES
+plateau 186-241 T=3609496800 : INVALID (enumerated 0, survivors refuted 0, 0s)
+FAILURES

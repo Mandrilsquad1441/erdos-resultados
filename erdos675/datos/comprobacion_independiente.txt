@@ -1,0 +1,49 @@
+# Coordinator's independent check: summary of the residue-class search (comprobacion_m675.c) at every plateau start
+a=1 secs=0 DONE a=1 enumerated=1 refutedA=0 refutedB=0 unrefuted_clean=1 unrefuted_with_unknown=0
+a=3 secs=0 DONE a=3 enumerated=1 refutedA=0 refutedB=0 unrefuted_clean=1 unrefuted_with_unknown=0
+a=5 secs=0 DONE a=5 enumerated=1 refutedA=0 refutedB=0 unrefuted_clean=1 unrefuted_with_unknown=0
+a=6 secs=0 DONE a=6 enumerated=2 refutedA=1 refutedB=0 unrefuted_clean=1 unrefuted_with_unknown=0
+a=9 secs=0 DONE a=9 enumerated=3 refutedA=0 refutedB=2 unrefuted_clean=1 unrefuted_with_unknown=0
+a=13 secs=0 DONE a=13 enumerated=6 refutedA=3 refutedB=2 unrefuted_clean=1 unrefuted_with_unknown=0
+a=25 secs=0 DONE a=25 enumerated=7 refutedA=1 refutedB=5 unrefuted_clean=1 unrefuted_with_unknown=0
+a=31 secs=0 DONE a=31 enumerated=11 refutedA=5 refutedB=5 unrefuted_clean=1 unrefuted_with_unknown=0
+a=50 secs=0 DONE a=50 enumerated=40 refutedA=17 refutedB=22 unrefuted_clean=1 unrefuted_with_unknown=0
+a=65 secs=0 DONE a=65 enumerated=57 refutedA=38 refutedB=18 unrefuted_clean=1 unrefuted_with_unknown=0
+a=105 secs=0 DONE a=105 enumerated=19 refutedA=15 refutedB=3 unrefuted_clean=1 unrefuted_with_unknown=0
+a=110 secs=0 DONE a=110 enumerated=22 refutedA=18 refutedB=3 unrefuted_clean=1 unrefuted_with_unknown=0
+a=119 secs=0 DONE a=119 enumerated=57 refutedA=49 refutedB=7 unrefuted_clean=1 unrefuted_with_unknown=0
+a=121 secs=0 DONE a=121 enumerated=380 refutedA=289 refutedB=88 unrefuted_clean=1 unrefuted_with_unknown=2
+a=161 secs=0 DONE a=161 enumerated=206 refutedA=173 refutedB=31 unrefuted_clean=1 unrefuted_with_unknown=1
+a=169 secs=0 DONE a=169 enumerated=2177 refutedA=1825 refutedB=344 unrefuted_clean=1 unrefuted_with_unknown=7
+a=186 secs=0 DONE a=186 enumerated=4181 refutedA=3332 refutedB=783 unrefuted_clean=1 unrefuted_with_unknown=65
+a=242 secs=0 DONE a=242 enumerated=1149 refutedA=1022 refutedB=121 unrefuted_clean=1 unrefuted_with_unknown=5
+a=289 secs=1 DONE a=289 enumerated=39135 refutedA=33696 refutedB=5121 unrefuted_clean=1 unrefuted_with_unknown=317
+a=337 secs=2 DONE a=337 enumerated=85600 refutedA=77340 refutedB=7425 unrefuted_clean=1 unrefuted_with_unknown=834
+a=361 secs=5 DONE a=361 enumerated=402613 refutedA=369579 refutedB=31346 unrefuted_clean=1 unrefuted_with_unknown=1687
+a=411 secs=12 DONE a=411 enumerated=613549 refutedA=550802 refutedB=59323 unrefuted_clean=1 unrefuted_with_unknown=3423
+a=529 secs=21 DONE a=529 enumerated=852757 refutedA=810667 refutedB=35580 unrefuted_clean=1 unrefuted_with_unknown=6509
+a=578 secs=21 DONE a=578 enumerated=696906 refutedA=653189 refutedB=39015 unrefuted_clean=1 unrefuted_with_unknown=4701
+a=766 secs=6 DONE a=766 enumerated=393107 refutedA=384267 refutedB=7558 unrefuted_clean=1 unrefuted_with_unknown=1281
+a=807 secs=13 DONE a=807 enumerated=988362 refutedA=971427 refutedB=14210 unrefuted_clean=1 unrefuted_with_unknown=2724
+a=898 secs=1302 DONE a=898 enumerated=34315552 refutedA=33501864 refutedB=707760 unrefuted_clean=1 unrefuted_with_unknown=105927
+a=851 secs=664 DONE a=851 enumerated=17030381 refutedA=16526921 refutedB=429715 unrefuted_clean=1 unrefuted_with_unknown=73744
+
+# Unknown candidates resolved by complete factorization (comprobacion_resolver.py)
+a=529 unknown=6509 refuted_by_full_factorization: typeB=6509 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=578 unknown=4701 refuted_by_full_factorization: typeB=4701 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=766 unknown=1281 refuted_by_full_factorization: typeB=1281 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=807 unknown=2724 refuted_by_full_factorization: typeB=2724 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=851 part=0/2 unknown=36872 refuted_by_full_factorization: typeB=36872 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=851 part=1/2 unknown=36872 refuted_by_full_factorization: typeB=36872 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=898 part=0/2 unknown=52964 refuted_by_full_factorization: typeB=52964 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=898 part=1/2 unknown=52963 refuted_by_full_factorization: typeB=52963 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+# (plateau starts 121..411)
+a=121 part=0/1 unknown=2 refuted_by_full_factorization: typeB=2 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=161 part=0/1 unknown=1 refuted_by_full_factorization: typeB=1 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=169 part=0/1 unknown=7 refuted_by_full_factorization: typeB=7 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=186 part=0/1 unknown=65 refuted_by_full_factorization: typeB=65 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=242 part=0/1 unknown=5 refuted_by_full_factorization: typeB=5 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=289 part=0/1 unknown=317 refuted_by_full_factorization: typeB=317 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=337 part=0/1 unknown=834 refuted_by_full_factorization: typeB=834 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=361 part=0/1 unknown=1687 refuted_by_full_factorization: typeB=1687 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
+a=411 part=0/1 unknown=3423 refuted_by_full_factorization: typeB=3423 typeA=0 NOT_REFUTED=0 [] ; clean==[V] and V unrefutable: True
