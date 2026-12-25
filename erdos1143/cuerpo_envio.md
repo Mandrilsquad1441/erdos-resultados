@@ -2,7 +2,7 @@
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1143 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
-**Tipo:** resultado parcial y computacional. Amplía de $u\le 8$ a $u\le 25$ la tabla exhaustiva del informe de este sitio (27-07-2026) para los $u$ primeros primos. **No** dice nada sobre el problema asintótico para $\alpha\ge 3$ con tuplas de primos arbitrarias, que sigue abierto.
+**Tipo:** resultado parcial y computacional. Amplía de $u\le 8$ a $u\le 25$ la tabla exhaustiva del informe de este sitio (27-07-2026) para los $u$ primeros primos. De sus 136 casillas nuevas, 84 se deducen de la tabla publicada de tuplas admisibles (OEIS A008407, lema 4) y aquí solo se confirman; las otras 52 son nuevas. **No** dice nada sobre el problema asintótico para $\alpha\ge 3$ con tuplas de primos arbitrarias, que sigue abierto.
 
 ## 1. Enunciado y notación
 
