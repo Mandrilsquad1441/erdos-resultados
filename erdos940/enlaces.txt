@@ -12,3 +12,4 @@ https://arxiv.org/abs/2609.35772
 https://github.com/plasma-ai/erdos-940
 https://github.com/plasma-ai/erdos/tree/main/wiki/problems/diophantine_problems/E0940
 https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/940.lean
+https://erdosproblemaday.com/submission/4undgk

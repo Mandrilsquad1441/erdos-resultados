@@ -16,6 +16,7 @@ El informe del sitio (`/report/1194`) prueba que $R_N=\min_A\max_{d\le N}a_d/d$ 
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026, 12:21 CET)
 
+- **Juan Sebastian Prieto, envío `463ae9`** (VERIFICADO el 25-12-2026). Sube la constante de la cota asintótica a $D+N+1>0{,}962991\,[N(N+1)(N+2)]^{2/5}$. Trata la cota asintótica, no los valores exactos de $R_N$ para $N$ concretos, y no se solapa con lo de aquí.
 - **Bitmatico** (envío fgen82 de este sitio, verificado como parcial; Zenodo 10.5281/zenodo.25547490, v1.0, 23-12-2026): $R_N$ exacto para $N\le65$; el último tramo es $R_N=11$ para $60\le N\le65$. El propio envío señala como abiertos «$L_{91}$ y $R_{66}$». El informe del sitio advierte de que la parte de cota inferior para $N>51$ no fue repetida por el revisor.
 - $L_N$ (la longitud mínima, otra cantidad): exacto para $N\le90$ (Bitmatico; antes f3rnandomoreno $N\le60$, backlands420 $N\le55$); davidbp87-droid/erdos-1194-golomb-cover-101 (25-12-2026) da $L_N\le307$ para $91\le N\le101$. Nada de eso da $R_N$.
 - Cotas asintóticas para prefijos (envíos vg7uqx y qxtx7e; jsprieto10/erdos-sidon-bounds) y la construcción $a_n\le Cn^3/\log n$ (schulzee): no dan valores de $R_N$.

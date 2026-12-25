@@ -18,3 +18,4 @@ https://arxiv.org/abs/0803.1456
 https://arxiv.org/abs/2502.03513
 https://github.com/davidbp87-droid/erdos-976-x2plus1-census-1e8
 https://github.com/rolottr/erdos-976-x2plus1-1e9
+https://erdosproblemaday.com/submission/hw8gmq

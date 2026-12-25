@@ -5,3 +5,4 @@ https://erdosproblemaday.com/submission/fgen82
 https://zenodo.org/records/25547491
 https://github.com/davidbp87-droid/erdos-1194-golomb-cover-101
 https://github.com/jsprieto10/erdos-sidon-bounds
+https://erdosproblemaday.com/submission/463ae9
