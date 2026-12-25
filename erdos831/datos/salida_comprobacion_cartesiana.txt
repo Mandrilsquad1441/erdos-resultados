@@ -1,0 +1,8 @@
+u = ['1.35341205195239260794', '0.13319107587137297428', '9.88666175281766600454', '6.22650379868972081578', '0.29418181399896458345', '0.04320835665409776670', '0.01652103232640195524', '0.04080574642872893980']
+n=10: 120 triangles -> 23 distinct circumradii (largest relative spread inside a class 3.0e-88, smallest relative gap between classes 0.0101); min |collinearity det| 0.1876; min |concyclicity det| 0.6280
+n=11: 165 triangles -> 37 distinct circumradii (largest relative spread inside a class 3.0e-88, smallest relative gap between classes 0.0154); min |collinearity det| 0.1876; min |concyclicity det| 0.6280
+n=12: 220 triangles -> 42 distinct circumradii (largest relative spread inside a class 3.0e-88, smallest relative gap between classes 0.0101); min |collinearity det| 0.1876; min |concyclicity det| 0.6280
+n=13: 286 triangles -> 62 distinct circumradii (largest relative spread inside a class 3.0e-88, smallest relative gap between classes 0.0108); min |collinearity det| 0.1876; min |concyclicity det| 0.6280
+n=14: 364 triangles -> 68 distinct circumradii (largest relative spread inside a class 3.0e-88, smallest relative gap between classes 0.0101); min |collinearity det| 0.1876; min |concyclicity det| 0.6280
+n=15: 455 triangles -> 95 distinct circumradii (largest relative spread inside a class 4.6e-88, smallest relative gap between classes 0.0095); min |collinearity det| 0.0063; min |concyclicity det| 0.0435
+n=16: 560 triangles -> 102 distinct circumradii (largest relative spread inside a class 4.6e-88, smallest relative gap between classes 0.0095); min |collinearity det| 0.0063; min |concyclicity det| 0.0435

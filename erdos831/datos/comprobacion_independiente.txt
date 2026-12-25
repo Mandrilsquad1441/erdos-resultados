@@ -1,0 +1,18 @@
+# Comprobación independiente de Erdős #831 (Claude Opus 5.5), 25-12-2026. Ejecutar: python3 -I codigo/comprobacion_independiente/c831.py
+z = 4.3776579040649982657163299806785211348458
+u0..u4 = ['1.35341205195239', '0.13319107587137', '9.88666175281766', '6.22650379868972', '0.29418181399896']
+(1) base: 30 types, 23 radius classes, 7 coincidences proved exactly; min relative gap between classes 0.01018
+    classes with >1 type: [['001', '443'], ['013', '440'], ['134', '012', '003'], ['014', '002', '123'], ['441', '023']]
+(3) u5: 4R^2(3, 3, 5) = 4R^2(2, 3, 4): sign change on an interval of width 2.5e-161; F at the ends +6.7e-159, -6.1e-159 (opposite signs, far above rounding); u5 = 0.0432083566540977667050865253864516
+(3) u6: 4R^2(0, 1, 6) = 4R^2(2, 3, 3): sign change on an interval of width 9.6e-162; F at the ends +1.3e-157, -1.0e-157 (opposite signs, far above rounding); u6 = 0.0165210323264019552494563051646808
+(3) u7: 4R^2(4, 4, 7) = 4R^2(3, 5, 6): sign change on an interval of width 2.4e-161; F at the ends +1.1e-157, -6.4e-158 (opposite signs, far above rounding); u7 = 0.0408057464287289398016261564630648
+    the write-up's u5, u6, u7 agree with my roots to all 32 printed digits
+(2) n=10: 120 triangles -> 23 distinct radii (claimed 23); types 30 -> 23 classes; min rel gap 0.0102; min|collinear det| 0.188; min|concyclic det| 0.628
+(2) n=11: 165 triangles -> 37 distinct radii (claimed 37); types 45 -> 37 classes; min rel gap 0.0156; min|collinear det| 0.188; min|concyclic det| 0.628
+(2) n=12: 220 triangles -> 42 distinct radii (claimed 42); types 50 -> 42 classes; min rel gap 0.0102; min|collinear det| 0.188; min|concyclic det| 0.628
+(2) n=13: 286 triangles -> 62 distinct radii (claimed 62); types 71 -> 62 classes; min rel gap 0.0109; min|collinear det| 0.188; min|concyclic det| 0.628
+(2) n=14: 364 triangles -> 68 distinct radii (claimed 68); types 77 -> 68 classes; min rel gap 0.0102; min|collinear det| 0.188; min|concyclic det| 0.628
+(2) n=15: 455 triangles -> 95 distinct radii (claimed 95); types 105 -> 95 classes; min rel gap 0.00963; min|collinear det| 0.00633; min|concyclic det| 0.0435
+(2) n=16: 560 triangles -> 102 distinct radii (claimed 102); types 112 -> 102 classes; min rel gap 0.00963; min|collinear det| 0.00633; min|concyclic det| 0.0435
+ALL CHECKS PASSED
+(5) control: u0 + 1e-30 gives 30 distinct radii for n=10 (expected 30, all coincidences broken)
