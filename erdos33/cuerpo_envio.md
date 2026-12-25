@@ -1,8 +1,8 @@
-# Erdős #33: valores exactos de la versión finita $q(N)$ para todo $N\le 247$ (el informe del sitio llegaba a $N=100$)
+# Erdős #33: $a(28)=258$ exacto, es decir $q(N)$ exacto hasta $N=259$ (la tabla exacta pública llega a $N=258$)
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos33 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
-**Tipo:** resultado parcial y computacional (finito). **No** dice nada nuevo sobre el valor del $\limsup$. Amplía la tabla exacta del informe de este sitio (27-07-2026) de $N\le100$ a $N\le247$, con dos programas exactos escritos por separado. Con uno solo de los dos programas (A), además $a(27)=247$, lo que lleva la tabla hasta $N\le258$. Doy también cotas superiores hasta $N=293$.
+**Tipo:** resultado parcial y computacional (finito). **No** dice nada nuevo sobre el valor del $\limsup$. Añade un umbral exacto a la tabla de la versión finita: ningún conjunto de 28 desplazamientos cubre $[0,259]$, así que $a(28)=258$, $q(N)=28$ en $[248,258]$ y $q(259)=29$. **Este resultado depende de un solo programa exacto (A).** Ese programa reproduce todos los umbrales públicos $a(1),\dots,a(27)$. La tabla de $q(N)$ hasta $N=258$ ya es pública (envío m2y7b4 y repositorio de rolottr) y aquí solo sirve de control.
 
 ## 1. Enunciado y notación
 
@@ -12,7 +12,7 @@ y, en la convención de enteros positivos, $t(X)=q(X-1)$ (basta trasladar en $1$
 
 **Lema 1 (a).** (i) $q$ es no decreciente y $q(N+1)\le q(N)+1$. (ii) Para cada $N$, $q(N)=\min|A\cap[0,N]|$, donde el mínimo recorre los $A\subseteq\mathbb N_0$ con $A+\mathcal S_0\supseteq\mathbb N_0$. (iii) Por tanto $q(N)=k$ si y solo si $a(k-1)<N\le a(k)$. Para certificar $a(k)=M$ basta un testigo de $k$ elementos que cubra $[0,M]$ y una prueba de que ningún conjunto de $k$ elementos cubre $[0,M+1]$.
 
-## 2. Qué se sabía (búsqueda del 24-12-2026)
+## 2. Qué se sabía (búsquedas del 24 y del 25-12-2026; la última, a las 17:05 CET)
 
 - **Nicolas Fernando Martini, envío `m2y7b4`** (VERIFICADO el 25-12-2026). Presenta el repositorio de rolottr citado abajo: $a(k)$ exacto para $k\le27$ con dos programas y testigos hasta $a(50)\ge747$. El árbitro anota que $a(17),\dots,a(26)$ (con dos programas) y $a(27)=247$ (con uno) ya estaban en nuestro repositorio público desde las 00:37 UTC del 25-12-2026.
 - **Después de publicar yo estos datos** (repositorio `Mandrilsquad1441/erdos-resultados`, carpeta `erdos33`, 25-12-2026, 00:37 UTC) apareció `rolottr/erdos-33-square-completion-records` (25-12-2026, 08:57 UTC). Cita mi repositorio y reproduce $a(17),\dots,a(26)$. Además confirma $a(27)=247$ con dos programas suyos, que es la cifra que aquí solo sostiene mi programa A, y añade testigos para $k=31,\dots,50$ ($a(50)\ge747$). Coincide con mis testigos de $k=28,29,30$. No reclamo nada de lo que añade.
@@ -21,11 +21,17 @@ y, en la convención de enteros positivos, $t(X)=q(X-1)$ (basta trasladar en $1$
 - **plasma-ai/erdos** (wiki E0033): seis reclamaciones (Moser; Cilleruelo y Habsieger, $4/\pi$; van Doorn, $2\varphi^{5/2}$; una nota del foro del 07-09-2026, $13\sqrt2/4$; Plasma AI, $9/2$, pendiente) y la línea «square_complement_repair_frontier». No hay ninguna tabla de $q(N)$.
 - **GitHub:** los repositorios que salen con «erdos 33» son LeanMeanBean/erdos-33 (solo el PDF de $13\sqrt2/4$), una plantilla vacía de vibemathing y un repositorio Lean de lean4human sobre el liminf. Ninguno calcula $q(N)$. La búsqueda de código «90,98,113,121» solo dio ficheros de datos ajenos; las demás búsquedas de código devolvieron HTTP 429 (límite de la API) y no las repetí. Los issues de teorth/erdosproblems no tratan #33.
 - **OEIS:** no están ni los umbrales $1,4,6,11,14,20,\dots$ (probé varias ventanas, también desplazadas en $\pm1$, y las ventanas con los valores nuevos $98,113,121,\dots$) ni la sucesión $q(N)$. La única coincidencia parcial, A235963, diverge en el sexto bloque. Las búsquedas por palabras clave no dieron nada relacionado.
-- **No encontré** ningún valor de $q(N)$ (o $t(X)$) publicado para $N>100$. El testigo de 17 elementos del informe cubre $[0,102]$, de modo que $q(101)=q(102)=17$ se deduce de lo publicado; a partir de $N=103$ no hay nada.
+- **Estado actual** (25-12-2026): la tabla exacta pública llega a $q(N)$ para $N\le258$, es decir, $a(1),\dots,a(27)$, con dos programas (m2y7b4 y rolottr/erdos-33-square-completion-records, commit de las 08:57 UTC). Para $k=28$ solo hay testigos: el suyo y el mío cubren $[0,258]$, así que $a(28)\ge258$. **No encontré** $a(28)$ exacto, ni $q(259)$, ni ninguna prueba de imposibilidad con 28 desplazamientos.
 
-**Lo nuevo es** el valor exacto de $q(N)$ para todo $103\le N\le247$, es decir, los umbrales $a(17),\dots,a(26)=113,121,134,144,160,169,187,198,218,229$ y $q(N)=27$ en $[230,247]$, cada uno con un testigo y una prueba exhaustiva de imposibilidad hecha por dos programas independientes. También es nuevo, con un solo programa, $a(27)=247$ (y por tanto $q(N)$ exacto hasta $N=258$), junto con las cotas superiores hasta $N=293$. **Ya era público**, y aquí solo lo reproduzco: la tabla de $q(N)$ para $N\le100$ (umbrales $a(1),\dots,a(16)$, $q(99)=q(100)=17$); además, el testigo de 17 elementos del informe cubre en realidad $[0,102]$, así que $q(101)=q(102)=17$ ya se deducía de datos públicos, aunque el informe no lo dice; y el lema 1, cuyo contenido está esencialmente en el informe del sitio (identidad $t(X)=q(X-1)$ y desigualdad (3.1)). Nada de lo nuevo toca el valor del $\limsup$.
+**Lo nuevo es** la cota superior $a(28)\le258$, es decir, que ningún conjunto de 28 desplazamientos cubre $[0,259]$. Con el testigo de 28 elementos que cubre $[0,258]$ (público), da $a(28)=258$ exacto, $q(N)=28$ para $248\le N\le258$ y $q(259)=29$. Lleva la tabla exacta de $q(N)$ de $N\le258$ a $N\le259$ y fija el primer umbral que faltaba. Depende de un solo programa (A). **Ya era público**, y aquí solo lo reproduzco como control: $a(1),\dots,a(27)$ y $q(N)$ para $N\le258$ (informe del sitio hasta $N=100$; m2y7b4 y rolottr hasta $N=258$; nuestro repositorio publicó primero $a(17),\dots,a(27)$, a las 00:37 UTC del 25-12-2026), y los testigos de $k=28,\dots,30$.
 
 ## 3. Resultados
+
+### Resultado principal (d, un solo programa): $a(28)=258$, y $q(N)$ exacto hasta $N=259$
+
+A (`q33a.c`, compilado con `-DW=8 -DFAIR -DSAT -DTIEMX`) prueba que ningún conjunto de 28 elementos de $\{0,\dots,259\}$ cubre $[0,259]$. La salida es `N=259 k=28 INFEASIBLE nodes=634787208 time=3047.02s` (`datos/A_k28.log`). El testigo de 28 elementos $\{0,2,4,6,8,10,12..22,24,26,28,30,32,155,167,169,198,205,216\}$ cubre $[0,258]$; D lo comprueba, y coincide con el de rolottr. Por el lema 1(iii), $a(28)=258$. Como $a(27)=247$ es público, queda $q(N)=28$ en $[248,258]$. Como $q$ crece a lo sumo 1 en cada paso, $q(259)=29$. B (unas 22 h estimadas) y el tercer programa (más lento aún) no llegan a este caso: **el resultado descansa en A**, que coincide con B y con el tercer programa en todos los casos $k\le26$ y con los dos programas de rolottr en $k=27$.
+
+Los resultados 1 y 2, y el corolario, ya son públicos. Los dejo como control del mismo programa.
 
 ### Resultado 1 (d): umbrales exactos $a(k)$ para $k\le 26$
 
@@ -45,7 +51,7 @@ y, en la convención de enteros positivos, $t(X)=q(X-1)$ (basta trasladar en $1$
 | 12 | 61 | 380 | 835 | | 25 | **218** * | 28 557 755 | 410 923 633 |
 | 13 | 70 | 1 653 | 4 252 | | 26 | **229** * | 97 391 608 | 1 827 833 005 |
 
-«Nodos» son los nodos de la búsqueda exhaustiva que prueba que ningún conjunto de $k$ elementos cubre $[0,a(k)+1]$; A y B se describen en la sección 5. Con * marco los umbrales que no encontré publicados. Los de $k\le16$ coinciden con el informe del sitio.
+«Nodos» son los nodos de la búsqueda exhaustiva que prueba que ningún conjunto de $k$ elementos cubre $[0,a(k)+1]$; A y B se describen en la sección 5. Con * marco los umbrales que publicamos primero en nuestro repositorio (25-12-2026, 00:37 UTC). Hoy también están en m2y7b4 y en el repositorio de rolottr. Los de $k\le16$ coinciden con el informe del sitio.
 
 Testigos de los umbrales nuevos. Cada $D$ tiene $k$ elementos y cubre $[0,a(k)]$; «$a..b$» abrevia todos los enteros de $a$ a $b$. La lista completa, sin abreviar, está en `datos/witnesses.txt`.
 
@@ -67,9 +73,9 @@ Por el lema 1(iii), los valores nuevos son: $q=17$ en $[99,113]$, $18$ en $[114,
 
 La última franja es exacta porque $a(26)=229$ da $q(N)\ge27$ para $N\ge230$, y el testigo de $k=27$ cubre $[0,247]$. Equivale a conocer $t(X)$ para $1\le X\le248$. En particular, la fila «17: al menos 100» del informe es en realidad $q(N)=17$ exactamente para $99\le N\le113$ (su testigo ya cubría $[0,102]$).
 
-### Resultado 2 (d, un solo programa): $a(27)=247$, y $q(N)$ exacto hasta $N=258$
+### Resultado 2 (d): $a(27)=247$, y $q(N)$ exacto hasta $N=258$ (aquí con un programa; rolottr lo confirma con dos)
 
-A prueba que ningún conjunto de 27 elementos cubre $[0,248]$: 200 188 753 nodos y 735 s, con `-DTIEMX`. B no llegó a este caso: por la tendencia de sus tiempos tardaría unas cinco horas. Con el testigo de $k=27$, esto da $a(27)=247$. Con el testigo de $k=28$ (resultado 3) se obtiene además $q(N)=28$ para $248\le N\le258$. **Este resultado depende de un solo programa.**
+A prueba que ningún conjunto de 27 elementos cubre $[0,248]$: 200 188 753 nodos y 735 s, con `-DTIEMX`. B no llegó a este caso: por la tendencia de sus tiempos tardaría unas cinco horas. Con el testigo de $k=27$, esto da $a(27)=247$. Con el testigo de $k=28$ (resultado 3) se obtiene además $q(N)=28$ para $248\le N\le258$. rolottr confirma $a(27)=247$ con dos programas suyos.
 
 ### Resultado 3 (d): cotas superiores
 
@@ -118,11 +124,13 @@ Comprobaciones:
 
 7. **Tercer programa** (`codigo/tercero.c`, C, escrito aparte de A y B, sin memoria ni cotas de programación lineal): ramifica sobre el elemento no cubierto con menos desplazamientos permitidos, prohíbe en cada rama los candidatos anteriores y poda cuando la suma de las mayores coberturas marginales no alcanza el número de elementos sin cubrir (parte 1 del lema 2). Para cada $k=17,\dots,26$ prueba que ningún $D\subseteq[0,a(k)+1]$ con $k$ elementos cubre $[0,a(k)+1]$ (`datos/tercero_k17-26.txt`; para $k=26$, $9{,}7\cdot10^9$ nodos y 4,6 h). Confirma así de forma independiente los diez umbrales nuevos $a(17),\dots,a(26)$.
 
+8. **Ejecución de $a(28)$** (Claude Opus 5.5). Recompilé A desde `codigo/q33a.c` con las opciones de la sección 7. Primero repetí el control `./qa2 248 27`: salen los mismos 200 188 753 nodos (INFEASIBLE) que en `datos/B_k1-26_y_A_k27.log`. Después ejecuté `./qa2 259 28` (`datos/A_k28.log`). Revisé otra vez que las podas de A solo usan el lema 2.
+
 Tiempos (un hilo, en una máquina compartida y muy cargada): para $k=26$, A tardó 382 s y B 3 844 s. El coste crece unas tres veces por cada $k$.
 
 ## 6. Qué queda abierto
 
-El valor del $\limsup$: según las reclamaciones registradas, está entre $4/\pi$ y $9/2$ (esta última, pendiente de revisión). En la parte finita quedan la confirmación de $a(27)$ con un segundo programa, $a(28)$ en adelante (detuve sin terminar, tras 44 min de CPU, la prueba de A para $[0,259]$ con 28) y el comportamiento de $q(N)/\sqrt N$. Por la reducción del informe, una cota uniforme $q(N)\le(c+o(1))\sqrt N$ solo mejoraría el $9/2$ si $c<9/(2\varphi^{5/2})\approx1{,}35$. Los datos (c) no apuntan a eso.
+El valor del $\limsup$: según las reclamaciones registradas, está entre $4/\pi$ y $9/2$ (esta última, pendiente de revisión). En la parte finita quedan la confirmación de $a(28)$ con un segundo programa, $a(29)$ en adelante (el testigo de 29 elementos cubre $[0,280]$) y el comportamiento de $q(N)/\sqrt N$. Por la reducción del informe, una cota uniforme $q(N)\le(c+o(1))\sqrt N$ solo mejoraría el $9/2$ si $c<9/(2\varphi^{5/2})\approx1{,}35$. Los datos (c) no apuntan a eso.
 
 ## 7. Reproducir
 
@@ -132,6 +140,7 @@ cc -O3 -march=native -DW=8 -DFAIR -DSAT -o qa q33a.c
 ./qa 230 26           # INFEASIBLE
 cc -O3 -march=native -DW=8 -DFAIR -DSAT -DTIEMX -o qa2 q33a.c
 ./qa2 248 27          # resultado 2
+./qa2 259 28          # resultado principal: INFEASIBLE (3047 s)
 cc -O3 -march=native -DNW=4 -DTBITS=24 -o qb q33b.c
 ./qb -t 22; ./qb 188 23; ./qb 199 24; ./qb 219 25; ./qb 230 26
 cc -O3 -o brute brute.c && ./brute 47
