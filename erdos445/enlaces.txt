@@ -1,0 +1,9 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos445
+https://erdosproblemaday.com/problem/445
+https://erdosproblemaday.com/submission/b6tew4
+https://erdosproblemaday.com/submission/6e41jn
+https://github.com/backlands420/erdos-445-exact-inverse-windows
+https://github.com/davidbp87-droid/erdos-445-exact-hp-1e5
+https://github.com/DTitovAI/erdos-445-logarithmic-windows
+https://www.nieuwarchief.nl/serie5/pdf/naw5-2000-01-4-380.pdf
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/445.lean

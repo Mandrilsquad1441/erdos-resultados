@@ -1,0 +1,10 @@
+c=161/200 lo=3 hi=19999999 primos=1270606 cadena=1268345 exactos=2261 (fallos_voraz=0) no_certificados=0 candidatos=2468127520 max_log_m/log_p(exactos)=0.735871 en p=47
+c=161/200 lo=20000001 hi=39999999 primos=1163047 cadena=1163047 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=3514933056 max_log_m/log_p(exactos)=0.000000 en p=0
+c=161/200 lo=40000001 hi=59999999 primos=1128461 cadena=1128461 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=4087507552 max_log_m/log_p(exactos)=0.000000 en p=0
+c=161/200 lo=60000001 hi=79999999 primos=1107267 cadena=1107267 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=4516915936 max_log_m/log_p(exactos)=0.000000 en p=0
+c=161/200 lo=80000001 hi=99999999 primos=1092073 cadena=1092073 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=4870484640 max_log_m/log_p(exactos)=0.000000 en p=0
+c=161/200 lo=100000001 hi=119999999 primos=1080193 cadena=1080193 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=5173017216 max_log_m/log_p(exactos)=0.000000 en p=0
+c=161/200 lo=120000001 hi=139999999 primos=1070551 cadena=1070551 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=5442137472 max_log_m/log_p(exactos)=0.000000 en p=0
+c=161/200 lo=140000001 hi=159999999 primos=1062259 cadena=1062259 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=5682296512 max_log_m/log_p(exactos)=0.000000 en p=0
+c=161/200 lo=160000001 hi=162200000 primos=116348 cadena=116348 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=638211840 max_log_m/log_p(exactos)=0.000000 en p=0
+FIN

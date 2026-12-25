@@ -1,0 +1,13 @@
+SIN CERTIFICAR p=3 W=1
+SIN CERTIFICAR p=7 W=3
+SIN CERTIFICAR p=13 W=6
+c=161/200 lo=3 hi=19999999 primos=1270606 certificados=1270603 sin_certificar=3 suma_d=134836075
+c=161/200 lo=20000001 hi=39999999 primos=1163047 certificados=1163047 sin_certificar=0 suma_d=169358363
+c=161/200 lo=40000001 hi=59999999 primos=1128461 certificados=1128461 sin_certificar=0 suma_d=185738063
+c=161/200 lo=60000001 hi=79999999 primos=1107267 certificados=1107267 sin_certificar=0 suma_d=197304159
+c=161/200 lo=80000001 hi=99999999 primos=1092073 certificados=1092073 sin_certificar=0 suma_d=206516217
+c=161/200 lo=100000001 hi=119999999 primos=1080193 certificados=1080193 sin_certificar=0 suma_d=214144456
+c=161/200 lo=120000001 hi=139999999 primos=1070551 certificados=1070551 sin_certificar=0 suma_d=220741756
+c=161/200 lo=140000001 hi=159999999 primos=1062259 certificados=1062259 sin_certificar=0 suma_d=226369041
+c=161/200 lo=160000001 hi=162200000 primos=116348 certificados=116348 sin_certificar=0 suma_d=25202699
+FIN

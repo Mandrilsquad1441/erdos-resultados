@@ -1,0 +1,17 @@
+== C1: m(p) exacto propio, p <= 300000, frente a tablas publicas
+   25996 m_propio_3e5.txt
+identico a backlands420 (p<=3e5)
+identico a Balsa (p<=1e5)
+== C2: fuerza bruta literal p < 400
+identico a la fuerza bruta (p<400)
+== C3: solidez (W = m(p)-1 no debe certificarse nunca)
+c=161/200 lo=20001 hi=300000 primos=23735 cadena=0 exactos=0 (fallos_voraz=0) no_certificados=0 candidatos=0 max_log_m/log_p(exactos)=0.000000 en p=0
+solidez: 25993 primos probados con W=m(p)-1, certificados (deberia ser 0): 0
+== C4: muestra aleatoria de 300 primos en (3e5, 2e6]: m(p) propio frente a tabla publica
+     333
+muestra identica
+== C5: certificados de cadena de muestra y verificador independiente
+certificados de cadena correctos: 468
+certificados de cadena correctos: 110
+certificados de cadena correctos: 98
+FIN

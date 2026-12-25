@@ -1,0 +1,15 @@
+# c445 3 162200000
+range [3,162200000]: odd primes=9090805 certified_exact=2261 certified_chain=9088544 FAILED=0 fallbacks=0 chain_steps=354204909 inverses=48588104896
+
+# m445: m(p) exacto propio y control negativo (con W=m(p)-1 la cadena no debe certificar nada)
+[3,300000]: primes=25996  m(p)>floor(p^0.805): 0  max log m/log p = 0.735871 at p=47  chain certified with W=m(p)-1 (must be 0): 0
+
+# comparación con las tablas públicas
+backlands420 (148932 primos <= 2e6): comparados 25996 diferencias 0
+Balsa (p <= 1e5): comparados 9591 diferencias 0
+
+# umbral de la parte A, 60 cifras
+G_0.805(162149196) = 0.999999999592313391180888135511577719784535976839082767115995
+G_0.805(162149197) = 1.00000000027070829400201785938369268143915717406878165604918
+control G_0.822(1868894) = 0.999999951895138949362948315821407373680337892176050239586624
+control G_0.822(1868895) = 1.00000002896449550819798416526815633994988738686056047084286
