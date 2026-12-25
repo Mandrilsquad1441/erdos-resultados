@@ -1,0 +1,1 @@
+total 1251389 hist [('K4/K23', 1251344), ('infeasible', 45)]

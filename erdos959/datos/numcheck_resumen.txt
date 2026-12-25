@@ -1,0 +1,9 @@
+Control numerico (numcheck.py, 25-12-2026). Columnas: grafos factibles examinados / con realizacion exacta hallada / violaciones s<m / casos s=m
+n=6  (todos, e>=6):   51 / 50  / 0 / 50     (40 arranques por grafo)
+n=7  (todos, e>=8):  182 / 174 / 0 / 174    (40 arranques)
+n=8  (todos, e>=10): 904 / 774 / 0 / 748    (30 arranques)
+n=9  (e>=15):        349 / 81  / 0 / 55     (30 arranques)
+n=10 (e>=18):        646 / 44  / 0 / 37     (30 arranques)
+n=11 (e>=21):       1044 / 32  / 0 / 24     (30 arranques)
+n=12 (e>=25):         99 / 5   / 0 / 4      (30 arranques)
+Que no se halle realizacion no prueba que no exista (busqueda aleatoria); muchos grafos "factibles" no son grafos unidad.

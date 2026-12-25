@@ -1,0 +1,14 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos959
+https://erdosproblemaday.com/problem/959
+https://erdosproblemaday.com/submission/bge48n
+https://erdosproblemaday.com/submission/j9xpte
+https://arxiv.org/abs/2505.04283
+https://arxiv.org/abs/2412.11914
+https://oeis.org/A385657
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/959.lean
+https://github.com/srfahd/erdos-959
+https://github.com/jsprieto10/erdos-959
+https://github.com/theofilxeff/erdos_959
+https://arxiv.org/abs/1905.07829
+https://erdosproblemaday.com/submission/a7j43w
+https://github.com/plasma-ai/erdos

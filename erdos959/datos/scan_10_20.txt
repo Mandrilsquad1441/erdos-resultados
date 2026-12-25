@@ -1,0 +1,2 @@
+F I?qdUhk[o 20 5
+total 1061159 hist [('K4/K23', 1060684), ('infeasible', 474), (5, 1)]

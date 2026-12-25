@@ -1,0 +1,22 @@
+n=4: distinct distances=2 top multiplicities=[5, 1] gap=4 claimed M(n)=4 OK
+n=5: distinct distances=3 top multiplicities=[7, 2, 1] gap=5 claimed M(n)=5 OK
+n=6: distinct distances=7 top multiplicities=[9, 1, 1] gap=8 claimed M(n)=8 OK
+n=7: distinct distances=12 top multiplicities=[10, 1, 1] gap=9 claimed M(n)=9 OK
+n=8: distinct distances=10 top multiplicities=[14, 2, 2] gap=12 claimed M(n)=12 OK
+n=9: distinct distances=7 top multiplicities=[18, 3, 3] gap=15 claimed M(n)=15 OK
+n=10: distinct distances=15 top multiplicities=[19, 3, 3] gap=16 claimed M(n)=16 OK
+n=11: distinct distances=12 top multiplicities=[23, 5, 5] gap=18 claimed M(n)=18 OK
+n=12: distinct distances=14 top multiplicities=[27, 5, 5] gap=22 claimed M(n)=22 OK
+
+# Repetición de chain.sh hasta n=9 desde una copia de codigo/ (41 s):
+n=6 candidatos       54 total 54 hist [('infeasible', 3), (1, 35), (2, 13), (3, 2), (4, 1)]
+n=7 candidatos      197 total 197 hist [('infeasible', 15), (1, 80), (2, 80), (3, 13), (4, 6), (5, 2), (6, 1)]
+n=8 candidatos      996 total 996 hist [('infeasible', 92), (1, 226), (2, 475), (3, 117), (4, 53), (5, 21), (6, 7), (7, 5)]
+n=9 candidatos     4377 total 4377 hist [('infeasible', 873), (1, 223), (2, 1634), (3, 881), (4, 412), (5, 216), (6, 70), (7, 51), (8, 13), (9, 4)]
+[41 s]
+n=4 identical
+n=5 identical
+n=6 identical
+n=7 identical
+n=8 identical
+n=9 identical

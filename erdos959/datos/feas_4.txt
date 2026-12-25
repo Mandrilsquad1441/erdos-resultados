@@ -1,0 +1,11 @@
+F C? 0 1
+F CC 1 1
+F CE 2 1
+F CF 3 1
+F CQ 2 1
+F CU 3 1
+F CT 3 1
+F CV 4 1
+F C] 4 1
+F C^ 5 1
+total 11 hist [('K4/K23', 1), (1, 10)]

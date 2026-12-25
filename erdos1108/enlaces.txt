@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1108
+https://erdosproblemaday.com/problem/1108
+https://erdosproblemaday.com/day/1108-factorial-powers-brocard
+https://erdosproblemaday.com/submission/j6fucq
+https://oeis.org/A115645
+https://oeis.org/A051761
+https://oeis.org/A025494
+https://github.com/cndoin/erdos-1108-certs
+https://github.com/Dossymbek281078/erdos-1108-factorial-powers
+https://github.com/rolottr/erdos-1108-factorial-power-counts
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1108.lean
+https://doi.org/10.1017/S1446788700033255

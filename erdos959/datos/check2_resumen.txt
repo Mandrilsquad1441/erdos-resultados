@@ -1,0 +1,11 @@
+Comparacion programa 1 (forced.py, exacto) / programa 2 (check2.py, modular), 25-12-2026.
+Lineas "F graph6 e m" ordenadas y comparadas con diff (0 = identicas).
+n=4  candidatos=11      factibles prog1=10     prog2=10     lineas distintas=0   (todos los grafos de 4 vertices)
+n=5  candidatos=34      factibles prog1=25     prog2=25     lineas distintas=0   (todos los grafos de 5 vertices)
+n=6  candidatos=54      factibles prog1=51     prog2=51     lineas distintas=0
+n=7  candidatos=197     factibles prog1=182    prog2=182    lineas distintas=0
+n=8  candidatos=996     factibles prog1=904    prog2=904    lineas distintas=0
+n=9  candidatos=4377    factibles prog1=3504   prog2=3504   lineas distintas=0
+n=10 candidatos=22392   factibles prog1=14566  prog2=14566  lineas distintas=0
+n=11 candidatos=126764  factibles prog1=63314  prog2=63314  lineas distintas=0
+n=12 candidatos=30973   factibles prog1=2180   prog2=2180   lineas distintas=0   (niveles e>=24)
