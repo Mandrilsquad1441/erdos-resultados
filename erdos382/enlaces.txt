@@ -1,0 +1,9 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos382
+https://erdosproblemaday.com/report/382
+https://erdosproblemaday.com/submission/t2r92k
+https://erdosproblemaday.com/submission/n8ubc2
+https://github.com/rolottr/erdos-382-prime-rich-intervals
+https://oeis.org/A388850
+https://arxiv.org/abs/2603.27990
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/382.lean
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/arithmetic_functions/E0382/_index.md

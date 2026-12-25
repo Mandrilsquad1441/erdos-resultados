@@ -1,0 +1,6 @@
+bad intervals of 3 consecutive integers with first element u < 20000000: 740
+bad intervals of 4 consecutive integers with first element u < 20000000: 166
+first of 3: [48, 1680, 1681, 1848, 2208, 2736, 5328, 6888, 10199, 10658, 13454, 15840, 24648, 24649, 29928, 32759, 36480, 36517, 37248, 44520, 44521, 44890, 54288, 57120, 63000]
+first of 4: [1680, 24648, 44520, 76726, 97968, 148993, 177240, 185759, 196248, 196249, 222604, 248999, 249000, 257547, 259079, 278255, 310247, 332926, 332927, 351648, 358800, 358801, 385440, 434280, 440064]
+part B: T_n and I_n decided by direct factorisation for n=2..30, all 29 agree with program 1
+part A: Pell intervals below L agree with the exhaustive list for 9 values of n

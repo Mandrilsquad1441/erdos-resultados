@@ -30,6 +30,7 @@ Author: Juan Beltran.
 | [#357](https://erdosproblemaday.com/problem/357) | [`erdos357/`](erdos357/) | [mj996t](https://erdosproblemaday.com/submission/mj996t) | $A364132(32)=89$, es decir $f(87)=f(88)=31$ y $f(89)=32$ |
 | [#376](https://erdosproblemaday.com/problem/376) | [`erdos376/`](erdos376/) | queued | mapa exacto de décadas y de desiertos hasta $10^{2000}$, un desierto récord de 31 órdenes de magnitud y la menor solución por encima de $10^{10000}$ |
 | [#377](https://erdosproblemaday.com/problem/377) | [`erdos377/`](erdos377/) | queued | máximo exacto de $f(n)$ para $n\le 10^{11}$; nuevo maximizador $n=45\,775\,397\,187$ con $f(n)=1{,}19833\ldots$ |
+| [#382](https://erdosproblemaday.com/problem/382) | [`erdos382/`](erdos382/) | queued | infinitos intervalos de anchura 2, sin hipótesis, a partir de la ecuación de Pell $x^2-2y^2=\pm1$ |
 | [#386](https://erdosproblemaday.com/problem/386) | [`erdos386/`](erdos386/) | [qvasut](https://erdosproblemaday.com/submission/qvasut) | ninguna solución nueva con $3\le k\le 32$ y $n\le 10^{10}$ |
 | [#417](https://erdosproblemaday.com/problem/417) | [`erdos417/`](erdos417/) | [wbnzj7](https://erdosproblemaday.com/submission/wbnzj7) | $V'(x)$ exacto hasta $10^{10}$ y extremos exactos de $V(x)/V'(x)$ en cada década hasta $10^{10}$ |
 | [#423](https://erdosproblemaday.com/problem/423) | [`erdos423/`](erdos423/) | queued | los enteros omitidos por la sucesión de Hofstadter, lista exacta de $2^{42}$ a $2^{44}$ |

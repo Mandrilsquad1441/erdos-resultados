@@ -1,0 +1,4 @@
+# comprobacion independiente (Claude Opus 5.5)
+T bad: [3, 5, 7, 8, 9, 11, 13, 16, 17, 19, 21, 23, 25, 27, 29]
+I bad: [5, 8, 11, 13, 16, 19, 21, 23, 25, 29]
+L=20000000 bad triples 740, bad 4-tuples 166, first 4-tuple starts at 1680
