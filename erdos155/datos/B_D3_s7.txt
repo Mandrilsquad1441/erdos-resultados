@@ -1,0 +1,15 @@
+SOL B=0,1,4 C=0,2,7
+SOL B=0,1,6 C=0,3,7
+SOL B=0,1,4 C=0,5,7
+SOL B=0,1,6 C=0,4,7
+SOL B=0,2,5 C=0,6,7
+SOL B=0,3,4 C=0,5,7
+SOL B=0,3,5 C=0,6,7
+SOL B=0,1,7 C=2,4,7
+SOL B=0,1,7 C=2,5,7
+SOL B=0,3,7 C=1,6,7
+SOL B=0,4,7 C=1,6,7
+SOL B=0,2,7 C=3,4,7
+SOL B=0,2,7 C=3,6,7
+SOL B=0,5,7 C=3,6,7
+RESULT D=3 s=7 solutions=14 nodes=243

@@ -1,0 +1,4 @@
+PAIR scope=7 ordspan=7 P=0,1,7 Q=0,2,5
+PAIR scope=7 ordspan=7 P=0,2,7 Q=0,1,4
+PAIR scope=7 ordspan=7 P=0,3,7 Q=0,1,6
+SUMMARY D=3 S=7 rulersP=9 pairs=3 min_ordered_span=7

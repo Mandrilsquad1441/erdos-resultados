@@ -1,0 +1,2 @@
+PAIR scope=22 ordspan=23 P=0,1,13,20,22 Q=0,3,8,14,18
+SUMMARY D=5 S=22 rulersP=1092 pairs=1 min_ordered_span=23

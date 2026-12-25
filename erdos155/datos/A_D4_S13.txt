@@ -1,0 +1,3 @@
+PAIR scope=13 ordspan=14 P=0,1,10,13 Q=0,4,6,11
+PAIR scope=13 ordspan=13 P=0,2,7,13 Q=0,3,4,12
+SUMMARY D=4 S=13 rulersP=81 pairs=2 min_ordered_span=13

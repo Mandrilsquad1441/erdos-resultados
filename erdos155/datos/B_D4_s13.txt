@@ -1,0 +1,3 @@
+SOL B=0,3,4,12 C=0,6,11,13
+SOL B=0,2,7,13 C=1,9,10,13
+RESULT D=4 s=13 solutions=2 nodes=3919

@@ -1,0 +1,1 @@
+RESULT D=4 s=12 solutions=0 nodes=1424

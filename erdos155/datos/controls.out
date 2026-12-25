@@ -1,0 +1,24 @@
+SUMMARY D=3 S=7 rulersP=9 pairs=3 min_ordered_span=7
+SUMMARY D=4 S=13 rulersP=81 pairs=2 min_ordered_span=13
+SUMMARY D=5 S=22 rulersP=1092 pairs=1 min_ordered_span=23
+SUMMARY D=5 S=23 rulersP=1438 pairs=9 min_ordered_span=23
+SUMMARY D=6 S=34 rulersP=19042 pairs=2 min_ordered_span=37
+SUMMARY D=6 S=36 rulersP=30005 pairs=21 min_ordered_span=36
+SUMMARY D=7 S=51 rulersP=570736 pairs=2 min_ordered_span=52
+SUMMARY D=7 S=52 rulersP=688259 pairs=20 min_ordered_span=52
+RESULT D=3 s=6 solutions=0 nodes=84
+RESULT D=3 s=7 solutions=14 nodes=243
+RESULT D=4 s=12 solutions=0 nodes=1424
+RESULT D=4 s=13 solutions=2 nodes=3919
+RESULT D=5 s=22 solutions=0 nodes=137300
+RESULT D=5 s=23 solutions=10 nodes=278756
+RESULT D=6 s=35 solutions=0 nodes=14793867
+RESULT D=6 s=36 solutions=10 nodes=25393972
+RESULT D=7 s=51 solutions=0 nodes=1639583965
+RESULT D=7 s=52 solutions=10 nodes=2552255348
+S=7  A:14  B:14 (RESULT 14)  COINCIDEN
+S=13  A:2  B:2 (RESULT 2)  COINCIDEN
+S=23  A:10  B:10 (RESULT 10)  COINCIDEN
+S=36  A:10  B:10 (RESULT 10)  COINCIDEN
+S=52  A:10  B:10 (RESULT 10)  COINCIDEN
+exit 0

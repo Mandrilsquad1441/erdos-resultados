@@ -1,0 +1,31 @@
+OK   (2,7) ejemplo de Shearer: DTS de alcance 70
+OK   (2,8) ejemplo de Shearer: DTS de alcance 94
+OK   (2,8) ejemplo de Shearer: DTS de alcance 94
+OK   (2,9) ejemplo de Shearer: DTS de alcance 121
+OK   D=9: exactamente 2 pares ordenados de amplitud <= 94, ambos de amplitud 94
+     B = (0, 1, 3, 24, 28, 61, 74, 81, 92)  C = (0, 9, 17, 43, 49, 65, 79, 84, 94)
+     B = (0, 10, 15, 29, 45, 51, 77, 85, 94)  C = (2, 13, 20, 33, 66, 70, 91, 93, 94)
+OK   D=9: ambos cumplen las restricciones de ventana con L2ord(1..8)
+OK   D=9: el segundo ejemplo de Shearer solo se ordena con amplitud >= 102
+OK   D=10: amplitud ordenada minima del unico (2,9)-DTS optimo = 127 (esperado 127)
+     B = (0, 3, 19, 21, 29, 57, 87, 101, 107, 118)  C = (6, 10, 19, 51, 52, 75, 100, 115, 122, 127)  ventanas: True
+     B = (0, 5, 12, 27, 52, 75, 76, 108, 117, 121)  C = (9, 20, 26, 40, 70, 98, 106, 108, 124, 127)  ventanas: True
+OK   control: testigo D=8 de rolottr, ordenado, amplitud 72
+OK   control: el unico (2,7)-DTS optimo no se ordena con amplitud <= 72 (cf. L2ord(8)=73)
+
+Cotas F(N+k)-F(N) <= J para todo k <= K y N >= k:
+  J= 8  K= 94   [M(2,8)=94]  F(K)=12
+  J= 9  K=122   [M(2,9)=121, ejemplo unico]  F(K)=13
+  J=10  K=132   [M(2,10)>=132 (LP)]  F(K)=14
+  J=11  K=161   [M(2,11)>=161 (LP)]  F(K)=15
+  J=12  K=194   [M(2,12)>=194 (LP)]
+  J=13  K=229   [M(2,13)>=229 (LP)]
+  J=14  K=268   [M(2,14)>=268 (LP)]
+  J=15  K=311   [M(2,15)>=311 (LP)]
+  J=16  K=356   [M(2,16)>=356 (LP)]
+  J=17  K=405   [M(2,17)>=405 (LP)]
+  J=18  K=457   [M(2,18)>=457 (LP)]
+  J=19  K=512   [M(2,19)>=512 (LP)]
+  J=20  K=571   [M(2,20)>=571 (LP)]
+
+TODO CORRECTO

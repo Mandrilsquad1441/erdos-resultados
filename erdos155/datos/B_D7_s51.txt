@@ -1,0 +1,1 @@
+RESULT D=7 s=51 solutions=0 nodes=1639583965

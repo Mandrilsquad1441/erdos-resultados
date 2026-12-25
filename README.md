@@ -19,6 +19,7 @@ Author: Juan Beltran.
 | [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
 | [#129](https://erdosproblemaday.com/problem/129) | [`erdos129/`](erdos129/) | queued | familias infinitas de valores exactos de $R(n;3,r)$ (definición literal) y las filas $n=10,11,12$ para $r$ grande |
 | [#153](https://erdosproblemaday.com/problem/153) | [`erdos153/`](erdos153/) | [5qn3nd](https://erdosproblemaday.com/submission/5qn3nd) | valor exacto para conjuntos de Sidon de 14 elementos, $S_{\min}(14)=1014$ y $f(14)=338/35$ |
+| [#155](https://erdosproblemaday.com/problem/155) | [`erdos155/`](erdos155/) | queued | $F(N+k)-F(N)\le 8$ para $k\le 94$ y $\le 9$ para $k\le 122$, con las tablas de conjuntos de triángulos de diferencias |
 | [#158](https://erdosproblemaday.com/problem/158) | [`erdos158/`](erdos158/) | [sx2k5f](https://erdosproblemaday.com/submission/sx2k5f) | $L_{2,2}(18)=75$ exacto (conjuntos $B_2[2]$ de 18 puntos), sus 3 óptimos canónicos y $77\le L_{2,2}(19)\le 88$ |
 | [#159](https://erdosproblemaday.com/problem/159) | [`erdos159/`](erdos159/) | queued | primeras cotas inferiores explícitas de $R(C_4,K_m)$ para $19\le m\le 30$ |
 | [#160](https://erdosproblemaday.com/problem/160) | [`erdos160/`](erdos160/) | [uyqwtm](https://erdosproblemaday.com/submission/uyqwtm) | $h(102)\le 8$, $h(130)\le 9$ y $h(155)\le 10$, es decir $M(8)\ge 102$, $M(9)\ge 130$ y $M(10)\ge155$, con coloraciones explícitas |

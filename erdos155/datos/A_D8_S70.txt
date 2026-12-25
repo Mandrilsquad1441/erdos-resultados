@@ -1,0 +1,2 @@
+PAIR scope=70 ordspan=73 P=0,6,11,18,28,37,62,70 Q=0,1,4,24,40,54,67,69
+SUMMARY D=8 S=70 rulersP=13784580 pairs=1 min_ordered_span=73

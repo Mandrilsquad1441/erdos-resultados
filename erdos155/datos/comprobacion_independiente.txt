@@ -1,0 +1,44 @@
+== comprobacion_independiente.c (J S [parte npartes]): busqueda exhaustiva de (2,J)-DTS de alcance <= S
+part 0/1 J=1 S=1: raw solutions 0, distinct examples 0, nodes 3
+part 0/1 J=1 S=2: raw solutions 1, distinct examples 1, nodes 6
+  scope 2: {0,1} {0,2}
+part 0/1 J=2 S=6: raw solutions 0, distinct examples 0, nodes 34
+part 0/1 J=2 S=7: raw solutions 6, distinct examples 3, nodes 62
+  scope 7: {0,1,7} {0,2,5}
+  scope 7: {0,1,4} {0,2,7}
+  scope 7: {0,1,6} {0,3,7}
+part 0/1 J=3 S=12: raw solutions 0, distinct examples 0, nodes 371
+part 0/1 J=3 S=13: raw solutions 4, distinct examples 2, nodes 732
+  scope 13: {0,1,10,13} {0,4,6,11}
+  scope 13: {0,2,7,13} {0,3,4,12}
+part 0/1 J=4 S=21: raw solutions 0, distinct examples 0, nodes 8285
+part 0/1 J=4 S=22: raw solutions 2, distinct examples 1, nodes 14649
+  scope 22: {0,1,13,20,22} {0,3,8,14,18}
+part 0/1 J=5 S=33: raw solutions 0, distinct examples 0, nodes 284337
+part 0/1 J=5 S=34: raw solutions 4, distinct examples 2, nodes 491847
+  scope 34: {0,2,13,29,30,34} {0,7,10,19,25,33}
+  scope 34: {0,2,14,15,24,32} {0,3,7,23,28,34}
+part 0/1 J=6 S=50: raw solutions 0, distinct examples 0, nodes 33224629
+part 0/1 J=6 S=51: raw solutions 4, distinct examples 2, nodes 54817066
+  scope 51: {0,1,27,31,42,45,51} {0,2,12,19,35,40,48}
+  scope 51: {0,1,10,23,42,48,50} {0,5,12,16,33,36,51}
+part 0/1 J=7 S=69: raw solutions 0, distinct examples 0, nodes 2313982747
+  [301 s]
+part 0/1 J=7 S=70: raw solutions 2, distinct examples 1, nodes 3441753500
+  scope 70: {0,1,4,24,40,54,67,69} {0,6,11,18,28,37,62,70}
+  [435 s]
+
+== comprobacion_independiente_colocaciones.py
+(2,8) ej. 1 DTS: True scope 94 | min span of an ordered placement: 94
+   span 94 B= [0, 1, 3, 24, 28, 61, 74, 81, 92] C= [0, 9, 17, 43, 49, 65, 79, 84, 94]
+   span 94 B= [0, 10, 15, 29, 45, 51, 77, 85, 94] C= [2, 13, 20, 33, 66, 70, 91, 93, 94]
+(2,8) ej. 2 DTS: True scope 94 | min span of an ordered placement: 102
+   span 102 B= [0, 1, 11, 24, 50, 55, 85, 88, 92] C= [8, 23, 40, 59, 68, 80, 86, 88, 102]
+   span 102 B= [0, 14, 16, 22, 34, 43, 62, 79, 94] C= [10, 14, 17, 47, 52, 78, 91, 101, 102]
+(2,9) unico DTS: True scope 121 | min span of an ordered placement: 127
+   span 127 B= [0, 3, 19, 21, 29, 57, 87, 101, 107, 118] C= [6, 10, 19, 51, 52, 75, 100, 115, 122, 127]
+   span 127 B= [0, 5, 12, 27, 52, 75, 76, 108, 117, 121] C= [9, 20, 26, 40, 70, 98, 106, 108, 124, 127]
+control (changed last mark 92->93) DTS: False
+control (ruler with repeated difference) DTS: False
+
+== cotas inferiores de Shearer (EJC 6 (1999) R31, tabla 1), columna I=2, J=10..20: 132 161 194 229 268 311 356 405 457 512 571

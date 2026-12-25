@@ -1,0 +1,1 @@
+RESULT D=3 s=6 solutions=0 nodes=84
