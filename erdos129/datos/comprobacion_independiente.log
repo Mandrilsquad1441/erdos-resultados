@@ -1,0 +1,10 @@
+Thm4 K_10 colours,ok = (7, True)  => R(9;3,7) > 10
+Thm4 K_11 colours,ok = (8, True)  => R(10;3,8) > 11
+Thm4 K_12 colours,ok = (9, True)  => R(11;3,9) > 12
+Thm4 K_12 colours,ok = (10, True)  => R(11;3,10) > 12
+KTS(9) partition ok: True  (j, n, colours, every n-set has a triangle of each colour): [(1, 9, 12, True), (2, 8, 4, True), (3, 7, 4, True)]
+KTS(15) partition ok: True  (j, n, colours, every n-set has a triangle of each colour): [(1, 15, 35, True), (2, 14, 14, True), (3, 13, 7, True), (4, 12, 7, True), (5, 11, 7, True)]
+KTS(21) partition ok: True  (j, n, colours, every n-set has a triangle of each colour): [(1, 21, 70, True), (2, 20, 30, True), (3, 19, 20, True), (4, 18, 10, True), (5, 17, 10, True), (6, 16, 10, True), (7, 15, 10, True)]
+packing K_10: 13 triangles, edge-disjoint: True in range: True
+packing K_11: 17 triangles, edge-disjoint: True in range: True
+packing K_12: 20 triangles, edge-disjoint: True in range: True

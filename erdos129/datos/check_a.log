@@ -1,0 +1,23 @@
+M= 9 j=1 n= 9: colouring with  12 colours has P(n) [definition, all 9-sets]; exact: R(9;3,r) = 10 for 8 <= r <= 12
+M= 9 j=2 n= 8: colouring with   4 colours has P(n); gives only R(8;3,r) >= 10 for r <= 4 (upper bound needs r >= 6)
+M= 9 j=3 n= 7: colouring with   4 colours has P(n) [definition, all 7-sets]; exact: R(7;3,r) = 10 for 4 <= r <= 4
+M=15 j=1 n=15: colouring with  35 colours has P(n) [definition, all 15-sets]; exact: R(15;3,r) = 16 for 21 <= r <= 35
+M=15 j=2 n=14: colouring with  14 colours has P(n) [definition, all 14-sets]; exact: R(14;3,r) = 16 for 14 <= r <= 14
+M=15 j=3 n=13: colouring with   7 colours has P(n); gives only R(13;3,r) >= 16 for r <= 7 (upper bound needs r >= 11)
+M=15 j=4 n=12: colouring with   7 colours has P(n); gives only R(12;3,r) >= 16 for r <= 7 (upper bound needs r >= 9)
+M=15 j=5 n=11: colouring with   7 colours has P(n) [definition, all 11-sets]; exact: R(11;3,r) = 16 for 7 <= r <= 7
+M=21 j=1 n=21: colouring with  70 colours has P(n) [definition, all 21-sets]; exact: R(21;3,r) = 22 for 39 <= r <= 70
+M=21 j=2 n=20: colouring with  30 colours has P(n) [definition, all 20-sets]; exact: R(20;3,r) = 22 for 26 <= r <= 30
+M=21 j=3 n=19: colouring with  20 colours has P(n) [definition, all 19-sets]; exact: R(19;3,r) = 22 for 20 <= r <= 20
+M=21 j=4 n=18: colouring with  10 colours has P(n); gives only R(18;3,r) >= 22 for r <= 10 (upper bound needs r >= 16)
+M=21 j=5 n=17: colouring with  10 colours has P(n); gives only R(17;3,r) >= 22 for r <= 10 (upper bound needs r >= 13)
+M=21 j=6 n=16: colouring with  10 colours has P(n); gives only R(16;3,r) >= 22 for r <= 10 (upper bound needs r >= 12)
+M=21 j=7 n=15: colouring with  10 colours has P(n) [definition, all 15-sets]; exact: R(15;3,r) = 22 for 10 <= r <= 10
+K_10: 13 edge-disjoint triangles, so R(10;3,r) > 10 for r <= 13 [definition]
+K_11: 17 edge-disjoint triangles, so R(11;3,r) > 11 for r <= 17 [definition]
+K_12: 20 edge-disjoint triangles, so R(12;3,r) > 12 for r <= 20 [definition]
+K_10: 7 colours, every 9-set has a triangle of every colour, so R(9;3,7) > 10 [definition]
+K_11: 8 colours, every 10-set has a triangle of every colour, so R(10;3,8) > 11 [definition]
+K_12: 9 colours, every 11-set has a triangle of every colour, so R(11;3,9) > 12 [definition]
+K_12: 10 colours, every 11-set has a triangle of every colour, so R(11;3,10) > 12 [definition]
+all checks passed; exact cells listed from Kirkman systems: 62
