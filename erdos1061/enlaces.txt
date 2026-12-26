@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1061
+https://erdosproblemaday.com/problem/1061
+https://erdosproblemaday.com/submission/ktb6cb
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1061
+https://oeis.org/A110177
+https://arxiv.org/abs/2606.25849
+https://github.com/ChanTinPing/Erdos_1061_Lean
+https://github.com/jaredwilder/erdos1061-aliquot-square
+https://github.com/przchojecki/agentic-erdos/blob/main/notes/ep1061.md
+https://github.com/rgmdev1/Maths-Erdos-1061
+https://github.com/plasma-ai/erdos

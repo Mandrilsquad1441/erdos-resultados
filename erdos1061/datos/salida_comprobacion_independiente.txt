@@ -1,0 +1,9 @@
+s1061.c (Claude Opus 5.5, comprobación independiente, 26-12-2026)
+== ./s1061 10000000 c.u32 p.u32 6000 20261226 9998000
+n=6519370: c=404 (file 404)
+checked 8001 values of n (6000 random, all of [9998000,10000000]); mismatches 0
+== ./s1061 10000000 c.u32 p.u32 60000 777 10000000
+n=6519370: c=404 (file 404)
+checked 60001 values of n (60000 random, all of [10000000,10000000]); mismatches 0
+EXIT 0
+== Sumas de los ficheros por n frente a S_cada_10000.txt y tabla_S.txt: 1014 filas, 0 diferencias
