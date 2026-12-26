@@ -1,0 +1,24 @@
+n=10 v=8 ('FEASIBLE_BELOW_CLAIM', 7, 9, 16) time=0.1s
+n=10 v=6 ('NO_CERT_AT_V',) time=0.0s
+n=20 v=18 ('FEASIBLE_BELOW_CLAIM', 17, 19, 36) time=0.0s
+n=20 v=16 ('NO_CERT_AT_V',) time=0.0s
+n=30 v=28 ('FEASIBLE_BELOW_CLAIM', 27, 9, 36) time=0.0s
+n=30 v=26 ('NO_CERT_AT_V',) time=0.0s
+n=40 v=38 ('FEASIBLE_BELOW_CLAIM', 37, 15, 52) time=0.0s
+n=40 v=36 ('NO_CERT_AT_V',) time=0.0s
+n=50 v=47 ('FEASIBLE_BELOW_CLAIM', 46, 20, 66) time=0.0s
+n=50 v=45 ('NO_CERT_AT_V',) time=0.0s
+n=60 v=57 ('FEASIBLE_BELOW_CLAIM', 56, 9, 65) time=0.0s
+n=60 v=55 ('NO_CERT_AT_V',) time=0.0s
+n=70 v=67 ('FEASIBLE_BELOW_CLAIM', 66, 54, 120) time=0.0s
+n=70 v=65 ('NO_CERT_AT_V',) time=0.0s
+n=80 v=77 ('FEASIBLE_BELOW_CLAIM', 76, 20, 96) time=0.0s
+n=80 v=75 ('NO_CERT_AT_V',) time=0.0s
+n=90 v=87 ('FEASIBLE_BELOW_CLAIM', 86, 22, 108) time=0.0s
+n=90 v=85 ('NO_CERT_AT_V',) time=0.0s
+n=100 v=97 ('FEASIBLE_BELOW_CLAIM', 96, 40, 136) time=0.0s
+n=100 v=95 ('NO_CERT_AT_V',) time=0.0s
+n=110 v=106 ('FEASIBLE_BELOW_CLAIM', 105, 24, 129) time=0.0s
+n=110 v=104 ('NO_CERT_AT_V',) time=0.1s
+n=120 v=115 ('FEASIBLE_BELOW_CLAIM', 114, 48, 162) time=0.0s
+n=120 v=113 ('NO_CERT_AT_V',) time=0.1s
