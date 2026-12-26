@@ -97,6 +97,7 @@ Author: Juan Beltran.
 | [#934](https://erdosproblemaday.com/problem/934) | [`erdos934/`](erdos934/) | queued | cotas inferiores nuevas cuando $\Delta-1$ no es potencia de primo: $h_3(7)\ge 287$, $h_4(7)\ge 1117$, $h_3(11)\ge 1067$ |
 | [#940](https://erdosproblemaday.com/problem/940) | [`erdos940/`](erdos940/) | queued | los enteros que no son suma de a lo sumo $r$ números $r$-llenos, completos hasta $4\cdot10^{10}$ para $r=5$ y $r=6$ |
 | [#959](https://erdosproblemaday.com/problem/959) | [`erdos959/`](erdos959/) | [xdg8m9](https://erdosproblemaday.com/submission/xdg8m9) | valores exactos del salto máximo $M(n)$ entre las dos multiplicidades mayores, para $4\le n\le 12$ |
+| [#963](https://erdosproblemaday.com/problem/963) | [`erdos963/`](erdos963/) | queued | 163 enteros positivos sin 9 elementos disociados; por tanto $f(n)\le 8$ para todo $n\le 327$ |
 | [#976](https://erdosproblemaday.com/problem/976) | [`erdos976/`](erdos976/) | queued | $F_f(n)$ exacto hasta $n=10^9$ para $x^2+1$, $x^2+x+1$, $x^2+2$ y $x^3+2$, y hasta $10^7$ para $x^4+1$, con las constantes óptimas $\min F_f(n)/n^d$ en cada década |
 | [#979](https://erdosproblemaday.com/problem/979) | [`erdos979/`](erdos979/) | queued | $\limsup F_k(n)\ge 2$ para $k=4,5,6,7,8$ con un lema elemental de relleno (sin Green–Tao–Ziegler) |
 | [#1059](https://erdosproblemaday.com/problem/1059) | [`erdos1059/`](erdos1059/) | queued | recuento exacto de los primos de Erdős hasta $10^{11}$ y un primo de Erdős certificado en cada intervalo $(2\,m!,\,3\,m!]$ para $6\le m\le 319$ |

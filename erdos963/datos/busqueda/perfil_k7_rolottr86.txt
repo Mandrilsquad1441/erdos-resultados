@@ -1,0 +1,59 @@
+x=80 |Bad|=11 single-hitters: | minimal pairs: 10 {88,79} {83,79} {81,78} {81,76} {81,39} {79,78} {79,76} {79,72} {79,61} {79,39}
+x=84 |Bad|=29 single-hitters: | minimal pairs: 1 {86,77}
+x=85 |Bad|=24 single-hitters: | minimal pairs: 7 {91,88} {91,83} {91,82} {91,81} {91,74} {88,63} {83,79}
+x=89 |Bad|=36 single-hitters: | minimal pairs: 0
+x=90 |Bad|=66 single-hitters: | minimal pairs: 9 {87,82} {86,83} {86,76} {83,82} {82,78} {82,77} {82,76} {82,62} {82,41}
+x=92 |Bad|=6 single-hitters: 87 | minimal pairs: 5 {91,82} {83,82} {82,74} {82,62} {82,37}
+x=93 |Bad|=35 single-hitters: | minimal pairs: 0
+x=94 |Bad|=39 single-hitters: | minimal pairs: 1 {91,81}
+x=95 |Bad|=41 single-hitters: | minimal pairs: 0
+x=96 |Bad|=21 single-hitters: | minimal pairs: 0
+x=97 |Bad|=59 single-hitters: | minimal pairs: 0
+x=98 |Bad|=123 single-hitters: | minimal pairs: 0
+x=99 |Bad|=70 single-hitters: | minimal pairs: 0
+x=100 |Bad|=66 single-hitters: | minimal pairs: 0
+x=101 |Bad|=73 single-hitters: | minimal pairs: 0
+x=102 |Bad|=131 single-hitters: | minimal pairs: 0
+x=103 |Bad|=78 single-hitters: | minimal pairs: 0
+x=104 |Bad|=176 single-hitters: | minimal pairs: 0
+x=105 |Bad|=66 single-hitters: | minimal pairs: 0
+x=106 |Bad|=386 single-hitters: | minimal pairs: 0
+x=107 |Bad|=100 single-hitters: | minimal pairs: 0
+x=108 |Bad|=1484 single-hitters: | minimal pairs: 0
+x=109 |Bad|=141 single-hitters: | minimal pairs: 0
+x=110 |Bad|=307 single-hitters: | minimal pairs: 0
+x=111 |Bad|=246 single-hitters: | minimal pairs: 0
+x=112 |Bad|=11782 single-hitters: | minimal pairs: 0
+x=113 |Bad|=266 single-hitters: | minimal pairs: 0
+x=114 |Bad|=824 single-hitters: | minimal pairs: 0
+x=115 |Bad|=481 single-hitters: | minimal pairs: 0
+x=116 |Bad|=2360 single-hitters: | minimal pairs: 0
+x=117 |Bad|=374 single-hitters: | minimal pairs: 0
+x=118 |Bad|=2069 single-hitters: | minimal pairs: 0
+x=119 |Bad|=644 single-hitters: | minimal pairs: 0
+x=120 |Bad|=8098 single-hitters: | minimal pairs: 0
+x=121 |Bad|=635 single-hitters: | minimal pairs: 0
+x=122 |Bad|=2790 single-hitters: | minimal pairs: 0
+x=123 |Bad|=818 single-hitters: | minimal pairs: 0
+x=124 |Bad|=9313 single-hitters: | minimal pairs: 0
+x=125 |Bad|=1372 single-hitters: | minimal pairs: 0
+x=126 |Bad|=4291 single-hitters: | minimal pairs: 0
+x=127 |Bad|=1507 single-hitters: | minimal pairs: 0
+x=128 |Bad|=128930 single-hitters: | (list capped)
+x=129 |Bad|=1579 single-hitters: | minimal pairs: 0
+x=130 |Bad|=10983 single-hitters: | minimal pairs: 0
+x=131 |Bad|=4050 single-hitters: | minimal pairs: 0
+x=132 |Bad|=30445 single-hitters: | minimal pairs: 0
+x=133 |Bad|=5822 single-hitters: | minimal pairs: 0
+x=134 |Bad|=27431 single-hitters: | minimal pairs: 0
+x=135 |Bad|=6233 single-hitters: | minimal pairs: 0
+x=136 |Bad|=205371 single-hitters: | (list capped)
+x=137 |Bad|=10234 single-hitters: | minimal pairs: 0
+x=138 |Bad|=45899 single-hitters: | minimal pairs: 0
+x=139 |Bad|=15941 single-hitters: | minimal pairs: 0
+x=140 |Bad|=161294 single-hitters: | (list capped)
+x=141 |Bad|=15865 single-hitters: | minimal pairs: 0
+x=142 |Bad|=107521 single-hitters: | (list capped)
+x=143 |Bad|=18604 single-hitters: | minimal pairs: 0
+free=0
+single r=87 allows 1 (+free 0) -> bound gain 0

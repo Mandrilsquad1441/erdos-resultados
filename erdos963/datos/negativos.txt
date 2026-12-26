@@ -1,0 +1,14 @@
+# Negative controls on P_163 plus one element (program A fcheck, witness_check.py, program B forced)
+n=164 max=170 k=8 forced e=156 : HAS a dissociated (k+1)-subset containing e (nodes 228554265)
+witness: 156 168 163 162 158 154 140 118 78
+n=164 max=170 k=8 forced e=164 : HAS a dissociated (k+1)-subset containing e (nodes 232349177)
+witness: 164 168 163 162 160 152 141 119 76
+n=164 max=170 k=8 forced e=161 : HAS a dissociated (k+1)-subset containing e (nodes 28806)
+witness: 161 170 168 162 154 144 140 119 77
+
+sets/neg156 [156, 168, 163, 162, 158, 154, 140, 118, 78] subset of set: True | size 9 | 2^9 subset sums distinct: True
+sets/neg164 [164, 168, 163, 162, 160, 152, 141, 119, 76] subset of set: True | size 9 | 2^9 subset sums distinct: True
+sets/neg161 [161, 170, 168, 162, 154, 144, 140, 119, 77] subset of set: True | size 9 | 2^9 subset sums distinct: True
+
+forced 156: n=163 max=170 m=9 counts: 1 163 13118 679503 23852325 493592572 3181924457 673806333 102
+RESULT: S HAS a dissociated 9-subset (containing the forced element, listed first): 156 1 78 118 140 154 158 162 168  (2^9 subset sums distinct: yes)

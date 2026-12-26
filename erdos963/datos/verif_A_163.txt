@@ -1,0 +1,16 @@
+n=163 max=170 forced e=162 counts of dissociated j-subsets containing e, j=2..9: 162 12960 667709 23345104 482814409 3119081418 613605576 0
+real 135.25
+user 121.83
+sys 2.15
+n=163 max=170 forced e=163 counts of dissociated j-subsets containing e, j=2..9: 162 12960 667643 23321210 479472939 2999127448 481149155 0
+real 111.50
+user 106.33
+sys 1.19
+n=163 max=170 forced e=168 counts of dissociated j-subsets containing e, j=2..9: 162 12963 668483 23436726 488495823 3233318453 717316835 0
+real 133.67
+user 121.14
+sys 2.48
+n=163 max=170 forced e=170 counts of dissociated j-subsets containing e, j=2..9: 162 12964 668746 23469696 490925948 3301198612 722031433 0
+real 123.26
+user 113.40
+sys 2.06

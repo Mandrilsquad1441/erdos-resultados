@@ -1,0 +1,121 @@
+R={83,78}
+k=7 n=81 R={} |allowed|=17 bestE=4 size=85 gain=4 E={84,85,89,90}
+done best gain 4
+R={83,80}
+k=7 n=81 R={} |allowed|=16 bestE=4 size=85 gain=4 E={85,86,87,88}
+done best gain 4
+R={83,82}
+k=7 n=81 R={} |allowed|=15 bestE=4 size=85 gain=4 E={89,90,92,93}
+done best gain 4
+R={83,81}
+k=7 n=81 R={} |allowed|=14 bestE=4 size=85 gain=4 E={86,88,89,91}
+done best gain 4
+R={82,80}
+k=7 n=81 R={} |allowed|=14 bestE=4 size=85 gain=4 E={85,86,87,88}
+done best gain 4
+R={81,78}
+k=7 n=81 R={} |allowed|=14 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={80,78}
+k=7 n=81 R={} |allowed|=14 bestE=4 size=85 gain=4 E={84,86,87,92}
+done best gain 4
+R={80,39}
+k=7 n=81 R={} |allowed|=14 bestE=4 size=85 gain=4 E={84,86,87,92}
+done best gain 4
+R={81,80}
+k=7 n=81 R={} |allowed|=13 bestE=4 size=85 gain=4 E={84,85,88,90}
+done best gain 4
+R={83,39}
+k=7 n=81 R={} |allowed|=13 bestE=3 size=84 gain=3 E={86,87,91}
+done best gain 3
+R={80,79}
+k=7 n=81 R={} |allowed|=13 bestE=4 size=85 gain=4 E={85,87,96,101}
+done best gain 4
+R={83,79}
+k=7 n=81 R={} |allowed|=13 bestE=4 size=85 gain=4 E={85,87,88,94}
+done best gain 4
+R={82,77}
+k=7 n=81 R={} |allowed|=13 bestE=4 size=85 gain=4 E={84,91,93,94}
+done best gain 4
+R={79,78}
+k=7 n=81 R={} |allowed|=13 bestE=4 size=85 gain=4 E={85,89,91,92}
+done best gain 4
+R={78,77}
+k=7 n=81 R={} |allowed|=13 bestE=4 size=85 gain=4 E={84,85,89,91}
+done best gain 4
+R={78,40}
+k=7 n=81 R={} |allowed|=13 bestE=3 size=84 gain=3 E={84,85,89}
+done best gain 3
+R={40,39}
+k=7 n=81 R={} |allowed|=13 bestE=3 size=84 gain=3 E={84,85,102}
+done best gain 3
+R={81,39}
+k=7 n=81 R={} |allowed|=12 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={82,78}
+k=7 n=81 R={} |allowed|=12 bestE=4 size=85 gain=4 E={84,85,93,96}
+done best gain 4
+R={83,71}
+k=7 n=81 R={} |allowed|=11 bestE=3 size=84 gain=3 E={85,92,93}
+done best gain 3
+R={83,68}
+k=7 n=81 R={} |allowed|=11 bestE=3 size=84 gain=3 E={90,91,96}
+done best gain 3
+R={80,77}
+k=7 n=81 R={} |allowed|=11 bestE=4 size=85 gain=4 E={84,87,88,91}
+done best gain 4
+R={80,76}
+k=7 n=81 R={} |allowed|=11 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={80,71}
+k=7 n=81 R={} |allowed|=11 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={80,70}
+k=7 n=81 R={} |allowed|=11 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={80,61}
+k=7 n=81 R={} |allowed|=11 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={83,77}
+k=7 n=81 R={} |allowed|=11 bestE=4 size=85 gain=4 E={84,88,91,92}
+done best gain 4
+R={83,74}
+k=7 n=81 R={} |allowed|=11 bestE=3 size=84 gain=3 E={86,88,91}
+done best gain 3
+R={79,71}
+k=7 n=81 R={} |allowed|=11 bestE=3 size=84 gain=3 E={85,86,91}
+done best gain 3
+R={79,40}
+k=7 n=81 R={} |allowed|=11 bestE=3 size=84 gain=3 E={84,85,94}
+done best gain 3
+R={79,39}
+k=7 n=81 R={} |allowed|=11 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={81,77}
+k=7 n=81 R={} |allowed|=11 bestE=4 size=85 gain=4 E={84,91,92,94}
+done best gain 4
+R={81,71}
+k=7 n=81 R={} |allowed|=11 bestE=3 size=84 gain=3 E={84,85,103}
+done best gain 3
+R={82,79}
+k=7 n=81 R={} |allowed|=11 bestE=3 size=84 gain=3 E={84,86,87}
+done best gain 3
+R={83,75}
+k=7 n=81 R={} |allowed|=10 bestE=3 size=84 gain=3 E={89,90,92}
+done best gain 3
+R={83,76}
+k=7 n=81 R={} |allowed|=10 bestE=3 size=84 gain=3 E={86,87,91}
+done best gain 3
+R={80,67}
+k=7 n=81 R={} |allowed|=10 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={80,66}
+k=7 n=81 R={} |allowed|=10 bestE=4 size=85 gain=4 E={86,87,88,91}
+done best gain 4
+R={80,63}
+k=7 n=81 R={} |allowed|=10 bestE=4 size=85 gain=4 E={85,86,87,91}
+done best gain 4
+R={83,59}
+k=7 n=81 R={} |allowed|=10 bestE=3 size=84 gain=3 E={86,87,91}
+done best gain 3
+DONE

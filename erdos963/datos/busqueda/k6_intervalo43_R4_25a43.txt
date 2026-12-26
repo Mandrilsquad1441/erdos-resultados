@@ -1,0 +1,13 @@
+k=6 N=43 R={} |allowed|=3 bestE=1 size=44 gain=1 E={47}
+k=6 N=43 R={26} |allowed|=4 bestE=2 size=44 gain=1 E={51,52}
+k=6 N=43 R={32} |allowed|=4 bestE=2 size=44 gain=1 E={46,47}
+k=6 N=43 R={33} |allowed|=3 bestE=2 size=44 gain=1 E={51,53}
+k=6 N=43 R={34} |allowed|=4 bestE=2 size=44 gain=1 E={47,48}
+k=6 N=43 R={37} |allowed|=5 bestE=2 size=44 gain=1 E={44,48}
+k=6 N=43 R={39} |allowed|=6 bestE=2 size=44 gain=1 E={45,46}
+k=6 N=43 R={40} |allowed|=8 bestE=3 size=45 gain=2 E={44,46,47}
+k=6 N=43 R={38,41} |allowed|=8 bestE=4 size=45 gain=2 E={45,46,48,51}
+k=6 N=43 R={39,43} |allowed|=11 bestE=4 size=45 gain=2 E={45,47,48,51}
+k=6 N=43 R={41,43} |allowed|=11 bestE=4 size=45 gain=2 E={47,48,51,53}
+k=6 N=43 R={41,42,43} |allowed|=13 bestE=5 size=45 gain=2 E={44,45,46,49,51}
+done best gain 2

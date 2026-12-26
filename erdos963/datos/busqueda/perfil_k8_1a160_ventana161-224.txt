@@ -1,0 +1,142 @@
+x=161 |Bad|=1 single-hitters: 160 159 157 154 148 137 117 77 | minimal pairs: 0
+x=162 |Bad|=2 single-hitters: 159 157 156 155 148 137 78 | minimal pairs: 1 {117,39}
+x=163 |Bad|=6 single-hitters: 156 149 | minimal pairs: 18 {160,155} {160,154} {160,152} {160,135} {160,115} {160,76} {158,155} {158,154} {158,152} {158,135} {158,115} {158,76}
+x=164 |Bad|=2 single-hitters: 156 76 | minimal pairs: 36 {159,157} {159,155} {159,153} {159,150} {159,136} {159,116} {157,154} {157,152} {157,148} {157,137} {157,115} {155,154}
+x=165 |Bad|=4 single-hitters: 158 157 156 154 151 137 | minimal pairs: 0
+x=166 |Bad|=8 single-hitters: 159 152 | minimal pairs: 21 {160,158} {160,157} {160,155} {158,156} {158,154} {158,138} {158,117} {158,77} {157,156} {157,154} {157,138} {157,117}
+x=167 |Bad|=15 single-hitters: 160 159 158 156 153 | minimal pairs: 0
+x=168 free
+x=169 |Bad|=1 single-hitters: 158 154 152 150 147 142 115 76 | minimal pairs: 0
+x=170 free
+x=171 |Bad|=4 single-hitters: 154 152 | minimal pairs: 25 {160,157} {160,151} {160,150} {160,143} {160,115} {160,76} {157,156} {157,149} {157,144} {156,151} {156,150} {156,143}
+x=172 |Bad|=3 single-hitters: | minimal pairs: 57 {160,158} {160,155} {160,153} {160,152} {160,151} {160,144} {160,116} {158,157} {158,154} {158,150} {158,148} {158,146}
+x=173 |Bad|=8 single-hitters: 159 | minimal pairs: 13 {160,145} {158,145} {157,156} {156,155} {156,152} {156,151} {156,145} {156,117} {156,77} {147,145} {145,139} {145,119}
+x=174 |Bad|=90 single-hitters: 160 146 | minimal pairs: 5 {158,153} {157,118} {156,153} {153,152} {118,39}
+x=175 |Bad|=1 single-hitters: 160 156 152 151 146 129 78 39 | minimal pairs: 0
+x=176 |Bad|=2 single-hitters: 160 147 118 | minimal pairs: 25 {159,152} {159,144} {159,141} {159,135} {159,76} {158,152} {158,144} {158,141} {158,135} {158,76} {156,152} {156,144}
+x=177 |Bad|=1 single-hitters: 160 156 155 154 152 127 116 77 | minimal pairs: 0
+x=178 |Bad|=2 single-hitters: 160 159 158 156 153 128 78 | minimal pairs: 1 {117,39}
+x=179 free
+x=180 |Bad|=1 single-hitters: 157 152 147 140 137 134 128 76 | minimal pairs: 0
+x=181 free
+x=182 |Bad|=1 single-hitters: 157 155 154 153 149 132 116 77 | minimal pairs: 0
+x=183 |Bad|=4 single-hitters: 158 154 150 | minimal pairs: 15 {156,142} {156,139} {156,136} {156,130} {156,77} {142,133} {142,78} {139,133} {139,78} {136,133} {136,78} {133,130}
+x=184 |Bad|=7 single-hitters: | minimal pairs: 15 {159,152} {159,149} {159,76} {157,152} {156,152} {156,149} {156,76} {155,152} {152,151} {152,134} {152,78} {149,134}
+x=185 |Bad|=5 single-hitters: 154 | minimal pairs: 11 {160,158} {158,156} {158,152} {158,135} {158,119} {158,116} {158,78} {156,150} {156,131} {150,78} {131,78}
+x=186 |Bad|=7 single-hitters: 159 | minimal pairs: 10 {160,151} {160,143} {160,132} {158,151} {158,143} {158,132} {156,154} {156,151} {156,143} {156,132}
+x=187 |Bad|=10 single-hitters: 156 | minimal pairs: 13 {160,158} {160,154} {160,150} {160,147} {160,144} {160,132} {160,77} {158,155} {158,154} {158,152} {158,144} {158,133}
+x=188 |Bad|=2 single-hitters: 153 152 151 149 132 76 | minimal pairs: 4 {160,118} {160,104} {146,118} {146,104}
+x=189 |Bad|=6 single-hitters: 156 | minimal pairs: 20 {160,157} {160,155} {160,153} {160,125} {160,78} {158,157} {158,155} {158,153} {158,125} {158,78} {157,146} {157,134}
+x=190 |Bad|=7 single-hitters: | minimal pairs: 13 {160,157} {157,141} {157,138} {157,135} {157,130} {157,122} {157,109} {157,80} {156,138} {155,138} {145,138} {138,134}
+x=191 |Bad|=5 single-hitters: 158 | minimal pairs: 24 {160,157} {160,156} {160,154} {160,151} {160,145} {160,134} {160,77} {159,157} {159,156} {157,153} {157,150} {157,147}
+x=192 |Bad|=4 single-hitters: 155 152 | minimal pairs: 26 {159,153} {159,151} {159,96} {159,76} {158,153} {158,151} {158,124} {158,110} {158,96} {158,76} {157,153} {157,151}
+x=193 |Bad|=8 single-hitters: 156 | minimal pairs: 29 {160,157} {160,155} {160,153} {160,135} {160,121} {160,107} {160,78} {158,157} {158,155} {158,153} {158,135} {158,121}
+x=194 free
+x=195 |Bad|=6 single-hitters: | minimal pairs: 17 {160,159} {160,158} {160,157} {160,119} {160,79} {159,154} {159,77} {158,154} {158,77} {157,154} {157,148} {157,136}
+x=196 |Bad|=2 single-hitters: 160 159 158 156 153 98 78 | minimal pairs: 1 {147,49}
+x=197 |Bad|=1 single-hitters: 159 157 156 155 127 113 99 78 | minimal pairs: 0
+x=198 |Bad|=1 single-hitters: 157 152 147 137 128 116 104 76 | minimal pairs: 0
+x=199 free
+x=200 |Bad|=9 single-hitters: | minimal pairs: 2 {158,155} {157,100}
+x=201 |Bad|=12 single-hitters: | minimal pairs: 1 {156,154}
+x=202 |Bad|=2 single-hitters: 138 101 | minimal pairs: 36 {159,158} {159,153} {159,148} {159,127} {159,118} {159,114} {158,134} {158,132} {158,131} {158,130} {158,116} {153,134}
+x=203 |Bad|=4 single-hitters: | minimal pairs: 19 {159,158} {159,113} {158,155} {158,154} {158,153} {158,151} {158,115} {158,99} {158,77} {156,151} {155,113} {154,151}
+x=204 |Bad|=11 single-hitters: | minimal pairs: 0
+x=205 |Bad|=17 single-hitters: | minimal pairs: 0
+x=206 |Bad|=13 single-hitters: | minimal pairs: 0
+x=207 |Bad|=19 single-hitters: | minimal pairs: 0
+x=208 |Bad|=31 single-hitters: | minimal pairs: 0
+x=209 |Bad|=26 single-hitters: | minimal pairs: 0
+x=210 |Bad|=266 single-hitters: | minimal pairs: 0
+x=211 |Bad|=22 single-hitters: | minimal pairs: 0
+x=212 |Bad|=115 single-hitters: | minimal pairs: 0
+x=213 |Bad|=28 single-hitters: | minimal pairs: 0
+x=214 |Bad|=205 single-hitters: | minimal pairs: 0
+x=215 |Bad|=34 single-hitters: | minimal pairs: 0
+x=216 |Bad|=1313 single-hitters: | minimal pairs: 0
+x=217 |Bad|=36 single-hitters: | minimal pairs: 0
+x=218 |Bad|=80 single-hitters: | minimal pairs: 0
+x=219 |Bad|=63 single-hitters: | minimal pairs: 0
+x=220 |Bad|=503 single-hitters: | minimal pairs: 0
+x=221 |Bad|=83 single-hitters: | minimal pairs: 0
+x=222 |Bad|=413 single-hitters: | minimal pairs: 0
+x=223 |Bad|=126 single-hitters: | minimal pairs: 0
+x=224 |Bad|=84778 single-hitters: | (list capped)
+free=6
+single r=160 allows 8 (+free 6) -> bound gain 13
+single r=159 allows 9 (+free 6) -> bound gain 14
+single r=158 allows 7 (+free 6) -> bound gain 12
+single r=157 allows 7 (+free 6) -> bound gain 12
+single r=156 allows 13 (+free 6) -> bound gain 18
+single r=155 allows 5 (+free 6) -> bound gain 10
+single r=154 allows 8 (+free 6) -> bound gain 13
+single r=153 allows 5 (+free 6) -> bound gain 10
+single r=152 allows 9 (+free 6) -> bound gain 14
+single r=151 allows 3 (+free 6) -> bound gain 8
+single r=150 allows 2 (+free 6) -> bound gain 7
+single r=149 allows 3 (+free 6) -> bound gain 8
+single r=148 allows 2 (+free 6) -> bound gain 7
+single r=147 allows 4 (+free 6) -> bound gain 9
+single r=146 allows 2 (+free 6) -> bound gain 7
+single r=142 allows 1 (+free 6) -> bound gain 6
+single r=140 allows 1 (+free 6) -> bound gain 6
+single r=138 allows 1 (+free 6) -> bound gain 6
+single r=137 allows 5 (+free 6) -> bound gain 10
+single r=134 allows 1 (+free 6) -> bound gain 6
+single r=132 allows 2 (+free 6) -> bound gain 7
+single r=129 allows 1 (+free 6) -> bound gain 6
+single r=128 allows 3 (+free 6) -> bound gain 8
+single r=127 allows 2 (+free 6) -> bound gain 7
+single r=118 allows 1 (+free 6) -> bound gain 6
+single r=117 allows 1 (+free 6) -> bound gain 6
+single r=116 allows 3 (+free 6) -> bound gain 8
+single r=115 allows 1 (+free 6) -> bound gain 6
+single r=113 allows 1 (+free 6) -> bound gain 6
+single r=104 allows 1 (+free 6) -> bound gain 6
+single r=101 allows 1 (+free 6) -> bound gain 6
+single r=99 allows 1 (+free 6) -> bound gain 6
+single r=98 allows 1 (+free 6) -> bound gain 6
+single r=78 allows 5 (+free 6) -> bound gain 10
+single r=77 allows 3 (+free 6) -> bound gain 8
+single r=76 allows 5 (+free 6) -> bound gain 10
+single r=39 allows 1 (+free 6) -> bound gain 6
+pair R={156,152} allowed=29 bound gain 27
+pair R={156,154} allowed=27 bound gain 25
+pair R={160,157} allowed=27 bound gain 25
+pair R={157,156} allowed=26 bound gain 24
+pair R={156,76} allowed=26 bound gain 24
+pair R={159,152} allowed=25 bound gain 23
+pair R={158,152} allowed=25 bound gain 23
+pair R={158,156} allowed=24 bound gain 22
+pair R={157,152} allowed=24 bound gain 22
+pair R={158,155} allowed=24 bound gain 22
+pair R={158,154} allowed=24 bound gain 22
+pair R={156,151} allowed=24 bound gain 22
+pair R={156,150} allowed=24 bound gain 22
+pair R={156,147} allowed=24 bound gain 22
+pair R={159,156} allowed=24 bound gain 22
+pair R={160,156} allowed=23 bound gain 21
+pair R={156,155} allowed=23 bound gain 21
+pair R={159,76} allowed=23 bound gain 21
+pair R={156,153} allowed=23 bound gain 21
+pair R={160,155} allowed=23 bound gain 21
+pair R={160,154} allowed=23 bound gain 21
+pair R={160,152} allowed=23 bound gain 21
+pair R={160,158} allowed=23 bound gain 21
+pair R={156,77} allowed=23 bound gain 21
+pair R={159,154} allowed=23 bound gain 21
+pair R={157,154} allowed=22 bound gain 20
+pair R={156,137} allowed=22 bound gain 20
+pair R={156,132} allowed=22 bound gain 20
+pair R={158,157} allowed=22 bound gain 20
+pair R={156,149} allowed=22 bound gain 20
+pair R={153,152} allowed=22 bound gain 20
+pair R={156,138} allowed=21 bound gain 19
+pair R={159,157} allowed=21 bound gain 19
+pair R={156,135} allowed=21 bound gain 19
+pair R={160,76} allowed=21 bound gain 19
+pair R={156,128} allowed=21 bound gain 19
+pair R={156,117} allowed=21 bound gain 19
+pair R={156,116} allowed=21 bound gain 19
+pair R={156,115} allowed=21 bound gain 19
+pair R={159,158} allowed=21 bound gain 19

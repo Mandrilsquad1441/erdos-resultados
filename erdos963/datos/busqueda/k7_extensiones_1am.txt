@@ -1,0 +1,7 @@
+extend k=7 n=83: bestE=1 size=84 E={91} edfs_nodes=2	real 3.23
+extend k=7 n=82: bestE=2 size=84 E={83,91} edfs_nodes=11	real 5.46
+extend k=7 n=81: bestE=4 size=85 E={89,90,92,93} edfs_nodes=59	real 18.89
+extend k=7 n=80: bestE=5 size=85 E={81,89,90,92,93} edfs_nodes=205	real 58.72
+extend k=7 n=79: bestE=7 size=86 E={81,82,83,86,87,88,91} edfs_nodes=601	real 152.63
+extend k=7 n=78: bestE=8 size=86 E={79,81,82,83,86,87,88,91} edfs_nodes=1556	real 377.97
+extend k=7 n=77: bestE=9 size=86 E={78,79,81,82,83,86,87,88,91} edfs_nodes=4901	real 1082.28

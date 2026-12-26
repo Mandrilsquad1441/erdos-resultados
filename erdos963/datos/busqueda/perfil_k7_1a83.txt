@@ -1,0 +1,125 @@
+x=84 |Bad|=3 single-hitters: 77 | minimal pairs: 30 {83,81} {83,79} {83,78} {83,70} {83,59} {83,39} {82,81} {82,79} {82,78} {82,70} {82,59} {82,39}
+x=85 |Bad|=3 single-hitters: 82 80 79 78 71 | minimal pairs: 3 {60,40} {60,20} {40,39}
+x=86 |Bad|=6 single-hitters: 83 81 80 79 72 | minimal pairs: 0
+x=87 |Bad|=1 single-hitters: 80 79 78 76 73 59 39 | minimal pairs: 0
+x=88 |Bad|=4 single-hitters: 80 | minimal pairs: 25 {83,81} {83,79} {83,77} {83,74} {81,78} {81,76} {81,72} {81,61} {81,39} {79,78} {79,76} {79,72}
+x=89 |Bad|=10 single-hitters: | minimal pairs: 20 {83,82} {83,81} {83,80} {83,78} {83,75} {82,78} {82,77} {81,77} {80,79} {80,77} {80,75} {80,61}
+x=90 |Bad|=10 single-hitters: 83 82 81 79 76 | minimal pairs: 0
+x=91 free
+x=92 |Bad|=2 single-hitters: 83 81 80 79 66 40 | minimal pairs: 1 {60,20}
+x=93 |Bad|=2 single-hitters: 78 39 | minimal pairs: 25 {83,82} {83,76} {83,74} {83,71} {83,66} {82,77} {82,73} {82,69} {82,61} {77,76} {77,74} {77,71}
+x=94 |Bad|=2 single-hitters: 81 80 79 77 68 40 | minimal pairs: 1 {60,20}
+x=95 |Bad|=7 single-hitters: | minimal pairs: 13 {83,78} {80,78} {80,67} {80,39} {78,77} {78,73} {78,71} {78,69} {78,40} {69,67} {69,39} {67,40}
+x=96 |Bad|=46 single-hitters: | minimal pairs: 11 {83,82} {83,68} {82,80} {82,78} {82,77} {82,69} {82,40} {82,20} {80,79} {79,78} {79,40}
+x=97 |Bad|=15 single-hitters: | minimal pairs: 14 {83,82} {83,78} {83,74} {83,73} {83,68} {83,51} {83,39} {82,69} {78,69} {74,69} {73,69} {69,68}
+x=98 |Bad|=5 single-hitters: | minimal pairs: 29 {83,82} {83,81} {83,80} {83,78} {83,75} {83,69} {83,40} {82,80} {82,77} {82,76} {82,69} {82,40}
+x=99 |Bad|=6 single-hitters: 83 82 81 76 70 | minimal pairs: 2 {79,41} {41,40}
+x=100 |Bad|=8 single-hitters: | minimal pairs: 25 {83,82} {83,81} {83,80} {83,78} {83,50} {83,39} {82,79} {82,78} {82,77} {82,50} {82,39} {81,79}
+x=101 free
+x=102 |Bad|=3 single-hitters: 83 80 77 71 64 40 | minimal pairs: 0
+x=103 |Bad|=1 single-hitters: 83 78 73 71 63 55 39 | minimal pairs: 0
+x=104 |Bad|=6 single-hitters: | minimal pairs: 11 {83,71} {83,52} {82,71} {80,71} {80,52} {77,71} {77,52} {71,51} {71,40} {71,20} {52,40}
+x=105 |Bad|=14 single-hitters: | minimal pairs: 8 {83,80} {82,80} {82,76} {82,72} {82,55} {81,80} {80,61} {80,41}
+x=106 |Bad|=14 single-hitters: | minimal pairs: 0
+x=107 |Bad|=12 single-hitters: | minimal pairs: 0
+x=108 |Bad|=88 single-hitters: | minimal pairs: 0
+x=109 |Bad|=16 single-hitters: | minimal pairs: 1 {81,78}
+x=110 |Bad|=32 single-hitters: | minimal pairs: 0
+x=111 |Bad|=15 single-hitters: | minimal pairs: 1 {76,75}
+x=112 |Bad|=1598 single-hitters: | minimal pairs: 0
+x=113 |Bad|=16 single-hitters: | minimal pairs: 0
+x=114 |Bad|=96 single-hitters: | minimal pairs: 0
+x=115 |Bad|=53 single-hitters: | minimal pairs: 0
+x=116 |Bad|=819 single-hitters: | minimal pairs: 0
+x=117 |Bad|=52 single-hitters: | minimal pairs: 0
+x=118 |Bad|=355 single-hitters: | minimal pairs: 0
+x=119 |Bad|=191 single-hitters: | minimal pairs: 0
+x=120 |Bad|=1870 single-hitters: | minimal pairs: 0
+x=121 |Bad|=248 single-hitters: | minimal pairs: 0
+x=122 |Bad|=1240 single-hitters: | minimal pairs: 0
+x=123 |Bad|=217 single-hitters: | minimal pairs: 0
+x=124 |Bad|=5405 single-hitters: | minimal pairs: 0
+x=125 |Bad|=562 single-hitters: | minimal pairs: 0
+x=126 |Bad|=2609 single-hitters: | minimal pairs: 0
+x=127 |Bad|=856 single-hitters: | minimal pairs: 0
+x=128 |Bad|=137231 single-hitters: | (list capped)
+x=129 |Bad|=929 single-hitters: | minimal pairs: 0
+x=130 |Bad|=5910 single-hitters: | minimal pairs: 0
+x=131 |Bad|=1693 single-hitters: | minimal pairs: 0
+x=132 |Bad|=29664 single-hitters: | minimal pairs: 0
+x=133 |Bad|=2141 single-hitters: | minimal pairs: 0
+x=134 |Bad|=18808 single-hitters: | minimal pairs: 0
+x=135 |Bad|=2288 single-hitters: | minimal pairs: 0
+x=136 |Bad|=176122 single-hitters: | (list capped)
+x=137 |Bad|=5562 single-hitters: | minimal pairs: 0
+x=138 |Bad|=27951 single-hitters: | minimal pairs: 0
+x=139 |Bad|=8244 single-hitters: | minimal pairs: 0
+x=140 |Bad|=106896 single-hitters: | (list capped)
+x=141 |Bad|=8970 single-hitters: | minimal pairs: 0
+x=142 |Bad|=77186 single-hitters: | minimal pairs: 0
+x=143 |Bad|=14447 single-hitters: | minimal pairs: 0
+x=144 |Bad|=459163 single-hitters: | (list capped)
+x=145 |Bad|=19902 single-hitters: | minimal pairs: 0
+x=146 |Bad|=137519 single-hitters: | (list capped)
+x=147 |Bad|=23107 single-hitters: | minimal pairs: 0
+free=2
+single r=83 allows 6 (+free 2) -> bound gain 7
+single r=82 allows 3 (+free 2) -> bound gain 4
+single r=81 allows 5 (+free 2) -> bound gain 6
+single r=80 allows 7 (+free 2) -> bound gain 8
+single r=79 allows 6 (+free 2) -> bound gain 7
+single r=78 allows 4 (+free 2) -> bound gain 5
+single r=77 allows 3 (+free 2) -> bound gain 4
+single r=76 allows 3 (+free 2) -> bound gain 4
+single r=73 allows 2 (+free 2) -> bound gain 3
+single r=72 allows 1 (+free 2) -> bound gain 2
+single r=71 allows 3 (+free 2) -> bound gain 4
+single r=70 allows 1 (+free 2) -> bound gain 2
+single r=68 allows 1 (+free 2) -> bound gain 2
+single r=66 allows 1 (+free 2) -> bound gain 2
+single r=64 allows 1 (+free 2) -> bound gain 2
+single r=63 allows 1 (+free 2) -> bound gain 2
+single r=59 allows 1 (+free 2) -> bound gain 2
+single r=55 allows 1 (+free 2) -> bound gain 2
+single r=40 allows 3 (+free 2) -> bound gain 4
+single r=39 allows 3 (+free 2) -> bound gain 4
+pair R={83,78} allowed=17 bound gain 15
+pair R={83,80} allowed=16 bound gain 14
+pair R={83,82} allowed=15 bound gain 13
+pair R={83,81} allowed=14 bound gain 12
+pair R={82,80} allowed=14 bound gain 12
+pair R={81,78} allowed=14 bound gain 12
+pair R={80,78} allowed=14 bound gain 12
+pair R={80,39} allowed=14 bound gain 12
+pair R={81,80} allowed=13 bound gain 11
+pair R={83,39} allowed=13 bound gain 11
+pair R={80,79} allowed=13 bound gain 11
+pair R={83,79} allowed=13 bound gain 11
+pair R={82,77} allowed=13 bound gain 11
+pair R={79,78} allowed=13 bound gain 11
+pair R={78,77} allowed=13 bound gain 11
+pair R={78,40} allowed=13 bound gain 11
+pair R={40,39} allowed=13 bound gain 11
+pair R={81,39} allowed=12 bound gain 10
+pair R={82,78} allowed=12 bound gain 10
+pair R={83,71} allowed=11 bound gain 9
+pair R={83,68} allowed=11 bound gain 9
+pair R={80,77} allowed=11 bound gain 9
+pair R={80,76} allowed=11 bound gain 9
+pair R={80,71} allowed=11 bound gain 9
+pair R={80,70} allowed=11 bound gain 9
+pair R={80,61} allowed=11 bound gain 9
+pair R={83,77} allowed=11 bound gain 9
+pair R={83,74} allowed=11 bound gain 9
+pair R={79,71} allowed=11 bound gain 9
+pair R={79,40} allowed=11 bound gain 9
+pair R={79,39} allowed=11 bound gain 9
+pair R={81,77} allowed=11 bound gain 9
+pair R={81,71} allowed=11 bound gain 9
+pair R={82,79} allowed=11 bound gain 9
+pair R={83,75} allowed=10 bound gain 8
+pair R={83,76} allowed=10 bound gain 8
+pair R={80,67} allowed=10 bound gain 8
+pair R={80,66} allowed=10 bound gain 8
+pair R={80,63} allowed=10 bound gain 8
+pair R={83,59} allowed=10 bound gain 8

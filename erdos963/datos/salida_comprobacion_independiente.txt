@@ -1,0 +1,8 @@
+d963.c (Claude Opus 5.5, comprobación independiente, 26-12-2026): ./d963 e < P_163 (recuentos de subconjuntos disociados que contienen e, j=1..9)
+n=163 max=170 e=162 counts j=1..9: 1 162 12960 667709 23345104 482814409 3119081418 613605576 0
+n=163 max=170 e=163 counts j=1..9: 1 162 12960 667643 23321210 479472939 2999127448 481149155 0
+n=163 max=170 e=168 counts j=1..9: 1 162 12963 668483 23436726 488495823 3233318453 717316835 0
+n=163 max=170 e=170 counts j=1..9: 1 162 12964 668746 23469696 490925948 3301198612 722031433 0
+Controles: {1..43} e=43: n=43 max=43 e=43 counts j=1..9: 1 42 840 9709 53032 38586 0 0 0
+{1..44} e=44: n=44 max=44 e=44 counts j=1..9: 1 43 882 10530 61560 62554 1 0 0
+Suma sobre e de los 4-subconjuntos de {1..43} / 4 = 99133 (fuerza bruta: 99133); 5-subconjuntos de {1..30}: 34674 (fuerza bruta: 34674)

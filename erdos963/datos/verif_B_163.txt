@@ -1,0 +1,20 @@
+forced 162: n=162 max=170 m=9 counts: 1 162 12960 667709 23345104 482814409 3119081418 613605576 0
+RESULT: no dissociated 9-subset (dim <= 8)
+real 293.98
+user 218.78
+sys 3.67
+forced 163: n=162 max=170 m=9 counts: 1 162 12960 667643 23321210 479472939 2999127448 481149155 0
+RESULT: no dissociated 9-subset (dim <= 8)
+real 252.56
+user 218.49
+sys 2.37
+forced 168: n=162 max=170 m=9 counts: 1 162 12963 668483 23436726 488495823 3233318453 717316835 0
+RESULT: no dissociated 9-subset contains 168
+real 401.02
+user 219.55
+sys 4.82
+forced 170: n=162 max=168 m=9 counts: 1 162 12964 668746 23469696 490925948 3301198612 722031433 0
+RESULT: no dissociated 9-subset contains 170
+real 246.72
+user 210.48
+sys 3.52
