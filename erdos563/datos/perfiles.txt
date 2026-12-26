@@ -1,0 +1,16 @@
+# W15a  (n=15; da q(15,12) >= 31)
+  n=15 edges=51 profile: q3=0 q4=0 q5=0 q6=0 q7=0 q8=5 q9=10 q10=17 q11=24 q12=31 q13=37 q14=44 q15=51
+# W15b  (n=15; da q(15,11) >= 25 y q(15,10) >= 19)
+  n=15 edges=51 profile: q3=0 q4=0 q5=0 q6=0 q7=2 q8=7 q9=12 q10=19 q11=25 q12=30 q13=37 q14=44 q15=51
+# W18a  (n=18; da q(18,16) >= 59 y q(18,15) >= 50)
+  n=18 edges=76 profile: q3=0 q4=0 q5=0 q6=0 q7=0 q8=0 q9=2 q10=5 q11=14 q12=23 q13=32 q14=41 q15=50 q16=59 q17=67 q18=76
+# W18c  (n=18; da q(18,13) >= 36)
+  n=18 edges=72 profile: q3=0 q4=0 q5=0 q6=0 q7=0 q8=0 q9=0 q10=9 q11=18 q12=27 q13=36 q14=42 q15=49 q16=56 q17=64 q18=72
+# W18d  (n=18; da q(18,14) >= 43)
+  n=18 edges=76 profile: q3=0 q4=0 q5=0 q6=1 q7=3 q8=6 q9=11 q10=15 q11=21 q12=28 q13=35 q14=43 q15=50 q16=58 q17=67 q18=76
+# P17  (grafo de Paley de 17 vertices: i~j si i-j es un cuadrado no nulo mod 17)
+  n=17 edges=68 profile: q3=0 q4=1 q5=2 q6=4 q7=7 q8=10 q9=14 q10=19 q11=24 q12=30 q13=37 q14=44 q15=52 q16=60 q17=68
+# P17-v  (P17 sin el vertice 0; n=16)
+  n=16 edges=60 profile: q3=0 q4=1 q5=2 q6=4 q7=7 q8=10 q9=14 q10=19 q11=24 q12=30 q13=37 q14=44 q15=52 q16=60
+# 2K7  (publico, bk5szu: dos K7 disjuntos; n=14)
+  n=14 edges=42 profile: q3=0 q4=0 q5=0 q6=0 q7=0 q8=7 q9=14 q10=20 q11=25 q12=30 q13=36 q14=42

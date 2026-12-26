@@ -1,0 +1,2 @@
+B: n=18 m=15 t=51 E=76 degseqs=6 searched=2 nodes=9771 UNSAT
+B: CELL n=18 m=15 t=51 : UNSAT (E range 76..76) total nodes=9771

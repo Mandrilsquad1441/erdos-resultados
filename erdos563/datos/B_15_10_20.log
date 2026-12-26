@@ -1,0 +1,5 @@
+B: n=15 m=10 t=20 E=49 degseqs=15 searched=15 nodes=0 UNSAT
+B: n=15 m=10 t=20 E=50 degseqs=352 searched=18 nodes=452019 UNSAT
+B: n=15 m=10 t=20 E=51 degseqs=1942 searched=55 nodes=7659951 UNSAT
+B: n=15 m=10 t=20 E=52 degseqs=4251 searched=61 nodes=418894 UNSAT
+B: CELL n=15 m=10 t=20 : UNSAT (E range 49..52) total nodes=8530864

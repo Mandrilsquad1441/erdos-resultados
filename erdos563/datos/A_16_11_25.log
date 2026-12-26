@@ -1,0 +1,6 @@
+n=16 E=56 constraints: (m=11,t=25,f in[26,31]) (m=12,t=30,f in[20,26]) (m=13,t=36,f in[14,20]) (m=14,t=42,f in[7,14]) (m=15,t=49,f in[0,7]) degseqs=1 passfilter=1 nodes=32 witnesses=0 result=UNSAT
+n=16 E=57 constraints: (m=11,t=25,f in[27,32]) (m=12,t=30,f in[21,27]) (m=13,t=36,f in[15,21]) (m=14,t=42,f in[8,15]) (m=15,t=49,f in[1,8]) degseqs=105 passfilter=42 nodes=185 witnesses=0 result=UNSAT
+n=16 E=58 constraints: (m=11,t=25,f in[28,33]) (m=12,t=30,f in[22,28]) (m=13,t=36,f in[16,22]) (m=14,t=42,f in[9,16]) (m=15,t=49,f in[2,9]) degseqs=129 passfilter=51 nodes=2833 witnesses=0 result=UNSAT
+n=16 E=59 constraints: (m=11,t=25,f in[29,34]) (m=12,t=30,f in[23,29]) (m=13,t=36,f in[17,23]) (m=14,t=42,f in[10,17]) (m=15,t=49,f in[3,10]) degseqs=161 passfilter=61 nodes=560904 witnesses=0 result=UNSAT
+n=16 E=60 constraints: (m=11,t=25,f in[30,35]) (m=12,t=30,f in[24,30]) (m=13,t=36,f in[18,24]) (m=14,t=42,f in[11,18]) (m=15,t=49,f in[4,11]) degseqs=372 passfilter=86 nodes=53292513 witnesses=0 result=UNSAT
+CELL n=16 m=11 t=25 : UNSAT (E range 56..60)

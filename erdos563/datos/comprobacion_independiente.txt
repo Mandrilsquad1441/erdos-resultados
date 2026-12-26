@@ -1,0 +1,395 @@
+Comprobación independiente de Erdős #563 (Claude Opus 5.5). Salidas de c563 (v1) y c563v2 (v2); 25-26 dic 2026.
+
+== Controles (35 celdas): respuesta de v1 y v2
+CELL n=10 m=6 t=5 : SAT (E range 17..22) | v2: SAT
+CELL n=10 m=6 t=6 : UNSAT (E range 20..22) | v2: UNSAT
+CELL n=11 m=7 t=8 : SAT (E range 24..27) | v2: SAT
+CELL n=11 m=7 t=9 : UNSAT (E range 25..27) | v2: UNSAT
+CELL n=12 m=9 t=16 : SAT (E range 30..33) | v2: SAT
+CELL n=12 m=9 t=17 : UNSAT (E range 33..33) | v2: UNSAT
+CELL n=13 m=10 t=21 : SAT (E range 38..39) | v2: SAT
+CELL n=13 m=10 t=22 : UNSAT (E range 39..39) | v2: UNSAT
+CELL n=13 m=11 t=27 : SAT (E range 39..39) | v2: SAT
+CELL n=13 m=11 t=28 : UNSAT (bounds cross at s=11) | v2: UNSAT (bounds cross at s=11)
+CELL n=14 m=10 t=20 : SAT (E range 42..45) | v2: SAT
+CELL n=14 m=10 t=21 : UNSAT (E range 45..45) | v2: UNSAT
+CELL n=14 m=11 t=25 : SAT (E range 42..45) | v2: SAT
+CELL n=14 m=11 t=26 : UNSAT (E range 45..45) | v2: UNSAT
+CELL n=14 m=12 t=32 : SAT (E range 45..45) | v2: SAT
+CELL n=14 m=12 t=33 : UNSAT (bounds cross at s=14) | v2: UNSAT (bounds cross at s=14)
+CELL n=14 m=13 t=38 : SAT (E range 45..45) | v2: SAT
+CELL n=14 m=13 t=39 : UNSAT (bounds cross at s=14) | v2: UNSAT (bounds cross at s=14)
+CELL n=14 m=9 t=15 : SAT (E range 41..45) | v2: SAT
+CELL n=14 m=9 t=16 : UNSAT (E range 42..45) | v2: UNSAT
+CELL n=15 m=11 t=25 : SAT (E range 49..52) | v2: SAT
+CELL n=15 m=11 t=26 : UNSAT (E range 52..52) | v2: UNSAT
+CELL n=15 m=12 t=31 : SAT (E range 51..52) | v2: SAT
+CELL n=15 m=12 t=32 : UNSAT (E range 52..52) | v2: UNSAT
+CELL n=15 m=13 t=38 : SAT (E range 52..52) | v2: SAT
+CELL n=15 m=13 t=39 : UNSAT (bounds cross at s=14) | v2: UNSAT (bounds cross at s=14)
+CELL n=15 m=14 t=45 : SAT (E range 52..52) | v2: SAT
+CELL n=15 m=14 t=46 : UNSAT (bounds cross at s=14) | v2: UNSAT (bounds cross at s=14)
+CELL n=16 m=14 t=44 : SAT (E range 59..60) | v2: SAT
+CELL n=16 m=14 t=45 : UNSAT (E range 60..60) | v2: UNSAT
+CELL n=16 m=15 t=52 : SAT (E range 60..60) | v2: SAT
+CELL n=16 m=15 t=53 : UNSAT (bounds cross at s=15) | v2: UNSAT (bounds cross at s=15)
+CELL n=18 m=15 t=50 : SAT (E range 75..76) | v2: SAT
+CELL n=18 m=16 t=59 : SAT (E range 76..76) | v2: SAT
+CELL n=18 m=16 t=60 : UNSAT (bounds cross at s=18) | v2: UNSAT (bounds cross at s=18)
+
+== v1 en (18,15,51)
+CELL n=18 m=15 t=51 part 0/1 : UNSAT (E range 76..76) total nodes=153731783369
+
+== Testigos de los controles, fuerza bruta (checkwit.py)
+v1: 18 witnesses checked, 0 failures
+v2: 18 witnesses checked, 0 failures
+
+== Testigos del envío (w563.py)
+W15a   n=15 m=12: min scarcer colour over all 12-sets = 31 (claimed 31) ok
+W15b   n=15 m=11: min scarcer colour over all 11-sets = 25 (claimed 25) ok
+W15b   n=15 m=10: min scarcer colour over all 10-sets = 19 (claimed 19) ok
+W18a   n=18 m=15: min scarcer colour over all 15-sets = 50 (claimed 50) ok
+W18a   n=18 m=16: min scarcer colour over all 16-sets = 59 (claimed 59) ok
+W18c   n=18 m=13: min scarcer colour over all 13-sets = 36 (claimed 36) ok
+W18d   n=18 m=14: min scarcer colour over all 14-sets = 43 (claimed 43) ok
+P17    n=17 m= 9: min scarcer colour over all 9-sets = 14 (claimed 14) ok
+P17    n=17 m=10: min scarcer colour over all 10-sets = 19 (claimed 19) ok
+P17    n=17 m=11: min scarcer colour over all 11-sets = 24 (claimed 24) ok
+P17    n=17 m=12: min scarcer colour over all 12-sets = 30 (claimed 30) ok
+P17    n=17 m=13: min scarcer colour over all 13-sets = 37 (claimed 37) ok
+P17-v  n=16 m= 9: min scarcer colour over all 9-sets = 14 (claimed 14) ok
+P17-v  n=16 m=10: min scarcer colour over all 10-sets = 19 (claimed 19) ok
+P17-v  n=16 m=11: min scarcer colour over all 11-sets = 24 (claimed 24) ok
+P17-v  n=16 m=12: min scarcer colour over all 12-sets = 30 (claimed 30) ok
+P17-v  n=16 m=13: min scarcer colour over all 13-sets = 37 (claimed 37) ok
+2K7    n=14 m=10: min scarcer colour over all 10-sets = 20 (claimed 20) ok
+2K7    n=14 m=11: min scarcer colour over all 11-sets = 25 (claimed 25) ok
+ALL WITNESSES OK
+
+== v2 en (15_10_20)
+E=49 degrees [0,7] sequences=15 searched=15 nodes=106 UNSAT
+E=50 degrees [1,8] sequences=352 searched=18 nodes=4826 UNSAT
+E=51 degrees [2,9] sequences=1942 searched=55 nodes=12406133 UNSAT
+E=52 degrees [3,10] sequences=4251 searched=61 nodes=835694300 UNSAT
+CELL n=15 m=10 t=20 part 0/1 : UNSAT (E range 49..52) total nodes=848105365
+-- v1 en (15_10_20)
+E=49 degrees [0,7] sequences=15 searched=5 nodes=40 UNSAT
+E=50 degrees [1,8] sequences=352 searched=6 nodes=131892 UNSAT
+E=51 degrees [2,9] sequences=1942 searched=18 nodes=187609279 UNSAT
+E=52 degrees [3,10] sequences=4251 searched=22 nodes=994486392 UNSAT
+CELL n=15 m=10 t=20 part 0/3 : UNSAT (E range 49..52) total nodes=1182227603
+E=49 degrees [0,7] sequences=15 searched=5 nodes=40 UNSAT
+E=50 degrees [1,8] sequences=352 searched=6 nodes=1778 UNSAT
+E=51 degrees [2,9] sequences=1942 searched=19 nodes=21696022 UNSAT
+E=52 degrees [3,10] sequences=4251 searched=20 nodes=11772738606 UNSAT
+CELL n=15 m=10 t=20 part 1/3 : UNSAT (E range 49..52) total nodes=11794436446
+E=49 degrees [0,7] sequences=15 searched=5 nodes=125 UNSAT
+E=50 degrees [1,8] sequences=352 searched=6 nodes=64371 UNSAT
+E=51 degrees [2,9] sequences=1942 searched=18 nodes=22618114 UNSAT
+E=52 degrees [3,10] sequences=4251 searched=19 nodes=8358362474 UNSAT
+CELL n=15 m=10 t=20 part 2/3 : UNSAT (E range 49..52) total nodes=8381045084
+
+== v2 en (16_12_31)
+E=59 degrees [5,8] sequences=14 searched=7 nodes=419011 UNSAT
+E=60 degrees [6,9] sequences=41 searched=4 nodes=423817870 UNSAT
+CELL n=16 m=12 t=31 part 0/1 : UNSAT (E range 59..60) total nodes=424236881
+-- v1 en (16_12_31)
+E=59 degrees [5,8] sequences=14 searched=7 nodes=206828995 UNSAT
+E=60 degrees [6,9] sequences=41 searched=4 nodes=23945938793 UNSAT
+CELL n=16 m=12 t=31 part 0/1 : UNSAT (E range 59..60) total nodes=24152767788
+
+== v2 en (16,11,25): E=56..59 y E=60, sucesiones 1-83 (un proceso; se paró en la 84)
+  seq 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 nodes=139
+E=56 degrees [0,7] sequences=1 searched=1 nodes=139 UNSAT
+  seq 8 8 8 8 8 8 8 8 8 8 7 6 6 6 6 3 nodes=1
+  seq 8 8 8 8 8 8 8 8 8 8 7 6 6 6 5 4 nodes=1
+  seq 8 8 8 8 8 8 8 8 8 8 7 6 6 5 5 5 nodes=1
+  seq 8 8 8 8 8 8 8 8 8 8 6 6 6 6 6 4 nodes=1
+  seq 8 8 8 8 8 8 8 8 8 8 6 6 6 6 5 5 nodes=1
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 6 6 6 3 nodes=9
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 6 6 5 4 nodes=9
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 6 5 5 5 nodes=9
+  seq 8 8 8 8 8 8 8 8 8 7 7 6 6 6 6 4 nodes=9
+  seq 8 8 8 8 8 8 8 8 8 7 7 6 6 6 5 5 nodes=9
+  seq 8 8 8 8 8 8 8 8 8 7 6 6 6 6 6 5 nodes=9
+  seq 8 8 8 8 8 8 8 8 8 6 6 6 6 6 6 6 nodes=102
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 7 1 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 6 2 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 5 3 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 4 4 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 6 6 3 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 6 5 4 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 5 5 5 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 6 6 6 4 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 6 6 5 5 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 7 6 6 6 6 5 nodes=11
+  seq 8 8 8 8 8 8 8 8 7 7 6 6 6 6 6 6 nodes=23
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 7 7 2 nodes=15
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 7 6 3 nodes=15
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 7 5 4 nodes=15
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 6 6 4 nodes=15
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 6 5 5 nodes=15
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 6 6 6 5 nodes=15
+  seq 8 8 8 8 8 8 8 7 7 7 7 6 6 6 6 6 nodes=25
+  seq 8 8 8 8 8 8 7 7 7 7 7 7 7 7 7 3 nodes=21
+  seq 8 8 8 8 8 8 7 7 7 7 7 7 7 7 6 4 nodes=21
+  seq 8 8 8 8 8 8 7 7 7 7 7 7 7 7 5 5 nodes=21
+  seq 8 8 8 8 8 8 7 7 7 7 7 7 7 6 6 5 nodes=21
+  seq 8 8 8 8 8 8 7 7 7 7 7 7 6 6 6 6 nodes=29
+  seq 8 8 8 8 8 7 7 7 7 7 7 7 7 7 7 4 nodes=29
+  seq 8 8 8 8 8 7 7 7 7 7 7 7 7 7 6 5 nodes=29
+  seq 8 8 8 8 8 7 7 7 7 7 7 7 7 6 6 6 nodes=35
+  seq 8 8 8 8 7 7 7 7 7 7 7 7 7 7 7 5 nodes=39
+  seq 8 8 8 8 7 7 7 7 7 7 7 7 7 7 6 6 nodes=43
+  seq 8 8 8 7 7 7 7 7 7 7 7 7 7 7 7 6 nodes=53
+  seq 8 8 7 7 7 7 7 7 7 7 7 7 7 7 7 7 nodes=104
+E=57 degrees [1,8] sequences=105 searched=42 nodes=854 UNSAT
+  seq 9 8 8 8 8 8 8 8 8 8 7 6 6 6 6 4 nodes=1
+  seq 9 8 8 8 8 8 8 8 8 8 7 6 6 6 5 5 nodes=1
+  seq 9 8 8 8 8 8 8 8 8 8 6 6 6 6 6 5 nodes=1
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 6 6 6 4 nodes=10
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 6 6 5 5 nodes=10
+  seq 9 8 8 8 8 8 8 8 8 7 7 6 6 6 6 5 nodes=10
+  seq 9 8 8 8 8 8 8 8 8 7 6 6 6 6 6 6 nodes=102
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 7 7 2 nodes=13
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 7 6 3 nodes=13
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 7 5 4 nodes=13
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 6 6 4 nodes=13
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 6 5 5 nodes=13
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 6 6 6 5 nodes=13
+  seq 9 8 8 8 8 8 8 8 7 7 7 6 6 6 6 6 nodes=49
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 7 7 7 3 nodes=18
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 7 7 6 4 nodes=18
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 7 7 5 5 nodes=18
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 7 6 6 5 nodes=18
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 6 6 6 6 nodes=52
+  seq 9 8 8 8 8 8 7 7 7 7 7 7 7 7 7 4 nodes=25
+  seq 9 8 8 8 8 8 7 7 7 7 7 7 7 7 6 5 nodes=25
+  seq 9 8 8 8 8 8 7 7 7 7 7 7 7 6 6 6 nodes=57
+  seq 9 8 8 8 8 7 7 7 7 7 7 7 7 7 7 5 nodes=34
+  seq 9 8 8 8 8 7 7 7 7 7 7 7 7 7 6 6 nodes=64
+  seq 9 8 8 8 7 7 7 7 7 7 7 7 7 7 7 6 nodes=73
+  seq 9 8 8 7 7 7 7 7 7 7 7 7 7 7 7 7 nodes=108
+  seq 8 8 8 8 8 8 8 8 8 8 8 6 6 6 6 4 nodes=9
+  seq 8 8 8 8 8 8 8 8 8 8 8 6 6 6 5 5 nodes=9
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 6 6 6 4 nodes=18
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 6 6 5 5 nodes=18
+  seq 8 8 8 8 8 8 8 8 8 8 7 6 6 6 6 5 nodes=18
+  seq 8 8 8 8 8 8 8 8 8 8 6 6 6 6 6 6 nodes=90
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 7 7 2 nodes=60
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 7 6 3 nodes=64
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 7 5 4 nodes=64
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 6 6 4 nodes=64
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 6 5 5 nodes=64
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 6 6 6 5 nodes=64
+  seq 8 8 8 8 8 8 8 8 8 7 7 6 6 6 6 6 nodes=514
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 7 3 nodes=203
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 6 4 nodes=334
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 5 5 nodes=232
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 6 6 5 nodes=353
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 6 6 6 6 nodes=2370
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 7 7 4 nodes=535
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 7 6 5 nodes=1157
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 6 6 6 nodes=7643
+  seq 8 8 8 8 8 8 7 7 7 7 7 7 7 7 7 5 nodes=1382
+  seq 8 8 8 8 8 8 7 7 7 7 7 7 7 7 6 6 nodes=15949
+  seq 8 8 8 8 8 7 7 7 7 7 7 7 7 7 7 6 nodes=17034
+  seq 8 8 8 8 7 7 7 7 7 7 7 7 7 7 7 7 nodes=5813
+E=58 degrees [2,9] sequences=1198 searched=51 nodes=54833 UNSAT
+  seq 10 8 8 8 8 8 8 8 8 8 7 6 6 6 6 5 nodes=1
+  seq 10 8 8 8 8 8 8 8 8 8 6 6 6 6 6 6 nodes=1
+  seq 10 8 8 8 8 8 8 8 8 7 7 7 6 6 6 5 nodes=11
+  seq 10 8 8 8 8 8 8 8 8 7 7 6 6 6 6 6 nodes=102
+  seq 10 8 8 8 8 8 8 8 7 7 7 7 7 7 7 3 nodes=15
+  seq 10 8 8 8 8 8 8 8 7 7 7 7 7 7 6 4 nodes=15
+  seq 10 8 8 8 8 8 8 8 7 7 7 7 7 7 5 5 nodes=15
+  seq 10 8 8 8 8 8 8 8 7 7 7 7 7 6 6 5 nodes=15
+  seq 10 8 8 8 8 8 8 8 7 7 7 7 6 6 6 6 nodes=100
+  seq 10 8 8 8 8 8 8 7 7 7 7 7 7 7 7 4 nodes=21
+  seq 10 8 8 8 8 8 8 7 7 7 7 7 7 7 6 5 nodes=21
+  seq 10 8 8 8 8 8 8 7 7 7 7 7 7 6 6 6 nodes=99
+  seq 10 8 8 8 8 8 7 7 7 7 7 7 7 7 7 5 nodes=29
+  seq 10 8 8 8 8 8 7 7 7 7 7 7 7 7 6 6 nodes=99
+  seq 10 8 8 8 8 7 7 7 7 7 7 7 7 7 7 6 nodes=100
+  seq 10 8 8 8 7 7 7 7 7 7 7 7 7 7 7 7 nodes=103
+  seq 9 9 8 8 8 8 8 8 8 8 7 6 6 6 6 5 nodes=10
+  seq 9 9 8 8 8 8 8 8 8 8 6 6 6 6 6 6 nodes=247
+  seq 9 9 8 8 8 8 8 8 8 7 7 7 6 6 6 5 nodes=12
+  seq 9 9 8 8 8 8 8 8 8 7 7 6 6 6 6 6 nodes=462
+  seq 9 9 8 8 8 8 8 8 7 7 7 7 7 7 7 3 nodes=16
+  seq 9 9 8 8 8 8 8 8 7 7 7 7 7 7 6 4 nodes=16
+  seq 9 9 8 8 8 8 8 8 7 7 7 7 7 7 5 5 nodes=16
+  seq 9 9 8 8 8 8 8 8 7 7 7 7 7 6 6 5 nodes=16
+  seq 9 9 8 8 8 8 8 8 7 7 7 7 6 6 6 6 nodes=564
+  seq 9 9 8 8 8 8 8 7 7 7 7 7 7 7 7 4 nodes=22
+  seq 9 9 8 8 8 8 8 7 7 7 7 7 7 7 6 5 nodes=22
+  seq 9 9 8 8 8 8 8 7 7 7 7 7 7 6 6 6 nodes=630
+  seq 9 9 8 8 8 8 7 7 7 7 7 7 7 7 7 5 nodes=30
+  seq 9 9 8 8 8 8 7 7 7 7 7 7 7 7 6 6 nodes=568
+  seq 9 9 8 8 8 7 7 7 7 7 7 7 7 7 7 6 nodes=462
+  seq 9 9 8 8 7 7 7 7 7 7 7 7 7 7 7 7 nodes=366
+  seq 9 8 8 8 8 8 8 8 8 8 8 6 6 6 6 5 nodes=10
+  seq 9 8 8 8 8 8 8 8 8 8 7 7 6 6 6 5 nodes=4056
+  seq 9 8 8 8 8 8 8 8 8 8 7 6 6 6 6 6 nodes=10305
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 7 7 7 3 nodes=1398
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 7 7 6 4 nodes=6070
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 7 7 5 5 nodes=4630
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 7 6 6 5 nodes=18419
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 6 6 6 6 nodes=50855
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 7 7 4 nodes=6976
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 7 6 5 nodes=31853
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 6 6 6 nodes=99837
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 7 7 7 5 nodes=21177
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 7 7 6 6 nodes=118250
+  seq 9 8 8 8 8 8 7 7 7 7 7 7 7 7 7 6 nodes=82706
+  seq 9 8 8 8 8 7 7 7 7 7 7 7 7 7 7 7 nodes=24446
+  seq 8 8 8 8 8 8 8 8 8 8 8 7 6 6 6 5 nodes=56760
+  seq 8 8 8 8 8 8 8 8 8 8 8 6 6 6 6 6 nodes=46707
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 7 7 7 3 nodes=11097
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 7 7 6 4 nodes=184199
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 7 7 5 5 nodes=152931
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 7 6 6 5 nodes=893500
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 6 6 6 6 nodes=1466104
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 7 7 4 nodes=862457
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 7 6 5 nodes=7445759
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 6 6 6 nodes=15312187
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 7 5 nodes=13572001
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 6 6 nodes=83051943
+  seq 8 8 8 8 8 8 8 7 7 7 7 7 7 7 7 6 nodes=95620674
+  seq 8 8 8 8 8 8 7 7 7 7 7 7 7 7 7 7 nodes=18174246
+E=59 degrees [3,10] sequences=4270 searched=61 nodes=237335759 UNSAT
+  seq 11 8 8 8 8 8 8 8 8 8 7 6 6 6 6 6 nodes=1
+  seq 11 8 8 8 8 8 8 8 8 7 7 7 6 6 6 6 nodes=77
+  seq 11 8 8 8 8 8 8 8 7 7 7 7 7 7 7 4 nodes=17
+  seq 11 8 8 8 8 8 8 8 7 7 7 7 7 7 6 5 nodes=17
+  seq 11 8 8 8 8 8 8 8 7 7 7 7 7 6 6 6 nodes=66
+  seq 11 8 8 8 8 8 8 7 7 7 7 7 7 7 7 5 nodes=24
+  seq 11 8 8 8 8 8 8 7 7 7 7 7 7 7 6 6 nodes=62
+  seq 11 8 8 8 8 8 7 7 7 7 7 7 7 7 7 6 nodes=69
+  seq 11 8 8 8 8 7 7 7 7 7 7 7 7 7 7 7 nodes=79
+  seq 10 9 8 8 8 8 8 8 8 8 7 6 6 6 6 6 nodes=251
+  seq 10 9 8 8 8 8 8 8 8 7 7 7 6 6 6 6 nodes=474
+  seq 10 9 8 8 8 8 8 8 7 7 7 7 7 7 7 4 nodes=19
+  seq 10 9 8 8 8 8 8 8 7 7 7 7 7 7 6 5 nodes=19
+  seq 10 9 8 8 8 8 8 8 7 7 7 7 7 6 6 6 nodes=580
+  seq 10 9 8 8 8 8 8 7 7 7 7 7 7 7 7 5 nodes=26
+  seq 10 9 8 8 8 8 8 7 7 7 7 7 7 7 6 6 nodes=650
+  seq 10 9 8 8 8 8 7 7 7 7 7 7 7 7 7 6 nodes=593
+  seq 10 9 8 8 8 7 7 7 7 7 7 7 7 7 7 7 nodes=478
+  seq 10 8 8 8 8 8 8 8 8 8 8 6 6 6 6 6 nodes=1298
+  seq 10 8 8 8 8 8 8 8 8 8 7 7 6 6 6 6 nodes=21916
+  seq 10 8 8 8 8 8 8 8 8 7 7 7 7 7 7 4 nodes=2671
+  seq 10 8 8 8 8 8 8 8 8 7 7 7 7 7 6 5 nodes=20996
+  seq 10 8 8 8 8 8 8 8 8 7 7 7 7 6 6 6 nodes=68320
+  seq 10 8 8 8 8 8 8 8 7 7 7 7 7 7 7 5 nodes=18389
+  seq 10 8 8 8 8 8 8 8 7 7 7 7 7 7 6 6 nodes=107979
+  seq 10 8 8 8 8 8 8 7 7 7 7 7 7 7 7 6 nodes=97759
+  seq 10 8 8 8 8 8 7 7 7 7 7 7 7 7 7 7 nodes=40040
+  seq 9 9 9 9 9 9 9 9 6 6 6 6 6 6 6 6 nodes=111
+  seq 9 9 9 9 9 9 9 8 7 6 6 6 6 6 6 6 nodes=2183
+  seq 9 9 9 9 9 9 9 7 7 7 6 6 6 6 6 6 nodes=2936
+  seq 9 9 9 9 9 9 8 8 8 6 6 6 6 6 6 6 nodes=1444
+  seq 9 9 9 9 9 9 8 8 7 7 6 6 6 6 6 6 nodes=9516
+  seq 9 9 9 9 9 9 8 7 7 7 7 6 6 6 6 6 nodes=11331
+  seq 9 9 9 9 9 9 7 7 7 7 7 7 6 6 6 6 nodes=4264
+  seq 9 9 9 9 9 8 8 8 8 7 6 6 6 6 6 6 nodes=7433
+  seq 9 9 9 9 9 8 8 8 7 7 7 6 6 6 6 6 nodes=22007
+  seq 9 9 9 9 9 8 8 7 7 7 7 7 6 6 6 6 nodes=22945
+  seq 9 9 9 9 9 8 7 7 7 7 7 7 7 7 7 4 nodes=1
+  seq 9 9 9 9 9 8 7 7 7 7 7 7 7 7 6 5 nodes=607
+  seq 9 9 9 9 9 8 7 7 7 7 7 7 7 6 6 6 nodes=11619
+  seq 9 9 9 9 9 7 7 7 7 7 7 7 7 7 7 5 nodes=891
+  seq 9 9 9 9 9 7 7 7 7 7 7 7 7 7 6 6 nodes=2686
+  seq 9 9 9 9 8 8 8 8 8 8 6 6 6 6 6 6 nodes=2281
+  seq 9 9 9 9 8 8 8 8 8 7 7 6 6 6 6 6 nodes=17715
+  seq 9 9 9 9 8 8 8 8 7 7 7 7 6 6 6 6 nodes=34433
+  seq 9 9 9 9 8 8 8 7 7 7 7 7 7 7 7 4 nodes=27
+  seq 9 9 9 9 8 8 8 7 7 7 7 7 7 7 6 5 nodes=9358
+  seq 9 9 9 9 8 8 8 7 7 7 7 7 7 6 6 6 nodes=32013
+  seq 9 9 9 9 8 8 7 7 7 7 7 7 7 7 7 5 nodes=5280
+  seq 9 9 9 9 8 8 7 7 7 7 7 7 7 7 6 6 nodes=16751
+  seq 9 9 9 9 8 7 7 7 7 7 7 7 7 7 7 6 nodes=5126
+  seq 9 9 9 9 7 7 7 7 7 7 7 7 7 7 7 7 nodes=723
+  seq 9 9 9 8 8 8 8 8 8 8 7 6 6 6 6 6 nodes=8844
+  seq 9 9 9 8 8 8 8 8 8 7 7 7 6 6 6 6 nodes=31433
+  seq 9 9 9 8 8 8 8 8 7 7 7 7 7 7 7 4 nodes=1428
+  seq 9 9 9 8 8 8 8 8 7 7 7 7 7 7 6 5 nodes=26493
+  seq 9 9 9 8 8 8 8 8 7 7 7 7 7 6 6 6 nodes=45522
+  seq 9 9 9 8 8 8 8 7 7 7 7 7 7 7 7 5 nodes=11401
+  seq 9 9 9 8 8 8 8 7 7 7 7 7 7 7 6 6 nodes=35447
+  seq 9 9 9 8 8 8 7 7 7 7 7 7 7 7 7 6 nodes=16952
+  seq 9 9 9 8 8 7 7 7 7 7 7 7 7 7 7 7 nodes=4492
+  seq 9 9 8 8 8 8 8 8 8 8 8 6 6 6 6 6 nodes=14648
+  seq 9 9 8 8 8 8 8 8 8 8 7 7 6 6 6 6 nodes=362719
+  seq 9 9 8 8 8 8 8 8 8 7 7 7 7 7 7 4 nodes=17837
+  seq 9 9 8 8 8 8 8 8 8 7 7 7 7 7 6 5 nodes=151974
+  seq 9 9 8 8 8 8 8 8 8 7 7 7 7 6 6 6 nodes=1171452
+  seq 9 9 8 8 8 8 8 8 7 7 7 7 7 7 7 5 nodes=144334
+  seq 9 9 8 8 8 8 8 8 7 7 7 7 7 7 6 6 nodes=1263746
+  seq 9 9 8 8 8 8 8 7 7 7 7 7 7 7 7 6 nodes=764335
+  seq 9 9 8 8 8 8 7 7 7 7 7 7 7 7 7 7 nodes=190495
+  seq 9 8 8 8 8 8 8 8 8 8 8 7 6 6 6 6 nodes=9204203
+  seq 9 8 8 8 8 8 8 8 8 8 7 7 7 7 7 4 nodes=226486
+  seq 9 8 8 8 8 8 8 8 8 8 7 7 7 7 6 5 nodes=19955748
+  seq 9 8 8 8 8 8 8 8 8 8 7 7 7 6 6 6 nodes=212806563
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 7 7 7 5 nodes=89827593
+  seq 9 8 8 8 8 8 8 8 8 7 7 7 7 7 6 6 nodes=866904902
+  seq 9 8 8 8 8 8 8 8 7 7 7 7 7 7 7 6 nodes=895945401
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 7 7 7 7 nodes=288566632
+  seq 8 8 8 8 8 8 8 8 8 8 8 8 6 6 6 6 nodes=8953352
+  seq 8 8 8 8 8 8 8 8 8 8 8 7 7 7 7 4 nodes=833216
+  seq 8 8 8 8 8 8 8 8 8 8 8 7 7 7 6 5 nodes=103894239
+  seq 8 8 8 8 8 8 8 8 8 8 8 7 7 6 6 6 nodes=603271540
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 7 7 7 5 nodes=443346535
+-- v2 (16,11,25), E=60, sucesiones 78-86, parte 0 de 4 (SEQSEL=60:78:4:0)
+  seq 9 8 8 8 8 8 8 7 7 7 7 7 7 7 7 7 nodes=288566632
+  seq 8 8 8 8 8 8 8 8 8 8 8 7 7 6 6 6 nodes=603271540
+  seq 8 8 8 8 8 8 8 8 7 7 7 7 7 7 7 7 nodes=4451149435
+-- v2 (16,11,25), E=60, sucesiones 78-86, parte 1 de 4 (SEQSEL=60:78:4:1)
+  seq 8 8 8 8 8 8 8 8 8 8 8 8 6 6 6 6 nodes=8953352
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 7 7 7 5 nodes=443346535
+-- v2 (16,11,25), E=60, sucesiones 78-86, parte 2 de 4 (SEQSEL=60:78:4:2)
+  seq 8 8 8 8 8 8 8 8 8 8 8 7 7 7 7 4 nodes=833216
+  seq 8 8 8 8 8 8 8 8 8 8 7 7 7 7 6 6 nodes=4554789788
+-- v2 (16,11,25), E=60, sucesiones 78-86, parte 3 de 4 (SEQSEL=60:78:4:3)
+  seq 8 8 8 8 8 8 8 8 8 8 8 7 7 7 6 5 nodes=103894239
+  seq 8 8 8 8 8 8 8 8 8 7 7 7 7 7 7 6 nodes=8874298029
+Total v2 (16,11,25): 237391585 (E=56..59) + 3548606513 (E=60, 1-83) + 4554789788 + 8874298029 + 4451149435 (E=60, 84-86) = 21666235350 nodos; las 86 sucesiones de E=60 que pasan el filtro inicial, sin solución.
+
+-- v1 en (16,11,25), 3 partes (la parte 1 se paró en E=60 sin terminar)
+E=56 degrees [0,7] sequences=1 searched=1 nodes=72850 UNSAT
+E=57 degrees [1,8] sequences=105 searched=14 nodes=894 UNSAT
+E=58 degrees [2,9] sequences=1198 searched=17 nodes=54269 UNSAT
+E=59 degrees [3,10] sequences=4270 searched=21 nodes=786004710 UNSAT
+E=60 degrees [4,11] sequences=6375 searched=28 nodes=61588941123 UNSAT
+CELL n=16 m=11 t=25 part 0/3 : UNSAT (E range 56..60) total nodes=62375073846
+E=56 degrees [0,7] sequences=1 searched=0 nodes=0 UNSAT
+E=57 degrees [1,8] sequences=105 searched=13 nodes=941 UNSAT
+E=58 degrees [2,9] sequences=1198 searched=17 nodes=143717 UNSAT
+E=59 degrees [3,10] sequences=4270 searched=20 nodes=757435565 UNSAT
+E=56 degrees [0,7] sequences=1 searched=0 nodes=0 UNSAT
+E=57 degrees [1,8] sequences=105 searched=15 nodes=1004 UNSAT
+E=58 degrees [2,9] sequences=1198 searched=17 nodes=197235 UNSAT
+E=59 degrees [3,10] sequences=4270 searched=20 nodes=1318382201 UNSAT
+E=60 degrees [4,11] sequences=6375 searched=29 nodes=82041076318 UNSAT
+CELL n=16 m=11 t=25 part 2/3 : UNSAT (E range 56..60) total nodes=83359656758
+
+== A y B recompilados (programas del autor, nueva ejecución)
+== A 15 10 20
+CELL n=15 m=10 t=20 : UNSAT (E range 49..52)
+secs 14
+== A 16 12 31
+CELL n=16 m=12 t=31 : UNSAT (E range 59..60)
+secs 1
+== A 16 11 25
+CELL n=16 m=11 t=25 : UNSAT (E range 56..60)
+secs 525
+== B 15 10 20
+B: CELL n=15 m=10 t=20 : UNSAT (E range 49..52) total nodes=8530864
+secs 77
+== B 16 12 31
+B: CELL n=16 m=12 t=31 : UNSAT (E range 59..60) total nodes=137680
+secs 0
+== B 16 11 25
+B: CELL n=16 m=11 t=25 : UNSAT (E range 56..60) total nodes=26134127
+secs 295

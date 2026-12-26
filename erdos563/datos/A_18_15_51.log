@@ -1,0 +1,2 @@
+n=18 E=76 constraints: (m=15,t=51,f in[22,25]) (m=16,t=59,f in[15,17]) (m=17,t=67,f in[7,9]) degseqs=6 passfilter=2 nodes=1711903 witnesses=0 result=UNSAT
+CELL n=18 m=15 t=51 : UNSAT (E range 76..76)

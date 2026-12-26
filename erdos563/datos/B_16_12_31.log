@@ -1,0 +1,3 @@
+B: n=16 m=12 t=31 E=59 degseqs=14 searched=7 nodes=33182 UNSAT
+B: n=16 m=12 t=31 E=60 degseqs=41 searched=4 nodes=104498 UNSAT
+B: CELL n=16 m=12 t=31 : UNSAT (E range 59..60) total nodes=137680
