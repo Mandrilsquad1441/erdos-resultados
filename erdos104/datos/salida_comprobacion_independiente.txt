@@ -1,0 +1,221 @@
+cnt104.c (Claude Opus 5.5, comprobación independiente, 26-12-2026). Control:
+169 R2=637/1 circles=1350 declared=1350 OK | 3:1200 4:150
+Certificados (218):
+33 R2=91/3 circles=116 declared=116 OK | 3:116
+34 R2=91/3 circles=124 declared=124 OK | 3:124
+35 R2=91/3 circles=130 declared=130 OK | 3:130
+36 R2=91/3 circles=138 declared=138 OK | 3:138
+37 R2=91/3 circles=144 declared=144 OK | 3:142 4:2
+38 R2=91/3 circles=150 declared=150 OK | 3:146 4:4
+39 R2=91/3 circles=157 declared=157 OK | 3:151 4:6
+40 R2=91/3 circles=164 declared=164 OK | 3:156 4:8
+41 R2=91/3 circles=170 declared=170 OK | 3:160 4:10
+42 R2=91/1 circles=178 declared=178 OK | 3:172 4:6
+43 R2=91/1 circles=186 declared=186 OK | 3:175 4:11
+44 R2=91/1 circles=194 declared=194 OK | 3:180 4:14
+45 R2=91/1 circles=202 declared=202 OK | 3:185 4:17
+46 R2=91/1 circles=210 declared=210 OK | 3:189 4:21
+47 R2=91/1 circles=219 declared=219 OK | 3:201 4:18
+48 R2=91/1 circles=227 declared=227 OK | 3:205 4:22
+49 R2=91/1 circles=236 declared=236 OK | 3:224 4:12
+50 R2=91/1 circles=245 declared=245 OK | 3:230 4:15
+51 R2=91/1 circles=254 declared=254 OK | 3:236 4:18
+52 R2=91/1 circles=262 declared=262 OK | 3:241 4:21
+53 R2=91/1 circles=270 declared=270 OK | 3:246 4:24
+54 R2=91/1 circles=279 declared=279 OK | 3:251 4:28
+55 R2=91/1 circles=287 declared=287 OK | 3:253 4:34
+56 R2=91/1 circles=295 declared=295 OK | 3:257 4:38
+57 R2=91/1 circles=303 declared=303 OK | 3:252 4:51
+58 R2=91/1 circles=312 declared=312 OK | 3:258 4:54
+59 R2=91/1 circles=320 declared=320 OK | 3:261 4:59
+60 R2=91/1 circles=328 declared=328 OK | 3:266 4:62
+61 R2=91/1 circles=336 declared=336 OK | 3:270 4:66
+62 R2=91/1 circles=343 declared=343 OK | 3:269 4:73 5:1
+63 R2=91/1 circles=351 declared=351 OK | 3:276 4:74 5:1
+64 R2=91/1 circles=358 declared=358 OK | 3:268 4:89 5:1
+65 R2=91/1 circles=365 declared=365 OK | 3:264 4:100 5:1
+66 R2=91/1 circles=373 declared=373 OK | 3:277 4:93 5:3
+67 R2=91/1 circles=380 declared=380 OK | 3:273 4:105 5:2
+68 R2=91/1 circles=388 declared=388 OK | 3:297 4:86 5:5
+69 R2=91/1 circles=395 declared=395 OK | 3:297 4:92 5:6
+70 R2=91/1 circles=402 declared=402 OK | 3:295 4:103 5:4
+71 R2=91/1 circles=409 declared=409 OK | 3:300 4:101 5:8
+72 R2=91/1 circles=416 declared=416 OK | 3:328 4:84 5:4
+73 R2=91/1 circles=424 declared=424 OK | 3:322 4:98 5:4
+74 R2=91/1 circles=432 declared=432 OK | 3:316 4:112 5:4
+75 R2=91/1 circles=438 declared=438 OK | 3:318 4:115 5:5
+76 R2=91/1 circles=444 declared=444 OK | 3:327 4:109 5:7 6:1
+77 R2=91/1 circles=451 declared=451 OK | 3:326 4:118 5:6 6:1
+78 R2=91/1 circles=458 declared=458 OK | 3:324 4:128 5:5 6:1
+79 R2=91/1 circles=464 declared=464 OK | 3:313 4:145 5:4 6:2
+80 R2=91/1 circles=471 declared=471 OK | 3:340 4:115 5:16
+81 R2=91/1 circles=477 declared=477 OK | 3:331 4:130 5:16
+82 R2=91/1 circles=484 declared=484 OK | 3:346 4:121 5:16 6:1
+83 R2=133/1 circles=492 declared=492 OK | 3:422 4:70
+84 R2=133/1 circles=504 declared=504 OK | 3:432 4:72
+85 R2=133/1 circles=510 declared=510 OK | 3:430 4:80
+86 R2=133/1 circles=517 declared=517 OK | 3:431 4:86
+87 R2=133/1 circles=524 declared=524 OK | 3:430 4:94
+88 R2=133/1 circles=530 declared=530 OK | 3:428 4:102
+89 R2=133/1 circles=537 declared=537 OK | 3:439 4:98
+90 R2=133/1 circles=544 declared=544 OK | 3:428 4:116
+91 R2=133/1 circles=552 declared=552 OK | 3:450 4:102
+92 R2=133/1 circles=559 declared=559 OK | 3:439 4:120
+93 R2=133/1 circles=568 declared=568 OK | 3:452 4:116
+94 R2=133/1 circles=575 declared=575 OK | 3:451 4:124
+95 R2=133/1 circles=582 declared=582 OK | 3:450 4:132
+96 R2=133/1 circles=589 declared=589 OK | 3:449 4:140
+97 R2=133/1 circles=595 declared=595 OK | 3:437 4:158
+98 R2=133/1 circles=602 declared=602 OK | 3:458 4:144
+99 R2=133/1 circles=609 declared=609 OK | 3:457 4:152
+100 R2=133/1 circles=616 declared=616 OK | 3:456 4:160
+101 R2=133/1 circles=623 declared=623 OK | 3:463 4:160
+102 R2=133/1 circles=631 declared=631 OK | 3:455 4:176
+103 R2=133/1 circles=638 declared=638 OK | 3:464 4:174
+104 R2=133/1 circles=646 declared=646 OK | 3:472 4:174
+105 R2=133/1 circles=654 declared=654 OK | 3:464 4:190
+106 R2=133/1 circles=660 declared=660 OK | 3:468 4:192
+107 R2=133/1 circles=666 declared=666 OK | 3:469 4:197
+108 R2=133/1 circles=672 declared=672 OK | 3:454 4:218
+109 R2=133/1 circles=677 declared=677 OK | 3:482 4:188 5:7
+110 R2=133/1 circles=683 declared=683 OK | 3:483 4:191 5:9
+111 R2=133/1 circles=690 declared=690 OK | 3:486 4:192 5:12
+112 R2=133/1 circles=694 declared=694 OK | 3:480 4:202 5:12
+113 R2=133/1 circles=698 declared=698 OK | 3:445 4:251 5:2
+114 R2=133/1 circles=703 declared=703 OK | 3:438 4:263 5:2
+115 R2=1729/121 circles=716 declared=716 OK | 3:651 4:65
+116 R2=1729/121 circles=720 declared=720 OK | 3:640 4:80
+117 R2=1729/121 circles=733 declared=733 OK | 3:656 4:77
+118 R2=1729/121 circles=738 declared=738 OK | 3:646 4:92
+119 R2=1729/121 circles=751 declared=751 OK | 3:674 4:77
+120 R2=1729/121 circles=759 declared=759 OK | 3:679 4:80
+121 R2=1729/121 circles=767 declared=767 OK | 3:669 4:98
+122 R2=1729/121 circles=777 declared=777 OK | 3:679 4:98
+123 R2=1729/121 circles=787 declared=787 OK | 3:678 4:109
+124 R2=1729/121 circles=798 declared=798 OK | 3:688 4:110
+125 R2=1729/121 circles=809 declared=809 OK | 3:690 4:119
+126 R2=1729/121 circles=818 declared=818 OK | 3:700 4:118
+127 R2=1729/121 circles=828 declared=828 OK | 3:705 4:123
+128 R2=1729/121 circles=838 declared=838 OK | 3:708 4:130
+129 R2=1729/121 circles=849 declared=849 OK | 3:725 4:124
+130 R2=637/1 circles=862 declared=862 OK | 3:823 4:39
+131 R2=637/1 circles=874 declared=874 OK | 3:827 4:47
+132 R2=637/1 circles=887 declared=887 OK | 3:839 4:48
+133 R2=637/1 circles=895 declared=895 OK | 3:873 4:22
+134 R2=637/1 circles=910 declared=910 OK | 3:879 4:31
+135 R2=637/1 circles=919 declared=919 OK | 3:879 4:40
+136 R2=637/1 circles=938 declared=938 OK | 3:882 4:56
+137 R2=637/1 circles=951 declared=951 OK | 3:893 4:58
+138 R2=637/1 circles=964 declared=964 OK | 3:904 4:60
+139 R2=637/1 circles=973 declared=973 OK | 3:931 4:42
+140 R2=637/1 circles=987 declared=987 OK | 3:922 4:65
+141 R2=637/1 circles=1000 declared=1000 OK | 3:966 4:34
+142 R2=637/1 circles=1014 declared=1014 OK | 3:978 4:36
+143 R2=637/1 circles=1028 declared=1028 OK | 3:990 4:38
+144 R2=637/1 circles=1040 declared=1040 OK | 3:999 4:41
+145 R2=637/1 circles=1056 declared=1056 OK | 3:1008 4:48
+146 R2=637/1 circles=1069 declared=1069 OK | 3:1022 4:47
+147 R2=637/1 circles=1084 declared=1084 OK | 3:1036 4:48
+148 R2=637/1 circles=1098 declared=1098 OK | 3:1044 4:54
+149 R2=637/1 circles=1112 declared=1112 OK | 3:1054 4:58
+150 R2=637/1 circles=1126 declared=1126 OK | 3:1064 4:62
+151 R2=637/1 circles=1141 declared=1141 OK | 3:1082 4:59
+152 R2=637/1 circles=1154 declared=1154 OK | 3:1108 4:46
+153 R2=637/1 circles=1169 declared=1169 OK | 3:1119 4:50
+154 R2=637/1 circles=1184 declared=1184 OK | 3:1113 4:71
+155 R2=637/1 circles=1199 declared=1199 OK | 3:1145 4:54
+156 R2=637/1 circles=1214 declared=1214 OK | 3:1156 4:58
+157 R2=637/1 circles=1228 declared=1228 OK | 3:1166 4:62
+158 R2=637/1 circles=1244 declared=1244 OK | 3:1176 4:68
+159 R2=637/1 circles=1260 declared=1260 OK | 3:1188 4:72
+160 R2=637/1 circles=1272 declared=1272 OK | 3:1194 4:78
+161 R2=637/1 circles=1284 declared=1284 OK | 3:1200 4:84
+162 R2=637/1 circles=1296 declared=1296 OK | 3:1204 4:92
+163 R2=637/1 circles=1308 declared=1308 OK | 3:1212 4:96
+164 R2=637/1 circles=1322 declared=1322 OK | 3:1220 4:102
+165 R2=637/1 circles=1336 declared=1336 OK | 3:1228 4:108
+166 R2=637/1 circles=1348 declared=1348 OK | 3:1232 4:116
+167 R2=637/1 circles=1362 declared=1362 OK | 3:1232 4:130
+168 R2=637/1 circles=1376 declared=1376 OK | 3:1244 4:132
+169 R2=637/1 circles=1388 declared=1388 OK | 3:1248 4:140
+170 R2=637/1 circles=1402 declared=1402 OK | 3:1254 4:148
+171 R2=637/1 circles=1415 declared=1415 OK | 3:1259 4:156
+172 R2=637/1 circles=1429 declared=1429 OK | 3:1269 4:160
+173 R2=637/1 circles=1443 declared=1443 OK | 3:1283 4:160
+174 R2=637/1 circles=1458 declared=1458 OK | 3:1292 4:166
+175 R2=637/1 circles=1471 declared=1471 OK | 3:1297 4:174
+176 R2=637/1 circles=1484 declared=1484 OK | 3:1302 4:182
+177 R2=637/1 circles=1497 declared=1497 OK | 3:1302 4:195
+178 R2=637/1 circles=1510 declared=1510 OK | 3:1310 4:200
+179 R2=637/1 circles=1524 declared=1524 OK | 3:1316 4:208
+180 R2=637/1 circles=1536 declared=1536 OK | 3:1320 4:216
+181 R2=637/1 circles=1549 declared=1549 OK | 3:1323 4:226
+182 R2=637/1 circles=1562 declared=1562 OK | 3:1328 4:234
+183 R2=637/1 circles=1574 declared=1574 OK | 3:1348 4:226
+184 R2=637/1 circles=1588 declared=1588 OK | 3:1354 4:234
+185 R2=637/1 circles=1600 declared=1600 OK | 3:1360 4:240
+186 R2=637/1 circles=1614 declared=1614 OK | 3:1364 4:250
+187 R2=637/1 circles=1626 declared=1626 OK | 3:1366 4:260
+188 R2=637/1 circles=1638 declared=1638 OK | 3:1376 4:262
+189 R2=637/1 circles=1651 declared=1651 OK | 3:1377 4:274
+190 R2=637/1 circles=1663 declared=1663 OK | 3:1381 4:282
+191 R2=637/1 circles=1676 declared=1676 OK | 3:1386 4:290
+192 R2=637/1 circles=1688 declared=1688 OK | 3:1386 4:302
+193 R2=637/1 circles=1700 declared=1700 OK | 3:1390 4:310
+194 R2=637/1 circles=1712 declared=1712 OK | 3:1392 4:320
+195 R2=637/1 circles=1724 declared=1724 OK | 3:1396 4:328
+196 R2=637/1 circles=1736 declared=1736 OK | 3:1398 4:338
+197 R2=637/1 circles=1747 declared=1747 OK | 3:1399 4:348
+198 R2=637/1 circles=1758 declared=1758 OK | 3:1400 4:358
+199 R2=637/1 circles=1768 declared=1768 OK | 3:1400 4:368
+200 R2=637/1 circles=1779 declared=1779 OK | 3:1401 4:378
+201 R2=637/1 circles=1790 declared=1790 OK | 3:1394 4:396
+202 R2=637/1 circles=1802 declared=1802 OK | 3:1400 4:402
+203 R2=637/1 circles=1812 declared=1812 OK | 3:1398 4:414
+204 R2=1729/1 circles=1830 declared=1830 OK | 3:1728 4:102
+205 R2=1729/1 circles=1846 declared=1846 OK | 3:1733 4:113
+206 R2=1729/1 circles=1861 declared=1861 OK | 3:1734 4:127
+207 R2=1729/1 circles=1881 declared=1881 OK | 3:1761 4:120
+208 R2=1729/1 circles=1896 declared=1896 OK | 3:1788 4:108
+209 R2=1729/1 circles=1912 declared=1912 OK | 3:1809 4:103
+210 R2=1729/1 circles=1935 declared=1935 OK | 3:1851 4:84
+211 R2=1729/1 circles=1953 declared=1953 OK | 3:1866 4:87
+212 R2=1729/1 circles=1971 declared=1971 OK | 3:1877 4:94
+213 R2=1729/1 circles=1989 declared=1989 OK | 3:1894 4:95
+214 R2=1729/1 circles=2007 declared=2007 OK | 3:1906 4:101
+215 R2=1729/1 circles=2025 declared=2025 OK | 3:1922 4:103
+216 R2=1729/1 circles=2043 declared=2043 OK | 3:1936 4:107
+217 R2=1729/1 circles=2061 declared=2061 OK | 3:1955 4:106
+218 R2=1729/1 circles=2079 declared=2079 OK | 3:1967 4:112
+219 R2=1729/1 circles=2097 declared=2097 OK | 3:1981 4:116
+220 R2=1729/1 circles=2116 declared=2116 OK | 3:2020 4:96
+221 R2=1729/1 circles=2135 declared=2135 OK | 3:2036 4:99
+222 R2=1729/1 circles=2154 declared=2154 OK | 3:2052 4:102
+223 R2=1729/1 circles=2172 declared=2172 OK | 3:2068 4:104
+224 R2=1729/1 circles=2191 declared=2191 OK | 3:2080 4:111
+225 R2=1729/1 circles=2210 declared=2210 OK | 3:2096 4:114
+226 R2=1729/1 circles=2227 declared=2227 OK | 3:2107 4:120
+227 R2=1729/1 circles=2245 declared=2245 OK | 3:2129 4:116
+228 R2=1729/1 circles=2264 declared=2264 OK | 3:2142 4:122
+229 R2=1729/1 circles=2284 declared=2284 OK | 3:2156 4:128
+230 R2=1729/1 circles=2303 declared=2303 OK | 3:2203 4:100
+231 R2=1729/1 circles=2324 declared=2324 OK | 3:2221 4:103
+232 R2=1729/1 circles=2344 declared=2344 OK | 3:2237 4:107
+233 R2=1729/1 circles=2364 declared=2364 OK | 3:2252 4:112
+234 R2=1729/1 circles=2384 declared=2384 OK | 3:2268 4:116
+235 R2=1729/1 circles=2402 declared=2402 OK | 3:2283 4:119
+236 R2=1729/1 circles=2422 declared=2422 OK | 3:2291 4:131
+237 R2=1729/1 circles=2442 declared=2442 OK | 3:2307 4:135
+238 R2=1729/1 circles=2460 declared=2460 OK | 3:2319 4:141
+239 R2=1729/1 circles=2480 declared=2480 OK | 3:2334 4:146
+240 R2=1729/1 circles=2498 declared=2498 OK | 3:2345 4:153
+241 R2=1729/1 circles=2516 declared=2516 OK | 3:2361 4:155
+242 R2=1729/1 circles=2536 declared=2536 OK | 3:2371 4:165
+243 R2=1729/1 circles=2554 declared=2554 OK | 3:2387 4:167
+244 R2=1729/1 circles=2574 declared=2574 OK | 3:2395 4:179
+245 R2=1729/1 circles=2592 declared=2592 OK | 3:2407 4:185
+246 R2=1729/1 circles=2614 declared=2614 OK | 3:2434 4:180
+247 R2=1729/1 circles=2634 declared=2634 OK | 3:2448 4:186
+248 R2=1729/1 circles=2651 declared=2651 OK | 3:2457 4:194
+249 R2=1729/1 circles=2668 declared=2668 OK | 3:2466 4:202
+250 R2=1729/1 circles=2688 declared=2688 OK | 3:2484 4:204

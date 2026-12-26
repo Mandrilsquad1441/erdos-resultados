@@ -1,0 +1,219 @@
+33 eis 91/3 circulos= 116 declarados= 116 puntos_por_circulo= {3: 116} OK
+34 eis 91/3 circulos= 124 declarados= 124 puntos_por_circulo= {3: 124} OK
+35 eis 91/3 circulos= 130 declarados= 130 puntos_por_circulo= {3: 130} OK
+36 eis 91/3 circulos= 138 declarados= 138 puntos_por_circulo= {3: 138} OK
+37 eis 91/3 circulos= 144 declarados= 144 puntos_por_circulo= {3: 142, 4: 2} OK
+38 eis 91/3 circulos= 150 declarados= 150 puntos_por_circulo= {3: 146, 4: 4} OK
+39 eis 91/3 circulos= 157 declarados= 157 puntos_por_circulo= {3: 151, 4: 6} OK
+40 eis 91/3 circulos= 164 declarados= 164 puntos_por_circulo= {3: 156, 4: 8} OK
+41 eis 91/3 circulos= 170 declarados= 170 puntos_por_circulo= {3: 160, 4: 10} OK
+42 eis 91/1 circulos= 178 declarados= 178 puntos_por_circulo= {3: 172, 4: 6} OK
+43 eis 91/1 circulos= 186 declarados= 186 puntos_por_circulo= {3: 175, 4: 11} OK
+44 eis 91/1 circulos= 194 declarados= 194 puntos_por_circulo= {3: 180, 4: 14} OK
+45 eis 91/1 circulos= 202 declarados= 202 puntos_por_circulo= {3: 185, 4: 17} OK
+46 eis 91/1 circulos= 210 declarados= 210 puntos_por_circulo= {3: 189, 4: 21} OK
+47 eis 91/1 circulos= 219 declarados= 219 puntos_por_circulo= {3: 201, 4: 18} OK
+48 eis 91/1 circulos= 227 declarados= 227 puntos_por_circulo= {3: 205, 4: 22} OK
+49 eis 91/1 circulos= 236 declarados= 236 puntos_por_circulo= {3: 224, 4: 12} OK
+50 eis 91/1 circulos= 245 declarados= 245 puntos_por_circulo= {3: 230, 4: 15} OK
+51 eis 91/1 circulos= 254 declarados= 254 puntos_por_circulo= {3: 236, 4: 18} OK
+52 eis 91/1 circulos= 262 declarados= 262 puntos_por_circulo= {3: 241, 4: 21} OK
+53 eis 91/1 circulos= 270 declarados= 270 puntos_por_circulo= {3: 246, 4: 24} OK
+54 eis 91/1 circulos= 279 declarados= 279 puntos_por_circulo= {3: 251, 4: 28} OK
+55 eis 91/1 circulos= 287 declarados= 287 puntos_por_circulo= {3: 253, 4: 34} OK
+56 eis 91/1 circulos= 295 declarados= 295 puntos_por_circulo= {3: 257, 4: 38} OK
+57 eis 91/1 circulos= 303 declarados= 303 puntos_por_circulo= {3: 252, 4: 51} OK
+58 eis 91/1 circulos= 312 declarados= 312 puntos_por_circulo= {3: 258, 4: 54} OK
+59 eis 91/1 circulos= 320 declarados= 320 puntos_por_circulo= {3: 261, 4: 59} OK
+60 eis 91/1 circulos= 328 declarados= 328 puntos_por_circulo= {3: 266, 4: 62} OK
+61 eis 91/1 circulos= 336 declarados= 336 puntos_por_circulo= {3: 270, 4: 66} OK
+62 eis 91/1 circulos= 343 declarados= 343 puntos_por_circulo= {3: 269, 4: 73, 5: 1} OK
+63 eis 91/1 circulos= 351 declarados= 351 puntos_por_circulo= {3: 276, 4: 74, 5: 1} OK
+64 eis 91/1 circulos= 358 declarados= 358 puntos_por_circulo= {3: 268, 4: 89, 5: 1} OK
+65 eis 91/1 circulos= 365 declarados= 365 puntos_por_circulo= {3: 264, 4: 100, 5: 1} OK
+66 eis 91/1 circulos= 373 declarados= 373 puntos_por_circulo= {3: 277, 4: 93, 5: 3} OK
+67 eis 91/1 circulos= 380 declarados= 380 puntos_por_circulo= {3: 273, 4: 105, 5: 2} OK
+68 eis 91/1 circulos= 388 declarados= 388 puntos_por_circulo= {3: 297, 4: 86, 5: 5} OK
+69 eis 91/1 circulos= 395 declarados= 395 puntos_por_circulo= {3: 297, 4: 92, 5: 6} OK
+70 eis 91/1 circulos= 402 declarados= 402 puntos_por_circulo= {3: 295, 4: 103, 5: 4} OK
+71 eis 91/1 circulos= 409 declarados= 409 puntos_por_circulo= {3: 300, 4: 101, 5: 8} OK
+72 eis 91/1 circulos= 416 declarados= 416 puntos_por_circulo= {3: 328, 4: 84, 5: 4} OK
+73 eis 91/1 circulos= 424 declarados= 424 puntos_por_circulo= {3: 322, 4: 98, 5: 4} OK
+74 eis 91/1 circulos= 432 declarados= 432 puntos_por_circulo= {3: 316, 4: 112, 5: 4} OK
+75 eis 91/1 circulos= 438 declarados= 438 puntos_por_circulo= {3: 318, 4: 115, 5: 5} OK
+76 eis 91/1 circulos= 444 declarados= 444 puntos_por_circulo= {3: 327, 4: 109, 5: 7, 6: 1} OK
+77 eis 91/1 circulos= 451 declarados= 451 puntos_por_circulo= {3: 326, 4: 118, 5: 6, 6: 1} OK
+78 eis 91/1 circulos= 458 declarados= 458 puntos_por_circulo= {3: 324, 4: 128, 5: 5, 6: 1} OK
+79 eis 91/1 circulos= 464 declarados= 464 puntos_por_circulo= {3: 313, 4: 145, 5: 4, 6: 2} OK
+80 eis 91/1 circulos= 471 declarados= 471 puntos_por_circulo= {3: 340, 4: 115, 5: 16} OK
+81 eis 91/1 circulos= 477 declarados= 477 puntos_por_circulo= {3: 331, 4: 130, 5: 16} OK
+82 eis 91/1 circulos= 484 declarados= 484 puntos_por_circulo= {3: 346, 4: 121, 5: 16, 6: 1} OK
+83 eis 133/1 circulos= 492 declarados= 492 puntos_por_circulo= {3: 422, 4: 70} OK
+84 eis 133/1 circulos= 504 declarados= 504 puntos_por_circulo= {3: 432, 4: 72} OK
+85 eis 133/1 circulos= 510 declarados= 510 puntos_por_circulo= {3: 430, 4: 80} OK
+86 eis 133/1 circulos= 517 declarados= 517 puntos_por_circulo= {3: 431, 4: 86} OK
+87 eis 133/1 circulos= 524 declarados= 524 puntos_por_circulo= {3: 430, 4: 94} OK
+88 eis 133/1 circulos= 530 declarados= 530 puntos_por_circulo= {3: 428, 4: 102} OK
+89 eis 133/1 circulos= 537 declarados= 537 puntos_por_circulo= {3: 439, 4: 98} OK
+90 eis 133/1 circulos= 544 declarados= 544 puntos_por_circulo= {3: 428, 4: 116} OK
+91 eis 133/1 circulos= 552 declarados= 552 puntos_por_circulo= {3: 450, 4: 102} OK
+92 eis 133/1 circulos= 559 declarados= 559 puntos_por_circulo= {3: 439, 4: 120} OK
+93 eis 133/1 circulos= 568 declarados= 568 puntos_por_circulo= {3: 452, 4: 116} OK
+94 eis 133/1 circulos= 575 declarados= 575 puntos_por_circulo= {3: 451, 4: 124} OK
+95 eis 133/1 circulos= 582 declarados= 582 puntos_por_circulo= {3: 450, 4: 132} OK
+96 eis 133/1 circulos= 589 declarados= 589 puntos_por_circulo= {3: 449, 4: 140} OK
+97 eis 133/1 circulos= 595 declarados= 595 puntos_por_circulo= {3: 437, 4: 158} OK
+98 eis 133/1 circulos= 602 declarados= 602 puntos_por_circulo= {3: 458, 4: 144} OK
+99 eis 133/1 circulos= 609 declarados= 609 puntos_por_circulo= {3: 457, 4: 152} OK
+100 eis 133/1 circulos= 616 declarados= 616 puntos_por_circulo= {3: 456, 4: 160} OK
+101 eis 133/1 circulos= 623 declarados= 623 puntos_por_circulo= {3: 463, 4: 160} OK
+102 eis 133/1 circulos= 631 declarados= 631 puntos_por_circulo= {3: 455, 4: 176} OK
+103 eis 133/1 circulos= 638 declarados= 638 puntos_por_circulo= {3: 464, 4: 174} OK
+104 eis 133/1 circulos= 646 declarados= 646 puntos_por_circulo= {3: 472, 4: 174} OK
+105 eis 133/1 circulos= 654 declarados= 654 puntos_por_circulo= {3: 464, 4: 190} OK
+106 eis 133/1 circulos= 660 declarados= 660 puntos_por_circulo= {3: 468, 4: 192} OK
+107 eis 133/1 circulos= 666 declarados= 666 puntos_por_circulo= {3: 469, 4: 197} OK
+108 eis 133/1 circulos= 672 declarados= 672 puntos_por_circulo= {3: 454, 4: 218} OK
+109 eis 133/1 circulos= 677 declarados= 677 puntos_por_circulo= {3: 482, 4: 188, 5: 7} OK
+110 eis 133/1 circulos= 683 declarados= 683 puntos_por_circulo= {3: 483, 4: 191, 5: 9} OK
+111 eis 133/1 circulos= 690 declarados= 690 puntos_por_circulo= {3: 486, 4: 192, 5: 12} OK
+112 eis 133/1 circulos= 694 declarados= 694 puntos_por_circulo= {3: 480, 4: 202, 5: 12} OK
+113 eis 133/1 circulos= 698 declarados= 698 puntos_por_circulo= {3: 445, 4: 251, 5: 2} OK
+114 eis 133/1 circulos= 703 declarados= 703 puntos_por_circulo= {3: 438, 4: 263, 5: 2} OK
+115 eis 1729/121 circulos= 716 declarados= 716 puntos_por_circulo= {3: 651, 4: 65} OK
+116 eis 1729/121 circulos= 720 declarados= 720 puntos_por_circulo= {3: 640, 4: 80} OK
+117 eis 1729/121 circulos= 733 declarados= 733 puntos_por_circulo= {3: 656, 4: 77} OK
+118 eis 1729/121 circulos= 738 declarados= 738 puntos_por_circulo= {3: 646, 4: 92} OK
+119 eis 1729/121 circulos= 751 declarados= 751 puntos_por_circulo= {3: 674, 4: 77} OK
+120 eis 1729/121 circulos= 759 declarados= 759 puntos_por_circulo= {3: 679, 4: 80} OK
+121 eis 1729/121 circulos= 767 declarados= 767 puntos_por_circulo= {3: 669, 4: 98} OK
+122 eis 1729/121 circulos= 777 declarados= 777 puntos_por_circulo= {3: 679, 4: 98} OK
+123 eis 1729/121 circulos= 787 declarados= 787 puntos_por_circulo= {3: 678, 4: 109} OK
+124 eis 1729/121 circulos= 798 declarados= 798 puntos_por_circulo= {3: 688, 4: 110} OK
+125 eis 1729/121 circulos= 809 declarados= 809 puntos_por_circulo= {3: 690, 4: 119} OK
+126 eis 1729/121 circulos= 818 declarados= 818 puntos_por_circulo= {3: 700, 4: 118} OK
+127 eis 1729/121 circulos= 828 declarados= 828 puntos_por_circulo= {3: 705, 4: 123} OK
+128 eis 1729/121 circulos= 838 declarados= 838 puntos_por_circulo= {3: 708, 4: 130} OK
+129 eis 1729/121 circulos= 849 declarados= 849 puntos_por_circulo= {3: 725, 4: 124} OK
+130 eis 637/1 circulos= 862 declarados= 862 puntos_por_circulo= {3: 823, 4: 39} OK
+131 eis 637/1 circulos= 874 declarados= 874 puntos_por_circulo= {3: 827, 4: 47} OK
+132 eis 637/1 circulos= 887 declarados= 887 puntos_por_circulo= {3: 839, 4: 48} OK
+133 eis 637/1 circulos= 895 declarados= 895 puntos_por_circulo= {3: 873, 4: 22} OK
+134 eis 637/1 circulos= 910 declarados= 910 puntos_por_circulo= {3: 879, 4: 31} OK
+135 eis 637/1 circulos= 919 declarados= 919 puntos_por_circulo= {3: 879, 4: 40} OK
+136 eis 637/1 circulos= 938 declarados= 938 puntos_por_circulo= {3: 882, 4: 56} OK
+137 eis 637/1 circulos= 951 declarados= 951 puntos_por_circulo= {3: 893, 4: 58} OK
+138 eis 637/1 circulos= 964 declarados= 964 puntos_por_circulo= {3: 904, 4: 60} OK
+139 eis 637/1 circulos= 973 declarados= 973 puntos_por_circulo= {3: 931, 4: 42} OK
+140 eis 637/1 circulos= 987 declarados= 987 puntos_por_circulo= {3: 922, 4: 65} OK
+141 eis 637/1 circulos= 1000 declarados= 1000 puntos_por_circulo= {3: 966, 4: 34} OK
+142 eis 637/1 circulos= 1014 declarados= 1014 puntos_por_circulo= {3: 978, 4: 36} OK
+143 eis 637/1 circulos= 1028 declarados= 1028 puntos_por_circulo= {3: 990, 4: 38} OK
+144 eis 637/1 circulos= 1040 declarados= 1040 puntos_por_circulo= {3: 999, 4: 41} OK
+145 eis 637/1 circulos= 1056 declarados= 1056 puntos_por_circulo= {3: 1008, 4: 48} OK
+146 eis 637/1 circulos= 1069 declarados= 1069 puntos_por_circulo= {3: 1022, 4: 47} OK
+147 eis 637/1 circulos= 1084 declarados= 1084 puntos_por_circulo= {3: 1036, 4: 48} OK
+148 eis 637/1 circulos= 1098 declarados= 1098 puntos_por_circulo= {3: 1044, 4: 54} OK
+149 eis 637/1 circulos= 1112 declarados= 1112 puntos_por_circulo= {3: 1054, 4: 58} OK
+150 eis 637/1 circulos= 1126 declarados= 1126 puntos_por_circulo= {3: 1064, 4: 62} OK
+151 eis 637/1 circulos= 1141 declarados= 1141 puntos_por_circulo= {3: 1082, 4: 59} OK
+152 eis 637/1 circulos= 1154 declarados= 1154 puntos_por_circulo= {3: 1108, 4: 46} OK
+153 eis 637/1 circulos= 1169 declarados= 1169 puntos_por_circulo= {3: 1119, 4: 50} OK
+154 eis 637/1 circulos= 1184 declarados= 1184 puntos_por_circulo= {3: 1113, 4: 71} OK
+155 eis 637/1 circulos= 1199 declarados= 1199 puntos_por_circulo= {3: 1145, 4: 54} OK
+156 eis 637/1 circulos= 1214 declarados= 1214 puntos_por_circulo= {3: 1156, 4: 58} OK
+157 eis 637/1 circulos= 1228 declarados= 1228 puntos_por_circulo= {3: 1166, 4: 62} OK
+158 eis 637/1 circulos= 1244 declarados= 1244 puntos_por_circulo= {3: 1176, 4: 68} OK
+159 eis 637/1 circulos= 1260 declarados= 1260 puntos_por_circulo= {3: 1188, 4: 72} OK
+160 eis 637/1 circulos= 1272 declarados= 1272 puntos_por_circulo= {3: 1194, 4: 78} OK
+161 eis 637/1 circulos= 1284 declarados= 1284 puntos_por_circulo= {3: 1200, 4: 84} OK
+162 eis 637/1 circulos= 1296 declarados= 1296 puntos_por_circulo= {3: 1204, 4: 92} OK
+163 eis 637/1 circulos= 1308 declarados= 1308 puntos_por_circulo= {3: 1212, 4: 96} OK
+164 eis 637/1 circulos= 1322 declarados= 1322 puntos_por_circulo= {3: 1220, 4: 102} OK
+165 eis 637/1 circulos= 1336 declarados= 1336 puntos_por_circulo= {3: 1228, 4: 108} OK
+166 eis 637/1 circulos= 1348 declarados= 1348 puntos_por_circulo= {3: 1232, 4: 116} OK
+167 eis 637/1 circulos= 1362 declarados= 1362 puntos_por_circulo= {3: 1232, 4: 130} OK
+168 eis 637/1 circulos= 1376 declarados= 1376 puntos_por_circulo= {3: 1244, 4: 132} OK
+169 eis 637/1 circulos= 1388 declarados= 1388 puntos_por_circulo= {3: 1248, 4: 140} OK
+170 eis 637/1 circulos= 1402 declarados= 1402 puntos_por_circulo= {3: 1254, 4: 148} OK
+171 eis 637/1 circulos= 1415 declarados= 1415 puntos_por_circulo= {3: 1259, 4: 156} OK
+172 eis 637/1 circulos= 1429 declarados= 1429 puntos_por_circulo= {3: 1269, 4: 160} OK
+173 eis 637/1 circulos= 1443 declarados= 1443 puntos_por_circulo= {3: 1283, 4: 160} OK
+174 eis 637/1 circulos= 1458 declarados= 1458 puntos_por_circulo= {3: 1292, 4: 166} OK
+175 eis 637/1 circulos= 1471 declarados= 1471 puntos_por_circulo= {3: 1297, 4: 174} OK
+176 eis 637/1 circulos= 1484 declarados= 1484 puntos_por_circulo= {3: 1302, 4: 182} OK
+177 eis 637/1 circulos= 1497 declarados= 1497 puntos_por_circulo= {3: 1302, 4: 195} OK
+178 eis 637/1 circulos= 1510 declarados= 1510 puntos_por_circulo= {3: 1310, 4: 200} OK
+179 eis 637/1 circulos= 1524 declarados= 1524 puntos_por_circulo= {3: 1316, 4: 208} OK
+180 eis 637/1 circulos= 1536 declarados= 1536 puntos_por_circulo= {3: 1320, 4: 216} OK
+181 eis 637/1 circulos= 1549 declarados= 1549 puntos_por_circulo= {3: 1323, 4: 226} OK
+182 eis 637/1 circulos= 1562 declarados= 1562 puntos_por_circulo= {3: 1328, 4: 234} OK
+183 eis 637/1 circulos= 1574 declarados= 1574 puntos_por_circulo= {3: 1348, 4: 226} OK
+184 eis 637/1 circulos= 1588 declarados= 1588 puntos_por_circulo= {3: 1354, 4: 234} OK
+185 eis 637/1 circulos= 1600 declarados= 1600 puntos_por_circulo= {3: 1360, 4: 240} OK
+186 eis 637/1 circulos= 1614 declarados= 1614 puntos_por_circulo= {3: 1364, 4: 250} OK
+187 eis 637/1 circulos= 1626 declarados= 1626 puntos_por_circulo= {3: 1366, 4: 260} OK
+188 eis 637/1 circulos= 1638 declarados= 1638 puntos_por_circulo= {3: 1376, 4: 262} OK
+189 eis 637/1 circulos= 1651 declarados= 1651 puntos_por_circulo= {3: 1377, 4: 274} OK
+190 eis 637/1 circulos= 1663 declarados= 1663 puntos_por_circulo= {3: 1381, 4: 282} OK
+191 eis 637/1 circulos= 1676 declarados= 1676 puntos_por_circulo= {3: 1386, 4: 290} OK
+192 eis 637/1 circulos= 1688 declarados= 1688 puntos_por_circulo= {3: 1386, 4: 302} OK
+193 eis 637/1 circulos= 1700 declarados= 1700 puntos_por_circulo= {3: 1390, 4: 310} OK
+194 eis 637/1 circulos= 1712 declarados= 1712 puntos_por_circulo= {3: 1392, 4: 320} OK
+195 eis 637/1 circulos= 1724 declarados= 1724 puntos_por_circulo= {3: 1396, 4: 328} OK
+196 eis 637/1 circulos= 1736 declarados= 1736 puntos_por_circulo= {3: 1398, 4: 338} OK
+197 eis 637/1 circulos= 1747 declarados= 1747 puntos_por_circulo= {3: 1399, 4: 348} OK
+198 eis 637/1 circulos= 1758 declarados= 1758 puntos_por_circulo= {3: 1400, 4: 358} OK
+199 eis 637/1 circulos= 1768 declarados= 1768 puntos_por_circulo= {3: 1400, 4: 368} OK
+200 eis 637/1 circulos= 1779 declarados= 1779 puntos_por_circulo= {3: 1401, 4: 378} OK
+201 eis 637/1 circulos= 1790 declarados= 1790 puntos_por_circulo= {3: 1394, 4: 396} OK
+202 eis 637/1 circulos= 1802 declarados= 1802 puntos_por_circulo= {3: 1400, 4: 402} OK
+203 eis 637/1 circulos= 1812 declarados= 1812 puntos_por_circulo= {3: 1398, 4: 414} OK
+204 eis 1729/1 circulos= 1830 declarados= 1830 puntos_por_circulo= {3: 1728, 4: 102} OK
+205 eis 1729/1 circulos= 1846 declarados= 1846 puntos_por_circulo= {3: 1733, 4: 113} OK
+206 eis 1729/1 circulos= 1861 declarados= 1861 puntos_por_circulo= {3: 1734, 4: 127} OK
+207 eis 1729/1 circulos= 1881 declarados= 1881 puntos_por_circulo= {3: 1761, 4: 120} OK
+208 eis 1729/1 circulos= 1896 declarados= 1896 puntos_por_circulo= {3: 1788, 4: 108} OK
+209 eis 1729/1 circulos= 1912 declarados= 1912 puntos_por_circulo= {3: 1809, 4: 103} OK
+210 eis 1729/1 circulos= 1935 declarados= 1935 puntos_por_circulo= {3: 1851, 4: 84} OK
+211 eis 1729/1 circulos= 1953 declarados= 1953 puntos_por_circulo= {3: 1866, 4: 87} OK
+212 eis 1729/1 circulos= 1971 declarados= 1971 puntos_por_circulo= {3: 1877, 4: 94} OK
+213 eis 1729/1 circulos= 1989 declarados= 1989 puntos_por_circulo= {3: 1894, 4: 95} OK
+214 eis 1729/1 circulos= 2007 declarados= 2007 puntos_por_circulo= {3: 1906, 4: 101} OK
+215 eis 1729/1 circulos= 2025 declarados= 2025 puntos_por_circulo= {3: 1922, 4: 103} OK
+216 eis 1729/1 circulos= 2043 declarados= 2043 puntos_por_circulo= {3: 1936, 4: 107} OK
+217 eis 1729/1 circulos= 2061 declarados= 2061 puntos_por_circulo= {3: 1955, 4: 106} OK
+218 eis 1729/1 circulos= 2079 declarados= 2079 puntos_por_circulo= {3: 1967, 4: 112} OK
+219 eis 1729/1 circulos= 2097 declarados= 2097 puntos_por_circulo= {3: 1981, 4: 116} OK
+220 eis 1729/1 circulos= 2116 declarados= 2116 puntos_por_circulo= {3: 2020, 4: 96} OK
+221 eis 1729/1 circulos= 2135 declarados= 2135 puntos_por_circulo= {3: 2036, 4: 99} OK
+222 eis 1729/1 circulos= 2154 declarados= 2154 puntos_por_circulo= {3: 2052, 4: 102} OK
+223 eis 1729/1 circulos= 2172 declarados= 2172 puntos_por_circulo= {3: 2068, 4: 104} OK
+224 eis 1729/1 circulos= 2191 declarados= 2191 puntos_por_circulo= {3: 2080, 4: 111} OK
+225 eis 1729/1 circulos= 2210 declarados= 2210 puntos_por_circulo= {3: 2096, 4: 114} OK
+226 eis 1729/1 circulos= 2227 declarados= 2227 puntos_por_circulo= {3: 2107, 4: 120} OK
+227 eis 1729/1 circulos= 2245 declarados= 2245 puntos_por_circulo= {3: 2129, 4: 116} OK
+228 eis 1729/1 circulos= 2264 declarados= 2264 puntos_por_circulo= {3: 2142, 4: 122} OK
+229 eis 1729/1 circulos= 2284 declarados= 2284 puntos_por_circulo= {3: 2156, 4: 128} OK
+230 eis 1729/1 circulos= 2303 declarados= 2303 puntos_por_circulo= {3: 2203, 4: 100} OK
+231 eis 1729/1 circulos= 2324 declarados= 2324 puntos_por_circulo= {3: 2221, 4: 103} OK
+232 eis 1729/1 circulos= 2344 declarados= 2344 puntos_por_circulo= {3: 2237, 4: 107} OK
+233 eis 1729/1 circulos= 2364 declarados= 2364 puntos_por_circulo= {3: 2252, 4: 112} OK
+234 eis 1729/1 circulos= 2384 declarados= 2384 puntos_por_circulo= {3: 2268, 4: 116} OK
+235 eis 1729/1 circulos= 2402 declarados= 2402 puntos_por_circulo= {3: 2283, 4: 119} OK
+236 eis 1729/1 circulos= 2422 declarados= 2422 puntos_por_circulo= {3: 2291, 4: 131} OK
+237 eis 1729/1 circulos= 2442 declarados= 2442 puntos_por_circulo= {3: 2307, 4: 135} OK
+238 eis 1729/1 circulos= 2460 declarados= 2460 puntos_por_circulo= {3: 2319, 4: 141} OK
+239 eis 1729/1 circulos= 2480 declarados= 2480 puntos_por_circulo= {3: 2334, 4: 146} OK
+240 eis 1729/1 circulos= 2498 declarados= 2498 puntos_por_circulo= {3: 2345, 4: 153} OK
+241 eis 1729/1 circulos= 2516 declarados= 2516 puntos_por_circulo= {3: 2361, 4: 155} OK
+242 eis 1729/1 circulos= 2536 declarados= 2536 puntos_por_circulo= {3: 2371, 4: 165} OK
+243 eis 1729/1 circulos= 2554 declarados= 2554 puntos_por_circulo= {3: 2387, 4: 167} OK
+244 eis 1729/1 circulos= 2574 declarados= 2574 puntos_por_circulo= {3: 2395, 4: 179} OK
+245 eis 1729/1 circulos= 2592 declarados= 2592 puntos_por_circulo= {3: 2407, 4: 185} OK
+246 eis 1729/1 circulos= 2614 declarados= 2614 puntos_por_circulo= {3: 2434, 4: 180} OK
+247 eis 1729/1 circulos= 2634 declarados= 2634 puntos_por_circulo= {3: 2448, 4: 186} OK
+248 eis 1729/1 circulos= 2651 declarados= 2651 puntos_por_circulo= {3: 2457, 4: 194} OK
+249 eis 1729/1 circulos= 2668 declarados= 2668 puntos_por_circulo= {3: 2466, 4: 202} OK
+250 eis 1729/1 circulos= 2688 declarados= 2688 puntos_por_circulo= {3: 2484, 4: 204} OK
+TODO OK (218 conjuntos)

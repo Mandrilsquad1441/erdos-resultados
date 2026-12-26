@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, escribió el programa de búsqueda (C) y los dos verificadores independientes (Python), ejecutó las comprobaciones y redactó el texto. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano. Otra instancia de Claude Opus 5.5 lo comprobó con un programa propio.

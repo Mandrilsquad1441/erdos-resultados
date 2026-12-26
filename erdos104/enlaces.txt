@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos104
+https://erdosproblemaday.com/problem/104
+https://oeis.org/A003829
+https://siddhartha-mahajan.github.io/math/a003829-unit-circles/
+https://siddhartha-mahajan.github.io/math/a003829-unit-circles/assets/manuscript/a003829_final_manuscript.pdf
+https://github.com/fransys-code/unit-circles-nine-points
+https://github.com/techno-optimist/erdos-frontier-atlas/tree/main/certificates/erdos-104-ten
+https://zenodo.org/records/24786924
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/discrete_geometry/E0104/_index.md
+https://github.com/epoch-research/LeanOpenProblems-results/tree/main/runs/erdos-gpt-6.3-astra_max-01a269b4-94cd-723a-b0c3-a95c32da48f7/Erdos104.erdos_104/Submission
+https://doi.org/10.1016/0012-365X(86)90011-7

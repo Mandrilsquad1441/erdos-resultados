@@ -1,0 +1,4 @@
+169 eis 637/1 circulos= 1350 declarados= 1350 puntos_por_circulo= {3: 1200, 4: 150} OK
+TODO OK
+169 eis 637/1 circulos= 1350 declarados= 1350 OK
+TODO OK
