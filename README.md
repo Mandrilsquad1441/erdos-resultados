@@ -33,6 +33,7 @@ Author: Juan Beltran.
 | [#256](https://erdosproblemaday.com/problem/256) | [`erdos256/`](erdos256/) | [8vpvr9](https://erdosproblemaday.com/submission/8vpvr9) | el valor exacto de $f(6)$ y su único minimizador |
 | [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
+| [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | queued | valores exactos de $f(N)$ para $77\le N\le 100$ |
 | [#311](https://erdosproblemaday.com/problem/311) | [`erdos311/`](erdos311/) | [nxsy3x](https://erdosproblemaday.com/submission/nxsy3x) | $\delta(N)$ exacto para $201\le N\le 220$ (20 valores de $N$ más allá de la tabla pública, que termina en $N=200$) |
 | [#317](https://erdosproblemaday.com/problem/317) | [`erdos317/`](erdos317/) | [788227](https://erdosproblemaday.com/submission/788227) | $B(n)=\operatorname{mcm}(1,\dots,n)\,M(n)$ exacto para todo $n\le 172$, con un certificado por congruencias locales |
 | [#322](https://erdosproblemaday.com/problem/322) | [`erdos322/`](erdos322/) | queued | Erdős #322 ($k=4$): censo exacto de las representaciones como suma de cuatro bicuadrados positivos hasta $10^{13}$ |
@@ -69,6 +70,7 @@ Author: Juan Beltran.
 | [#660](https://erdosproblemaday.com/problem/660) | [`erdos660/`](erdos660/) | [wr5me3](https://erdosproblemaday.com/submission/wr5me3) | poliedros convexos explícitos con pocas distancias para $n=92,102,120,132,140,150,180$ vértices (más allá de la tabla pública, que acaba en $n=90$) |
 | [#661](https://erdosproblemaday.com/problem/661) | [`erdos661/`](erdos661/) | queued | valores exactos $F(5)=F(6)=3$ y una cota inferior explícita para $F(n)$ con $n$ pequeño |
 | [#663](https://erdosproblemaday.com/problem/663) | [`erdos663/`](erdos663/) | [qtugw9](https://erdosproblemaday.com/submission/qtugw9) | $M_k(Q)$ exacto para $k=7,8,9,10$ y todo primo $Q\le113$, y nuevas filas para $k=4,5,6$ |
+| [#665](https://erdosproblemaday.com/problem/665) | [`erdos665/`](erdos665/) | queued | $f(n)$ en las ventanas sin plano proyectivo: 13 de los 18 valores de $92\le n\le 109$, y $f(34)=4$ (no $5$) |
 | [#675](https://erdosproblemaday.com/problem/675) | [`erdos675/`](erdos675/) | [map8e6](https://erdosproblemaday.com/submission/map8e6) | Erdős #675 (pregunta sobre los libres de cuadrados): el menor desplazamiento $T(N)$ exacto para $289\le N\le 960$ (OEIS A401757) |
 | [#681](https://erdosproblemaday.com/problem/681) | [`erdos681/`](erdos681/) | [74swvv](https://erdosproblemaday.com/submission/74swvv) | ocho excepciones nuevas entre $2\cdot10^{13}$ y $4{,}14\cdot10^{13}$, con certificado completo, y recuentos exhaustivos en tres ventanas nuevas |
 | [#684](https://erdosproblemaday.com/problem/684) | [`erdos684/`](erdos684/) | [s5b3wv](https://erdosproblemaday.com/submission/s5b3wv) | $f(n)\le(3{,}6952+o(1))(\log n)^2$, mejorando la constante $24/(\pi^2-6)\approx6{,}2022$ |
@@ -97,6 +99,7 @@ Author: Juan Beltran.
 | [#979](https://erdosproblemaday.com/problem/979) | [`erdos979/`](erdos979/) | queued | $\limsup F_k(n)\ge 2$ para $k=4,5,6,7,8$ con un lema elemental de relleno (sin Green–Tao–Ziegler) |
 | [#1065](https://erdosproblemaday.com/problem/1065) | [`erdos1065/`](erdos1065/) | queued | recuentos exactos de $\mathcal A_1$ y $\mathcal A_2$ en seis ventanas $(10^k,\,10^k+10^9]$, $k=13,\dots,18$ |
 | [#1072](https://erdosproblemaday.com/problem/1072) | [`erdos1072/`](erdos1072/) | queued | $f(p)$ exacto para todo primo $p\le3\cdot10^7$ |
+| [#1085](https://erdosproblemaday.com/problem/1085) | [`erdos1085/`](erdos1085/) | queued | valores exactos $f_3(8)=18$, $f_3(9)=22$, $f_3(10)=27$ y $f_3(11)=31$ |
 | [#1086](https://erdosproblemaday.com/problem/1086) | [`erdos1086/`](erdos1086/) | queued | cotas inferiores explícitas de $g(n)$ para $17\le n\le 30$ y máximos exactos sobre todos los subconjuntos de las rejillas $5\times5$ y $5\times6$ |
 | [#1088](https://erdosproblemaday.com/problem/1088) | [`erdos1088/`](erdos1088/) | queued | primeras cotas inferiores explícitas en el plano para cinco, seis y siete puntos: $f_2(5)\ge 25$, $f_2(6)\ge 38$, $f_2(7)\ge 62$ |
 | [#1100](https://erdosproblemaday.com/problem/1100) | [`erdos1100/`](erdos1100/) | queued | Erdős #1100 (iii): nuevas cotas inferiores $g(14)\ge 1020$, $g(15)\ge 1622$, $g(16)\ge 2638$, $g(17)\ge 4166$, con certificados de pesos enteros |

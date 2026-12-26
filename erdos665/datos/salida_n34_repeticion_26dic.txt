@@ -1,0 +1,33 @@
+== n34_a 1 27 28 0 9 14
+NO EXISTE
+real 0.40
+user 0.03
+sys 0.00
+== n34_a 1 27 28 0 9 23 25
+NO EXISTE
+real 0.00
+user 0.00
+sys 0.00
+== n34_a 1 27 28 29 0 9 14
+NO EXISTE
+real 12.01
+user 11.96
+sys 0.02
+== n34_b pg4 0 1
+modo=pg4 exigir_corte=0 nodos=1937153 soluciones=165888 max bloques anadidos=16
+EXISTE
+== n34_b n34 1 0 0 1 19 28 33
+NO EXISTE
+real 0.00
+user 0.00
+sys 0.00
+== n34_b n34 1 0 0 1 19 28 15 17
+NO EXISTE
+real 0.00
+user 0.00
+sys 0.00
+== n34_b n34 1 0 0 1 2 19 28 33
+NO EXISTE
+real 29.84
+user 29.68
+sys 0.07

@@ -8,3 +8,4 @@ https://oeis.org/A390394/b390394.txt
 https://erdosproblemaday.com/submission/bt5932
 https://erdosproblemaday.com/submission/hpvvyy
 https://github.com/plasma-ai/erdos/tree/main/wiki/problems/unit_fractions/E0301
+https://github.com/Aleznox/erdos-301
