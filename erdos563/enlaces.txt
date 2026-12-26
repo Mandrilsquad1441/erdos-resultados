@@ -11,4 +11,4 @@ https://github.com/davidbp87-droid/erdos-563-n14-row
 https://github.com/Danzper/erdos-partial-results/tree/main/erdos-563
 https://github.com/jartox11/erdos-mining/tree/main/problems/563
 https://github.com/Ivaj1/erdos-563-near-half
-https://github.com/rolottr/erdos-563-balanced-subsets
+https://github.com/rolottr/erdos-563-balanced-subsetshttps://erdosproblemaday.com/submission/1gfe7y
