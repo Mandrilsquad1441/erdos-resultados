@@ -1,0 +1,9 @@
+k=28 X=80: 435 candidate sets, 0 not excluded
+k=29 X=84: 465 candidate sets, 0 not excluded
+k=30 X=90: 496 candidate sets, 0 not excluded
+k=31 X=96: 528 candidate sets, 0 not excluded
+k=32 X=96: 33 candidate sets, 0 not excluded
+k=33 X=105: 562 candidate sets, 0 not excluded
+k=34 X=108: 629 candidate sets, 0 not excluded
+k=35 X=108: 36 candidate sets, 0 not excluded
+k=36 X=108: 1 candidate sets, 0 not excluded

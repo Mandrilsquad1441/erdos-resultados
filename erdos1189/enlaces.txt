@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1189
+https://erdosproblemaday.com/problem/1189
+https://erdosproblemaday.com/submission/92mdeh
+https://github.com/jrusakie/erdos-1189/tree/1d0634f03ba9b595323786302f77a6add4ec4b3b
+https://github.com/jrusakie/erdos-1189/blob/1d0634f03ba9b595323786302f77a6add4ec4b3b/experiments/README.md
+https://github.com/teorth/erdosproblems/issues/509
+https://github.com/MK-523/erdos-sols/tree/a49f901/1189
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1189.lean
+https://github.com/plasma-ai/erdos/tree/main/wiki/problems/covering_systems/E1189
+https://github.com/dotcsv/mathmining/blob/HEAD/data/data.json
+https://github.com/chy4pro/erdos-1189-irreducible-covering-sets
+https://github.com/deetilya/erdos-1189-irreducible-covering-sets

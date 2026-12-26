@@ -1,0 +1,30 @@
+y=63 |W|=28 subsets=1
+y=70 |W|=29 subsets=28
+y=72 |W|=30 subsets=406
+k=28: all 435 candidate sets with max < 80 excluded: 56 by (T), 379 by a covering subset, 0 non-coverable
+y=70 |W|=29 subsets=1
+y=72 |W|=30 subsets=29
+y=80 |W|=31 subsets=435
+k=29: all 465 candidate sets with max < 84 excluded: 3 by (T), 462 by a covering subset, 0 non-coverable
+y=72 |W|=30 subsets=1
+y=80 |W|=31 subsets=30
+y=84 |W|=32 subsets=465
+k=30: all 496 candidate sets with max < 90 excluded: 3 by (T), 493 by a covering subset, 0 non-coverable
+y=80 |W|=31 subsets=1
+y=84 |W|=32 subsets=31
+y=90 |W|=33 subsets=496
+k=31: all 528 candidate sets with max < 96 excluded: 3 by (T), 525 by a covering subset, 0 non-coverable
+y=84 |W|=32 subsets=1
+y=90 |W|=33 subsets=32
+k=32: all 33 candidate sets with max < 96 excluded: 0 by (T), 33 by a covering subset, 0 non-coverable
+y=90 |W|=33 subsets=1
+y=96 |W|=35 subsets=561
+k=33: all 562 candidate sets with max < 105 excluded: 33 by (T), 529 by a covering subset, 0 non-coverable
+y=96 |W|=35 subsets=34
+y=105 |W|=36 subsets=595
+k=34: all 629 candidate sets with max < 108 excluded: 67 by (T), 562 by a covering subset, 0 non-coverable
+y=96 |W|=35 subsets=1
+y=105 |W|=36 subsets=35
+k=35: all 36 candidate sets with max < 108 excluded: 2 by (T), 34 by a covering subset, 0 non-coverable
+y=105 |W|=36 subsets=1
+k=36: all 1 candidate sets with max < 108 excluded: 0 by (T), 1 by a covering subset, 0 non-coverable

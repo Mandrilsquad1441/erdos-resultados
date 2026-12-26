@@ -1,0 +1,20 @@
+k=14 X=36: 0 candidate sets, 0 not excluded
+k=15 X=45: 16 candidate sets, 0 not excluded
+k=16 X=48: 17 candidate sets, 0 not excluded
+k=17 X=56: 154 candidate sets, 3 not excluded
+    [4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+    [3, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+    [3, 4, 5, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]
+k=18 X=56: 18 candidate sets, 0 not excluded
+k=19 X=56: 1 candidate sets, 0 not excluded
+k=20 X=56: 0 candidate sets, 0 not excluded
+k=21 X=56: 0 candidate sets, 0 not excluded
+k=22 X=56: 0 candidate sets, 0 not excluded
+k=23 X=56: 0 candidate sets, 0 not excluded
+k=24 X=60: 300 candidate sets, 1 not excluded
+    [4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56]
+k=25 X=60: 25 candidate sets, 0 not excluded
+k=26 X=70: 378 candidate sets, 0 not excluded
+k=27 X=72: 406 candidate sets, 0 not excluded
+k=25 X=61: 350 candidate sets, 1 not excluded
+    [4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60]

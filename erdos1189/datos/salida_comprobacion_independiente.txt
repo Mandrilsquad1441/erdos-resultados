@@ -1,0 +1,32 @@
+mine1189.py (Claude Opus 5.5, comprobación independiente, 26-12-2026)
+== Teorema 1, con datos/coberturas.txt
+systems verified: 23  max period: 5040
+k=28 L=80 c(k)=63 candidates=435 lemma1=56 covered=379 unexcluded=0 []
+k=29 L=84 c(k)=70 candidates=465 lemma1=3 covered=462 unexcluded=0 []
+k=30 L=90 c(k)=72 candidates=496 lemma1=3 covered=493 unexcluded=0 []
+k=31 L=96 c(k)=80 candidates=528 lemma1=3 covered=525 unexcluded=0 []
+k=32 L=96 c(k)=84 candidates=33 lemma1=0 covered=33 unexcluded=0 []
+k=33 L=105 c(k)=90 candidates=562 lemma1=33 covered=529 unexcluded=0 []
+k=34 L=108 c(k)=96 candidates=629 lemma1=67 covered=562 unexcluded=0 []
+k=35 L=108 c(k)=96 candidates=36 lemma1=2 covered=34 unexcluded=0 []
+k=36 L=108 c(k)=105 candidates=1 lemma1=0 covered=1 unexcluded=0 []
+== Control con los valores públicos, datos/coberturas_103.txt
+systems verified: 103  max period: 5040
+k=14 L=36 c(k)=36 candidates=0 lemma1=0 covered=0 unexcluded=0 []
+k=15 L=45 c(k)=36 candidates=16 lemma1=3 covered=13 unexcluded=0 []
+k=16 L=48 c(k)=40 candidates=17 lemma1=0 covered=17 unexcluded=0 []
+k=17 L=56 c(k)=45 candidates=154 lemma1=23 covered=128 unexcluded=3 [[3, 4, 5, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48], [3, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48], [4, 5, 6, 8, 9, 10, 12, 15, 16, 18, 20, 24, 30, 36, 40, 45, 48]]
+k=18 L=56 c(k)=48 candidates=18 lemma1=1 covered=17 unexcluded=0 []
+k=19 L=56 c(k)=48 candidates=1 lemma1=0 covered=1 unexcluded=0 []
+k=20 L=56 c(k)=56 candidates=0 lemma1=0 covered=0 unexcluded=0 []
+k=21 L=56 c(k)=56 candidates=0 lemma1=0 covered=0 unexcluded=0 []
+k=22 L=56 c(k)=56 candidates=0 lemma1=0 covered=0 unexcluded=0 []
+k=23 L=56 c(k)=56 candidates=0 lemma1=0 covered=0 unexcluded=0 []
+k=24 L=60 c(k)=56 candidates=300 lemma1=169 covered=130 unexcluded=1 [[4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56]]
+k=25 L=60 c(k)=56 candidates=25 lemma1=8 covered=17 unexcluded=0 []
+k=26 L=70 c(k)=56 candidates=378 lemma1=80 covered=298 unexcluded=0 []
+k=27 L=72 c(k)=60 candidates=406 lemma1=54 covered=352 unexcluded=0 []
+k=25 L=61 c(k)=56 candidates=350 lemma1=202 covered=147 unexcluded=1 [[4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60]]
+== Observación k=28, y=80, datos/coberturas_k28_y80.txt
+systems verified: 129  max period: 5040
+k=28 L=81 c(k)=63 candidates=4495 lemma1=168 covered=4317 unexcluded=10 [[3, 5, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80], [4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80], [4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 20, 21, 24, 28, 30, 35, 36, 40, 42, 45, 48, 56, 60, 63, 70, 72, 80]]
