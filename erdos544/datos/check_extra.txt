@@ -1,0 +1,8 @@
+OK: X has 5 vertices, alpha(X)=3; Y has 14 vertices, alpha(Y)=5; t=2; gain=9; 4 traces, 16 families checked
+verify2 OK (restricted traces): r=5 m=14 t=2 gain=9 traces=4 families=16 alpha(Y)=5 min slack=0
+OK: X has 5 vertices, alpha(X)=3; Y has 19 vertices, alpha(Y)=6; t=3; gain=14; 4 traces, 16 families checked
+verify2 OK (restricted traces): r=5 m=19 t=3 gain=14 traces=4 families=16 alpha(Y)=6 min slack=0
+OK: X has 5 vertices, alpha(X)=3; Y has 24 vertices, alpha(Y)=7; t=4; gain=19; 4 traces, 16 families checked
+verify2 OK (restricted traces): r=5 m=24 t=4 gain=19 traces=4 families=16 alpha(Y)=7 min slack=0
+OK: X has 5 vertices, alpha(X)=3; Y has 30 vertices, alpha(Y)=8; t=5; gain=25; 4 traces, 16 families checked
+verify2 OK (restricted traces): r=5 m=30 t=5 gain=25 traces=4 families=16 alpha(Y)=8 min slack=0

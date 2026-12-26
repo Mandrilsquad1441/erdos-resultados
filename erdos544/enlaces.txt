@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos544
+https://erdosproblemaday.com/problem/544
+https://erdosproblemaday.com/report/544
+https://erdosproblemaday.com/submission/6kuwwg
+https://erdosproblemaday.com/submission/gzhkvd
+https://github.com/rolottr/erdos-544-ramsey-p4-gadgets
+https://github.com/iamtxena/erdos-544-partial
+https://github.com/wuqingnoeyu-alt/ramsey-gap-and-perfect-numbers
+https://doi.org/10.5281/zenodo.25314089
+https://github.com/1337isnot1337/solved-conjectures/blob/3d99feb38af02a7fb82434e3ae9b383af539c1b7/results/erdos-544-ramsey-gaps/PROOF.md
+https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf
+https://github.com/plasma-ai/erdos

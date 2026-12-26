@@ -1,0 +1,4 @@
+X1 (C4 + pendant): OK  |X|=5 alpha(X)=3  |Y|=29 alpha(Y)=8  gain=24  11 traces (all), 2048 families, min slack 0
+X2 (twin K_{2,3}): OK  |X|=5 alpha(X)=3  |Y|=29 alpha(Y)=8  gain=24  4 traces (twin-restricted), 16 families, min slack 0
+../datos/cert_X1.json = certificate X1 of the text
+../datos/cert_X2.json = certificate X2 of the text

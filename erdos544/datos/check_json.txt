@@ -1,0 +1,4 @@
+OK: X has 5 vertices, alpha(X)=3; Y has 29 vertices, alpha(Y)=8; t=5; gain=24; 11 traces, 2048 families checked
+OK: X has 5 vertices, alpha(X)=3; Y has 29 vertices, alpha(Y)=8; t=5; gain=24; 4 traces, 16 families checked
+OK: X has 4 vertices, alpha(X)=2; Y has 17 vertices, alpha(Y)=5; t=3; gain=13; 6 traces, 64 families checked
+altered control, must be rejected: AssertionError: ('A fails', 26, 15, 126586)

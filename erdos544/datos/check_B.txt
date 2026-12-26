@@ -1,0 +1,2 @@
+verify2 OK (all traces): r=5 m=29 t=5 gain=24 traces=11 families=2048 alpha(Y)=8 min slack=0
+verify2 OK (restricted traces): r=5 m=29 t=5 gain=24 traces=4 families=16 alpha(Y)=8 min slack=0

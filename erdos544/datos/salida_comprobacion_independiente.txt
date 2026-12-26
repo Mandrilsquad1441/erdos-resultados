@@ -1,0 +1,168 @@
+$ python3 -I c544.py cuerpo_envio.md
+parsed: Y1 removes [0, 1, 8, 17, 20, 24] | traces ['a', 'ab', 'b', 'be', 'c', 'cd', 'cde', 'ce', 'd', 'de', 'e'] 
+        Y2 removes [0, 2, 3, 5, 8, 19] | traces ['ab', 'cd', 'cde', 'e']
+C35(1,7,11,16): triangle-free True  alpha 8
+X1 independent nonempty subsets of X: 11  certificate lists 11  equal: True
+X1 |Y| = 29  gain 24  families 2048  min slack 0  families with slack 0: 1199  -> OK
+X2 |Y| = 29  gain 24  families 16  min slack 0  families with slack 0: 16  -> OK
+
+$ python3 -I ctl544.py cuerpo_envio.md c544.py   (controls)
+alpha vs brute force on 300 random subgraphs of C35: mismatches 0 (13.6s)
+200 alpha(Y1) calls: 0.253s, value 8
+X1 single-element deletions rejected: 64 / 64
+X2 single-element deletions rejected: 28 / 28
+Phi1(a)+{4} (4 is adjacent to 3): rejected
+
+$ cc -O3 -o alpha alpha.c && python3 -I e2e544.py cuerpo_envio.md c544.py   (end-to-end)
+X1 22 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 26 24 9 14 0 True
+X1 26 24 9 14 0 True
+X1 26 24 9 14 0 True
+X1 26 24 11 16 0 True
+X1 26 24 11 16 0 True
+X1 26 24 11 16 0 True
+X1 30 24 12 17 0 True
+X1 30 24 12 17 0 True
+X1 30 24 12 17 0 True
+X1 26 24 9 14 0 True
+X1 26 24 9 14 0 True
+X1 26 24 9 14 0 True
+X1 14 24 6 11 0 True
+X1 14 24 6 11 0 True
+X1 14 24 6 11 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 18 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 30 24 11 16 0 True
+X1 30 24 11 16 0 True
+X1 30 24 11 16 0 True
+X1 22 24 10 15 0 True
+X1 22 24 10 15 0 True
+X1 22 24 10 15 0 True
+X1 22 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 26 24 11 16 0 True
+X1 26 24 11 16 0 True
+X1 26 24 11 16 0 True
+X1 22 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 30 24 12 17 0 True
+X1 30 24 12 17 0 True
+X1 30 24 12 17 0 True
+X1 18 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 18 24 7 12 0 True
+X1 14 24 6 11 0 True
+X1 14 24 6 11 0 True
+X1 14 24 6 11 0 True
+X1 30 24 11 16 0 True
+X1 30 24 11 16 0 True
+X1 30 24 11 16 0 True
+X1 30 24 11 16 0 True
+X1 30 24 11 16 0 True
+X1 30 24 11 16 0 True
+X1 14 24 6 11 0 True
+X1 14 24 6 11 0 True
+X1 14 24 6 11 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 14 24 6 11 0 True
+X1 14 24 6 11 0 True
+X1 14 24 6 11 0 True
+X1 18 24 9 14 0 True
+X1 18 24 9 14 0 True
+X1 18 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 30 24 10 15 0 True
+X1 30 24 10 15 0 True
+X1 30 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 26 24 10 15 0 True
+X1 30 24 10 15 0 True
+X1 30 24 10 15 0 True
+X1 30 24 10 15 0 True
+X1 18 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 18 24 8 13 0 True
+X1 22 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 22 24 9 14 0 True
+X1 22 24 8 13 0 True
+X1 22 24 8 13 0 True
+X1 22 24 8 13 0 True
+X2 22 24 11 16 0 True
+X2 18 24 8 13 0 True
+X2 14 24 7 12 0 True
+X2 18 24 8 13 0 True
+X2 18 24 8 13 0 True
+X2 14 24 7 12 0 True
+X2 14 24 7 12 0 True
+X2 22 24 10 15 0 True
+X2 26 24 10 15 0 True
+X2 14 24 7 12 0 True
+X2 14 24 6 11 0 True
+X2 18 24 8 13 0 True
+X2 14 24 7 12 0 True
+X2 22 24 10 15 0 True
+X2 22 24 10 15 0 True
+X2 22 24 9 14 0 True
+X2 26 24 10 15 0 True
+X2 18 24 8 13 0 True
+X2 26 24 11 16 0 True
+X2 14 24 7 12 0 True
+X2 22 24 9 14 0 True
+X2 26 24 10 15 0 True
+X2 14 24 7 12 0 True
+X2 26 24 11 16 0 True
+X2 14 24 6 11 0 True
+C8(1,4) 8 32 3 8 0 True
+C13(1,5) 13 37 4 9 0 True
+hosts/copies tested: 147  all OK: True  gain always 24: True  cases with alpha(H) = alpha(G)+5: 147
+
+$ explicit graphs datos/H32_3-9.rows, datos/H37_3-10.rows -> ./alpha (alpha, has_triangle)
+H32_3-9: 8 0
+H37_3-10: 9 0

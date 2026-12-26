@@ -1,0 +1,4 @@
+../datos/H32_3-9.rows: n=32 triangles=False alpha=8
+n=32 tri=0 alpha=8
+../datos/H37_3-10.rows: n=37 triangles=False alpha=9
+n=37 tri=0 alpha=9

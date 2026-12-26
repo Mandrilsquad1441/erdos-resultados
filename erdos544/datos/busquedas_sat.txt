@@ -1,0 +1,14 @@
+SAT searches (CaDiCaL, search tool only; Y = C35(1,7,11,16) - D, Phi variable; fix0 = vertex 0 in D, by vertex-transitivity)
+pattern  t  |D|      gain  result
+X1       5  <=6      24    SAT  -> datos/cert_X1.json (checked by programs A, B, C)
+X1       5  <=5      >=25  UNSAT (26 min, single solver, no DRAT check)
+X1       4  <=11     19    no answer in 25 min
+X1       3  <=16     14    no answer in 30 min
+X1       2  <=21     9     no answer in 40 min
+X1       6  C35+w    -     UNSAT (Y = C35 plus one extra vertex w)
+X2 twin  5  <=6      24    SAT  -> datos/cert_X2.json
+X2 twin  5  <=5      25    SAT  -> datos/extra_X2_t5_gain25.json
+X2 twin  4  <=11     19    SAT  -> datos/extra_X2_t4.json
+X2 twin  3  <=16     14    SAT  -> datos/extra_X2_t3.json
+X2 twin  2  <=21     9     SAT  -> datos/extra_X2_t2.json
+C4 only  6  C35      31    UNSAT (consistent with Txena's ceiling 31 for t=6 not being reached)
