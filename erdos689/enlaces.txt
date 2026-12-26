@@ -1,0 +1,6 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos689
+https://erdosproblemaday.com/problem/689
+https://erdosproblemaday.com/report/689
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/integer_sequences/E0689/_index.md
+https://github.com/Javilop/erdos-689-verification
+https://github.com/przchojecki/agentic-erdos/blob/main/notes/ep689.md

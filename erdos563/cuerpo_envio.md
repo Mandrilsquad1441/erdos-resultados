@@ -20,7 +20,7 @@ Tres hechos elementales, ya usados en los trabajos citados en la sección 2:
 
 Uso además la identidad $e(V\setminus S)=E-\sum_{v\in S}d(v)+e(S)$, que traduce una condición sobre los conjuntos grandes en una condición sobre sus complementarios pequeños.
 
-## 2. Qué se sabía (búsqueda del 25-12-2026; última comprobación del sitio y de GitHub el 25-12-2026 a las 19:56 CET, 18:56 UTC; repetida el 26-12-2026 a las 10:05 CET, sin cambios que afecten a esto)
+## 2. Qué se sabía (búsqueda del 25-12-2026; última comprobación del sitio y de GitHub el 25-12-2026 a las 19:56 CET, 18:56 UTC; repetida el 26-12-2026 a las 10:05 y a las 11:50 CET: solo se añadió el envío `1gfe7y` de Aleznox, citado abajo, que no toca estos valores)
 
 - **Informe del sitio** (/report/563, 27-07-2026): tabla para $n\le7$ y la reducción (L0).
 - **jartox11** (uedkya) y **Danzper** (kxvz8u), 21-12-2026: $F(n,\alpha)$ completo para $8\le n\le13$. El repositorio de Danzper da además $F(n,\alpha)$ para $n=14,15$ cuando $\alpha<5/12$ y para $n=16,17$ cuando $\alpha<5/14$, a partir de sus números de Ramsey de conjuntos ($R(8,18)=15$, $R(8,19)\ge18$, $R(9,21)=14$, $R(9,22)\ge16$, …). De ahí salen $q(14,9)=q(15,9)=15$ y $q(16,8)=q(17,8)=10$, que uso como datos.

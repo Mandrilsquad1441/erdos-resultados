@@ -1,0 +1,1 @@
+values of m compared: 217 (from 2 to 1327); all INFEASIBLE in both: True; per-depth node counts identical: True; total nodes 999457; deepest level reached: 8 primes

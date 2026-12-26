@@ -1,0 +1,2 @@
+n in [2,2000] with sum_{p<=n} ceil(n/p) < 2n: all n from 2 to 136, and 138
+primes q<=2000 with sum_{p<=q} ceil((q-1)/p) < 2(q-1): largest 131 count 32 all primes up to it: True

@@ -1,0 +1,4 @@
+n=1000 primes=168 capacity-2n=292 final D=157 best D=157
+n=3000 primes=430 capacity-2n=1273 final D=403 best D=403
+n=10000 primes=1229 capacity-2n=5527 final D=1163 best D=1163
+n=30000 primes=3245 capacity-2n=19697 final D=3096 best D=3096

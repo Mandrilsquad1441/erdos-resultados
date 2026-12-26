@@ -1,0 +1,3 @@
+13 20 FEASIBLE shift 9440 mod primorial of the first 6 primes
+13 21 FEASIBLE shift 9439 mod primorial of the first 6 primes
+13 22 INFEASIBLE 3 1 2

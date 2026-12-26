@@ -1,0 +1,2 @@
+bbB vs brute: instances 442 feasible 53 (of them with r>=2: 7 ) mismatches 0
+bbA vs brute: instances 105 feasible 11 mismatches 0
