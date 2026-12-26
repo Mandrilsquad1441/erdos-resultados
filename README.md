@@ -33,6 +33,7 @@ Author: Juan Beltran.
 | [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | queued | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
 | [#256](https://erdosproblemaday.com/problem/256) | [`erdos256/`](erdos256/) | [8vpvr9](https://erdosproblemaday.com/submission/8vpvr9) | el valor exacto de $f(6)$ y su único minimizador |
 | [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
+| [#276](https://erdosproblemaday.com/problem/276) | [`erdos276/`](erdos276/) | queued | todo recubrimiento finito de la sucesión de Ismailescu–Son necesita un módulo con un factor primo mayor que $10^8$ |
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
 | [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | [v6en9b](https://erdosproblemaday.com/submission/v6en9b) | valores exactos de $f(N)$ para $86\le N\le 100$ (y confirmación independiente de $77\le N\le 85$) |
 | [#311](https://erdosproblemaday.com/problem/311) | [`erdos311/`](erdos311/) | [nxsy3x](https://erdosproblemaday.com/submission/nxsy3x) | $\delta(N)$ exacto para $201\le N\le 220$ (20 valores de $N$ más allá de la tabla pública, que termina en $N=200$) |
@@ -47,7 +48,7 @@ Author: Juan Beltran.
 | [#382](https://erdosproblemaday.com/problem/382) | [`erdos382/`](erdos382/) | queued | infinitos intervalos de anchura 2, sin hipótesis, a partir de la ecuación de Pell $x^2-2y^2=\pm1$ |
 | [#386](https://erdosproblemaday.com/problem/386) | [`erdos386/`](erdos386/) | [qvasut](https://erdosproblemaday.com/submission/qvasut) | ninguna solución nueva con $3\le k\le 32$ y $n\le 10^{10}$ |
 | [#388](https://erdosproblemaday.com/problem/388) | [`erdos388/`](erdos388/) | [63bbxp](https://erdosproblemaday.com/submission/63bbxp) | búsqueda exhaustiva hasta producto $10^{80}$; la única igualdad entre bloques disjuntos de longitudes $\ge 4$ sigue siendo $8\cdots14=63\cdots66$ |
-| [#393](https://erdosproblemaday.com/problem/393) | [`erdos393/`](erdos393/) | queued | valores exactos de $f(n)$ para $601\le n\le 1000$ (OEIS A388302) |
+| [#393](https://erdosproblemaday.com/problem/393) | [`erdos393/`](erdos393/) | [3wbsnv](https://erdosproblemaday.com/submission/3wbsnv) | valores exactos de $f(n)$ para $601\le n\le 1000$ (OEIS A388302) |
 | [#400](https://erdosproblemaday.com/problem/400) | [`erdos400/`](erdos400/) | [uam2xr](https://erdosproblemaday.com/submission/uam2xr) | $g_3(n)$ exacto para todo $n\le10^6$ (OEIS A400981 ampliada de $10^4$ a $10^6$) y $g_3(2^m)$ exacto para $m\le32$ |
 | [#417](https://erdosproblemaday.com/problem/417) | [`erdos417/`](erdos417/) | [wbnzj7](https://erdosproblemaday.com/submission/wbnzj7) | $V'(x)$ exacto hasta $10^{10}$ y extremos exactos de $V(x)/V'(x)$ en cada década hasta $10^{10}$ |
 | [#423](https://erdosproblemaday.com/problem/423) | [`erdos423/`](erdos423/) | queued | los enteros omitidos por la sucesión de Hofstadter, lista exacta de $2^{42}$ a $2^{44}$ |
@@ -56,7 +57,7 @@ Author: Juan Beltran.
 | [#445](https://erdosproblemaday.com/problem/445) | [`erdos445/`](erdos445/) | [5n2vtr](https://erdosproblemaday.com/submission/5n2vtr) | el exponente explícito válido para todo primo impar baja de $0{,}822$ a $0{,}805$ |
 | [#450](https://erdosproblemaday.com/problem/450) | [`erdos450/`](erdos450/) | queued | umbrales exactos $Y(\varepsilon,n)$ para $n\le 14$ y perfil exacto de la peor ventana |
 | [#454](https://erdosproblemaday.com/problem/454) | [`erdos454/`](erdos454/) | [f7m54h](https://erdosproblemaday.com/submission/f7m54h) | récords exactos de $M_n=f(n)-2p_n$ para todo $n\le 2\cdot10^{10}$ (tres récords nuevos: 298, 314 y 388) |
-| [#460](https://erdosproblemaday.com/problem/460) | [`erdos460/`](erdos460/) | queued | mínimos exactos de las sumas truncadas en cada bloque diádico hasta $n<2^{22}$ (suma total en las dos convenciones y parte rugosa) |
+| [#460](https://erdosproblemaday.com/problem/460) | [`erdos460/`](erdos460/) | [wd3mpr](https://erdosproblemaday.com/submission/wd3mpr) | mínimos exactos de las sumas truncadas en cada bloque diádico hasta $n<2^{22}$ (suma total en las dos convenciones y parte rugosa) |
 | [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |
 | [#475](https://erdosproblemaday.com/problem/475) | [`erdos475/`](erdos475/) | [ycbhu4](https://erdosproblemaday.com/submission/ycbhu4) | la conjetura de reordenación de Graham es cierta para $p=61$ |
 | [#503](https://erdosproblemaday.com/problem/503) | [`erdos503/`](erdos503/) | [92zjhg](https://erdosproblemaday.com/submission/92zjhg) | $\mathrm{iso}(31)=497$ e $\mathrm{iso}(39)=781$; y $B_d+1\le\mathrm{iso}(d)\le B_d+2$ para $d=27,35,43$ |
@@ -102,7 +103,7 @@ Author: Juan Beltran.
 | [#934](https://erdosproblemaday.com/problem/934) | [`erdos934/`](erdos934/) | queued | cotas inferiores nuevas cuando $\Delta-1$ no es potencia de primo: $h_3(7)\ge 287$, $h_4(7)\ge 1117$, $h_3(11)\ge 1067$ |
 | [#940](https://erdosproblemaday.com/problem/940) | [`erdos940/`](erdos940/) | queued | los enteros que no son suma de a lo sumo $r$ números $r$-llenos, completos hasta $4\cdot10^{10}$ para $r=5$ y $r=6$ |
 | [#959](https://erdosproblemaday.com/problem/959) | [`erdos959/`](erdos959/) | [xdg8m9](https://erdosproblemaday.com/submission/xdg8m9) | valores exactos del salto máximo $M(n)$ entre las dos multiplicidades mayores, para $4\le n\le 12$ |
-| [#963](https://erdosproblemaday.com/problem/963) | [`erdos963/`](erdos963/) | queued | 163 enteros positivos sin 9 elementos disociados; por tanto $f(n)\le 8$ para todo $n\le 327$ |
+| [#963](https://erdosproblemaday.com/problem/963) | [`erdos963/`](erdos963/) | [fmbbya](https://erdosproblemaday.com/submission/fmbbya) | 163 enteros positivos sin 9 elementos disociados; por tanto $f(n)\le 8$ para todo $n\le 327$ |
 | [#976](https://erdosproblemaday.com/problem/976) | [`erdos976/`](erdos976/) | queued | $F_f(n)$ exacto hasta $n=10^9$ para $x^2+1$, $x^2+x+1$, $x^2+2$ y $x^3+2$, y hasta $10^7$ para $x^4+1$, con las constantes óptimas $\min F_f(n)/n^d$ en cada década |
 | [#979](https://erdosproblemaday.com/problem/979) | [`erdos979/`](erdos979/) | queued | $\limsup F_k(n)\ge 2$ para $k=4,5,6,7,8$ con un lema elemental de relleno (sin Green–Tao–Ziegler) |
 | [#1059](https://erdosproblemaday.com/problem/1059) | [`erdos1059/`](erdos1059/) | queued | recuento exacto de los primos de Erdős hasta $10^{11}$ y un primo de Erdős certificado en cada intervalo $(2\,m!,\,3\,m!]$ para $6\le m\le 319$ |

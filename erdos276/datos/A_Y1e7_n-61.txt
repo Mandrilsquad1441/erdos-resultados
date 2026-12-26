@@ -1,0 +1,2 @@
+A Y=10000000 n=-61 u digits=135 gcd=1 t=571.8s
+A Y=10000000 n=-61 v digits=135 gcd=1 t=565.5s

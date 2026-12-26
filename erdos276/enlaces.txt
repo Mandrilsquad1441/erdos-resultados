@@ -1,0 +1,8 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos276
+https://erdosproblemaday.com/problem/276
+https://erdosproblemaday.com/report/276
+https://erdosproblemaday.com/submission/jhq8yu
+https://cs.uwaterloo.ca/journals/JIS/VOL17/Ismailescu/ism8.pdf
+https://github.com/rolottr/erdos-276-ismailescu-son-frontier
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/276.lean
+https://cs.uwaterloo.ca/journals/JIS/VOL7/Vsemirnov/vsem5.pdf

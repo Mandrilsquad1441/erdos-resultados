@@ -1,0 +1,1 @@
+identity x_{2k+1}=u_k v_k holds for -200<=k<200; x_-1=2q-1; x_-3=-(q-1)(q-3); 379 | 2q-1: True

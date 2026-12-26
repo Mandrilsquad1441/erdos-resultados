@@ -1,0 +1,32 @@
+$ python3 -I c276.py control
+identity x_{2k+1}=u_k v_k ok for -40<=k<40; |u_-31|,|v_-31| digits: 135 135  x_-61 digits: 269
+x_-1 = 2q-1 ? True  379 | x_-1: True
+Y= 5 gcd has 379: False
+Y= 7 gcd has 379: True
+439243801 | u_61: True
+rank of 439243801 = 43924380  =4*3*5*732073: True
+
+$ python3 -I c276.py x61 1000000
+u_-31 Y= 1000000 gcd = 1
+v_-31 Y= 1000000 gcd = 1
+
+$ python3 -I c276.py x61 10000000
+u_-31 Y= 10000000 gcd = 1
+v_-31 Y= 10000000 gcd = 1
+
+$ python3 -I c276.py terms 100000
+-61 gcd(V_S-2, x_n) = 1
+123 gcd(V_S-2, x_n) = 1
+-661 gcd(V_S-2, x_n) = 1
+719 gcd(V_S-2, x_n) = 1
+-721 gcd(V_S-2, x_n) = 1
+735 gcd(V_S-2, x_n) = 1
+987 gcd(V_S-2, x_n) = 1
+1143 gcd(V_S-2, x_n) = 1
+1383 gcd(V_S-2, x_n) = 1
+-1585 gcd(V_S-2, x_n) = 1
+1799 gcd(V_S-2, x_n) = 1
+1815 gcd(V_S-2, x_n) = 1
+1827 gcd(V_S-2, x_n) = 1
+1887 gcd(V_S-2, x_n) = 1
+pairwise coprime: True
