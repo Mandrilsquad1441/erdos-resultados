@@ -7,3 +7,5 @@ https://github.com/Aleznox/erdos-393
 https://github.com/plasma-ai/erdos/tree/main/wiki/problems/factorials_binomials/E0393
 https://github.com/jon-hartley/brocard-ramanujan-erdos393
 https://github.com/IulianRobert94/factorial-gaps
+https://erdosproblemaday.com/submission/lbsgxn
+https://github.com/Aleznox/erdos-393

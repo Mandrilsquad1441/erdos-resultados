@@ -15,3 +15,4 @@ https://github.com/plasma-ai/erdos
 https://github.com/farev/Matematica
 https://github.com/jmanuellb/erdos-963-lean
 https://github.com/karlesmarin/erdos963-greedy-palomar
+https://erdosproblemaday.com/submission/8pd8su

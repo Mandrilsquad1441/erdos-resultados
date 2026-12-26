@@ -13,7 +13,7 @@ Sea $G(k)$ el mayor tamaño de un conjunto de enteros positivos distintos $P$ co
 ## 2. Qué se sabía (búsqueda del 26-12-2026; última comprobación de la página del problema, MathMining y GitHub a las 12:02 CET, repetida a las 12:11 CET sin cambios)
 
 - **Envío verificado taz9rx** (backlands420, 22-12-2026, repositorio `backlands420/erdos-963-examples`): $G(6)\ge45$ y $G(7)\ge85$, luego $f(n)\le6$ para $n\le91$ y $f(n)\le7$ para $n\le171$. Es el único envío sobre #963 en la página del problema de este sitio.
-- **rolottr/erdos-963-dissociated-86** (GitHub, 25-12-2026): $G(7)\ge86$, luego $f(n)\le7$ para $n\le173$. No lo veo aún como envío en este sitio.
+- **rolottr/erdos-963-dissociated-86** (GitHub, 25-12-2026): $G(7)\ge86$, luego $f(n)\le7$ para $n\le173$. Desde el 26-12-2026 es también el envío `8pd8su` de este sitio (Nicolás Fernando Martini, VERIFIED; lo vi a las 22:25 CET). Trata $k=7$; mi resultado es para $k=8$ y no se solapa.
 - **sivouyair/erdos-963-dissociation** (borrador, sin revisión independiente): propone $G(5)=24$ con $\{1,\dots,21,24,25,27\}$ y $G(6)\le55$. **rsvaultpudgy-create/erdos-963-small-cases**: $G(4)=13$ para todos los conjuntos reales.
 - **OEIS A401005** da $f(n)$ para $n\le47$. **OEIS A276661** da el menor máximo posible de un conjunto de $m$ enteros positivos con sumas de subconjuntos distintas: $a(9)=161$ (Lunnon, Grossman) y $a(10)=309$.
 - **Para $k=8$ solo encontré el intervalo** $\{1,\dots,160\}$, que tiene $\dim=8$ porque $a(9)=161$; da $f(n)\le8$ para $n\le321$. No encontré ningún conjunto mayor con $\dim\le8$.
