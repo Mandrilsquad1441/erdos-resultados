@@ -1,0 +1,16 @@
+A=1000000000000000 B=1000000200000000 h=13 H=8192 Q=16384 c=2.5 primes[16411..40960) n=2388 Tmax=3725293 good=1538826 Y=5000 E=1000
+blocks=24415 hits=290689 tier2_blocks=0 open=0
+audited witnesses: 290689, all good
+RESULT: v0(n)>=3 for every n in [A,B)
+A=20000000000000 B=20000020000000 h=11 H=2048 Q=4096 c=5 primes[4099..20480) n=1748 Tmax=1192096 good=578150 Y=5000 E=1000
+blocks=9766 hits=100395 tier2_blocks=0 open=0
+audited witnesses: 100395, all good
+RESULT: v0(n)>=3 for every n in [A,B)
+engB A=1000000000000000 B=1000000200000000 H=12000 Q=36000 window primes [36007..126000) count=7994 Tmax=771607 Y=6000 E=1200
+blocks=16667 marks=165190 local_blocks=0 open=0
+audited witnesses: 165190, all good
+RESULT: v0(n)>=3 for every n in [A,B)
+engB A=20000000000000 B=20000020000000 H=2985 Q=8955 window primes [8963..53730) count=4362 Tmax=249403 Y=6000 E=1200
+blocks=6701 marks=31453 local_blocks=1 open=0
+audited witnesses: 31453, all good
+RESULT: v0(n)>=3 for every n in [A,B)

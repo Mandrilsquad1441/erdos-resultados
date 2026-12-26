@@ -90,6 +90,7 @@ Author: Juan Beltran.
 | [#831](https://erdosproblemaday.com/problem/831) | [`erdos831/`](erdos831/) | [tktn68](https://erdosproblemaday.com/submission/tktn68) | $h(10)\le 23$, $h(11)\le 37$, $h(12)\le 42$, $h(13)\le 62$, $h(14)\le 68$, $h(15)\le 95$ y $h(16)\le 102$, con una configuración base nueva de 10 puntos en la hipérbola $xy=1$ |
 | [#864](https://erdosproblemaday.com/problem/864) | [`erdos864/`](erdos864/) | [xa63rk](https://erdosproblemaday.com/submission/xa63rk) | $F(N)$ exacto para $159\le N\le169$, con $F(168)=20$ y $F(169)=21$ |
 | [#879](https://erdosproblemaday.com/problem/879) | [`erdos879/`](erdos879/) | [dgf5k9](https://erdosproblemaday.com/submission/dgf5k9) | valores exactos certificados de $G(n)$ hasta $10^{11}$, tabla completa hasta $10^7$ y umbral explícito del teorema de estructura |
+| [#889](https://erdosproblemaday.com/problem/889) | [`erdos889/`](erdos889/) | queued | $v_0(n)\ge 3$ para todo $14\,433\,527\le n\le 10^{15}$ |
 | [#891](https://erdosproblemaday.com/problem/891) | [`erdos891/`](erdos891/) | queued | todos los comienzos malos hasta $10^{30}$ para $k=5,\dots,10$ (primeros datos para $k=9,10$; $k=8$ de $10^{18}$ a $10^{30}$) |
 | [#902](https://erdosproblemaday.com/problem/902) | [`erdos902/`](erdos902/) | queued | ningún torneo con $S_4$ y a lo sumo 66 vértices tiene un automorfismo formado por dos ciclos iguales, con o sin un punto fijo |
 | [#913](https://erdosproblemaday.com/problem/913) | [`erdos913/`](erdos913/) | queued | censo exacto hasta $10^{18}$ de los $n$ con todos los exponentes de $n(n+1)$ distintos |

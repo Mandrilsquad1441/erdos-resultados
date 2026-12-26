@@ -1,0 +1,10 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos889
+https://erdosproblemaday.com/report/889
+https://erdosproblemaday.com/submission/pwaz52
+https://doi.org/10.5281/zenodo.25586250
+https://github.com/rolottr/erdos-889-v0-census-1e11-r3-1e13
+https://github.com/davidbp87-droid/erdos-889-v0-ge4-census
+https://github.com/chy4pro/automath/blob/main/problems/erdos889/level3/ROUND1.md
+https://oeis.org/A401013
+https://oeis.org/A401014
+https://github.com/FGK666/erdos-889-v1-finite

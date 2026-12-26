@@ -1,0 +1,6 @@
+exceptions n <= 20000000 with v0(n) <= 2: 2112, last 14433526
+sha256 of the comma-separated list: 1c39d5d70e2a8b9a9abb16abc222924cf1cfb644a2beb4c1beebec1a4b4dd458
+definition (n <= 1500) agrees with the sieve: 450 values
+trial division: v(n,k) <= 2 for every listed n and every admissible k
+file agrees with the sieve
+nice -n 15 python3 -I check889.py E3_list.txt  5.45s user 0.65s system 85% cpu 7.141 total

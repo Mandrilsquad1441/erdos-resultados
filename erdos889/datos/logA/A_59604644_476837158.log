@@ -1,0 +1,3 @@
+A=59604644 B=476837158 h=6 H=64 Q=128 c=4 primes[131..512) n=66 Tmax=29105 good=19964 Y=5000 E=1000
+blocks=6519259 hits=4993987 tier2_blocks=2957048 open=0
+RESULT: v0(n)>=3 for every n in [A,B)

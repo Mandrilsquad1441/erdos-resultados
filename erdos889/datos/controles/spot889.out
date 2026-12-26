@@ -1,0 +1,8 @@
+n = 14433527: k = 1, n+k has the primes [2, 3, 601397] (cofactor counted once)
+n = 1000000000000: k = 1, n+k has the primes [73, 137, 99990001] (cofactor counted once)
+n = 10000000000000: k = 1, n+k has the primes [11, 859, 1058313049] (cofactor counted once)
+n = 10000000000001: k = 0, n+k has the primes [11, 859, 1058313049] (cofactor counted once)
+n = 100000000000000: k = 1, n+k has the primes [29, 101, 281, 121499449] (cofactor counted once)
+n = 999999999999999: k = 0, n+k has the primes [3, 31, 37, 41, 271, 2906161] (cofactor counted once)
+n = 1000000000000000: k = 1, n+k has the primes [7, 11, 13, 211, 241, 2161, 9091] (cofactor counted once)
+300 random n in [10^13, 10^15]: all have a witness; largest least k found: 6 (n = 789952569653395)

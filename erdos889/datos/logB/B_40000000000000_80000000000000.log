@@ -1,0 +1,3 @@
+engB A=40000000000000 B=80000000000000 H=3761 Q=11283 window primes [11287..67698) count=5377 Tmax=628408 Y=6000 E=1200
+blocks=10635469291 marks=76298903002 local_blocks=19227 open=0
+RESULT: v0(n)>=3 for every n in [A,B)
