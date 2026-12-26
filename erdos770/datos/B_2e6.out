@@ -1,0 +1,5 @@
+part 2: cert2e6_p3.txt  p=3  certificates OK: 4430 with r=1, 24053 with r>1;  T (float64) = 0.422191991664
+part 2: cert2e6_p5.txt  p=5  certificates OK: 4482 with r=1, 24053 with r>1;  T (float64) = 0.569250086023
+part 2: cert2e6_p7.txt  p=7  certificates OK: 4460 with r=1, 24053 with r>1;  T (float64) = 0.622041352787
+part 2: cert2e6_p11.txt  p=11  certificates OK: 4474 with r=1, 24053 with r>1;  T (float64) = 0.650570803440
+part 2: cert2e6_p13.txt  p=13  certificates OK: 4496 with r=1, 24053 with r>1;  T (float64) = 0.665209116277

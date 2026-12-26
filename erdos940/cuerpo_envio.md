@@ -14,6 +14,7 @@ Para $r\ge3$, Erdős pregunta (i) si $S^{(r)}_r$ tiene densidad 0 y (ii) si hay 
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026)
 
+- **Envío `dw6kjp` de este sitio** (backlands420, PARTIAL el 26-12-2026; lo vi a las 23:55 CET): $S_3(10^{11})$ y $S_4(10^{10})$, es decir, $r=3$ y $r=4$. Este envío trata $r=5$ y $r=6$; no se solapan.
 - **backlands420, envío `4undgk`** (VERIFICADO el 25-12-2026). Da los recuentos de su repositorio: $r=3$ hasta $10^{10}$, $r=4$ hasta $10^9$ y $r=5$ hasta $10^8$. Lo de $r=5$ coincide con lo que se cita abajo, y no llega a $10^9$ ni trata $r=6$.
 - **Teoremas.** La pregunta (ii) tiene respuesta afirmativa para $r=3$: Beyer de Ryke (arXiv:2609.35772) prueba que el complemento de $S^{(3)}_3$ tiene densidad inferior positiva. También para $r=4$: plasma-ai/erdos-940 prueba lo mismo para $S^{(4)}_4$, en Lean. Para $r\ge5$, (ii) sigue abierta, y (i) está abierta para todo $r\ge3$; Wang (arXiv:2108.03398) responde (i) negativamente para $r=3$, pero de forma condicional. Fuentes: la wiki de plasma-ai/erdos (entrada E0940) y Formal Conjectures (`ErdosProblems/940.lean`).
 - **Informe del sitio** (/report/1107): tabla exacta de capas hasta $10^8$. De ella salen $|S^{(5)}_5\cap[1,10^8]|=99\,647\,566$ y $|S^{(6)}_6\cap[1,10^8]|=98\,482\,450$, es decir, $E_5(10^8)=352\,434$ y $E_6(10^8)=1\,517\,550$.

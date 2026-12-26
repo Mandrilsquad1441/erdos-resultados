@@ -1,0 +1,13 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos770
+https://erdosproblemaday.com/problem/770
+https://erdosproblemaday.com/submission/lcbqyj
+https://erdosproblemaday.com/submission/n3ph4a
+https://oeis.org/A263647
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/integer_sequences/E0770/_index.md
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/770.lean
+https://en.wikipedia.org/wiki/Davenport%E2%80%93Erd%C5%91s_theorem
+https://arxiv.org/abs/1908.00488
+https://static.renyi.hu/~p_erdos/1948-06.pdf
+https://github.com/davidbp87-droid/erdos-770-collective-gcd-census
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/770
+https://github.com/przchojecki/agentic-erdos/blob/main/notes/ep820.md

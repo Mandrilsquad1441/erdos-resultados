@@ -1,0 +1,1 @@
+part 3: Lemma 1 checked literally for n<=260, all m<=h(n), all primes q<700 (1118500 triples): OK; h(n) prime, h(n)>=P(n): OK

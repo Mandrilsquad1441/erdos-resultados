@@ -9,3 +9,4 @@ https://github.com/rsvaultpudgy-create/erdos-112-lower-bounds
 https://github.com/Tyorden/erdos-112-lean
 https://gitlab.com/faridunislom/math.erdos112
 https://doi.org/10.5281/zenodo.25228578
+https://erdosproblemaday.com/submission/zq43rj

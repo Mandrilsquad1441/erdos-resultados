@@ -9,3 +9,4 @@ https://github.com/nakata-app/erdos-531-folkman
 https://github.com/xiao98/erdos531-folkman
 https://github.com/teorth/erdosproblems/issues/628
 https://arxiv.org/abs/1703.02473
+https://erdosproblemaday.com/submission/xr533y

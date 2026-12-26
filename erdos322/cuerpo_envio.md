@@ -2,7 +2,7 @@
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos322 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
-**Tipo:** resultado parcial y computacional. **No** decide ninguna de las dos preguntas (el orden de crecimiento, y si $1_A^{(4)}(n)>n^c$ para infinitos $n$). Amplía el censo exacto publicado para $k=4$ de $10^{10}$ a $10^{13}$, con dos programas independientes que coinciden.
+**Tipo:** resultado parcial y computacional. **No** decide ninguna de las dos preguntas (el orden de crecimiento, y si $1_A^{(4)}(n)>n^c$ para infinitos $n$). Amplía el censo exacto publicado para $k=4$ de $10^{11}$ (envío v4aysq de thealex9817) a $10^{13}$, con dos programas independientes que coinciden.
 
 ## 1. Enunciado y notación
 
@@ -15,15 +15,16 @@ Siempre $u(n)\le r(n)\le 24\,u(n)$. Escribo $M_u(X)=\max_{n\le X}u(n)$, $M_r(X)=
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026)
 
-- **Envío `zbiwts` de este sitio** (D. Balsa, 24-12-2026, VERIFIED el 25-12-2026; revisado después de escribir esto): es el censo hasta $10^{10}$ del repositorio de Balsa citado abajo. Mis valores coinciden en ese tramo; lo nuevo de este envío empieza por encima de $10^{10}$.
+- **Envío `zbiwts` de este sitio** (D. Balsa, 24-12-2026, VERIFIED el 25-12-2026; revisado después de escribir esto): es el censo hasta $10^{10}$ del repositorio de Balsa citado abajo. Mis valores coinciden en ese tramo.
+- **Envío `v4aysq` de este sitio** (thealex9817, PARTIAL, revisado el 26-12-2026; lo vi a las 23:55 CET, después de escribir esto): censo exacto hasta $10^{11}$, con 2 830 709 150 cuádruplas, 2 445 622 285 sumas distintas, máximo $u=18$ solo en $n=75\,916\,436\,274$ ($r=432$), y primeras apariciones de 16 y 17 en $11\,726\,851\,059$ y $86\,353\,064\,658$. **Mi fila de $10^{11}$ coincide exactamente con la suya**, así que la confirma de forma independiente; pero todo lo que se refiere a $n\le10^{11}$ es suyo y lo nuevo de este envío empieza por encima de $10^{11}$.
 - **Este sitio:** un solo envío sobre #322 (qb4529, F. L. Villarreal Villón, PARTIAL), sobre ternas polinómicas para $k=3$; el informe /report/322 está marcado SKIPPED. MathMining solo tiene esa fila.
 - **Resultados teóricos:** para $k=3$, Mahler (1936) da $\gg n^{1/12}$ representaciones para infinitos $n$; para todo $k\ge3$, Erdős y Chowla dan $1_A^{(k)}(n)>\exp(c_k\log n/\log\log n)$ para infinitos $n$. Para $k\ge4$ las dos preguntas siguen abiertas (wiki de plasma-ai/erdos, E0322).
 - **David Balsa**, repositorio `davidbp87-droid/erdos-322-r4-census-1e10` (24-12-2026): censo exacto de $u$ y $r$ para $n\le10^{10}$, con totales, histograma de $u$, $f(m)$ para $m\le15$ (ningún $n\le10^{10}$ con $u(n)=14$), $M_u(10^{10})=15$, $M_r(10^{10})=360$ en $n=9\,237\,977\,154$ y la lista de todos los $n\le10^{10}$ con $u(n)\ge8$. Lo reproduzco entero (comprobación 2).
 - **OEIS** (D. Consiglio Jr., 2021; b-files de Consiglio y de S. A. Irvine): A344189, A344193, A344242, A344353, A344357, A344921, A344923, A344925, A344927, A344929 («exactamente $m$ maneras», $m=1,\dots,10$) y A344904, A344922, A344924, A344926, A344928 («$m$ o más»). Sus primeros términos son $f(1),\dots,f(10)$. El b-file de A344928 da los 2061 enteros $n\le62\,449\,563\,138$ con $u(n)\ge10$; recalculando $u$ sobre ellos se obtendrían $f(14)$, $f(16)$ y $M_u$, $M_r$ hasta esa cota, aunque esos valores no aparecen escritos. A374696 trata la variante con bases distintas.
 - **Cotas superiores sin arbitrar:** Balsa cita una nota de Kuosa (diciembre de 2026, sin arbitrar) que afirma $r_k(n)\ll_{k,\varepsilon}n^{\varepsilon}$ para $k\ge4$ con $k+1$ primo, lo que incluye $k=4$. El repositorio `flost21/erdos-322-review` (15-12-2026) es un borrador generado con IA sobre cuatro bicuadrados y desigualdades de Vojta truncadas, abierto a revisión, sin tablas. No he leído ni comprobado ninguno de los dos.
-- **No encontré** ningún censo de $u$ o $r$ por encima de $10^{10}$, ni ningún valor de $f(m)$ con $m\ge17$, ni $M_u$ o $M_r$ por encima de $6{,}25\cdot10^{10}$. Busqué en los envíos de este sitio, en MathMining, en la wiki de plasma-ai/erdos, en los issues de teorth/erdosproblems (#123 y #169 solo enlazan A025456 y A025418, que son de $k=3$), en GitHub (repositorios «erdos 322», las cuentas rolottr, backlands420, davidbp87-droid, jartox11, Aleznox, Javilop y viftode4, y búsqueda de código con los valores nuevos), en OEIS (por nombre y por valores), en arXiv y en la web.
+- **No encontré**, aparte de v4aysq, ningún censo de $u$ o $r$ por encima de $10^{10}$; ninguno por encima de $10^{11}$, ni ningún valor de $f(m)$ con $m\ge19$, ni $M_u$ o $M_r$ por encima de $10^{11}$. Busqué en los envíos de este sitio, en MathMining, en la wiki de plasma-ai/erdos, en los issues de teorth/erdosproblems (#123 y #169 solo enlazan A025456 y A025418, que son de $k=3$), en GitHub (repositorios «erdos 322», las cuentas rolottr, backlands420, davidbp87-droid, jartox11, Aleznox, Javilop y viftode4, y búsqueda de código con los valores nuevos), en OEIS (por nombre y por valores), en arXiv y en la web.
 
-**Lo nuevo es** el censo exacto de $u(n)$ y $r(n)$ para $10^{10}<n\le10^{13}$: los máximos $M_u$ y $M_r$ en $10^{11}$, $10^{12}$ y $10^{13}$ (resultado 1); los primeros valores $f(m)$ para $m=17,\dots,25$ (resultado 2); los récords de $r(n)$ a partir de $n=75\,916\,436\,274$ (resultado 3); el histograma completo de $u$ hasta $10^{13}$ (resultado 4); y la observación de que la mayoría de las representaciones de los $n$ con muchas representaciones salen de la identidad de Candido: el 82 % en los $n\le10^{13}$ con $u(n)\ge20$, frente a menos del 0,4 % de todas las cuádruplas (observación 5). **Ya era público:** todo lo que se refiere a $n\le10^{10}$ (Balsa) y $f(1),\dots,f(10)$ (OEIS). $f(14)=12\,135\,621\,603$, $f(16)=11\,726\,851\,059$ y el récord $r=384$ no los vi escritos en ningún sitio, pero se deducen del b-file de A344928; no los cuento como nuevos. La identidad de Candido es clásica.
+**Lo nuevo es** el censo exacto de $u(n)$ y $r(n)$ para $10^{11}<n\le10^{13}$: los máximos $M_u$ y $M_r$ en $10^{12}$ y $10^{13}$ (resultado 1); los primeros valores $f(m)$ para $m=19,\dots,25$ (resultado 2); los récords de $r(n)$ a partir de $n=268\,197\,661\,683$ (resultado 3); el histograma de $u$ entre $10^{11}$ y $10^{13}$ (resultado 4); y la observación de que la mayoría de las representaciones de los $n$ con muchas representaciones salen de la identidad de Candido: el 82 % en los $n\le10^{13}$ con $u(n)\ge20$, frente a menos del 0,4 % de todas las cuádruplas (observación 5). **Ya era público:** todo lo que se refiere a $n\le10^{10}$ (Balsa) y a $n\le10^{11}$ (thealex9817, v4aysq: totales, máximo, histograma, $f(17)$ y $f(18)$), y $f(1),\dots,f(10)$ (OEIS). $f(14)=12\,135\,621\,603$, $f(16)=11\,726\,851\,059$ y el récord $r=384$ no los vi escritos en ningún sitio, pero se deducen del b-file de A344928; no los cuento como nuevos. La identidad de Candido es clásica.
 
 ## 3. Resultados
 
@@ -32,7 +33,7 @@ Siempre $u(n)\le r(n)\le 24\,u(n)$. Escribo $M_u(X)=\max_{n\le X}u(n)$, $M_r(X)=
 | $X$ | $\sum_{n\le X}u(n)$ | $\sum_{n\le X}r(n)$ | $\#\{n\le X: u(n)>0\}$ | $M_u(X)$, en $n=$ | $M_r(X)$, en $n=$ |
 |---|---|---|---|---|---|
 | $10^{10}$ (Balsa) | 284 502 727 | 6 698 777 949 | 245 812 188 | 15, 5 645 172 978 | 360, 9 237 977 154 |
-| $10^{11}$ | 2 830 709 150 | 67 210 007 619 | 2 445 622 285 | 18, 75 916 436 274 | 432, 75 916 436 274 |
+| $10^{11}$ (coincide con v4aysq) | 2 830 709 150 | 67 210 007 619 | 2 445 622 285 | 18, 75 916 436 274 | 432, 75 916 436 274 |
 | $10^{12}$ | 28 226 341 202 | 673 344 225 463 | 24 398 414 075 | 23, 857 035 074 819 | 540, 857 035 074 819 |
 | $10^{13}$ | 281 816 190 444 | 6 740 599 336 021 | 243 739 702 548 | 25, 3 574 238 899 539 | 600, 3 574 238 899 539 |
 
@@ -48,8 +49,8 @@ En $10^{11}$, $10^{12}$ y $10^{13}$ el máximo de $u$ y el de $r$ se alcanzan en
 | 14 | 12 135 621 603 (deducible) | | 22 | 676 952 965 458 |
 | 15 | 5 645 172 978 (Balsa) | | 23 | 857 035 074 819 |
 | 16 | 11 726 851 059 (deducible) | | 24 | 5 187 268 152 738 |
-| 17 | 86 353 064 658 | | 25 | 3 574 238 899 539 |
-| 18 | 75 916 436 274 | | $\ge26$ | ninguno $\le10^{13}$ |
+| 17 | 86 353 064 658 (v4aysq) | | 25 | 3 574 238 899 539 |
+| 18 | 75 916 436 274 (v4aysq) | | $\ge26$ | ninguno $\le10^{13}$ |
 
 $f$ no es creciente: $f(13)<f(12)$, $f(15)<f(14)$, $f(18)<f(17)$ y $f(25)<f(24)$.
 
@@ -57,7 +58,7 @@ $f$ no es creciente: $f(13)<f(12)$, $f(15)<f(14)$, $f(18)<f(17)$ y $f(25)<f(24)$
 
 Los $n$ con $r(n)>r(n')$ para todo $n'<n$, por encima del máximo de Balsa ($r(9\,237\,977\,154)=360$):
 
-11 726 851 059 ($r=384$, deducible), **75 916 436 274 (432)**, **268 197 661 683 (456)**, **283 015 363 554 (480)**, **303 510 225 123 (504)**, **676 952 965 458 (528)**, **857 035 074 819 (540)**, **1 930 159 141 218 (552)**, **3 574 238 899 539 (600)**.
+11 726 851 059 ($r=384$, deducible), 75 916 436 274 (432, v4aysq), **268 197 661 683 (456)**, **283 015 363 554 (480)**, **303 510 225 123 (504)**, **676 952 965 458 (528)**, **857 035 074 819 (540)**, **1 930 159 141 218 (552)**, **3 574 238 899 539 (600)**.
 
 La lista completa de los 31 récords desde $n=4$ está en `datos/tablas.txt`.
 
