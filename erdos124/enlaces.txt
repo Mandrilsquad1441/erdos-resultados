@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos124
+https://erdosproblemaday.com/problem/124
+https://erdosproblemaday.com/submission/va8fx0
+https://erdosproblemaday.com/submission/pfzbym
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/124.lean
+https://github.com/rolottr/erdos-124-4base-thresholds
+https://github.com/backlands420/erdos-124-small-cases
+https://github.com/kavanaghpatrick/aristotle-math-problems/blob/main/analysis/e124q2/team/CLAIMS.md
+https://iameztoy.github.io/erdos-notebook/124.html
+https://github.com/Ghuffy1/erdos-124
+https://arxiv.org/abs/0908.4031
+https://doi.org/10.1515/crll.1993.442.19

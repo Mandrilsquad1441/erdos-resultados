@@ -1,0 +1,41 @@
+$ python3 -I c124.py enum
+r=3 minimal sets: 3  sigma=1: 1  max base: 7
+r=4 minimal sets: 91  sigma=1: 6  max base: 43
+r=5 minimal sets: 13592  sigma=1: 72  max base: 1807
+
+$ python3 -I c124.py table4 1 ; table4 2 (all 91)
+four bases k=1: checked 91, mismatches 0, skipped (T>10000000) 0
+four bases k=2: checked 91, mismatches 0, skipped (T>10000000) 0
+
+$ python3 -I c124.py five 1 cinco_bases_k1.txt 100000 0
+rows 13592 max ((3, 5, 9, 10, 71), 712)
+five bases k=1: checked 13592 (cap 100000), mismatches 0, sigma=1 tails left open 72
+
+$ heavy.sh
+== big extremal cases
+Sat Dec 26 23:44:00 CET 2026
+(3, 4, 8, 32) 3 1156630105 ('ok', 52)
+(3, 4, 8, 32) 3 1156630106 (should fail) M-1 representable
+Sat Dec 26 23:44:05 CET 2026
+(3, 6, 9, 10, 12) 2 1473914231 ('ok', 64)
+(3, 6, 9, 10, 12) 2 1473914232 (should fail) M-1 representable
+Sat Dec 26 23:44:11 CET 2026
+(3, 4, 8, 34) 3 1107980746 ('ok', 54)
+(3, 4, 8, 34) 3 1107980747 (should fail) M-1 representable
+Sat Dec 26 23:44:12 CET 2026
+(3, 6, 9, 10, 15) 2 1111111964 ('ok', 65)
+(3, 6, 9, 10, 15) 2 1111111965 (should fail) M-1 representable
+Sat Dec 26 23:44:15 CET 2026
+(3, 4, 9, 16) 3 388072079 ('ok', 48)
+(3, 4, 9, 16) 3 388072080 (should fail) M-1 representable
+Sat Dec 26 23:44:17 CET 2026
+(3, 4, 9, 18) 3 387125557 ('ok', 50)
+(3, 4, 9, 18) 3 387125558 (should fail) M-1 representable
+Sat Dec 26 23:44:20 CET 2026
+== four bases k=3, T<=2e8
+four bases k=3: checked 87, mismatches 0, skipped (T>200000000) 4
+Sat Dec 26 23:44:24 CET 2026
+== five bases k=2, sample 400 with T<=1e7
+rows 13592 max ((3, 6, 9, 10, 12), 1473914231)
+five bases k=2: checked 400 (cap 10000000), mismatches 0, sigma=1 tails left open 2
+Sat Dec 26 23:44:24 CET 2026

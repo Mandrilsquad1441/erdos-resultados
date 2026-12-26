@@ -1,0 +1,10 @@
+D=3,6,8,9,12 k=2 m=54 a_m=3486784401 S_m=9974367865 T=499151291 next=3486784401 nonrep_le_half=19316515 ok_next_gt_T=1 ok_step=1
+D=3,6,8,9,15 k=2 m=54 a_m=3486784401 S_m=12251251162 T=136349024 next=3486784401 nonrep_le_half=17314105 ok_next_gt_T=1 ok_step=1
+D=3,6,8,9,18 k=2 m=53 a_m=3486784401 S_m=10153529893 T=499197884 next=3486784401 nonrep_le_half=20000217 ok_next_gt_T=1 ok_step=1
+D=3,6,8,9,21 k=2 m=53 a_m=3486784401 S_m=11396439883 T=136354901 next=3486784401 nonrep_le_half=17314530 ok_next_gt_T=1 ok_step=1
+D=3,6,8,9,24 k=2 m=52 a_m=3486784401 S_m=9704708713 T=136355432 next=3486784401 nonrep_le_half=17314556 ok_next_gt_T=1 ok_step=1
+D=3,6,8,9,27 k=2 m=52 a_m=3486784401 S_m=9907618186 T=886573175 next=3486784401 nonrep_le_half=32070726 ok_next_gt_T=1 ok_step=1
+D=3,6,8,9,30 k=2 m=52 a_m=3486784401 S_m=10259434837 T=865402079 next=3486784401 nonrep_le_half=22805387 ok_next_gt_T=1 ok_step=1
+D=3,6,8,12,15 k=2 m=53 a_m=3486784401 S_m=12284474050 T=136349087 next=5159780352 nonrep_le_half=17314114 ok_next_gt_T=1 ok_step=1
+D=3,6,9,10,12 k=2 m=53 a_m=3486784401 S_m=9858345461 T=1473914231 next=3486784401 nonrep_le_half=140177869 ok_next_gt_T=1 ok_step=1
+D=3,6,9,10,15 k=2 m=53 a_m=3486784401 S_m=12135228758 T=1111111964 next=3486784401 nonrep_le_half=137174259 ok_next_gt_T=1 ok_step=1
