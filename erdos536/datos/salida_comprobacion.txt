@@ -1,0 +1,11 @@
+N=6 E=3 triangle-free
+N=10 E=3 triangle-free
+N=100 E=44 triangle-free
+N=656 E=253 triangle-free
+N=1000 E=380 triangle-free
+N=2000 E=759 triangle-free
+N=3000 E=1128 triangle-free
+brute force: U(N) has no lcm-triangle for 403 values of N (all N<=399 and 656,1000,2000,3000); naive triple loop also for N<=150
+N=10000 E=3719 (size only)
+N=100000 E=35235 (size only)
+N=1000000 E=338464 (size only)

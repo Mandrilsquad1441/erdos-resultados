@@ -1,0 +1,8 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos536
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/integer_sequences/E0536/_index.md
+https://github.com/ShouqiaoW/erdos/tree/main/536
+https://github.com/La5u/erdos-536
+https://github.com/deetilya/erdos-536-equal-lcm
+https://oeis.org/A401118
+https://erdosproblemaday.com/submission/8pcnlt
+https://github.com/rajveersinh-is-dev/erdos-problem-536-lcm-sets

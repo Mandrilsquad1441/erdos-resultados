@@ -1,0 +1,36 @@
+== 1. Edge bounds (exact) ==
+k=5: KY      |E| >= 9/4|V| + (-5/4)
+k=5: new     |E| >= 95/42|V| + (-19/28)   slope gain = 1/84
+k=6: KY      |E| >= 14/5|V| + (-9/5)
+k=6: new     |E| >= 2941/1050|V| + (-179/105)   slope gain = 1/1050
+
+== 2. Asymptotic average degree and Lambda ==
+k=4 KY  mean=10/3 = 3.333333  degrees 3:2/3, 4:1/3  Lambda=2.352158  2/log Lambda=2.338270
+k=4 new mean=10/3 = 3.333333  degrees 3:2/3, 4:1/3  Lambda=2.352158  2/log Lambda=2.338270
+k=4 jartox11 closed formula 2/log Lambda_k = 2.338270
+k=5 KY  mean=9/2 = 4.500000  degrees 4:1/2, 5:1/2  Lambda=3.519911  2/log Lambda=1.589275
+k=5 new mean=95/21 = 4.523810  degrees 4:10/21, 5:11/21  Lambda=3.543678  2/log Lambda=1.580821
+k=5 jartox11 closed formula 2/log Lambda_k = 1.589275
+k=6 KY  mean=28/5 = 5.600000  degrees 5:2/5, 6:3/5  Lambda=4.616994  2/log Lambda=1.307408
+k=6 new mean=2941/525 = 5.601905  degrees 5:209/525, 6:316/525  Lambda=4.618871  2/log Lambda=1.307061
+k=6 jartox11 closed formula 2/log Lambda_k = 1.307408
+
+== 3. Closed forms ==
+k=5: 38/(8 log 3 + 22 log 2)          = 1.5808213896
+k=6: 5882/(2090 log 2 + 1896 log 5)   = 1.3070611845
+k=5: improvement 0.008453
+k=6: improvement 0.000347
+
+== 3b. k >= 33 (Gould--Larsen--Postle, explicit epsilon) ==
+k=33: eps=2/16929  mean gain=3.692e-06  3fxueb 0.577399194508  new 0.577399175489  diff 1.902e-08
+k=34: eps=2/18547  mean gain=3.268e-06  3fxueb 0.572296134502  new 0.572296118463  diff 1.604e-08
+k=40: eps=1/15230  mean gain=1.684e-06  3fxueb 0.546110691804  new 0.546110685430  diff 6.375e-09
+k=50: eps=2/60075  mean gain=6.794e-07  3fxueb 0.514007362042  new 0.514007360225  diff 1.817e-09
+k=100: eps=1/245075  mean gain=4.122e-08  3fxueb 0.435263597522  new 0.435263597482  diff 3.926e-11
+k=200: eps=1/1980150  mean gain=2.538e-09  3fxueb 0.377839384270  new 0.377839384269  diff 9.081e-13
+k=300: eps=1/6705225  mean gain=4.988e-10  3fxueb 0.350851264521  new 0.350851264521  diff 1.025e-13
+k = 33..300: new constant < 3fxueb constant for every k
+
+== 4. Monotonicity used in the proof ==
+checked j = 2..59: j*(phi(j+1)-phi(j)) - phi(j) = j(j+1)log(j/(j-1)) > 0
+ALL CHECKS PASSED

@@ -1,0 +1,1 @@
+Claude Fable 5.2 (Anthropic, en Claude Code) buscó los trabajos previos, encontró y redactó la prueba, y escribió y ejecutó los programas de comprobación (uno en C, otro en Python). Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano. Sin revisión por pares. Otra instancia (Claude Opus 5.5) lo comprobó con un programa propio.

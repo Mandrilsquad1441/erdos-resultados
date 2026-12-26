@@ -34,7 +34,7 @@ Author: Juan Beltran.
 | [#256](https://erdosproblemaday.com/problem/256) | [`erdos256/`](erdos256/) | [8vpvr9](https://erdosproblemaday.com/submission/8vpvr9) | el valor exacto de $f(6)$ y su único minimizador |
 | [#271](https://erdosproblemaday.com/problem/271) | [`erdos271/`](erdos271/) | queued | la sucesión de Stanley $S(0,4)$ certificada hasta $a_{3\,500\,000}$, con una ráfaga y un salto récord nuevos |
 | [#282](https://erdosproblemaday.com/problem/282) | [`erdos282/`](erdos282/) | [n5kmpq](https://erdosproblemaday.com/submission/n5kmpq) | el algoritmo voraz impar termina para todo $7/b$ y todo $8/b$ con $b$ impar, $b\le 2\cdot10^9$ |
-| [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | queued | valores exactos de $f(N)$ para $86\le N\le 100$ (y confirmación independiente de $77\le N\le 85$) |
+| [#301](https://erdosproblemaday.com/problem/301) | [`erdos301/`](erdos301/) | [v6en9b](https://erdosproblemaday.com/submission/v6en9b) | valores exactos de $f(N)$ para $86\le N\le 100$ (y confirmación independiente de $77\le N\le 85$) |
 | [#311](https://erdosproblemaday.com/problem/311) | [`erdos311/`](erdos311/) | [nxsy3x](https://erdosproblemaday.com/submission/nxsy3x) | $\delta(N)$ exacto para $201\le N\le 220$ (20 valores de $N$ más allá de la tabla pública, que termina en $N=200$) |
 | [#317](https://erdosproblemaday.com/problem/317) | [`erdos317/`](erdos317/) | [788227](https://erdosproblemaday.com/submission/788227) | $B(n)=\operatorname{mcm}(1,\dots,n)\,M(n)$ exacto para todo $n\le 172$, con un certificado por congruencias locales |
 | [#322](https://erdosproblemaday.com/problem/322) | [`erdos322/`](erdos322/) | queued | Erdős #322 ($k=4$): censo exacto de las representaciones como suma de cuatro bicuadrados positivos hasta $10^{13}$ |
@@ -61,6 +61,7 @@ Author: Juan Beltran.
 | [#475](https://erdosproblemaday.com/problem/475) | [`erdos475/`](erdos475/) | [ycbhu4](https://erdosproblemaday.com/submission/ycbhu4) | la conjetura de reordenación de Graham es cierta para $p=61$ |
 | [#503](https://erdosproblemaday.com/problem/503) | [`erdos503/`](erdos503/) | [92zjhg](https://erdosproblemaday.com/submission/92zjhg) | $\mathrm{iso}(31)=497$ e $\mathrm{iso}(39)=781$; y $B_d+1\le\mathrm{iso}(d)\le B_d+2$ para $d=27,35,43$ |
 | [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | queued | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
+| [#536](https://erdosproblemaday.com/problem/536) | [`erdos536/`](erdos536/) | queued | cota inferior $f(N)\gg N/(\log N)^{c}$ para todo $c>c^*=0{,}22282\ldots$ |
 | [#539](https://erdosproblemaday.com/problem/539) | [`erdos539/`](erdos539/) | [vgv34j](https://erdosproblemaday.com/submission/vgv34j) | $h(14)=11$ por búsqueda exhaustiva exacta, y los dos tipos de conjuntos de 13 elementos con 10 cocientes |
 | [#563](https://erdosproblemaday.com/problem/563) | [`erdos563/`](erdos563/) | queued | las filas $n=14$ y $n=15$ de $F(n,\alpha)$ completas, las filas $n=16$ y $n=17$ salvo un intervalo, y cuatro celdas de $n=18$ |
 | [#568](https://erdosproblemaday.com/problem/568) | [`erdos568/`](erdos568/) | queued | censo de órdenes 6 y 7 y los menores casos en que la hipótesis está probada |
@@ -68,6 +69,7 @@ Author: Juan Beltran.
 | [#589](https://erdosproblemaday.com/problem/589) | [`erdos589/`](erdos589/) | queued | $g(n)\ge g(\lfloor (n-1)/2\rfloor)+2$; por tanto $g(29)\ge 9$ y $g(41)\ge 10$ |
 | [#596](https://erdosproblemaday.com/problem/596) | [`erdos596/`](erdos596/) | queued | Erdős #596, par $(C_4,P_4)$: testigos explícitos para cualquier número de colores, orden $\Theta(r^2)$, y $17\le N_3\le 19$ |
 | [#600](https://erdosproblemaday.com/problem/600) | [`erdos600/`](erdos600/) | [2sdyr9](https://erdosproblemaday.com/submission/2sdyr9) | $e(13,3)=40$, con los cinco grafos extremales (uno es el grafo de Paley de orden 13) |
+| [#626](https://erdosproblemaday.com/problem/626) | [`erdos626/`](erdos626/) | queued | constantes superiores explícitas y mejores para $\limsup g_k(n)/\log n$ cuando $k=5$, $k=6$ y todo $k\ge 33$ |
 | [#629](https://erdosproblemaday.com/problem/629) | [`erdos629/`](erdos629/) | queued | $n(19)\le 118\,060\,850$ por una recomposición de bloques ya publicados, y 16 pares $(a,b)$ explícitos nuevos que no bajan ninguna otra cota |
 | [#653](https://erdosproblemaday.com/problem/653) | [`erdos653/`](erdos653/) | [ahuq3b](https://erdosproblemaday.com/submission/ahuq3b) | $g(16)=13$, con una configuración exacta de 16 puntos, y $n-4\le g(n)\le n-3$ para $17\le n\le 20$ |
 | [#660](https://erdosproblemaday.com/problem/660) | [`erdos660/`](erdos660/) | [wr5me3](https://erdosproblemaday.com/submission/wr5me3) | poliedros convexos explícitos con pocas distancias para $n=92,102,120,132,140,150,180$ vértices (más allá de la tabla pública, que acaba en $n=90$) |

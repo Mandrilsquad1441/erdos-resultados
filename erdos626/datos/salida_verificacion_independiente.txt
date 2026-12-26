@@ -1,0 +1,33 @@
+== A. integer rederivation of the minimum mean degree ==
+k=5: new mean 190/42  vs  KY mean 18/4;  new > KY: True
+k=6: new mean 2941/525  vs  KY mean 28/5;  new > KY: True
+
+== B/C. vertex enumeration of the linear-fractional programme ==
+k=4: mean >= 3.333333333333  optimal support 3:0.6666666666, 4:0.3333333333
+      2/log Lambda = 2.33826997986476632598
+k=5: mean >= 4.523809523809  optimal support 4:0.4761904761, 5:0.5238095238
+      2/log Lambda = 1.58082138959277204083
+k=6: mean >= 5.601904761904  optimal support 5:0.3980952380, 6:0.6019047619
+      2/log Lambda = 1.30706118446859607977
+closed form k=5: 1.58082138959277204083   3fxueb: 1.58927473210689695095
+closed form k=6: 1.30706118446859607977   3fxueb: 1.30740848045431515982
+closed form k=4 (unchanged): 3fxueb 2.33826997986476632598
+
+== F. k >= 33: Gould--Larsen--Postle with explicit epsilon ==
+k=33: 3fxueb 0.577399194508002672  new 0.577399175489357399  diff 1.9019e-08
+k=34: 3fxueb 0.572296134501969487  new 0.572296118462516351  diff 1.6039e-08
+k=50: 3fxueb 0.514007362041644440  new 0.514007360225050433  diff 1.8166e-09
+k=100: 3fxueb 0.435263597521604646  new 0.435263597482347504  diff 3.9257e-11
+k=1000: 3fxueb 0.289571679335910784  new 0.289571679335910616  diff 1.6829e-16
+k=2000: 3fxueb 0.263143981548481954  new 0.263143981548481950  diff 4.3354e-18
+k = 33..2000: new constant < 3fxueb constant for every k
+
+== D. brute force over degree histograms, k = 5, N = 42 ==
+histograms with degree sum >= 190: 1532593
+minimiser (counts of degrees 4..9): (20, 22, 0, 0, 0, 0)
+2/F = 1.58082138959277204083
+
+== E. entropy Moore bound on small graphs ==
+connected graphs with min degree >= 2, 3 <= n <= 9: 205797; checked n >= Lambda^r: 205797; smallest slack log n - r log Lambda = 2.513e-01 (H~~~~~~, n=9, girth=3)
+
+ALL CHECKS PASSED
