@@ -1,0 +1,18 @@
+== n=18 K=9 (control: deben aparecer grafos)
+Z3xZ3 x2: n=18 orbits=17 K=9 found=108
+Z18 x1: n=18 orbits=9 K=9 found=0
+Z9 x2: n=18 orbits=17 K=9 found=0
+D9 x1: n=18 orbits=13 K=9 found=0
+== n=20 K=10
+Z20 x1: n=20 orbits=10 K=10 found=0
+Z10 x2: n=20 orbits=20 K=10 found=0
+Z2xZ10 x1: n=20 orbits=11 K=10 found=0
+D10 x1: n=20 orbits=15 K=10 found=0
+Dic5 x1: n=20 orbits=10 K=10 found=0
+Z5:Z4:2 x1: n=20 orbits=12 K=10 found=0
+D5 x2: n=20 orbits=24 K=10 found=0
+== n=21 K=10
+Z21 x1: n=21 orbits=10 K=10 found=0
+Z7:Z3:2 x1: n=21 orbits=10 K=10 found=0
+Z7 x3: n=21 orbits=30 K=10 found=0
+DONE

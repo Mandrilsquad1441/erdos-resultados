@@ -1,0 +1,13 @@
+C22 OK  n=22 edges=110 deg=10..10  K4-free, alpha_tri = 10 (no triangle-free 11-set; nodes=49884, 0.5s) [also literal check of all C(22,11) subsets and all 4-sets]
+C24 OK  n=24 edges=120 deg=10..10  K4-free, alpha_tri = 11 (no triangle-free 12-set; nodes=78782, 2.0s) [also literal check of all C(24,12) subsets and all 4-sets]
+G25 OK  n=25 edges=133 deg=10..11  K4-free, alpha_tri = 11 (no triangle-free 12-set; nodes=154691, 4.1s) [also literal check of all C(25,12) subsets and all 4-sets]
+C28 OK  n=28 edges=168 deg=12..12  K4-free, alpha_tri = 12 (no triangle-free 13-set; nodes=548843, 0.2s)
+C30 OK  n=30 edges=180 deg=12..12  K4-free, alpha_tri = 13 (no triangle-free 14-set; nodes=1187630, 0.4s)
+G31 OK  n=31 edges=195 deg=12..13  K4-free, alpha_tri = 13 (no triangle-free 14-set; nodes=1406424, 0.6s)
+C35 OK  n=35 edges=245 deg=14..14  K4-free, alpha_tri = 14 (no triangle-free 15-set; nodes=7171281, 2.8s)
+C36 OK  n=36 edges=252 deg=14..14  K4-free, alpha_tri = 15 (no triangle-free 16-set; nodes=7446172, 2.9s)
+C42 OK  n=42 edges=336 deg=16..16  K4-free, alpha_tri = 16 (no triangle-free 17-set; nodes=70267148, 29.2s)
+C48 OK  n=48 edges=432 deg=18..18  K4-free, alpha_tri = 18 (no triangle-free 19-set; nodes=560842272, 231.6s)
+C49 OK  n=49 edges=441 deg=18..18  K4-free, alpha_tri = 19 (no triangle-free 20-set; nodes=745025439, 310.4s)
+C52 OK  n=52 edges=468 deg=18..18  K4-free, alpha_tri = 20 (no triangle-free 21-set; nodes=3312978492, 1419.9s)
+ALL OK

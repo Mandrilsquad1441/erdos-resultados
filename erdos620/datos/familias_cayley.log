@@ -1,0 +1,84 @@
+== n=25 K=12
+Z5xZ5 x1: n=25 orbits=12 K=12 found=0
+== n=26 K=12
+Z13 x2: n=26 orbits=25 K=12 found=0
+D13 x1: n=26 orbits=19 K=12 found=0
+== n=27 K=12
+Z3xZ9 x1: n=27 orbits=13 K=12 found=0
+Z3xZ3xZ3 x1: n=27 orbits=13 K=12 found=0
+Z9:Z3:4 x1: n=27 orbits=13 K=12 found=0
+== n=28 K=12
+Z14 x2: n=28 orbits=28 K=12 found=0
+Z2xZ14 x1: n=28 orbits=15 K=12 found=0
+D14 x1: n=28 orbits=21 K=12 found=0
+Dic7 x1: n=28 orbits=14 K=12 found=0
+Z7xZ2xZ2 x1: n=28 orbits=15 K=12 found=0
+== n=30 K=13
+Z15 x2: n=30 orbits=29 K=13 found=0
+D15 x1: n=30 orbits=22 K=13 found=0
+Z3xD5 x1: n=30 orbits=17 K=13 found=0
+Z5xD3 x1: n=30 orbits=16 K=13 found=0
+== n=32 K=14
+Z2xZ16 x1: n=32 orbits=17 K=14 found=0
+Z4xZ8 x1: n=32 orbits=17 K=14 found=0
+Z2xZ2xZ8 x1: n=32 orbits=19 K=14 found=0
+Z2xZ4xZ4 x1: n=32 orbits=19 K=14 found=0
+Z2xZ2xZ2xZ4 x1: n=32 orbits=23 K=14 found=0
+Z2xZ2xZ2xZ2xZ2 x1: n=32 orbits=31 K=14 found=0
+D16 x1: n=32 orbits=24 K=14 found=0
+Dic8 x1: n=32 orbits=16 K=14 found=0
+Z2xD8 x1: n=32 orbits=25 K=14 found=0
+Z4xD4 x1: n=32 orbits=21 K=14 found=0
+Z2xZ2xD4 x1: n=32 orbits=27 K=14 found=0
+Z2xDic4 x1: n=32 orbits=17 K=14 found=0
+Z4xDic2 x1: n=32 orbits=17 K=14 found=0
+== n=34 K=14
+D17 x1: n=34 orbits=25 K=14 found=0
+== n=36 K=15
+Z6xZ6 x1: n=36 orbits=19 K=15 found=0
+Z2xZ18 x1: n=36 orbits=19 K=15 found=0
+D18 x1: n=36 orbits=27 K=15 found=0
+Dic9 x1: n=36 orbits=18 K=15 found=0
+Z3xZ12 x1: n=36 orbits=18 K=15 found=0
+Z3xD6 x1: n=36 orbits=21 K=15 found=0
+D3xD3 x1: n=36 orbits=25 K=15 found=0
+Z3xZ3xZ4 x1: n=36 orbits=18 K=15 found=0
+Z2xZ2xZ3xZ3 x1: n=36 orbits=19 K=15 found=0
+Z3xDic3 x1: n=36 orbits=18 K=15 found=0
+Z9:Z4:8 x1: n=36 orbits=18 K=15 found=0
+== n=38 K=16
+D19 x1: n=38 orbits=28 K=16 found=0
+== n=39 K=16
+Z13:Z3:3 x1: n=39 orbits=19 K=16 found=0
+== n=40 K=16
+Z2xZ20 x1: n=40 orbits=21 K=16 found=0
+Z2xZ2xZ10 x1: n=40 orbits=23 K=16 found=0
+D20 x1: n=40 orbits=30 K=16 found=0
+Dic10 x1: n=40 orbits=20 K=16 found=0
+Z5:Z8:2 x1: n=40 orbits=20 K=16 found=0
+Z4xD5 x1: n=40 orbits=25 K=16 found=0
+Z2xZ5:Z4:2 x1: n=40 orbits=25 K=16 found=0
+Z5xD4 x1: n=40 orbits=22 K=16 found=0
+Z5xDic2 x1: n=40 orbits=20 K=16 found=0
+== n=42 K=16
+D21 x1: n=42 orbits=31 K=16 found=0
+Z7:Z6:3 x1: n=42 orbits=24 K=16 found=0
+Z3xD7 x1: n=42 orbits=24 K=16 found=0
+Z7xD3 x1: n=42 orbits=22 K=16 found=0
+Z2xZ7:Z3:2 x1: n=42 orbits=21 K=16 found=0
+== n=44 K=18
+Z2xZ22 x1: n=44 orbits=23 K=18 found=0
+D22 x1: n=44 orbits=33 too many
+Dic11 x1: n=44 orbits=22 K=18 found=0
+== n=45 K=18
+Z3xZ15 x1: n=45 orbits=22 K=18 found=0
+== n=48 K=18
+Z2xZ24 x1: n=48 orbits=25 K=18 found=0
+Z4xZ12 x1: n=48 orbits=25 K=18 found=0
+Z2xZ2xZ12 x1: n=48 orbits=27 K=18 found=0
+D24 x1: n=48 orbits=36 too many
+Dic12 x1: n=48 orbits=24 K=18 found=0
+Z2xZ2xZ2xZ6 x1: n=48 orbits=31 K=18 found=0
+Z3xD8 x1: n=48 orbits=28 K=18 found=0
+Z4xZ2xD3 x1: n=48 orbits=31 K=18 found=0
+DONE
