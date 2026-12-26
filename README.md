@@ -99,6 +99,7 @@ Author: Juan Beltran.
 | [#959](https://erdosproblemaday.com/problem/959) | [`erdos959/`](erdos959/) | [xdg8m9](https://erdosproblemaday.com/submission/xdg8m9) | valores exactos del salto máximo $M(n)$ entre las dos multiplicidades mayores, para $4\le n\le 12$ |
 | [#976](https://erdosproblemaday.com/problem/976) | [`erdos976/`](erdos976/) | queued | $F_f(n)$ exacto hasta $n=10^9$ para $x^2+1$, $x^2+x+1$, $x^2+2$ y $x^3+2$, y hasta $10^7$ para $x^4+1$, con las constantes óptimas $\min F_f(n)/n^d$ en cada década |
 | [#979](https://erdosproblemaday.com/problem/979) | [`erdos979/`](erdos979/) | queued | $\limsup F_k(n)\ge 2$ para $k=4,5,6,7,8$ con un lema elemental de relleno (sin Green–Tao–Ziegler) |
+| [#1059](https://erdosproblemaday.com/problem/1059) | [`erdos1059/`](erdos1059/) | queued | recuento exacto de los primos de Erdős hasta $10^{11}$ y un primo de Erdős certificado en cada intervalo $(2\,m!,\,3\,m!]$ para $6\le m\le 319$ |
 | [#1065](https://erdosproblemaday.com/problem/1065) | [`erdos1065/`](erdos1065/) | queued | recuentos exactos de $\mathcal A_1$ y $\mathcal A_2$ en seis ventanas $(10^k,\,10^k+10^9]$, $k=13,\dots,18$ |
 | [#1072](https://erdosproblemaday.com/problem/1072) | [`erdos1072/`](erdos1072/) | queued | $f(p)$ exacto para todo primo $p\le3\cdot10^7$ |
 | [#1085](https://erdosproblemaday.com/problem/1085) | [`erdos1085/`](erdos1085/) | queued | valores exactos $f_3(8)=18$, $f_3(9)=22$, $f_3(10)=27$ y $f_3(11)=31$ |

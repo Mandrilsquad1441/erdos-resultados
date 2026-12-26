@@ -1,0 +1,11 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1059
+https://erdosproblemaday.com/problem/1059
+https://erdosproblemaday.com/report/1059
+https://erdosproblemaday.com/submission/xzsgnm
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1059
+https://oeis.org/A064152
+https://oeis.org/A064152/b064152.txt
+https://github.com/beetree/math_erdos_1059
+https://github.com/beetree/math_erdos_1059/blob/HEAD/erdos_1059_full_proof.pdf
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/primes/E1059/_index.md
+https://github.com/teorth/erdosproblems/blob/main/data/problems.yaml

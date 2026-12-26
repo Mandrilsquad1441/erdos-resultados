@@ -1,0 +1,8 @@
+X = 10000000  estricta: 71139  OEIS: 71140
+primeros (estricta): [101, 211, 367, 409, 419, 461, 557, 673, 709, 769, 937, 967]
+b-file: 10000 terminos; ultimo 1279123 ; coinciden los 10000 primeros: True
+testigo m = 6 p = 1831 en la lista estricta: True
+testigo m = 7 p = 13921 en la lista estricta: True
+testigo m = 8 p = 81001 en la lista estricta: True
+testigo m = 9 p = 846721 en la lista estricta: True
+testigo m = 10 p = 7741441 en la lista estricta: True

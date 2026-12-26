@@ -1,0 +1,1 @@
+nice -n 15 python3 -I codigo/verificar_testigos.py datos/testigos.jsonl  676.68s user 14.28s system 71% cpu 16:07.21 total
