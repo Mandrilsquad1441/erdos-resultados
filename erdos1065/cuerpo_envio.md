@@ -10,7 +10,7 @@ $\mathcal A_1=\{p \text{ primo}: p=2^kq+1,\ q \text{ primo},\ k\ge0\}$ y $\mathc
 
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
-- **Envío `mcm5fd` de este sitio** (thealex9817, PARTIAL el 26-12-2026; lo vi a las 23:55 CET): recuentos completos de $\mathcal A_1$ y $\mathcal A_2$ en $x=1,\dots,5\cdot10^{11}$, dentro del censo completo hasta $10^{12}$ ya citado. Mis ventanas están por encima de $10^{13}$; no se solapan.
+- **Envío `mcm5fd` de este sitio** (thealex9817, PARTIAL el 26-12-2026; lo vi a las 23:37 CET): recuentos completos de $\mathcal A_1$ y $\mathcal A_2$ en $x=1,\dots,5\cdot10^{11}$, dentro del censo completo hasta $10^{12}$ ya citado. Mis ventanas están por encima de $10^{13}$; no se solapan.
 - **Informe del sitio** (/report/1065): las caracterizaciones de abajo (lemas 1 y 2), la cota $\ll x/\log^2x$ (módulo la criba superior de Selberg), el censo exacto hasta $10^8$ y la predicción de Bateman–Horn (BH).
 - **backlands420** (envío m7kqt7, 23-12-2026; repositorio `backlands420/erdos-1065-counts-1e12`): censo exacto con dos métodos de $A_1(x)$ y $A_2(x)$ para $x=10^9,\dots,10^{12}$; por ejemplo $A_1(10^{12})=1\,977\,140\,703$ y $A_2(10^{12})=4\,097\,719\,992$. Incluye la comparación con BH hasta $10^{12}$.
 - **David Balsa** (envío 2bsg8l, 24-12-2026, VERIFIED; repositorio `davidbp87-droid/erdos-1065-census-1e11`): el mismo censo hasta $10^{11}$.

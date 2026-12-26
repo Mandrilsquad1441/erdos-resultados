@@ -14,7 +14,7 @@ Una **racha** de un conjunto $S$ de enteros es un bloque maximal de enteros cons
 
 ## 2. Qué se sabía (búsqueda del 25-12-2026, 16:09–16:20 CET)
 
-- **Envío `pdtt9k` de este sitio** (David Balsa, VERIFIED el 26-12-2026; lo vi a las 00:00 CET del 27-12): es su cota $k(16)\ge16$, que ya cito más abajo. Trata solo $r=16$.
+- **Envío `pdtt9k` de este sitio** (David Balsa, VERIFIED el 26-12-2026; lo vi a las 23:39 CET): es su cota $k(16)\ge16$, que ya cito más abajo. Trata solo $r=16$.
 - **Erdős–Selfridge (1975):** $r=1$, el producto de un intervalo nunca es potencia.
 - **Skałba (2003, 2019), Ulas (2005), Bauer–Bennett (2007), Bennett–van Luijk (2012), Yıldız–Gürel (2020):** productos cuadrados de bloques de **igual** longitud $3$ a $7$; dan $k(r)\ge 4$ para todo $r\ge2$ y, para ciertos números de bloques, familias de bloques de longitud hasta 7. Los cito por el resumen de trabajos previos del repositorio de rolottr; no he leído los artículos.
 - **Wilder (GitHub `jaredwilder/erdos930-consecutive-block-square`, 09-2026):** $r=2$, dos bloques de longitud 4, luego $k(2)\ge5$.
