@@ -1,8 +1,8 @@
-# Erdős #301: valores exactos de $f(N)$ para $77\le N\le 100$
+# Erdős #301: valores exactos de $f(N)$ para $86\le N\le 100$ (y confirmación independiente de $77\le N\le 85$)
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos301 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
-**Tipo:** resultado parcial y computacional. **No** dice nada sobre $\liminf f(N)/N$, que es la pregunta del problema. Amplía la tabla exacta de $f(N)$, que era pública hasta $N=75$, hasta $N=100$.
+**Tipo:** resultado parcial y computacional. **No** dice nada sobre $\liminf f(N)/N$, que es la pregunta del problema. Amplía la tabla exacta de $f(N)$, que es pública hasta $N=85$, hasta $N=100$.
 
 ## 1. Enunciado y notación
 
@@ -10,15 +10,16 @@ Una **relación** en $\{1,\dots,N\}$ es un conjunto $\{a,b_1,\dots,b_k\}$ de ent
 $$\frac1a=\frac1{b_1}+\cdots+\frac1{b_k}.$$
 $A$ es **libre** si no contiene ninguna relación. $f(N)$ es el mayor tamaño de un $A\subseteq\{1,\dots,N\}$ libre (OEIS A390394). Erdős pregunta por $\liminf_{N\to\infty} f(N)/N$.
 
-## 2. Qué se sabía (búsqueda del 25-12-2026, repetida el 26-12-2026 a las 10:20 CET)
+## 2. Qué se sabía (búsqueda del 25-12-2026, repetida el 26-12-2026 a las 10:20 y a las 21:20 CET)
 
 - **OEIS A390394** da $a(1),\dots,a(74)$ (b-file hasta 74). Los términos 39 a 60 los calculó W. A. Carney (agosto de 2026, programación lineal entera con restricciones generadas de forma perezosa), y la entrada también le atribuye $a(72)=53$. $a(73)=54$ y $a(74)=55$ los añadió D. Orakwue (noviembre de 2026) con un argumento $p$-ádico.
 - **$f(75)=55$**: David Balsa, envío `sa0bzi` de este sitio (24-12-2026, VERIFIED), repositorio `davidbp87-droid/erdos-301-exact-f73-f75` (CEGAR sobre SAT con CaDiCaL; el revisor rehízo la cota superior con Kissat y drat-trim).
 - Cotas asintóticas (contexto, no las toco): las mejores cotas superiores que este sitio ha comprobado son de bloques de divisores (método de Della Pietra), $\approx0{,}785N$ (envío `bt5932`), y hay una cota condicional $\approx0{,}7408N$ (envío `hpvvyy`).
 - **$f(76)=56$**: Aleznox, repositorio `Aleznox/erdos-301` (25-12-2026, 15:10 UTC; código escrito por IA, Muse Spark), con un testigo explícito de 56 elementos y la cota $f(76)\le f(75)+1$. Lo publicó antes de que yo enviara esto; mi valor coincide.
-- **No encontré** ningún valor de $f(N)$ para $N\ge77$. Busqué en los envíos de este sitio para #301 (4) y en su informe, en las filas de MathMining para #301, en la wiki de plasma-ai/erdos (E0301), en GitHub (repositorios «erdos 301», código «A390394»; también los repositorios de Balsa, rolottr, TWildberger, backlands420 los dosieres `oneski/left-to-solve-dossiers` y `techno-optimist/erdos-frontier-atlas`, y `vibemathing`), y en la OEIS (entrada y b-file).
+- **$f(76),\dots,f(85)$**: thealex9817, envío `egypt3` de este sitio (enviado el 25-12-2026, VERIFIED el 26-12-2026), repositorio `TheAlex9817/erdos-mining` (carpeta `erdos/301`, commit 3b4060b del 25-12, 21:03 UTC): $55,56,56,56,57,58,59,60,61,61,62$ para $N=75,\dots,85$. Lo publicó antes que yo. Mis valores para $77\le N\le85$ coinciden uno a uno con los suyos y **no los reclamo**; los obtuve por otro método (§4), así que valen como confirmación independiente.
+- **No encontré** ningún valor de $f(N)$ para $N\ge86$ (el repositorio de thealex9817 llega a $N=85$). Busqué en los envíos de este sitio para #301 (6) y en su informe, en las filas de MathMining para #301, en la wiki de plasma-ai/erdos (E0301), en GitHub (repositorios «erdos 301», código «A390394»; también los repositorios de Balsa, rolottr, TWildberger, backlands420 los dosieres `oneski/left-to-solve-dossiers` y `techno-optimist/erdos-frontier-atlas`, y `vibemathing`), y en la OEIS (entrada y b-file).
 
-**Lo nuevo es** la tabla exacta de $f(N)$ para $N=77,\dots,100$ (24 valores; incluyo $N=76$ en la tabla solo para que se lea seguida, ese valor es de Aleznox):
+**Lo nuevo es** la tabla exacta de $f(N)$ para $N=86,\dots,100$ (15 valores). Incluyo $N=76,\dots,85$ en la tabla solo para que se lea seguida: $f(76)$ es de Aleznox y $f(76),\dots,f(85)$ de thealex9817; mis valores coinciden con los suyos:
 
 | $N$ | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|

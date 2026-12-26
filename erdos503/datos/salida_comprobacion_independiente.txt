@@ -1,0 +1,22 @@
+24 B_d+1 = 301 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+25 B_d+1 = 326 | k posibles con N=B_d+2: [2, 3] | 326 <= iso <= 328
+26 B_d+1 = 352 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+27 B_d+1 = 379 | k posibles con N=B_d+2: [2, 3] | 379 <= iso <= 380
+28 B_d+1 = 407 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+29 B_d+1 = 436 | k posibles con N=B_d+2: [2, 3] | 436 <= iso <= 437
+30 B_d+1 = 466 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+31 B_d+1 = 497 | k posibles con N=B_d+2: [2, 3] | iso = 497
+32 B_d+1 = 529 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+33 B_d+1 = 562 | k posibles con N=B_d+2: [2, 3] | 562 <= iso <= 564
+34 B_d+1 = 596 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+35 B_d+1 = 631 | k posibles con N=B_d+2: [2, 3] | 631 <= iso <= 632
+36 B_d+1 = 667 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+37 B_d+1 = 704 | k posibles con N=B_d+2: [2, 3] | 704 <= iso <= 705
+38 B_d+1 = 742 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+39 B_d+1 = 781 | k posibles con N=B_d+2: [2, 3] | iso = 781
+40 B_d+1 = 821 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+41 B_d+1 = 862 | k posibles con N=B_d+2: [2, 3] | 862 <= iso <= 864
+42 B_d+1 = 904 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+43 B_d+1 = 947 | k posibles con N=B_d+2: [2, 3] | 947 <= iso <= 948
+44 B_d+1 = 991 | k posibles con N=B_d+2: [2, 3] | sin cota nueva (k posibles: [2, 3])
+45 B_d+1 = 1036 | k posibles con N=B_d+2: [2, 3] | 1036 <= iso <= 1037

@@ -1,0 +1,48 @@
+9 B_d=45 iso = 46
+10 B_d=55 iso = 56
+11 B_d=66 iso = 67
+12 B_d=78 iso = 79
+13 B_d=91 iso = 92
+14 B_d=105 iso = 106
+15 B_d=120 iso = 121
+16 B_d=136 iso = 137
+17 B_d=153 iso = 154
+18 B_d=171 iso = 172
+19 B_d=190 iso = 191
+20 B_d=210 iso = 211
+21 B_d=231 iso = 232
+22 EXCLUIDA (d o d-1 de la forma (2k+1)^2-3)
+23 EXCLUIDA (d o d-1 de la forma (2k+1)^2-3)
+24 B_d=300 iso >= 301 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=24)
+25 B_d=325 iso = 326
+26 B_d=351 iso >= 352 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=26)
+27 B_d=378 379 <= iso <= 380
+28 B_d=406 iso >= 407 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=28)
+29 B_d=435 iso = 436
+30 B_d=465 iso >= 466 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=30)
+31 B_d=496 iso = 497
+32 B_d=528 iso >= 529 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=32)
+33 B_d=561 iso = 562
+34 B_d=595 iso >= 596 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=34)
+35 B_d=630 631 <= iso <= 632
+36 B_d=666 iso >= 667 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=36)
+37 B_d=703 iso = 704
+38 B_d=741 iso >= 742 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=38)
+39 B_d=780 iso = 781
+40 B_d=820 iso >= 821 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=40)
+41 B_d=861 iso = 862
+42 B_d=903 iso >= 904 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=42)
+43 B_d=946 947 <= iso <= 948
+44 B_d=990 iso >= 991 abierto; k posibles con B_d+2 puntos: [2, 3] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=44)
+45 B_d=1035 iso = 1036
+46 EXCLUIDA (d o d-1 de la forma (2k+1)^2-3)
+47 EXCLUIDA (d o d-1 de la forma (2k+1)^2-3)
+48 B_d=1176 iso >= 1177 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=48); sin cota aritmetica (k=4, d=48)
+49 B_d=1225 iso >= 1226 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; Lopez: d=1 mod 4; sin cota aritmetica (k=4, d=49)
+50 B_d=1275 iso >= 1276 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=50); sin cota aritmetica (k=4, d=50)
+51 B_d=1326 iso >= 1327 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; Lee-Yu Teorema 1.2, c_d=2; sin cota aritmetica (k=4, d=51)
+52 B_d=1378 iso >= 1379 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=52); sin cota aritmetica (k=4, d=52)
+53 B_d=1431 iso >= 1432 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; Lopez: d=1 mod 4; sin cota aritmetica (k=4, d=53)
+54 B_d=1485 iso >= 1486 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=54); sin cota aritmetica (k=4, d=54)
+55 B_d=1540 iso >= 1541 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; Lee-Yu Teorema 1.2, c_d=1; sin cota aritmetica (k=4, d=55)
+56 B_d=1596 iso >= 1597 abierto; k posibles con B_d+2 puntos: [2, 3, 4] | Bu et al.: razon 1:sqrt2, a lo sumo B_d; sin cota aritmetica (k=3, d=56); sin cota aritmetica (k=4, d=56)

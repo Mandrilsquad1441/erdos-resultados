@@ -6,3 +6,4 @@ https://github.com/backlands420/erdos-665-exact-intervals
 https://arxiv.org/abs/1202.6447
 https://www.combinatorics.org/ojs/index.php/eljc/article/view/v7i1r13
 https://github.com/davidbp87-droid/erdos-665-f32-41
+https://erdosproblemaday.com/submission/d8nlll

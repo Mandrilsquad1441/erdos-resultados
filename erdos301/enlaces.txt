@@ -9,3 +9,6 @@ https://erdosproblemaday.com/submission/bt5932
 https://erdosproblemaday.com/submission/hpvvyy
 https://github.com/plasma-ai/erdos/tree/main/wiki/problems/unit_fractions/E0301
 https://github.com/Aleznox/erdos-301
+https://erdosproblemaday.com/submission/egypt3
+https://erdosproblemaday.com/submission/lr3xrj
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/301
