@@ -1,0 +1,20 @@
+group Z_2 x Z_8 (order 16): 20 connection sets, all certified; max colours 29
+group Z_4 x Z_4 (order 16): 20 connection sets, all certified; max colours 24
+group Z_2 x Z_2 x Z_4 (order 16): 4 connection sets, all certified; max colours 24
+group Z_2 x Z_16 (order 32): 364 connection sets, all certified; max colours 40
+group Z_4 x Z_8 (order 32): 364 connection sets, all certified; max colours 33
+group Z_2 x Z_2 x Z_8 (order 32): 220 connection sets, all certified; max colours 29
+group Z_2 x Z_4 x Z_4 (order 32): 220 connection sets, all certified; max colours 28
+group Z_2 x Z_2 x Z_2 x Z_4 (order 32): 56 connection sets, all certified; max colours 24
+group Z_2 x Z_10 (order 20): 168 connection sets, all certified; max colours 42
+VERIFIED
+line deleted                             rejected
+two edges with the same colour           rejected
+random colour change, line 1275          rejected
+random colour change, line 1414          rejected
+random colour change, line 953           rejected
+random colour change, line 106           rejected
+random colour change, line 761           rejected
+line duplicated                          rejected
+declared k = 99                          rejected
+ALL CONTROLS REJECTED

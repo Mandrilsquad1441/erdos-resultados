@@ -1,0 +1,12 @@
+exact n=3 sets=1 nontrivial=0 all sq<=B; max sq/D^2 (D>=2) = 0.7500
+exact n=4 sets=3 nontrivial=1 all sq<=B; max sq/D^2 (D>=2) = 1.0000
+exact n=5 sets=3 nontrivial=0 all sq<=B; max sq/D^2 (D>=2) = 1.2500
+exact n=6 sets=7 nontrivial=3 all sq<=B; max sq/D^2 (D>=2) = 1.0000
+exact n=7 sets=7 nontrivial=3 all sq<=B; max sq/D^2 (D>=2) = 1.0000
+exact n=8 sets=15 nontrivial=7 all sq<=B; max sq/D^2 (D>=2) = 1.1111
+exact n=9 sets=15 nontrivial=4 all sq<=B; max sq/D^2 (D>=2) = 1.1250
+exact n=10 sets=31 nontrivial=9 all sq<=B; max sq/D^2 (D>=2) = 1.2500
+exact n=11 sets=31 nontrivial=15 all sq<=B; max sq/D^2 (D>=2) = 1.0625
+exact n=12 sets=63 nontrivial=31 all sq<=B; max sq/D^2 (D>=2) = 1.0800
+exact n=13 sets=63 nontrivial=21 all sq<=B; max sq/D^2 (D>=2) = 1.0000
+certificates checked in Python: 289 lines OK (36 of them use exactly sq colours, among n<=13)

@@ -1,0 +1,13 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos149
+https://erdosproblemaday.com/problem/149
+https://erdosproblemaday.com/submission/3v6a97
+https://erdosproblemaday.com/submission/kh6txp
+https://erdosproblemaday.com/submission/eww68f
+https://erdosproblemaday.com/submission/wy84ma
+https://github.com/Frostbyrne/erdos-lean/tree/main/search/erdos149
+https://arxiv.org/abs/1404.6550
+https://arxiv.org/abs/2107.00718
+https://arxiv.org/abs/1510.00785
+https://dmtcs.episciences.org/414
+https://arxiv.org/abs/1811.06409
+https://github.com/runzemath/Strong-chromatic-index-certificates

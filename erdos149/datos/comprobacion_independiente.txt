@@ -1,0 +1,67 @@
+# Comprobación independiente del coordinador (Claude Opus 5.5), 27-12-2026
+# sq149.c: una línea por orden n (SQ149_OK = todos los coloreos comprobados desde la definición)
+SQ149_OK n=3 sets=1 trivial=1 nontrivial_sets=0 classes=0 fails=0 restarts=0 edges=0 maxk=0 cpu=0.0s byD:
+SQ149_OK n=4 sets=3 trivial=2 nontrivial_sets=1 classes=1 fails=0 restarts=0 edges=2 maxk=1 cpu=0.0s byD: 1:1:0
+SQ149_OK n=5 sets=3 trivial=3 nontrivial_sets=0 classes=0 fails=0 restarts=0 edges=0 maxk=0 cpu=0.0s byD:
+SQ149_OK n=6 sets=7 trivial=4 nontrivial_sets=3 classes=3 fails=0 restarts=0 edges=15 maxk=3 cpu=0.0s byD: 1:1:0 2:2:1
+SQ149_OK n=7 sets=7 trivial=4 nontrivial_sets=3 classes=1 fails=0 restarts=0 edges=7 maxk=4 cpu=0.0s byD: 2:1:1
+SQ149_OK n=8 sets=15 trivial=8 nontrivial_sets=7 classes=5 fails=0 restarts=0 edges=44 maxk=10 cpu=0.0s byD: 1:1:0 2:2:1 3:2:1
+SQ149_OK n=9 sets=15 trivial=11 nontrivial_sets=4 classes=2 fails=0 restarts=0 edges=18 maxk=3 cpu=0.0s byD: 2:2:1
+SQ149_OK n=10 sets=31 trivial=22 nontrivial_sets=9 classes=5 fails=0 restarts=0 edges=55 maxk=9 cpu=0.0s byD: 1:1:0 2:2:1 3:2:2
+SQ149_OK n=11 sets=31 trivial=16 nontrivial_sets=15 classes=3 fails=0 restarts=0 edges=55 maxk=17 cpu=0.0s byD: 2:1:1 4:2:2
+SQ149_OK n=12 sets=63 trivial=32 nontrivial_sets=31 classes=23 fails=0 restarts=0 edges=504 maxk=27 cpu=0.0s byD: 1:1:0 2:4:1 3:4:1 4:7:6 5:7:6
+SQ149_OK n=13 sets=63 trivial=42 nontrivial_sets=21 classes=4 fails=0 restarts=0 edges=91 maxk=16 cpu=0.0s byD: 2:1:1 4:3:3
+SQ149_OK n=14 sets=127 trivial=84 nontrivial_sets=43 classes=15 fails=0 restarts=0 edges=392 maxk=25 cpu=0.0s byD: 1:1:0 2:2:1 3:2:2 4:5:4 5:5:5
+SQ149_OK n=15 sets=127 trivial=99 nontrivial_sets=28 classes=10 fails=0 restarts=0 edges=255 maxk=16 cpu=0.0s byD: 2:3:1 4:7:6
+SQ149_OK n=16 sets=255 trivial=163 nontrivial_sets=92 classes=32 fails=0 restarts=0 edges=1160 maxk=40 cpu=0.0s byD: 1:1:0 2:3:1 3:3:1 4:7:5 5:7:5 6:11:10
+SQ149_OK n=17 sets=255 trivial=163 nontrivial_sets=92 classes=12 fails=0 restarts=0 edges=510 maxk=37 cpu=0.0s byD: 2:1:1 4:4:4 6:7:7
+SQ149_OK n=18 sets=511 trivial=326 nontrivial_sets=185 classes=69 fails=0 restarts=0 edges=3339 maxk=50 cpu=0.0s byD: 1:1:0 2:4:1 3:4:2 4:10:7 5:10:9 6:20:18 7:20:20
+SQ149_OK n=19 sets=511 trivial=382 nontrivial_sets=129 classes=15 fails=0 restarts=0 edges=741 maxk=36 cpu=0.0s byD: 2:1:1 4:4:4 6:10:10
+SQ149_OK n=20 sets=1023 trivial=764 nontrivial_sets=259 classes=89 fails=0 restarts=0 edges=4890 maxk=47 cpu=0.0s byD: 1:1:0 2:4:1 3:4:1 4:13:9 5:13:9 6:27:25 7:27:25
+SQ149_OK n=21 sets=1023 trivial=638 nontrivial_sets=385 classes=76 fails=0 restarts=0 edges=5313 maxk=66 cpu=0.0s byD: 2:3:1 4:9:8 6:24:23 8:40:40
+SQ149_OK n=22 sets=2047 trivial=1276 nontrivial_sets=771 classes=155 fails=0 restarts=0 edges=12298 maxk=83 cpu=0.0s byD: 1:1:0 2:2:1 3:2:2 4:9:7 5:9:9 6:24:22 7:24:24 8:42:41 9:42:42
+SQ149_OK n=23 sets=2047 trivial=1486 nontrivial_sets=561 classes=51 fails=0 restarts=0 edges=4048 maxk=65 cpu=0.0s byD: 2:1:1 4:5:5 6:15:15 8:30:30
+SQ149_OK n=24 sets=4095 trivial=2972 nontrivial_sets=1123 classes=383 fails=0 restarts=0 edges=33264 maxk=90 cpu=0.0s byD: 1:1:0 2:6:1 3:6:1 4:22:13 5:22:13 6:57:49 7:57:49 8:106:102 9:106:102
+SQ149_OK n=25 sets=4095 trivial=3302 nontrivial_sets=793 classes=83 fails=0 restarts=0 edges=7200 maxk=64 cpu=0.0s byD: 2:2:1 4:8:7 6:22:22 8:51:51
+SQ149_OK n=26 sets=8191 trivial=5812 nontrivial_sets=2379 classes=407 fails=0 restarts=0 edges=43914 maxk=84 cpu=0.0s byD: 1:1:0 2:2:1 3:2:2 4:12:9 5:12:12 6:38:34 7:38:38 8:85:82 9:85:85 10:132:131
+SQ149_OK n=27 sets=8191 trivial=5812 nontrivial_sets=2379 classes=277 fails=0 restarts=0 edges=32184 maxk=102 cpu=0.0s byD: 2:3:1 4:10:8 6:34:32 8:83:82 10:147:147
+SQ149_OK n=28 sets=16383 trivial=11624 nontrivial_sets=4759 classes=915 fails=0 restarts=0 edges=116284 maxk=123 cpu=0.1s byD: 1:1:0 2:4:1 3:4:1 4:17:12 5:17:12 6:59:51 7:59:51 8:138:133 9:138:133 10:239:237 11:239:237
+SQ149_OK n=29 sets=16383 trivial=12911 nontrivial_sets=3472 classes=250 fails=0 restarts=0 edges=31900 maxk=101 cpu=0.0s byD: 2:1:1 4:7:7 6:26:26 8:73:73 10:143:143
+SQ149_OK n=30 sets=32767 trivial=25822 nontrivial_sets=6945 classes=1893 fails=0 restarts=0 edges=262485 maxk=118 cpu=0.2s byD: 1:1:0 2:6:1 3:6:2 4:29:18 5:29:24 6:104:91 7:104:102 8:273:261 9:273:272 10:534:527 11:534:534
+SQ149_OK n=31 sets=32767 trivial=22819 nontrivial_sets=9948 classes=666 fails=0 restarts=0 edges=108097 maxk=146 cpu=0.1s byD: 2:1:1 4:7:7 6:31:31 8:91:91 10:201:201 12:335:335
+SQ149_OK n=32 sets=65535 trivial=45638 nontrivial_sets=19897 classes=2693 fails=0 restarts=0 edges=469616 maxk=169 cpu=0.3s byD: 1:1:0 2:4:1 3:4:1 4:18:11 5:18:11 6:67:56 7:67:56 8:189:178 9:189:178 10:404:397 11:404:397 12:664:661 13:664:661
+SQ149_OK n=33 sets=65535 trivial=50643 nontrivial_sets=14892 classes=1551 fails=0 restarts=0 edges=271029 maxk=153 cpu=0.2s byD: 2:3:1 4:14:12 6:61:59 8:192:191 10:455:454 12:826:826
+SQ149_OK n=34 sets=131071 trivial=101286 nontrivial_sets=29785 classes=3749 fails=0 restarts=0 edges=708475 maxk=171 cpu=0.5s byD: 1:1:0 2:2:1 3:2:2 4:16:12 5:16:16 6:70:63 7:70:70 8:232:222 9:232:232 10:546:539 11:546:546 12:1008:1004 13:1008:1008
+SQ149_OK n=35 sets=131071 trivial=109294 nontrivial_sets=21777 classes=1869 fails=0 restarts=0 edges=350385 maxk=145 cpu=0.2s byD: 2:3:1 4:14:12 6:62:61 8:208:208 10:530:530 12:1052:1052
+SQ149_OK n=36 sets=262143 trivial=199140 nontrivial_sets=63003 classes=11413 fails=0 restarts=0 edges=2471076 maxk=204 cpu=2.0s byD: 1:1:0 2:7:1 3:7:1 4:34:18 5:34:18 6:140:113 7:140:113 8:454:424 9:454:424 10:1134:1113 11:1134:1113 12:2216:2206 13:2216:2206 14:3442:3438
+SQ149_OK n=37 sets=262143 trivial=199140 nontrivial_sets=63003 classes=3510 fails=0 restarts=0 edges=807673 maxk=198 cpu=0.7s byD: 2:1:1 4:9:9 6:46:46 8:172:172 10:476:476 12:1038:1038 14:1768:1768
+SQ149_OK n=38 sets=524287 trivial=398280 nontrivial_sets=126007 classes=14011 fails=0 restarts=0 edges=3445194 maxk=226 cpu=3.2s byD: 1:1:0 2:2:1 3:2:2 4:17:13 5:17:17 6:92:82 7:92:92 8:340:326 9:340:340 10:952:938 11:952:952 12:2066:2056 13:2066:2066 14:3536:3532 15:3536:3536
+SQ149_OK n=39 sets=524287 trivial=430104 nontrivial_sets=94183 classes=8029 fails=0 restarts=0 edges=1966224 maxk=198 cpu=1.7s byD: 2:3:1 4:17:14 6:89:85 8:340:337 10:998:997 12:2312:2311 14:4270:4270
+SQ149_OK n=40 sets=1048575 trivial=860208 nontrivial_sets=188367 classes=25303 fails=0 restarts=0 edges=6589280 maxk=250 cpu=6.2s byD: 1:1:0 2:6:1 3:6:1 4:34:19 5:34:19 6:155:127 7:155:127 8:562:523 9:562:523 10:1602:1563 11:1602:1563 12:3638:3611 13:3638:3611 14:6654:6641 15:6654:6641
+SQ149_OK n=41 sets=1048575 trivial=784626 nontrivial_sets=263949 classes=13219 fails=0 restarts=0 edges=3867448 maxk=259 cpu=4.0s byD: 2:1:1 4:10:10 6:57:57 8:245:245 10:776:776 12:1944:1944 14:3876:3876 16:6310:6310
+SQ149_OK n=42 sets=2097151 trivial=1569252 nontrivial_sets=527899 classes=89703 fails=0 restarts=0 edges=27794004 maxk=293 cpu=31.1s byD: 1:1:0 2:6:1 3:6:2 4:38:24 5:38:32 6:210:179 7:210:202 8:855:810 9:855:850 10:2672:2624 11:2672:2670 12:6614:6573 13:6614:6613 14:13156:13132 15:13156:13156 16:21300:21291 17:21300:21300
+SQ149_OK n=43 sets=2097151 trivial=1695222 nontrivial_sets=401929 classes=19143 fails=0 restarts=0 edges=5934000 maxk=258 cpu=6.5s byD: 2:1:1 4:10:10 6:64:64 8:285:285 10:969:969 12:2586:2586 14:5538:5538 16:9690:9690
+SQ149_OK n=44 sets=4194303 trivial=3390444 nontrivial_sets=803859 classes=83539 fails=0 restarts=0 edges=27367868 maxk=286 cpu=31.3s byD: 1:1:0 2:4:1 3:4:1 4:27:18 5:27:18 6:155:131 7:155:131 8:660:618 9:660:618 10:2177:2125 11:2177:2125 12:5696:5654 13:5696:5654 14:12068:12044 15:12068:12044 16:20982:20973 17:20982:20973
+SQ149_OK n=45 sets=4194303 trivial=3593934 nontrivial_sets=600369 classes=50531 fails=0 restarts=0 edges=16518330 maxk=258 cpu=18.2s byD: 2:5:1 4:27:18 6:144:131 8:639:627 10:2249:2242 12:6307:6304 14:14340:14339 16:26820:26820
+SQ149_OK n=46 sets=8388607 trivial=6690448 nontrivial_sets=1698159 classes=154379 fails=0 restarts=0 edges=56489380 maxk=298 cpu=70.9s byD: 1:1:0 2:2:1 3:2:2 4:21:16 5:21:21 6:140:125 7:140:140 8:665:635 9:665:665 10:2394:2352 11:2394:2394 12:6783:6741 13:6783:6783 14:15504:15474 15:15504:15504 16:29070:29055 17:29070:29070 18:45220:45215
+SQ149_OK n=47 sets=8388607 trivial=6690448 nontrivial_sets=1698159 classes=73833 fails=0 restarts=0 edges=28217390 maxk=327 cpu=36.1s byD: 2:1:1 4:11:11 6:77:77 8:385:385 10:1463:1463 12:4389:4389 14:10659:10659 16:21318:21318 18:35530:35530
+SQ149_OK n=48 sets=16777215 trivial=13380896 nontrivial_sets=3396319 classes=438647 fails=0 restarts=0 edges=176155104 maxk=360 cpu=240.2s byD: 1:1:0 2:8:1 3:8:1 4:52:25 5:52:25 6:285:218 7:285:218 8:1273:1156 9:1273:1156 10:4578:4427 11:4578:4427 12:13342:13195 13:13342:13195 14:31885:31778 15:31885:31778 16:63178:63121 17:63178:63121 18:104722:104700 19:104722:104700
+SQ149_OK n=49 sets=16777215 trivial=14198086 nontrivial_sets=2579129 classes=122833 fails=0 restarts=0 edges=49340256 maxk=326 cpu=64.8s byD: 2:2:1 4:14:13 6:98:97 8:506:506 10:2024:2024 12:6412:6412 14:16482:16482 16:35025:35025 18:62270:62270
+SQ149_OK n=50 sets=33554431 trivial=28396172 nontrivial_sets=5158259 classes=516051 fails=0 restarts=0 edges=217958650 maxk=350 cpu=334.0s byD: 1:1:0 2:4:1 3:4:2 4:32:21 5:32:28 6:204:180 7:204:202 8:1070:1018 9:1070:1069 10:4252:4172 11:4252:4252 12:13488:13392 13:13488:13488 14:34620:34540 15:34620:34620 16:73603:73552 17:73603:73603 18:130752:130730 19:130752:130752
+SQ149_OK n=51 sets=33554431 trivial=26434916 nontrivial_sets=7119515 classes=447199 fails=0 restarts=0 edges=206493798 maxk=404 cpu=344.1s byD: 2:3:1 4:22:18 6:154:147 8:820:810 10:3388:3381 12:11206:11202 14:30290:30289 16:67997:67996 18:128263:128263 20:205056:205056
+SQ149_OK n=52 sets=67108863 trivial=52869832 nontrivial_sets=14239031 classes=1209343 fails=0 restarts=0 edges=584772864 maxk=444 cpu=958.9s byD: 1:1:0 2:4:1 3:4:1 4:33:21 5:33:21 6:225:187 7:225:187 8:1159:1074 9:1159:1074 10:4697:4565 11:4697:4565 12:15371:15211 13:15371:15211 14:41237:41105 15:41237:41105 16:92132:92047 17:92132:92047 18:173289:173251 19:173289:173251 20:276524:276512 21:276524:276512
+SQ149_OK n=53 sets=67108863 trivial=56138592 nontrivial_sets=10970271 classes=422025 fails=0 restarts=0 edges=204132150 maxk=403 cpu=346.2s byD: 2:1:1 4:13:13 6:100:100 8:578:578 10:2530:2530 12:8866:8866 14:25300:25300 16:60115:60115 18:120175:120175 20:204347:204347
+SQ149_OK n=54 sets=134217727 trivial=112277184 nontrivial_sets=21940543 classes=2439827 fails=0 restarts=0 edges=1235242494 maxk=459 cpu=2145.3s byD: 1:1:0 2:6:1 3:6:2 4:43:25 5:43:33 6:304:252 7:304:284 8:1690:1582 9:1690:1664 10:7360:7193 11:7360:7340 12:25666:25462 13:25666:25656 14:73212:73014 15:73212:73208 16:173755:173607 17:173755:173754 18:347402:347319 19:347402:347402 20:590475:590441 21:590475:590475
+SQ149_OK n=55 sets=134217727 trivial=117588919 nontrivial_sets=16628808 classes=832772 fails=0 restarts=0 edges=420773045 maxk=425 cpu=697.6s byD: 2:3:1 4:21:18 6:153:151 8:894:893 10:4076:4075 12:14880:14880 14:44542:44542 16:111231:111231 18:234683:234683 20:422289:422289
+
+# abel_chk.py (teorema D)
+Z2xZ8: graphs=20 (expected 20) Delta=6 max_colours=30 bound=45
+Z4xZ4: graphs=20 (expected 20) Delta=6 max_colours=24 bound=45
+Z2xZ2xZ4: graphs=4 (expected 4) Delta=6 max_colours=24 bound=45
+Z2xZ16: graphs=364 (expected 364) Delta=6 max_colours=40 bound=45
+Z4xZ8: graphs=364 (expected 364) Delta=6 max_colours=32 bound=45
+Z2xZ2xZ8: graphs=220 (expected 220) Delta=6 max_colours=30 bound=45
+Z2xZ4xZ4: graphs=220 (expected 220) Delta=6 max_colours=29 bound=45
+Z2xZ2xZ2xZ4: graphs=56 (expected 56) Delta=6 max_colours=24 bound=45
+Z2xZ10: graphs=168 (expected 168) Delta=7 max_colours=42 bound=60
+TOTAL 1436

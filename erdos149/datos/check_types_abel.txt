@@ -1,0 +1,36 @@
+== python3 -I check_types_abel.py 20000 72
+case (D, pairs, involutions): [graphs, max sum of palettes outside exceptional orders, graphs of exceptional order]
+   (4, 0, 4) [200, 16, 0]
+   (4, 1, 2) [688, 16, 0]
+   (4, 2, 0) [4061, 20, 43]
+   (5, 0, 5) [193, 18, 0]
+   (5, 1, 3) [661, 21, 0]
+   (5, 2, 1) [2851, 27, 214]
+   (6, 0, 6) [184, 24, 0]
+   (6, 1, 4) [106, 28, 0]
+   (6, 2, 2) [719, 40, 0]
+   (6, 3, 0) [3826, 45, 193]
+   (7, 0, 7) [173, 29, 0]
+   (7, 1, 5) [109, 34, 0]
+   (7, 2, 3) [696, 43, 0]
+   (7, 3, 1) [2745, 52, 175]
+palette of the proof not reached outside the exceptional orders: [] 0
+
+== python3 -I check_types_abel.py all 48
+non-cyclic abelian groups of order <= 48: 34 groups
+case (D, pairs, involutions): [graphs, max sum of palettes outside exceptional orders, graphs of exceptional order, exhaustive?]
+   (4, 0, 4) [6340, 16, 0, False]
+   (4, 1, 2) [4602, 16, 0, True]
+   (4, 2, 0) [2650, 20, 10, True]
+   (5, 0, 5) [11156, 18, 0, False]
+   (5, 1, 3) [13630, 21, 0, True]
+   (5, 2, 1) [9925, 27, 123, True]
+   (6, 0, 6) [17064, 24, 0, False]
+   (6, 1, 4) [15440, 28, 0, False]
+   (6, 2, 2) [29745, 40, 0, True]
+   (6, 3, 0) [13212, 45, 1298, True]
+   (7, 0, 7) [21312, 32, 0, False]
+   (7, 1, 5) [5512, 34, 0, False]
+   (7, 2, 3) [32803, 43, 0, False]
+   (7, 3, 1) [47348, 52, 1624, True]
+palette of the proof not reached outside the exceptional orders: [] 0

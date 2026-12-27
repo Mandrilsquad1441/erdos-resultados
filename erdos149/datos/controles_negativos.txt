@@ -1,0 +1,11 @@
+0 original: VERIFIED n=16 sets=255 trivial_sets=163 nontrivial_sets=92 n
+- two edges sharing a vertex get the same colour -> REJECT n=16 S=7: two edges of one colour joined by an edge
+- two disjoint edges joined by an edge get the same colour -> REJECT n=16 S=7: two edges of one colour joined by an edge
+- declared k larger than the bound -> REJECT n=16 S=7: too many colours
+- bound B inflated -> REJECT n=16 S=7: wrong bound
+- a colour equal to k (out of range) -> REJECT n=16 S=7: colour out of range
+- one colour missing -> REJECT n=16 S=7: two edges of one colour joined by an edge
+- wrong degree -> REJECT n=16 S=7: wrong degree
+- a certificate line removed -> REJECT n=16 S=7: uncovered connection set
+- a FAIL line -> REJECT n=16 S=7: unexpected tag (FAIL line or garbage)
+ALL CONTROLS REJECTED
