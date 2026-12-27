@@ -8,3 +8,5 @@ https://github.com/jrusakie/erdos84-cycle-sets/tree/89c56565b718caa00890b8b07167
 https://github.com/davidbp87-droid/erdos-84-f19-lower-bound/tree/fd521472b2202aec007ca90e1d144a23dbb679f7
 https://github.com/teorth/erdosproblems/issues/290
 https://doi.org/10.5281/zenodo.24356011
+https://erdosproblemaday.com/submission/cs9x6z
+https://github.com/rafarq/erdos84-cycle-spectrum-witnesses

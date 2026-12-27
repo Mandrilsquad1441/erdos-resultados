@@ -2,7 +2,7 @@
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos84 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
-**Tipo:** resultado parcial y computacional: dos cotas inferiores certificadas por listas de grafos. **No** toca ninguna de las dos preguntas asintóticas de #84. Mejora la cota pública $f(19)\ge 28\,941$ (envío 8djm0k, 23-12-2026) y da la primera cota para $f(20)$ que he encontrado.
+**Tipo:** resultado parcial y computacional: dos cotas inferiores certificadas por listas de grafos. **No** toca ninguna de las dos preguntas asintóticas de #84. Mejora las mejores cotas públicas que conozco, $f(19)\ge 39\,516$ y $f(20)\ge 72\,897$ (repositorio de rafarq, 27-12-2026; ver §2).
 
 ## 1. Enunciado y notación
 
@@ -13,12 +13,13 @@ Codifico un conjunto como una máscara: el bit $\ell$ está a 1 si y solo si $\e
 ## 2. Qué se sabía (búsqueda del 24-12-2026)
 
 - **Valores exactos.** $f(1),\dots,f(16)=1,1,2,4,6,11,21,40,75,133,247,467,878,1644,3152,5947$ (OEIS A399654: S. Manyama, P. Boutarin; $f(11)$ y $f(12)$ también en el issue #290 de teorth/erdosproblems). $f(17)=11\,273$ y $f(18)=21\,342$: J. Rusakiewicz, envíos jb2exp (21-12-2026) y jxdpxt (23-12-2026), con SAT. En esos envíos el árbitro del sitio recalculó todos los testigos, pero no volvió a ejecutar la parte de cota superior a orden 18.
-- **$f(19)$.** David Balsa, envío 8djm0k (23-12-2026): 7 599 grafos de 19 vértices con conjuntos distintos que contienen 19, y por tanto $f(19)\ge 21\,342+7\,599=28\,941$. Lo encontró con una búsqueda heurística y no tiene ningún conjunto nuevo sin 19.
-- **$f(20)$.** No encontré ninguna cota.
+- **$f(19)$.** David Balsa, envío 8djm0k (23-12-2026): 7 599 grafos de 19 vértices con conjuntos distintos que contienen 19, y por tanto $f(19)\ge 21\,342+7\,599=28\,941$. Lo encontró con una búsqueda heurística y no tiene ningún conjunto nuevo sin 19. Después, Aleznox (envío cs9x6z, verificado el 26-12-2026): 8 711 conjuntos que contienen 19, luego $f(19)\ge 30\,053$.
+- **rafarq** (repositorio `rafarq/erdos84-cycle-spectrum-witnesses`, creado el 27-12-2026 hacia las 01:12 CET, cuando este trabajo ya estaba terminado; lo vi a las 01:50 CET): certificados con $f(19)\ge 39\,516$, $f(20)\ge 72\,897$, $f(21)\ge 135\,980$, $f(22)\ge 255\,276$, $f(23)\ge 478\,333$ y $f(24)\ge 897\,689$, partiendo también de los testigos de orden 18 de Rusakiewicz. Las cotas para $21\le n\le24$ son suyas; las mías para $n=19,20$ son mayores.
+- **$f(20)$.** Antes del repositorio de rafarq no encontré ninguna cota.
 - **Asintótica.** Botsford (Zenodo, noviembre de 2026) afirma $f(n)\ge 37{,}18\cdot2^{n/2}$ para $n\ge1024$. No es un valor para $n$ pequeño.
-- **Dónde busqué:** la página /problem/84 del sitio y sus tres envíos (8djm0k, jb2exp, jxdpxt); el informe /report/84 (27-07-2026: tabla hasta $n=10$ y $f(11)\ge247$); los datos de MathMining (3 filas para #84, ninguna de Juan Beltran); la wiki de plasma-ai/erdos (E0084, sin cotas para $n$ pequeño) y sus commits desde el 01-12-2026; los issues de teorth/erdosproblems (#290, el hilo de valores); GitHub (repositorios «erdos 84 cycle», y código con «A399654», «f(19)» y «f(20)»); OEIS A399654 (llega a $a(16)$); y DataCite («number of cycle sets», «problem 84» erdos, «cycle-length sets»).
+- **Dónde busqué:** la página /problem/84 del sitio y sus envíos (8djm0k, jb2exp, jxdpxt; revisada de nuevo el 27-12-2026 a las 01:55 CET, con cs9x6z); el informe /report/84 (27-07-2026: tabla hasta $n=10$ y $f(11)\ge247$); los datos de MathMining (3 filas para #84, ninguna de Juan Beltran); la wiki de plasma-ai/erdos (E0084, sin cotas para $n$ pequeño) y sus commits desde el 01-12-2026; los issues de teorth/erdosproblems (#290, el hilo de valores); GitHub (repositorios «erdos 84 cycle», y código con «A399654», «f(19)» y «f(20)»); OEIS A399654 (llega a $a(16)$); y DataCite («number of cycle sets», «problem 84» erdos, «cycle-length sets»).
 
-**Lo nuevo es** la cota $f(19)\ge 40\,431$ (antes $28\,941$, envío 8djm0k) y la cota $f(20)\ge 76\,436$, la primera que conozco para $n=20$, cada una con un grafo testigo explícito para cada conjunto de ciclos (resultados 1 y 2). **Ya era público**: los valores exactos $f(n)$ para $n\le18$ (OEIS A399654; jb2exp y jxdpxt), que aquí solo uso como calibración del método (resultado 3); la cota de Balsa para $f(19)$; y los resultados asintóticos citados.
+**Lo nuevo es** la cota $f(19)\ge 40\,431$ (la mejor pública que conozco es $39\,516$, de rafarq; antes $30\,053$, cs9x6z, y $28\,941$, 8djm0k) y la cota $f(20)\ge 76\,436$ (la mejor pública que conozco es $72\,897$, de rafarq), cada una con un grafo testigo explícito para cada conjunto de ciclos (resultados 1 y 2). **Ya era público**: los valores exactos $f(n)$ para $n\le18$ (OEIS A399654; jb2exp y jxdpxt), que aquí solo uso como calibración del método (resultado 3); las cotas de Balsa y de Aleznox para $f(19)$; las cotas de rafarq para $19\le n\le24$ (las de $n=21$ a $24$ no las mejoro); y los resultados asintóticos citados.
 
 ## 3. Resultados
 
@@ -29,7 +30,7 @@ La lista `F19.txt` tiene 40 431 grafos. Cada uno tiene a lo sumo 19 vértices, y
 - Las primeras 21 342 líneas son los testigos de orden $\le18$ publicados por Rusakiewicz (`data/R18_programA.txt`, commit 89c5656). Las copio sin cambios y las vuelvo a verificar con mis tres programas.
 - Las 19 089 líneas siguientes son grafos nuevos sobre los vértices $0,\dots,18$. Sus conjuntos no aparecen entre los 21 342 anteriores. 10 763 de ellos contienen 19 y 8 326 no.
 
-La mejora sobre la cota pública es de $40\,431-28\,941=11\,490$ conjuntos. La lista contiene los 7 599 conjuntos de la lista de Balsa, aunque esa lista no se usó para generarla.
+La mejora sobre la mejor cota pública que conozco ($39\,516$, rafarq) es de $915$ conjuntos ($11\,490$ sobre la de 8djm0k). No comparé mi lista con la de rafarq conjunto a conjunto. La lista contiene los 7 599 conjuntos de la lista de Balsa, aunque esa lista no se usó para generarla.
 
 ### Resultado 2 (d): $f(20)\ge 76\,436$
 
