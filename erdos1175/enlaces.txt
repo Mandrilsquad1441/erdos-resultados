@@ -1,0 +1,12 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1175
+https://erdosproblemaday.com/problem/1175
+https://erdosproblemaday.com/report/1175
+https://erdosproblemaday.com/submission/rrzjvv
+https://github.com/beetree/math_erdos_740
+https://github.com/beetree/math_erdos_740/blob/main/erdos_740_full_proof.pdf
+https://github.com/yingchen066/erdos-740-lean
+https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/Erdos1175.erdos_1175.variants.aleph_one.lean
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1175.lean
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/set_theory/E1175/_index.md
+https://doi.org/10.2307/2274566
+https://doi.org/10.37236/13359

@@ -1,0 +1,14 @@
+fecha: 2026-12-27 02:18:28 CET
+lean-toolchain: leanprover/lean4:v4.36.0
+mathlib rev: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sha256 Erdos1175Succ.lean: 42398e22d399c781299aee3439cda412e1cc944ab219c314cb56d5ee4cd00c5d
+orden: lake env lean Erdos1175Succ.lean
+--- salida completa ---
+'Erdos1175Succ.diag_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1175Succ.not_witness_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1175Succ.limit_nonwitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1175Succ.least_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 4.31
+user 2.39
+sys 2.24
+--- codigo de salida: 0 ---

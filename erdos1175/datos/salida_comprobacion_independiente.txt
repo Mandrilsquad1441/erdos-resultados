@@ -1,0 +1,11 @@
+Comprobación independiente, 2026-12-27 02:25 CET
+sha256: 42398e22d399c781299aee3439cda412e1cc944ab219c314cb56d5ee4cd00c5d
+$ lake env lean Erdos1175Succ.lean
+'Erdos1175Succ.diag_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1175Succ.not_witness_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1175Succ.limit_nonwitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1175Succ.least_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+lake env lean $S/chk1175/Erdos1175Succ.lean  1.99s user 2.76s system 40% cpu 11.748 total
+--- control negativo: diag_succ con < θ en lugar de ≤ θ ---
+Mut1.lean:145:37: error: Application type mismatch: The argument
+codigo de salida: 1
