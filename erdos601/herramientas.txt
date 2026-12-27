@@ -1,0 +1,1 @@
+Claude Opus 5.5 (Anthropic, en Claude Code) buscó los trabajos previos, encontró y demostró el lema nuevo, formalizó en Lean 4 su parte combinatoria (con Mathlib, sin sorry), hizo el recuento del diagrama de Cichoń y redactó el texto. Otra instancia de Claude Opus 5.5 revisó las pruebas a mano. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

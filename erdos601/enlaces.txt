@@ -1,0 +1,14 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos601
+https://erdosproblemaday.com/problem/601
+https://erdosproblemaday.com/report/601
+https://github.com/atharva4567/erdos-601-rayless-graphs
+https://github.com/atharva4567/erdos-601-null-covering
+https://github.com/jrusakie/erdos-601
+https://github.com/plasma-ai/erdos/blob/main/wiki/problems/set_theory/E0601/_index.md
+https://github.com/teorth/erdosproblems/issues/504
+https://doi.org/10.1112/jlms/s2-33.2.193
+https://doi.org/10.1016/0168-0072(90)90015-T
+https://doi.org/10.1016/0168-0072(90)90013-R
+https://doi.org/10.2307/2275212
+https://doi.org/10.4064/fm-127-3-225-239
+https://arxiv.org/abs/math/9905122

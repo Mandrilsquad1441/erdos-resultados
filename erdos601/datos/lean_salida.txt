@@ -1,0 +1,10 @@
+Fecha: 2026-12-27 10:03 CET
+Lean: Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib rev: fc4f59e577feb1a4956671bc04ac18aaaf8cd842 (proyecto Formal Conjectures)
+SHA-256 Erdos601NonM.lean: effc9757c096159355770529e1dc5a35034351913f6742355e33f9c93fb33f70
+Orden: lake env lean codigo/Erdos601NonM.lean
+--- salida ---
+'Erdos601NonM.TupleGate.ioe_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601NonM.TupleGate.dominating_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos601NonM.card_Ix' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- código de salida: 0 ---

@@ -1,0 +1,12 @@
+Fecha: 2026-12-27 10:03 CET
+Orden: python3 codigo/cichon_count.py
+--- salida ---
+consistent assignments: 23
+decided before (d=2 or covN=2 -> holds): 18
+decided before (cofN=1 -> fails): 1
+newly decided (cofM=2, d=covN=1 -> holds): 2
+    {'addN': 1, 'covN': 1, 'nonN': 1, 'cofN': 2, 'addM': 1, 'covM': 1, 'nonM': 2, 'cofM': 2, 'b': 1, 'd': 1}
+    {'addN': 1, 'covN': 1, 'nonN': 2, 'cofN': 2, 'addM': 1, 'covM': 1, 'nonM': 2, 'cofM': 2, 'b': 1, 'd': 1}
+still open (cofM=1<cofN=2): 2
+    {'addN': 1, 'covN': 1, 'nonN': 1, 'cofN': 2, 'addM': 1, 'covM': 1, 'nonM': 1, 'cofM': 1, 'b': 1, 'd': 1}
+    {'addN': 1, 'covN': 1, 'nonN': 2, 'cofN': 2, 'addM': 1, 'covM': 1, 'nonM': 1, 'cofM': 1, 'b': 1, 'd': 1}
