@@ -9,3 +9,4 @@ https://oeis.org/A073944
 https://oeis.org/A154554
 https://erdosproblemaday.com/submission/zn4yx6
 https://github.com/rolottr/erdos-1072-f-values-2e7
+https://erdosproblemaday.com/submission/k4bm63

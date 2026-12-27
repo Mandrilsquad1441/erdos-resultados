@@ -19,13 +19,13 @@ Con $p=m-a$ y $d=n-m$, $N(m,n)$ es el número de primos $p\in[\lceil m/2\rceil,m
 - **No encontré** ningún valor de $R(H)$ con $H>10^4$ ni ninguna cota inferior de $R(H)$. La cota superior del Teorema 2 sale del mismo argumento (3.3)–(3.5) del informe; la escribo por completitud y no la presento como nueva.
 - Dónde busqué: la página del problema en este sitio (solo el informe propio, sin envíos de lectores); MathMining (0 filas para #428); plasma-ai/erdos (abierto, sin reclamaciones); GitHub, repositorios y código («erdos 428», `erdos428`, `erdos_428`, el maximizador `10332 12642`): solo hay enunciados y reducciones en Lean (formal-conjectures, open-math-agents y otros), una plantilla vacía (vibemathing), un dossier y unas notas sin cálculos (oneski, przchojecki/agentic-erdos) y la nota de mnn31; los issues de teorth/erdosproblems; y arXiv. Una búsqueda sin resultados no prueba que no exista nada.
 
-**Lo nuevo es** la tabla exacta de $R(H)$ para $H$ entre $2\cdot10^4$ y $10^7$, con maximizador (resultado 1); la cota inferior $R(H)\ge(e^\gamma-o(1))\log\log H/\log H$ del teorema 1, que con la superior fija el orden de magnitud (resultado 2); las cotas inferiores explícitas de $R(10^8),\dots,R(10^{11})$ (resultado 3); y la observación de que Hardy–Littlewood acierta el maximizador. **Ya era público**: $R(H)$ hasta $H=10^4$, que aquí reproduzco, la definición de $R(H)$ y la cota superior del teorema 2, que sale del argumento del informe del sitio; y las cotas de Fan, Sawin y Gupta sobre la densidad, que no tratan $R(H)$.
+**Lo nuevo es** la tabla exacta de $R(H)$ para $H$ entre $10^5$ y $10^7$, con maximizador (resultado 1); la cota inferior $R(H)\ge(e^\gamma-o(1))\log\log H/\log H$ del teorema 1, que con la superior fija el orden de magnitud (resultado 2); las cotas inferiores explícitas de $R(10^8),\dots,R(10^{11})$ (resultado 3); y la observación de que Hardy–Littlewood acierta el maximizador. **Ya era público**: $R(H)$ hasta $H=10^4$, que aquí reproduzco, y $R(2\cdot10^4)=121/292$ y $R(5\cdot10^4)=1140/2897$ (David Balsa, envío agifd0 del 25-12, verificado; mis valores coinciden), la definición de $R(H)$ y la cota superior del teorema 2, que sale del argumento del informe del sitio; y las cotas de Fan, Sawin y Gupta sobre la densidad, que no tratan $R(H)$.
 
 ## 3. Resultados
 
 ### Resultado 1 (d): tabla exacta de $R(H)$
 
-Las siete primeras filas son las del informe, que reproduzco exactamente. Las marcadas con * son nuevas. $N=N(m,n)$ en el maximizador, $\pi_0=\pi(\lfloor m/2\rfloor)$ y $R(H)=N/\pi_0$.
+Las siete primeras filas son las del informe, que reproduzco exactamente. Las marcadas con * son nuevas; las de $2\cdot10^4$ y $5\cdot10^4$ coinciden con las que publicó David Balsa (envío agifd0). $N=N(m,n)$ en el maximizador, $\pi_0=\pi(\lfloor m/2\rfloor)$ y $R(H)=N/\pi_0$.
 
 | $H$ | $m$ | $n$ | $d=n-m$ | $N$ | $\pi_0$ | $R(H)$ | $R(H)\frac{\log H}{\log\log H}$ |
 |---|---|---|---|---|---|---|---|
@@ -36,8 +36,8 @@ Las siete primeras filas son las del informe, que reproduzco exactamente. Las ma
 | 2000 | 2018 | 2438 | 420 | 80 | 169 | 0,473373 | 1,774 |
 | 5000 | 5282 | 7592 | 2310 | 178 | 382 | 0,465969 | 1,853 |
 | $10^4$ | 10 332 | 12 642 | 2310 | 301 | 687 | 0,438137 | 1,817 |
-| $2\cdot10^4$ * | 24 422 | 26 732 | 2310 | 605 | 1460 | 0,414384 | 1,790 |
-| $5\cdot10^4$ * | 52 770 | 82 800 | 30 030 | 1140 | 2897 | 0,393511 | 1,788 |
+| $2\cdot10^4$ | 24 422 | 26 732 | 2310 | 605 | 1460 | 0,414384 | 1,790 |
+| $5\cdot10^4$ | 52 770 | 82 800 | 30 030 | 1140 | 2897 | 0,393511 | 1,788 |
 | $10^5$ * | 102 680 | 132 710 | 30 030 | 2012 | 5250 | 0,383238 | 1,806 |
 | $2\cdot10^5$ * | 231 042 | 261 072 | 30 030 | 4076 | 10 914 | 0,373465 | 1,822 |
 | $5\cdot10^5$ * | 514 104 | 544 134 | 30 030 | 7964 | 22 599 | 0,352405 | 1,796 |

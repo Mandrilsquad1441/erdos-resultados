@@ -4,7 +4,7 @@
 
 **Tipo:** resultado parcial y computacional (clasificación finita exacta). **No** decide la pregunta para ningún $k$. Para $k=9,10$ no encontré ningún cálculo previo. Para $k=8$, rolottr publicó en GitHub el 24-12-2026 la clasificación hasta $10^{18}$; mis recuentos coinciden exactamente con los suyos y aquí llego a $10^{30}$. Para $k=5,6,7$ amplía de $10^{24}$ a $10^{30}$ la clasificación publicada por Mauricio Leyva (envío 9n4ceg y su repositorio); rolottr llevó $k=7$ hasta $10^{19}$.
 
-**Lo nuevo es** la clasificación completa de los comienzos malos para $k=9$ y $k=10$ hasta $10^{30}$ (no encontré ningún dato previo), la de $k=8$ en el rango $(10^{18},10^{30}]$ y la de $k=5,6,7$ en el rango $(10^{24},10^{30}]$. **Ya era público**, y no lo reclamo: los lemas del centro y del testigo (informe del sitio y envío 9n4ceg), $k=5,6,7$ hasta $10^{24}$ (Leyva), $k=7$ hasta $10^{19}$ y $k=8$ hasta $10^{18}$ (rolottr).
+**Lo nuevo es** la clasificación completa de los comienzos malos para $k=9$ y $k=10$ hasta $10^{30}$ (no encontré ningún dato previo), la de $k=8$ en el rango $(10^{18},10^{30}]$ y la de $k=5,6,7$ en el rango $(10^{24},10^{30}]$. **Ya era público**, y no lo reclamo: los lemas del centro y del testigo (informe del sitio y envío 9n4ceg), $k=5,6,7$ hasta $10^{24}$ (Leyva), $k=7$ hasta $10^{19}$ y $k=8$ hasta $10^{18}$ (rolottr; envío f8a3k9 de Nicolas Fernando Martini, verificado el 26-12).
 
 ## 1. Enunciado y notación
 
