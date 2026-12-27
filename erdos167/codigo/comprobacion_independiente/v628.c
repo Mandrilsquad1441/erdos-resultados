@@ -131,8 +131,85 @@ static int law(u64 M, int c) {
   return r;
 }
 
-// ---------- exact colourability ----------
-static long n_ds, n_law, n_pos_law;
+// ---------- exact colourability (decision only, no witness) ----------
+// c-core: a vertex with fewer than c neighbours in M can always be coloured last,
+// so G[M] is c-colourable iff G[core] is.
+static u64 core(u64 M, int c) {
+  for (;;) { u64 T = M, rm = 0;
+    while (T) { int v = lo(T); T &= T - 1; if (pc(adj[v] & M) < c) rm |= 1ULL << v; }
+    if (!rm) return M; M &= ~rm; }
+}
+static int law2(u64 M, int c);
+static int bk2(u64 R, u64 P, u64 X, u64 M, int c) {
+  if (!P && !X) return law2(M & ~R, c - 1);
+  if (!P) return 0;
+  u64 PX = P | X; int piv = lo(PX), pb = -1; u64 T = PX;
+  while (T) { int u = lo(T); T &= T - 1; int s = pc(cadj[u] & P); if (s > pb) { pb = s; piv = u; } }
+  u64 cand = P & ~cadj[piv];
+  while (cand) { int v = lo(cand); cand &= cand - 1;
+    if (bk2(R | (1ULL << v), P & cadj[v], X & cadj[v], M, c)) return 1;
+    P &= ~(1ULL << v); X |= 1ULL << v; }
+  return 0;
+}
+// Lawler-type recursion: some colour class may be taken maximal independent in G[M]
+// and to contain any fixed vertex v; v is chosen with the fewest non-neighbours in M.
+static int law2(u64 M, int c) {
+  M = core(M, c);
+  int m = pc(M);
+  if (m == 0) return 1;
+  if (c <= 0) return 0;
+  if (m <= c) return 1;
+  if (c == 1) return indep(M);
+  if (c == 2) return bipart(M);
+  u64 key = M | ((u64)c << 58);
+  int g = memo_get(key); if (g >= 0) return g;
+  if ((long)c * alpha(M) < m) { memo_put(key, 0); return 0; }
+  int v = -1, bd = -1; u64 T = M;
+  while (T) { int u = lo(T); T &= T - 1; int d = pc(adj[u] & M); if (d > bd) { bd = d; v = u; } }
+  u64 X = M & ~adj[v] & ~(1ULL << v);
+  int r = bk2(1ULL << v, X, 0, M, c);
+  memo_put(key, r);
+  return r;
+}
+static long n_ds, n_ds2, n_law, n_pos_law, n_pos_int, n_pos_tabu;
+// Tabu search for a proper k-colouring (TabuCol). Only a fast way to find a witness;
+// the caller checks the colouring edge by edge. Deterministic xorshift seed.
+static unsigned long long rs_ = 88172645463325252ULL;
+static unsigned long long xr(void) { rs_ ^= rs_ << 13; rs_ ^= rs_ >> 7; rs_ ^= rs_ << 17; return rs_; }
+static int tabucol(int k, long maxit) {
+  static int col[64], gam[64][64]; static long tab[64][64];
+  for (int v = 0; v < n; v++) col[v] = (int)(xr() % k);
+  memset(gam, 0, sizeof gam); memset(tab, 0, sizeof tab);
+  for (int v = 0; v < n; v++) { u64 q = adj[v]; while (q) { int u = lo(q); q &= q - 1; gam[v][col[u]]++; } }
+  int conf = 0; for (int v = 0; v < n; v++) conf += gam[v][col[v]]; conf /= 2;
+  for (long it = 0; it < maxit && conf > 0; it++) {
+    int bv = -1, bc = -1, bd = 1 << 30, nc = 0, ties = 0;
+    for (int v = 0; v < n; v++) { if (!gam[v][col[v]]) continue; nc++;
+      for (int c = 0; c < k; c++) { if (c == col[v]) continue;
+        int d = gam[v][c] - gam[v][col[v]];
+        if (tab[v][c] > it && conf + d > 0) continue;
+        if (d < bd) { bd = d; bv = v; bc = c; ties = 1; }
+        else if (d == bd && (xr() % ++ties) == 0) { bv = v; bc = c; } } }
+    if (bv < 0) continue;
+    int old = col[bv]; col[bv] = bc;
+    u64 q = adj[bv]; while (q) { int u = lo(q); q &= q - 1; gam[u][old]--; gam[u][bc]++; }
+    conf += bd; tab[bv][old] = it + 10 + (long)(xr() % 10) + (6 * nc) / 10;
+  }
+  if (conf) return 0;
+  for (int v = 0; v < n; v++) dcol[v] = col[v];
+  return 1;
+}
+// Interval colourings of a circulant: c(i) = floor(k*((u*i+o) mod n)/n) for a unit u and an offset o.
+// Only a fast way to find a witness; the caller checks the colouring edge by edge.
+static int interval_col(int k) {
+  for (int u = 1; u < n; u++) { if (gcd(u, n) != 1) continue;
+    for (int o = 0; o < n; o++) {
+      for (int i = 0; i < n; i++) dcol[i] = (int)((long)k * (((long)u * i + o) % n) / n);
+      int good = 1;
+      for (int i = 0; i < n && good; i++) { u64 q = adj[i]; while (q) { int v = lo(q); q &= q - 1; if (dcol[i] == dcol[v]) { good = 0; break; } } }
+      if (good) return 1; } }
+  return 0;
+}
 static int colorable(u64 M, int c) {
   int m = pc(M);
   if (m <= c) return 1;
@@ -143,8 +220,10 @@ static int colorable(u64 M, int c) {
   if ((long)c * alpha(M) < m) return 0;
   int r = dsatur(M, c, 200000);
   if (r >= 0) { n_ds++; return r; }
+  r = dsatur(M, c, 1000000000L);   // same exact search, larger budget (about 30 s)
+  if (r >= 0) { n_ds2++; return r; }
   n_law++; gen++; memo_n = 0; if (gen == 0) { memset(hg, 0, sizeof(unsigned) << HB); gen = 1; }
-  return law(M, c);
+  return law2(M, c);
 }
 
 int main(int argc, char **argv) {
@@ -171,6 +250,8 @@ int main(int argc, char **argv) {
     if (wm != w) { printf("REJECT n=%d S=%lu omega %d != %d\n", n, S, wm, w); ok = 0; }
     // chi = k: explicit k-colouring (DSATUR, unlimited budget), and not (k-1)-colourable
     if (ok) { int r = dsatur(FULL, k, 20000000L);
+      if (r == -1 && interval_col(k)) { r = 1; n_pos_int++; }
+      for (int rr = 0; r == -1 && rr < 20; rr++) if (tabucol(k, 400000)) { r = 1; n_pos_tabu++; }
       if (r == -1) { gen++; memo_n = 0; ncls = 0; int lr = law(FULL, k); n_pos_law++;
         u64 un = 0; int good = lr && ncls <= k;
         for (int i = 0; i < ncls && good; i++) { if (cls[i] & un) good = 0; if (!indep(cls[i])) good = 0; un |= cls[i]; }
@@ -207,8 +288,8 @@ int main(int argc, char **argv) {
   for (unsigned long S = 1; S < NS; S++) { if (!cov[S]) missing++;
     unsigned long mn = S; for (int i = 0; i < nu; i++) { unsigned long T = mulS(S, units[i]); if (T < mn) mn = T; }
     if (mn == S) classes++; }
-  printf("%s n=%d lines=%ld classes=%ld trivial=%ld nontrivial=%ld pairs=%ld maxk=%ld missing=%ld rejects=%ld dsatur=%ld lawler=%ld poslawler=%ld cpu=%.1fs\n",
-         (bad == 0 && missing == 0 && line == classes) ? "MINE_OK" : "MINE_FAIL", n, line, classes, triv, nontriv, pairs, maxk, missing, bad, n_ds, n_law, n_pos_law,
+  printf("%s n=%d lines=%ld classes=%ld trivial=%ld nontrivial=%ld pairs=%ld maxk=%ld missing=%ld rejects=%ld dsatur=%ld dsatur2=%ld lawler=%ld posinterval=%ld postabu=%ld poslawler=%ld cpu=%.1fs\n",
+         (bad == 0 && missing == 0 && line == classes) ? "MINE_OK" : "MINE_FAIL", n, line, classes, triv, nontriv, pairs, maxk, missing, bad, n_ds, n_ds2, n_law, n_pos_int, n_pos_tabu, n_pos_law,
          (double)(clock() - t0) / CLOCKS_PER_SEC);
   return 0;
 }

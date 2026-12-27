@@ -1,0 +1,8 @@
+chi+1                  -> exit 4  REJECT chi n=14 S=23
+chi-1                  -> exit 4  REJECT chi n=14 S=23
+omega+1                -> exit 3  REJECT omega n=14 S=23
+A = one vertex         -> exit 6  REJECT chi(A)<a n=14 S=23 a=2
+A = all vertices       -> exit 7  REJECT chi(G-A)<b n=14 S=23 a=3
+drop the last pair     -> exit 5  REJECT missing pair a=3 n=14 S=23
+delete a line          -> exit 8  REJECT coverage n=14 missing 3
+ALL REJECTED

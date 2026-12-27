@@ -1,0 +1,1 @@
+control OK: n<=13: 239 connection sets, 136 with omega<chi (chi>=3), 208 pairs (a,b) all split; chi, omega and certificates agree
