@@ -15,6 +15,7 @@ Author: Juan Beltran.
 
 | problem | folder | submission | result (title of the write-up, in Spanish) |
 |---|---|---|---|
+| [#19](https://erdosproblemaday.com/problem/19) | [`erdos19/`](erdos19/) | queued | Erdős #19 (Erdős–Faber–Lovász): la conjetura se cumple para todos los espacios lineales cíclicos con $n\le 44$ puntos |
 | [#23](https://erdosproblemaday.com/problem/23) | [`erdos23/`](erdos23/) | queued | una familia explícita con $a(5m+2)\ge m^2+1$; los blow-ups de $C_5$ no son extremales para ningún $n\equiv 2 \pmod 5$, $n\ge 12$ |
 | [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | [b8n53t](https://erdosproblemaday.com/submission/b8n53t) | $a(28)=258$ y $a(29)=280$ exactos, es decir $q(N)$ exacto hasta $N=281$ (la tabla exacta pública llega a $N=258$) |
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
@@ -30,7 +31,7 @@ Author: Juan Beltran.
 | [#160](https://erdosproblemaday.com/problem/160) | [`erdos160/`](erdos160/) | [uyqwtm](https://erdosproblemaday.com/submission/uyqwtm) | $h(102)\le 8$, $h(130)\le 9$ y $h(155)\le 10$, es decir $M(8)\ge 102$, $M(9)\ge 130$ y $M(10)\ge155$, con coloraciones explícitas |
 | [#161](https://erdosproblemaday.com/problem/161) | [`erdos161/`](erdos161/) | [b8jt4u](https://erdosproblemaday.com/submission/b8jt4u) | la función $F^{(t)}(t+3,\alpha)$ para todo $t$, y la función completa para $t\ge4$, $n\le11$ |
 | [#162](https://erdosproblemaday.com/problem/162) | [`erdos162/`](erdos162/) | queued | $F(n,\alpha)\ge 1+\big\lfloor(\lfloor\log_2 n\rfloor+1)/\gamma(\alpha)\big\rfloor$ con $\gamma(\alpha)=1-\sqrt\alpha+\sqrt{1-\alpha}$, con un lema de cadenas que es óptimo |
-| [#167](https://erdosproblemaday.com/problem/167) | [`erdos167/`](erdos167/) | queued | Erdős #167 (conjetura de Tuza): $\tau\le 2\nu$ para todos los grafos circulantes de hasta 43 vértices, con certificados, y lista exacta de los casos de igualdad |
+| [#167](https://erdosproblemaday.com/problem/167) | [`erdos167/`](erdos167/) | [vbeqsw](https://erdosproblemaday.com/submission/vbeqsw) | Erdős #167 (conjetura de Tuza): $\tau\le 2\nu$ para todos los grafos circulantes de hasta 43 vértices, con certificados, y lista exacta de los casos de igualdad |
 | [#236](https://erdosproblemaday.com/problem/236) | [`erdos236/`](erdos236/) | [bjmgbf](https://erdosproblemaday.com/submission/bjmgbf) | $f(n)$ para todo $n\le10^{12}$: máximo 25, y los menores $n$ con $f(n)=23,24,25$ |
 | [#241](https://erdosproblemaday.com/problem/241) | [`erdos241/`](erdos241/) | [b2mzf3](https://erdosproblemaday.com/submission/b2mzf3) | cotas nuevas para el diámetro mínimo de un conjunto $B_3$ de $k$ elementos, $k=29,\dots,48$, con testigos explícitos |
 | [#256](https://erdosproblemaday.com/problem/256) | [`erdos256/`](erdos256/) | [8vpvr9](https://erdosproblemaday.com/submission/8vpvr9) | el valor exacto de $f(6)$ y su único minimizador |

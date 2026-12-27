@@ -1,0 +1,13 @@
+Formato de certificados/cN.txt.gz (una línea por clase de espacios lineales cíclicos sobre Z_n, salida de efl_cyc.c):
+
+  n;órbita órbita ...;E:s1,s2,...      coloración equivariante: la recta B_i+t recibe el color (t+s_i) mod n
+  n;órbita órbita ...;G:cadena         coloración general: un carácter por recta, color = código ASCII - 48
+
+Cada órbita es una lista de residuos separados por comas (un representante B). Una "s" final marca una órbita corta
+(clase lateral de un subgrupo, o la 2-recta {0,n/2}). Las rectas son los trasladados B+t, t=0,1,..., hasta que se repite B;
+en las líneas G las rectas van en ese orden, órbita tras órbita. La cadena de colores puede contener ';' y ':' (colores 11 y 10),
+así que se parte solo por los dos primeros ';' y por el primer ':'.
+
+Solo se incluyen los certificados de n<=30. Los de 31<=n<=44 (unos 1,4 GB comprimidos) se regeneran con efl_cyc.c, que es
+determinista: sha256_certificados_descomprimidos.txt da el SHA-256 del texto descomprimido de cada n.
+controles_negativos/ contiene tres certificados manipulados que V1 y V2 deben rechazar.

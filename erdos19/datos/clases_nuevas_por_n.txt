@@ -1,0 +1,36 @@
+Salida de comprobacion_independiente/col19b.c por n (13<=n<=44). remaining = clases nuevas.
+
+n=13 classes=6 uniform=4 piecewise=3 piecewise_only=0 subgroups_2lines=2 kps=3 at_most_2n_lines=3 discounted=4 remaining=2 distinct_circulants=10
+n=14 classes=7 uniform=2 piecewise=6 piecewise_only=3 subgroups_2lines=3 kps=2 at_most_2n_lines=2 discounted=7 remaining=0 distinct_circulants=10
+n=15 classes=23 uniform=4 piecewise=17 piecewise_only=12 subgroups_2lines=5 kps=3 at_most_2n_lines=5 discounted=20 remaining=3 distinct_circulants=17
+n=16 classes=16 uniform=2 piecewise=16 piecewise_only=12 subgroups_2lines=4 kps=1 at_most_2n_lines=1 discounted=16 remaining=0 distinct_circulants=15
+n=17 classes=11 uniform=2 piecewise=8 piecewise_only=7 subgroups_2lines=2 kps=1 at_most_2n_lines=1 discounted=9 remaining=2 distinct_circulants=16
+n=18 classes=33 uniform=2 piecewise=29 piecewise_only=26 subgroups_2lines=5 kps=2 at_most_2n_lines=1 discounted=31 remaining=2 distinct_circulants=21
+n=19 classes=27 uniform=6 piecewise=23 piecewise_only=18 subgroups_2lines=2 kps=0 at_most_2n_lines=3 discounted=24 remaining=3 distinct_circulants=24
+n=20 classes=66 uniform=2 piecewise=65 piecewise_only=60 subgroups_2lines=6 kps=0 at_most_2n_lines=2 discounted=66 remaining=0 distinct_circulants=30
+n=21 classes=136 uniform=10 piecewise=115 piecewise_only=105 subgroups_2lines=5 kps=0 at_most_2n_lines=2 discounted=118 remaining=18 distinct_circulants=42
+n=22 classes=78 uniform=2 piecewise=72 piecewise_only=70 subgroups_2lines=3 kps=0 at_most_2n_lines=1 discounted=73 remaining=5 distinct_circulants=35
+n=23 classes=105 uniform=2 piecewise=85 piecewise_only=84 subgroups_2lines=2 kps=0 at_most_2n_lines=2 discounted=86 remaining=19 distinct_circulants=38
+n=24 classes=565 uniform=2 piecewise=565 piecewise_only=556 subgroups_2lines=9 kps=0 at_most_2n_lines=2 discounted=565 remaining=0 distinct_circulants=65
+n=25 classes=329 uniform=14 piecewise=260 piecewise_only=247 subgroups_2lines=3 kps=0 at_most_2n_lines=1 discounted=262 remaining=67 distinct_circulants=55
+n=26 classes=454 uniform=2 piecewise=436 piecewise_only=434 subgroups_2lines=3 kps=0 at_most_2n_lines=1 discounted=437 remaining=17 distinct_circulants=63
+n=27 classes=1180 uniform=10 piecewise=1036 piecewise_only=1027 subgroups_2lines=4 kps=0 at_most_2n_lines=3 discounted=1039 remaining=141 distinct_circulants=80
+n=28 classes=1584 uniform=2 piecewise=1583 piecewise_only=1578 subgroups_2lines=6 kps=0 at_most_2n_lines=1 discounted=1584 remaining=0 distinct_circulants=91
+n=29 classes=1622 uniform=2 piecewise=1495 piecewise_only=1494 subgroups_2lines=2 kps=0 at_most_2n_lines=1 discounted=1496 remaining=126 distinct_circulants=88
+n=30 classes=7268 uniform=2 piecewise=7214 piecewise_only=7208 subgroups_2lines=10 kps=0 at_most_2n_lines=1 discounted=7218 remaining=50 distinct_circulants=160
+n=31 classes=4300 uniform=83 piecewise=3989 piecewise_only=3907 subgroups_2lines=2 kps=0 at_most_2n_lines=2 discounted=3990 remaining=310 distinct_circulants=124
+n=32 classes=9143 uniform=2 piecewise=9143 piecewise_only=9138 subgroups_2lines=5 kps=0 at_most_2n_lines=1 discounted=9143 remaining=0 distinct_circulants=159
+n=33 classes=23411 uniform=86 piecewise=21155 piecewise_only=21069 subgroups_2lines=5 kps=0 at_most_2n_lines=1 discounted=21158 remaining=2253 distinct_circulants=235
+n=34 classes=19479 uniform=2 piecewise=19260 piecewise_only=19258 subgroups_2lines=3 kps=0 at_most_2n_lines=1 discounted=19261 remaining=218 distinct_circulants=227
+n=35 classes=48712 uniform=2 piecewise=43739 piecewise_only=43738 subgroups_2lines=5 kps=0 at_most_2n_lines=1 discounted=43743 remaining=4969 distinct_circulants=299
+n=36 classes=131807 uniform=2 piecewise=131797 piecewise_only=131790 subgroups_2lines=10 kps=0 at_most_2n_lines=1 discounted=131800 remaining=7 distinct_circulants=414
+n=37 classes=89113 uniform=824 piecewise=82930 piecewise_only=82107 subgroups_2lines=2 kps=0 at_most_2n_lines=5 discounted=82931 remaining=6182 distinct_circulants=332
+n=38 classes=150582 uniform=2 piecewise=149983 piecewise_only=149981 subgroups_2lines=3 kps=0 at_most_2n_lines=1 discounted=149984 remaining=598 distinct_circulants=419
+n=39 classes=508416 uniform=800 piecewise=487634 piecewise_only=486834 subgroups_2lines=5 kps=0 at_most_2n_lines=1 discounted=487637 remaining=20779 distinct_circulants=585
+n=40 classes=714334 uniform=12 piecewise=714333 piecewise_only=714315 subgroups_2lines=9 kps=0 at_most_2n_lines=1 discounted=714334 remaining=0 distinct_circulants=666
+n=41 classes=742579 uniform=3 piecewise=716318 piecewise_only=716316 subgroups_2lines=2 kps=0 at_most_2n_lines=2 discounted=716319 remaining=26260 distinct_circulants=567
+n=42 classes=2824026 uniform=2 piecewise=2820431 piecewise_only=2820425 subgroups_2lines=10 kps=0 at_most_2n_lines=2 discounted=2820435 remaining=3591 distinct_circulants=994
+n=43 classes=2200611 uniform=9510 piecewise=2100032 piecewise_only=2090523 subgroups_2lines=2 kps=0 at_most_2n_lines=1 discounted=2100033 remaining=100578 distinct_circulants=741
+n=44 classes=4927402 uniform=2 piecewise=4927384 piecewise_only=4927380 subgroups_2lines=6 kps=0 at_most_2n_lines=1 discounted=4927386 remaining=16 distinct_circulants=1022
+
+Total 14<=n<=44: classes=12407419 uniform=11400 piecewise=12241153 piecewise_only=12229722 subgroups_2lines=143 kps=9 at_most_2n_lines=51 discounted=12241205 remaining=166214

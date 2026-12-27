@@ -1,0 +1,36 @@
+certs/c4.txt.gz: n=4 structures=2 equivariant=0 general=2 ALL OK
+certs/c5.txt.gz: n=5 structures=2 equivariant=1 general=1 ALL OK
+certs/c6.txt.gz: n=6 structures=3 equivariant=0 general=3 ALL OK
+certs/c7.txt.gz: n=7 structures=3 equivariant=2 general=1 ALL OK
+certs/c8.txt.gz: n=8 structures=4 equivariant=0 general=4 ALL OK
+certs/c9.txt.gz: n=9 structures=4 equivariant=2 general=2 ALL OK
+certs/c10.txt.gz: n=10 structures=4 equivariant=0 general=4 ALL OK
+certs/c11.txt.gz: n=11 structures=3 equivariant=2 general=1 ALL OK
+certs/c12.txt.gz: n=12 structures=11 equivariant=0 general=11 ALL OK
+certs/c13.txt.gz: n=13 structures=6 equivariant=5 general=1 ALL OK
+certs/c14.txt.gz: n=14 structures=7 equivariant=0 general=7 ALL OK
+certs/c15.txt.gz: n=15 structures=23 equivariant=13 general=10 ALL OK
+certs/c16.txt.gz: n=16 structures=16 equivariant=0 general=16 ALL OK
+certs/c17.txt.gz: n=17 structures=11 equivariant=10 general=1 ALL OK
+certs/c18.txt.gz: n=18 structures=33 equivariant=0 general=33 ALL OK
+certs/c19.txt.gz: n=19 structures=27 equivariant=26 general=1 ALL OK
+certs/c20.txt.gz: n=20 structures=66 equivariant=0 general=66 ALL OK
+certs/c21.txt.gz: n=21 structures=136 equivariant=91 general=45 ALL OK
+certs/c22.txt.gz: n=22 structures=78 equivariant=0 general=78 ALL OK
+certs/c23.txt.gz: n=23 structures=105 equivariant=104 general=1 ALL OK
+certs/c24.txt.gz: n=24 structures=565 equivariant=0 general=565 ALL OK
+certs/c25.txt.gz: n=25 structures=329 equivariant=306 general=23 ALL OK
+certs/c26.txt.gz: n=26 structures=454 equivariant=0 general=454 ALL OK
+certs/c27.txt.gz: n=27 structures=1180 equivariant=933 general=247 ALL OK
+certs/c28.txt.gz: n=28 structures=1584 equivariant=0 general=1584 ALL OK
+certs/c29.txt.gz: n=29 structures=1622 equivariant=1621 general=1 ALL OK
+certs/c30.txt.gz: n=30 structures=7268 equivariant=0 general=7268 ALL OK
+certs/c31.txt.gz: n=31 structures=4300 equivariant=4299 general=1 ALL OK
+certs/c32.txt.gz: n=32 structures=9143 equivariant=0 general=9143 ALL OK
+certs/c33.txt.gz: n=33 structures=23411 equivariant=18687 general=4724 ALL OK
+total structures verified: 50400
+certs/c34.txt.gz: n=34 structures=19479 equivariant=0 general=19479 ALL OK
+certs/c35.txt.gz: n=35 structures=48712 equivariant=45114 general=3598 ALL OK
+certs/c36.txt.gz: n=36 structures=131807 equivariant=0 general=131807 ALL OK
+certs/c37.txt.gz: n=37 structures=89113 equivariant=89111 general=2 ALL OK
+total structures verified: 289111

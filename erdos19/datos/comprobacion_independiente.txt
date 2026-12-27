@@ -1,0 +1,90 @@
+Salida de comprobacion_independiente/cnt19.c (n=4..44) y de v19.c sobre todos los certificados (una linea por n).
+
+n=4 spaces=2 memo=2
+n=5 spaces=2 memo=2
+n=6 spaces=3 memo=3
+n=7 spaces=4 memo=3
+n=8 spaces=5 memo=5
+n=9 spaces=9 memo=5
+n=10 spaces=7 memo=7
+n=11 spaces=12 memo=9
+n=12 spaces=22 memo=13
+n=13 spaces=26 memo=15
+n=14 spaces=19 memo=16
+n=15 spaces=93 memo=28
+n=16 spaces=74 memo=35
+n=17 spaces=146 memo=52
+n=18 spaces=173 memo=58
+n=19 spaces=340 memo=94
+n=20 spaces=410 memo=108
+n=21 spaces=1167 memo=170
+n=22 spaces=753 memo=161
+n=23 spaces=2268 memo=303
+n=24 spaces=3771 memo=360
+n=25 spaces=6523 memo=554
+n=26 spaces=5287 memo=518
+n=27 spaces=21160 memo=1042
+n=28 spaces=18646 memo=1034
+n=29 spaces=45362 memo=1918
+n=30 spaces=57424 memo=1985
+n=31 spaces=127126 memo=3557
+n=32 spaces=145635 memo=3637
+n=33 spaces=465695 memo=6616
+n=34 spaces=311619 memo=6054
+n=35 spaces=1163359 memo=12284
+n=36 spaces=1580010 memo=12645
+n=37 spaces=3200446 memo=23153
+n=38 spaces=2708905 memo=21319
+n=39 spaces=12174349 memo=43692
+n=40 spaces=11401737 memo=44812
+n=41 spaces=29702922 memo=81954
+n=42 spaces=33874130 memo=80076
+n=43 spaces=92392044 memo=154697
+n=44 spaces=98543878 memo=146460
+
+V19_OK n=4 certs=2 equivariant=0 general=2 rejects=0 duplicate_classes=0 spaces_covered=2
+V19_OK n=5 certs=2 equivariant=1 general=1 rejects=0 duplicate_classes=0 spaces_covered=2
+V19_OK n=6 certs=3 equivariant=0 general=3 rejects=0 duplicate_classes=0 spaces_covered=3
+V19_OK n=7 certs=3 equivariant=2 general=1 rejects=0 duplicate_classes=0 spaces_covered=4
+V19_OK n=8 certs=4 equivariant=0 general=4 rejects=0 duplicate_classes=0 spaces_covered=5
+V19_OK n=9 certs=4 equivariant=2 general=2 rejects=0 duplicate_classes=0 spaces_covered=9
+V19_OK n=10 certs=4 equivariant=0 general=4 rejects=0 duplicate_classes=0 spaces_covered=7
+V19_OK n=11 certs=3 equivariant=2 general=1 rejects=0 duplicate_classes=0 spaces_covered=12
+V19_OK n=12 certs=11 equivariant=0 general=11 rejects=0 duplicate_classes=0 spaces_covered=22
+V19_OK n=13 certs=6 equivariant=5 general=1 rejects=0 duplicate_classes=0 spaces_covered=26
+V19_OK n=14 certs=7 equivariant=0 general=7 rejects=0 duplicate_classes=0 spaces_covered=19
+V19_OK n=15 certs=23 equivariant=13 general=10 rejects=0 duplicate_classes=0 spaces_covered=93
+V19_OK n=16 certs=16 equivariant=0 general=16 rejects=0 duplicate_classes=0 spaces_covered=74
+V19_OK n=17 certs=11 equivariant=10 general=1 rejects=0 duplicate_classes=0 spaces_covered=146
+V19_OK n=18 certs=33 equivariant=0 general=33 rejects=0 duplicate_classes=0 spaces_covered=173
+V19_OK n=19 certs=27 equivariant=26 general=1 rejects=0 duplicate_classes=0 spaces_covered=340
+V19_OK n=20 certs=66 equivariant=0 general=66 rejects=0 duplicate_classes=0 spaces_covered=410
+V19_OK n=21 certs=136 equivariant=91 general=45 rejects=0 duplicate_classes=0 spaces_covered=1167
+V19_OK n=22 certs=78 equivariant=0 general=78 rejects=0 duplicate_classes=0 spaces_covered=753
+V19_OK n=23 certs=105 equivariant=104 general=1 rejects=0 duplicate_classes=0 spaces_covered=2268
+V19_OK n=24 certs=565 equivariant=0 general=565 rejects=0 duplicate_classes=0 spaces_covered=3771
+V19_OK n=25 certs=329 equivariant=306 general=23 rejects=0 duplicate_classes=0 spaces_covered=6523
+V19_OK n=26 certs=454 equivariant=0 general=454 rejects=0 duplicate_classes=0 spaces_covered=5287
+V19_OK n=27 certs=1180 equivariant=933 general=247 rejects=0 duplicate_classes=0 spaces_covered=21160
+V19_OK n=28 certs=1584 equivariant=0 general=1584 rejects=0 duplicate_classes=0 spaces_covered=18646
+V19_OK n=29 certs=1622 equivariant=1621 general=1 rejects=0 duplicate_classes=0 spaces_covered=45362
+V19_OK n=30 certs=7268 equivariant=0 general=7268 rejects=0 duplicate_classes=0 spaces_covered=57424
+V19_OK n=31 certs=4300 equivariant=4299 general=1 rejects=0 duplicate_classes=0 spaces_covered=127126
+V19_OK n=32 certs=9143 equivariant=0 general=9143 rejects=0 duplicate_classes=0 spaces_covered=145635
+V19_OK n=33 certs=23411 equivariant=18687 general=4724 rejects=0 duplicate_classes=0 spaces_covered=465695
+V19_OK n=34 certs=19479 equivariant=0 general=19479 rejects=0 duplicate_classes=0 spaces_covered=311619
+V19_OK n=35 certs=48712 equivariant=45114 general=3598 rejects=0 duplicate_classes=0 spaces_covered=1163359
+V19_OK n=36 certs=131807 equivariant=0 general=131807 rejects=0 duplicate_classes=0 spaces_covered=1580010
+V19_OK n=37 certs=89113 equivariant=89111 general=2 rejects=0 duplicate_classes=0 spaces_covered=3200446
+V19_OK n=38 certs=150582 equivariant=0 general=150582 rejects=0 duplicate_classes=0 spaces_covered=2708905
+V19_OK n=39 certs=508416 equivariant=409902 general=98514 rejects=0 duplicate_classes=0 spaces_covered=12174349
+V19_OK n=40 certs=714334 equivariant=0 general=714334 rejects=0 duplicate_classes=0 spaces_covered=11401737
+V19_OK n=41 certs=742579 equivariant=742577 general=2 rejects=0 duplicate_classes=0 spaces_covered=29702922
+V19_OK n=42 certs=2824026 equivariant=0 general=2824026 rejects=0 duplicate_classes=0 spaces_covered=33874130
+V19_OK n=43 certs=2200611 equivariant=2200609 general=2 rejects=0 duplicate_classes=0 spaces_covered=92392044
+V19_OK n=44 certs=4927402 equivariant=0 general=4927402 rejects=0 duplicate_classes=0 spaces_covered=98543878
+
+Certificados manipulados (datos/controles_negativos):
+badcol: REJECT line 1 colouring V19_FAIL n=13 certs=1 equivariant=1 general=0 rejects=1 duplicate_classes=0 spaces_covered=0 
+dup: V19_FAIL n=7 certs=2 equivariant=2 general=0 rejects=0 duplicate_classes=1 spaces_covered=4 
+notls: REJECT line 1 not a linear space V19_FAIL n=13 certs=1 equivariant=0 general=0 rejects=1 duplicate_classes=0 spaces_covered=0 

@@ -1,0 +1,6 @@
+n=3 labelled_linear_spaces=2 cyclic=2 classes=2 all_colourable=True
+n=4 labelled_linear_spaces=6 cyclic=2 classes=2 all_colourable=True
+n=5 labelled_linear_spaces=32 cyclic=2 classes=2 all_colourable=True
+n=6 labelled_linear_spaces=353 cyclic=3 classes=3 all_colourable=True
+n=7 labelled_linear_spaces=8390 cyclic=4 classes=3 all_colourable=True
+n=8 labelled_linear_spaces=433039 cyclic=5 classes=4 all_colourable=True
