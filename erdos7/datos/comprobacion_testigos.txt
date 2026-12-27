@@ -1,0 +1,9 @@
+# testigos_3_30001.jsonl
+witnesses checked: 15000  failures: 0
+# control: mismo fichero con un valor alterado (debe fallar)
+FAIL M = 3
+witnesses checked: 15000  failures: 1
+# testigos_9q2r_30001_200000.jsonl
+witnesses checked: 315  failures: 0
+# testigos_27q2r_30001_150000.jsonl
+witnesses checked: 84  failures: 0

@@ -1,0 +1,18 @@
+# datos/u_3_30001.csv
+u(3q^2r)  (Fang T2 range): cases 179 agree 179 differ (M,q,r,u-formula) []
+u(9q^2r)  Theorem 1: cases 62 agree 62 differ (M,q,r,u-formula) []
+u(27q^2r) Conjecture 5: cases 19 agree 19 differ (M,q,r,u-formula) []
+u(81q^2r) same pattern: cases 4 agree 0 differ (M,q,r,u-formula) [(14175, 5, 7, -18), (19845, 7, 5, -24), (22275, 5, 11, -18), (26325, 5, 13, -18)]
+u(9qr) Fang: cases 475 agree 475
+# datos/u_9q2r_30001_200000.csv
+u(3q^2r)  (Fang T2 range): cases 0 agree 0 differ (M,q,r,u-formula) []
+u(9q^2r)  Theorem 1: cases 315 agree 315 differ (M,q,r,u-formula) []
+u(27q^2r) Conjecture 5: cases 0 agree 0 differ (M,q,r,u-formula) []
+u(81q^2r) same pattern: cases 0 agree 0 differ (M,q,r,u-formula) []
+u(9qr) Fang: cases 0 agree 0
+# datos/u_27q2r_30001_150000.csv
+u(3q^2r)  (Fang T2 range): cases 0 agree 0 differ (M,q,r,u-formula) []
+u(9q^2r)  Theorem 1: cases 0 agree 0 differ (M,q,r,u-formula) []
+u(27q^2r) Conjecture 5: cases 84 agree 84 differ (M,q,r,u-formula) []
+u(81q^2r) same pattern: cases 0 agree 0 differ (M,q,r,u-formula) []
+u(9qr) Fang: cases 0 agree 0

@@ -1,0 +1,2 @@
+b_h for h=0..5: [1, -1, 0, 1, 1, -2]
+M in the exclusive range: 13762  formula agrees: 13762  disagreements: []

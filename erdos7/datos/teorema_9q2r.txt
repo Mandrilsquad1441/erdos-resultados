@@ -1,0 +1,2 @@
+polynomial identity T + r + 4q + 7 = closed form: True
+prime pairs 5 <= q, r <= 61 : 240  construction attains the formula: 240  failures: []

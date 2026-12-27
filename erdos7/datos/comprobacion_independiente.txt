@@ -1,0 +1,22 @@
+# c7.py 53
+pairs q,r<= 53: ok=182 bad=0
+# w7.py
+witnesses=15399 bad=0
+# issue #797, M=9q^2r<=9007: los 17 valores coinciden con la formula
+1575 5 7 issue 314 formula 314 OK
+2205 7 5 issue 480 formula 480 OK
+2475 5 11 issue 598 formula 598 OK
+2925 5 13 issue 740 formula 740 OK
+3825 5 17 issue 1024 formula 1024 OK
+4275 5 19 issue 1166 formula 1166 OK
+4851 7 11 issue 1518 formula 1518 OK
+5175 5 23 issue 1450 formula 1450 OK
+5445 11 5 issue 1480 formula 1480 OK
+5733 7 13 issue 1864 formula 1864 OK
+6525 5 29 issue 1876 formula 1876 OK
+6975 5 31 issue 2018 formula 2018 OK
+7497 7 17 issue 2556 formula 2556 OK
+7605 13 5 issue 2172 formula 2172 OK
+7623 11 7 issue 2474 formula 2474 OK
+8325 5 37 issue 2444 formula 2444 OK
+8379 7 19 issue 2902 formula 2902 OK

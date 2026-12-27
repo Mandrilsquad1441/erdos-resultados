@@ -15,6 +15,7 @@ Author: Juan Beltran.
 
 | problem | folder | submission | result (title of the write-up, in Spanish) |
 |---|---|---|---|
+| [#7](https://erdosproblemaday.com/problem/7) | [`erdos7/`](erdos7/) | queued | fórmula exacta $u(9q^2r)=5q^2r-9q^2-9qr-9r+7q+7$ y $u(M)$ exacto para todo $M$ impar $\le 30001$ (10497 términos nuevos de A399152), con una conjetura para $u(27q^2r)$ |
 | [#19](https://erdosproblemaday.com/problem/19) | [`erdos19/`](erdos19/) | [4dsd3b](https://erdosproblemaday.com/submission/4dsd3b) | Erdős #19 (Erdős–Faber–Lovász): la conjetura se cumple para todos los espacios lineales cíclicos con $n\le 44$ puntos |
 | [#23](https://erdosproblemaday.com/problem/23) | [`erdos23/`](erdos23/) | [jbpjxs](https://erdosproblemaday.com/submission/jbpjxs) | una familia explícita con $a(5m+2)\ge m^2+1$; los blow-ups de $C_5$ no son extremales para ningún $n\equiv 2 \pmod 5$, $n\ge 12$ |
 | [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | [b8n53t](https://erdosproblemaday.com/submission/b8n53t) | $a(28)=258$ y $a(29)=280$ exactos, es decir $q(N)$ exacto hasta $N=281$ (la tabla exacta pública llega a $N=258$) |

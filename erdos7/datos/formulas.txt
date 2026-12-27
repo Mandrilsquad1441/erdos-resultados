@@ -1,0 +1,9 @@
+pq                   5669
+prime                3244
+pqr                  2831
+p^a q (a>=2)         1380
+other                803
+3^a q r (Fang)       666
+3qrs (Bendkule)      345
+prime power          62
+total 15000 formula mismatches []

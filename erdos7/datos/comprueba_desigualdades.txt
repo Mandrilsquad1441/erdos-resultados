@@ -1,0 +1,2 @@
+q,r = 5 7 trials 3000 cases {'B': 1497, 'C': 737, 'A': 766} failures 0
+q,r = 7 5 trials 2000 cases {'B': 950, 'C': 511, 'A': 539} failures 0
