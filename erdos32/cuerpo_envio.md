@@ -44,7 +44,7 @@ Tres comprobadores escritos por separado dan el mismo resultado: cubre $[2,1265]
 - `codigo/verificar_cobertura.py`: el del coordinador, que además escribe `datos/testigos.txt` y la prueba de que ningún desplazamiento sobra.
 - `codigo/check_cover_revisor.py` y `codigo/check_cover_solver.py`: los de los dos agentes del equipo.
 
-Los mismos comprobadores reproducen el 1243 de Balsa (primer fallo en 1244).
+Como control, los dos comprobadores de los agentes reproducen el 1243 de Balsa (primer fallo en 1244).
 
 ## 7. Reproducir
 
