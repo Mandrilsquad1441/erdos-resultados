@@ -1,8 +1,8 @@
 # Comprueba que el conjunto A de 16 desplazamientos cubre [2, N]: todo n con 2 <= n <= N es p + a con p primo y a en A.
-# Uso: python3 verificar_cobertura.py [N]   (por defecto N = 1265). Escribe un testigo (n, a, p) por línea en testigos.txt.
+# Uso: python3 verificar_cobertura.py [N]   (por defecto N = 1270). Escribe un testigo (n, a, p) por línea en testigos.txt.
 import sys
-A = [0, 1, 2, 3, 4, 6, 25, 31, 45, 47, 50, 123, 166, 218, 239, 388]
-N = int(sys.argv[1]) if len(sys.argv) > 1 else 1265
+A = [0, 1, 4, 5, 6, 7, 16, 17, 20, 21, 24, 25, 44, 45, 278, 279]
+N = int(sys.argv[1]) if len(sys.argv) > 1 else 1270
 LIM = N + 200
 es_primo = [True] * (LIM + 1); es_primo[0] = es_primo[1] = False
 for i in range(2, int(LIM ** 0.5) + 1):

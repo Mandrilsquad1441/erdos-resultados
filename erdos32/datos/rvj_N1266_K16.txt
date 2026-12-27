@@ -1,0 +1,5 @@
+rvj N=1266 K=16 threads=4 split_depth=6 M1=632 M0=632 RMIN=3 ORDMIN=3 SIDEMODE=0 classvectors=0 capE=1000 capO=1000
+frontier nodes: 6700
+RESULT N=1266 K=16: SAT  A = 0 1 4 5 6 7 16 17 20 21 24 25 44 45 278 279  (|A|=16)
+nodes=2029607389  time 6184.6s  childfilter_pruned=9774996852 (CHILDF=1)
+nodes by remaining budget: r1:91407 r2:1053366 r3:441900415 r4:1398232026 r5:179430033 r6:8414345 r7:447008 r8:28733 r9:9122 r10:792 r11:112 r12:21 r13:6 r14:2 r15:1 r16:0

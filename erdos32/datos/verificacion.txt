@@ -1,19 +1,19 @@
-A tiene 16 desplazamientos; primer n sin cubrir: 1266
-cubre [2,1265]: True
-n = 1266: n - a para cada a: [(0, 1266), (1, 1265), (2, 1264), (3, 1263), (4, 1262), (6, 1260), (25, 1241), (31, 1235), (45, 1221), (47, 1219), (50, 1216), (123, 1143), (166, 1100), (218, 1048), (239, 1027), (388, 878)]
+A tiene 16 desplazamientos; primer n sin cubrir: 1271
+cubre [2,1270]: True
+n = 1271: n - a para cada a: [(0, 1271), (1, 1270), (4, 1267), (5, 1266), (6, 1265), (7, 1264), (16, 1255), (17, 1254), (20, 1251), (21, 1250), (24, 1247), (25, 1246), (44, 1227), (45, 1226), (278, 993), (279, 992)]
   sin a = 0, el primer fallo es 2
-  sin a = 1, el primer fallo es 12
-  sin a = 2, el primer fallo es 39
-  sin a = 3, el primer fallo es 10
-  sin a = 4, el primer fallo es 51
-  sin a = 6, el primer fallo es 95
-  sin a = 25, el primer fallo es 28
-  sin a = 31, el primer fallo es 344
-  sin a = 45, el primer fallo es 124
-  sin a = 47, el primer fallo es 94
-  sin a = 50, el primer fallo es 121
-  sin a = 123, el primer fallo es 125
-  sin a = 166, el primer fallo es 209
-  sin a = 218, el primer fallo es 221
-  sin a = 239, el primer fallo es 292
-  sin a = 388, el primer fallo es 671
+  sin a = 1, el primer fallo es 4
+  sin a = 4, el primer fallo es 15
+  sin a = 5, el primer fallo es 16
+  sin a = 6, el primer fallo es 343
+  sin a = 7, el primer fallo es 344
+  sin a = 16, el primer fallo es 69
+  sin a = 17, el primer fallo es 70
+  sin a = 20, el primer fallo es 159
+  sin a = 21, el primer fallo es 160
+  sin a = 24, el primer fallo es 221
+  sin a = 25, el primer fallo es 222
+  sin a = 44, el primer fallo es 225
+  sin a = 45, el primer fallo es 226
+  sin a = 278, el primer fallo es 339
+  sin a = 279, el primer fallo es 340

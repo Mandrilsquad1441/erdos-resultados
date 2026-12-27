@@ -1,0 +1,5 @@
+CASE2 N=1266 K=16 capE=8 capO=7 result=COVER leavesA=504588 (half says 504588) leavesB=0 (half says 0) completed=504588+0 covers=2 threads=6
+HALF N=1266 K=16 side=1 CAP=8 XCHECK=1 nodes=5736285051 leaves=504588 wall=8915.12s jobs=271 threads=6
+HALF N=1266 K=16 side=0 CAP=7 XCHECK=1 nodes=45841399 leaves=0 wall=99.04s jobs=31 threads=6
+BATCH N=1266 K=16 capE=8 capO=16 seeds=504588 completed=504588 covers=2 none=504586 nodes=5413698 wall=14.43s threads=6 first_cover= 0 4 20 44 16 6 24 278 1 5 21 45 17 7 25 279 
+BATCH N=1266 K=16 capE=16 capO=7 seeds=0 completed=0 covers=0 none=0 nodes=0 wall=0.00s threads=6
