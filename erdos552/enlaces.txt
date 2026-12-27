@@ -1,0 +1,16 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos552
+https://erdosproblemaday.com/problem/552
+https://erdosproblemaday.com/submission/8ytp0n
+https://doi.org/10.1016/j.ffa.2016.11.012
+https://doi.org/10.1016/j.disc.2016.12.005
+https://arxiv.org/abs/2409.12770
+https://arxiv.org/abs/2506.10477
+https://doi.org/10.1090/S0002-9947-1975-0396317-X
+https://arxiv.org/abs/1710.06383
+https://github.com/zach7036/ramsey-c4-stars-102-103
+https://github.com/zach7036/ramsey-c4-star-260
+https://github.com/zach7036/ramsey-c4-star-147
+https://github.com/bstolzberg/erdos-552-pure-kernel
+https://github.com/juanfran/erdos-552-cycle-star
+https://github.com/Javilop/erdos-552-plane-gaps
+https://doi.org/10.5281/zenodo.24994501

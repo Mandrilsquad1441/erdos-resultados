@@ -1,0 +1,38 @@
+q=19 t=12 n=330 M=349 |S|=33 N=348 edges=3200 mindeg=18 maxdeg=20 c4pairs=0 complement_maxdeg=329 -> WITNESS_OK
+q=23 t=14 n=492 M=515 |S|=39 N=514 edges=5760 mindeg=22 maxdeg=24 c4pairs=0 complement_maxdeg=491 -> WITNESS_OK
+q=25 t=16 n=584 M=609 |S|=43 N=608 edges=7412 mindeg=24 maxdeg=26 c4pairs=0 complement_maxdeg=583 -> WITNESS_OK
+  base configuration: |E1|=5 |E2|=5 -> BASE_OK
+q=29 t=18 n=794 M=823 |S|=49 N=822 edges=11672 mindeg=28 maxdeg=30 c4pairs=0 complement_maxdeg=793 -> WITNESS_OK
+  base configuration: |E1|=6 |E2|=6 -> BASE_OK
+q=49 t=28 n=2324 M=2373 |S|=79 N=2372 edges=57448 mindeg=48 maxdeg=50 c4pairs=0 complement_maxdeg=2323 -> WITNESS_OK
+  base configuration: |E1|=5 |E2|=17 -> BASE_OK
+q=73 t=40 n=5216 M=5289 |S|=115 N=5288 edges=191578 mindeg=72 maxdeg=74 c4pairs=0 complement_maxdeg=5215 -> WITNESS_OK
+  base configuration: |E1|=5 |E2|=29 -> BASE_OK
+q=81 t=44 n=6436 M=6517 |S|=127 N=6516 edges=262142 mindeg=80 maxdeg=82 c4pairs=0 complement_maxdeg=6435 -> WITNESS_OK
+  base configuration: |E1|=1 |E2|=37 -> BASE_OK
+q=89 t=48 n=7784 M=7873 |S|=139 N=7872 edges=348198 mindeg=88 maxdeg=90 c4pairs=0 complement_maxdeg=7783 -> WITNESS_OK
+  base configuration: |E1|=5 |E2|=37 -> BASE_OK
+q=97 t=52 n=9260 M=9357 |S|=151 N=9356 edges=451275 mindeg=96 maxdeg=98 c4pairs=0 complement_maxdeg=9259 -> WITNESS_OK
+  base configuration: |E1|=13 |E2|=33 -> BASE_OK
+q=113 t=60 n=12596 M=12709 |S|=175 N=12708 edges=714648 mindeg=112 maxdeg=114 c4pairs=0 complement_maxdeg=12595 -> WITNESS_OK
+  base configuration: |E1|=5 |E2|=49 -> BASE_OK
+q=121 t=64 n=14456 M=14577 |S|=187 N=14576 edges=878013 mindeg=120 maxdeg=122 c4pairs=0 complement_maxdeg=14455 -> WITNESS_OK
+  base configuration: |E1|=54 |E2|=4 -> BASE_OK
+q=137 t=72 n=18560 M=18697 |S|=211 N=18696 edges=1275792 mindeg=136 maxdeg=138 c4pairs=0 complement_maxdeg=18559 -> WITNESS_OK
+  base configuration: |E1|=25 |E2|=41 -> BASE_OK
+q=169 t=88 n=28304 M=28473 |S|=259 N=28472 edges=2398506 mindeg=168 maxdeg=170 c4pairs=0 complement_maxdeg=28303 -> WITNESS_OK
+  base configuration: |E1|=65 |E2|=17 -> BASE_OK
+q=9 t=8 n=64 M=73 |S|=19 N=72 edges=296 mindeg=8 maxdeg=9 c4pairs=0 complement_maxdeg=63 -> WITNESS_OK
+  base configuration: |E1|=1 |E2|=1 -> BASE_OK
+ext29: base |S0|=49 |E1|=6 |Y0|=7; q=841 |S_F|=1267 (want 1267) survivors=706856 (want 706856) bad=0 -> EXT_OK
+  gives f(706016)=706857
+# controles negativos
+neg19_0: q=19 t=12 n=330 M=349 |S|=33 N=348 edges=3199 mindeg=17 maxdeg=20 c4pairs=0 complement_maxdeg=330 -> WITNESS_FAIL
+neg19_1: q=19 t=12 n=330 M=349 |S|=33 N=348 edges=3197 mindeg=17 maxdeg=20 c4pairs=0 complement_maxdeg=330 -> WITNESS_FAIL
+neg19_2: q=19 t=12 n=330 M=349 |S|=33 N=348 edges=3198 mindeg=17 maxdeg=20 c4pairs=0 complement_maxdeg=330 -> WITNESS_FAIL
+neg19_3: q=19 t=12 n=330 M=349 |S|=33 N=348 edges=3198 mindeg=17 maxdeg=20 c4pairs=0 complement_maxdeg=330 -> WITNESS_FAIL
+neg19_4: q=19 t=12 n=330 M=349 |S|=33 N=348 edges=3199 mindeg=17 maxdeg=20 c4pairs=0 complement_maxdeg=330 -> WITNESS_FAIL
+negext_0: ext29: base |S0|=49 |E1|=6 |Y0|=7; q=841 |S_F|=1267 (want 1267) survivors=706856 (want 706856) bad=3 -> EXT_FAIL
+negext_1: ext29: base |S0|=49 |E1|=6 |Y0|=7; q=841 |S_F|=1267 (want 1267) survivors=706856 (want 706856) bad=3 -> EXT_FAIL
+negext_2: ext29: base |S0|=49 |E1|=6 |Y0|=7; q=841 |S_F|=1267 (want 1267) survivors=706856 (want 706856) bad=4 -> EXT_FAIL
+negext_3: ext29: base |S0|=49 |E1|=6 |Y0|=7; q=841 |S_F|=1267 (want 1267) survivors=706856 (want 706856) bad=2 -> EXT_FAIL

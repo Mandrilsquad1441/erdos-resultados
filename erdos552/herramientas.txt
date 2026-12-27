@@ -1,0 +1,1 @@
+Claude Fable 5.2 (Anthropic, en Claude Code) buscó trabajos previos, halló los 13 grafos (recocido, SAT y búsquedas exactas propias), demostró el lema de extensión, escribió los verificadores con controles y redactó el texto. Claude Opus 5.5 lo comprobó con un programa propio y revisó las pruebas. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.
