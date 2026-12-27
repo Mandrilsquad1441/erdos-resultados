@@ -1,0 +1,36 @@
+inicio 2026-12-27 00:55:47
+1004 401 177100 OK range ok ok
+1005 401 81098 OK range ok ok
+1006 401 325648 OK range ok ok
+1007 401 97509 OK range ok ok
+1008 401 60208 OK range ok ok
+1009 401 45311 OK range ok ok
+1010 401 50264 OK range ok ok
+1011 401 244063 OK range ok ok
+1012 401 70051 OK range ok ok
+1013 401 104717 OK range ok ok
+1014 401 93709 OK range ok ok
+1015 401 9983 OK range ok ok
+1016 401 265513 OK range ok ok
+1017 401 28851 OK range ok ok
+1018 401 196498 OK range ok ok
+1019 401 123303 OK range ok ok
+1020 401 94019 OK range ok ok
+1021 401 248464 OK range ok ok
+1022 401 15034 OK range ok ok
+1023 401 106931 OK range ok ok
+1024 401 35773 OK range ok ok
+1025 401 149167 OK range ok ok
+1026 401 3173 OK range ok ok
+1027 401 437279 OK range ok ok
+1028 401 33816 OK range ok ok
+1029 401 59872 OK range ok ok
+1030 401 4171 OK range ok ok
+1031 401 3801 OK range ok ok
+1032 401 135134 OK range ok ok
+checked 29 fails 0
+
+real	8m48.047s
+user	8m47.334s
+sys	0m0.408s
+fin 2026-12-27 01:04:35

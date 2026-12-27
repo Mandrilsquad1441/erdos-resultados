@@ -1,0 +1,52 @@
+$ python3 -I v779.py small 300000
+small x<300000: lemma applicable to 26747 odd x (7443 primes); certified 7443; composites certified: 0
+$ python3 -I v779.py products
+constructed composites tested 5225, certified 0
+$ python3 -I v779.py controles_pub.txt   (n=999..1003 published; last two lines are altered records and must fail)
+999 389 328514
+1000 389 389862
+1001 390 408104
+1002 390 528497
+1003 390 506833
+1000 389 389860
+1001 390 408106
+n=999 j=389 k=328514 p_n=7907 bits(p)=3779 bits(N)=11258 range=True Q^3>=P=True p:True (F bits 3779, bases [2, 3, 5]) N:True (F bits 3774, bases [2, 3]) 14s
+n=1000 j=389 k=389862 p_n=7919 bits(p)=3780 bits(N)=11271 range=True Q^3>=P=True p:True (F bits 3780, bases [2]) N:True (F bits 3770, bases [2, 3]) 14s
+n=1001 j=390 k=408104 p_n=7927 bits(p)=3791 bits(N)=11284 range=True Q^3>=P=True p:True (F bits 3791, bases [2, 2689]) N:True (F bits 3782, bases [2, 3]) 15s
+n=1002 j=390 k=528497 p_n=7933 bits(p)=3791 bits(N)=11297 range=True Q^3>=P=True p:True (F bits 3780, bases [2, 3]) N:True (F bits 3801, bases [2, 5]) 16s
+n=1003 j=390 k=506833 p_n=7937 bits(p)=3791 bits(N)=11310 range=True Q^3>=P=True p:True (F bits 3777, bases [2, 3]) N:True (F bits 3775, bases [2, 3]) 14s
+n=1000 j=389 k=389860 p_n=7919 bits(p)=3780 bits(N)=11271 range=True Q^3>=P=True p:False (a^(x-1) != 1 for a=2: x is composite) N:False (a^(x-1) != 1 for a=2: x is composite) 11s
+n=1001 j=390 k=408106 p_n=7927 bits(p)=3791 bits(N)=11284 range=True Q^3>=P=True p:False (a^(x-1) != 1 for a=2: x is composite) N:False (a^(x-1) != 1 for a=2: x is composite) 11s
+records 7, all proved: False
+$ python3 -I v779.py testigos_1004_1032.txt
+n=1004 j=401 k=177100 p_n=7949 bits(p)=3915 bits(N)=11323 range=True Q^3>=P=True p:True (F bits 3915, bases [2, 3, 5, 2753]) N:True (F bits 3912, bases [2, 3]) 15s
+n=1005 j=401 k=81098 p_n=7951 bits(p)=3914 bits(N)=11336 range=True Q^3>=P=True p:True (F bits 3914, bases [2, 3, 5]) N:True (F bits 3898, bases [2, 3]) 15s
+n=1006 j=401 k=325648 p_n=7963 bits(p)=3916 bits(N)=11349 range=True Q^3>=P=True p:True (F bits 3902, bases [2, 2777]) N:True (F bits 3901, bases [2, 3]) 16s
+n=1007 j=401 k=97509 p_n=7993 bits(p)=3914 bits(N)=11362 range=True Q^3>=P=True p:True (F bits 3899, bases [2, 3]) N:True (F bits 3915, bases [2, 3, 2767]) 27s
+n=1008 j=401 k=60208 p_n=8009 bits(p)=3914 bits(N)=11375 range=True Q^3>=P=True p:True (F bits 3914, bases [2, 3, 2753]) N:True (F bits 3905, bases [2, 3]) 14s
+n=1009 j=401 k=45311 p_n=8011 bits(p)=3913 bits(N)=11388 range=True Q^3>=P=True p:True (F bits 3901, bases [2, 3]) N:True (F bits 3906, bases [2, 3, 2753]) 22s
+n=1010 j=401 k=50264 p_n=8017 bits(p)=3914 bits(N)=11401 range=True Q^3>=P=True p:True (F bits 3914, bases [2, 3, 7, 2777]) N:True (F bits 3911, bases [2, 3]) 14s
+n=1011 j=401 k=244063 p_n=8039 bits(p)=3916 bits(N)=11414 range=True Q^3>=P=True p:True (F bits 3903, bases [2, 3]) N:True (F bits 3905, bases [2, 3]) 13s
+n=1012 j=401 k=70051 p_n=8053 bits(p)=3914 bits(N)=11427 range=True Q^3>=P=True p:True (F bits 3898, bases [2, 3]) N:True (F bits 3912, bases [2, 3]) 13s
+n=1013 j=401 k=104717 p_n=8059 bits(p)=3915 bits(N)=11440 range=True Q^3>=P=True p:True (F bits 3898, bases [2, 3, 7]) N:True (F bits 3919, bases [2, 3]) 13s
+n=1014 j=401 k=93709 p_n=8069 bits(p)=3914 bits(N)=11453 range=True Q^3>=P=True p:True (F bits 3914, bases [2, 3, 5]) N:True (F bits 3906, bases [2, 3]) 13s
+n=1015 j=401 k=9983 p_n=8081 bits(p)=3911 bits(N)=11466 range=True Q^3>=P=True p:True (F bits 3911, bases [2, 3]) N:True (F bits 3907, bases [2, 3, 2753]) 23s
+n=1016 j=401 k=265513 p_n=8087 bits(p)=3916 bits(N)=11479 range=True Q^3>=P=True p:True (F bits 3898, bases [2, 3]) N:True (F bits 3908, bases [2, 2753]) 23s
+n=1017 j=401 k=28851 p_n=8089 bits(p)=3913 bits(N)=11492 range=True Q^3>=P=True p:True (F bits 3913, bases [2, 3]) N:True (F bits 3899, bases [2, 3]) 13s
+n=1018 j=401 k=196498 p_n=8093 bits(p)=3915 bits(N)=11505 range=True Q^3>=P=True p:True (F bits 3903, bases [2, 3, 11]) N:True (F bits 3906, bases [2, 3]) 14s
+n=1019 j=401 k=123303 p_n=8101 bits(p)=3915 bits(N)=11518 range=True Q^3>=P=True p:True (F bits 3915, bases [2, 3]) N:True (F bits 3899, bases [2, 3]) 13s
+n=1020 j=401 k=94019 p_n=8111 bits(p)=3914 bits(N)=11531 range=True Q^3>=P=True p:True (F bits 3914, bases [2, 3]) N:True (F bits 3904, bases [2, 3, 2777]) 27s
+n=1021 j=401 k=248464 p_n=8117 bits(p)=3916 bits(N)=11544 range=True Q^3>=P=True p:True (F bits 3916, bases [2, 3, 2777]) N:True (F bits 3906, bases [2, 3]) 14s
+n=1022 j=401 k=15034 p_n=8123 bits(p)=3912 bits(N)=11557 range=True Q^3>=P=True p:True (F bits 3899, bases [2, 3]) N:True (F bits 3908, bases [2, 3]) 13s
+n=1023 j=401 k=106931 p_n=8147 bits(p)=3915 bits(N)=11570 range=True Q^3>=P=True p:True (F bits 3901, bases [2, 3]) N:True (F bits 3910, bases [2, 3, 2791]) 31s
+n=1024 j=401 k=35773 p_n=8161 bits(p)=3913 bits(N)=11583 range=True Q^3>=P=True p:True (F bits 3913, bases [2, 3, 13]) N:True (F bits 3904, bases [2, 3]) 14s
+n=1025 j=401 k=149167 p_n=8167 bits(p)=3915 bits(N)=11596 range=True Q^3>=P=True p:True (F bits 3903, bases [2, 3]) N:True (F bits 3914, bases [2]) 11s
+n=1026 j=401 k=3173 p_n=8171 bits(p)=3910 bits(N)=11609 range=True Q^3>=P=True p:True (F bits 3910, bases [2, 3, 11]) N:True (F bits 3900, bases [2, 3]) 14s
+n=1027 j=401 k=437279 p_n=8179 bits(p)=3917 bits(N)=11622 range=True Q^3>=P=True p:True (F bits 3898, bases [2, 3, 7]) N:True (F bits 3937, bases [2, 3]) 14s
+n=1028 j=401 k=33816 p_n=8191 bits(p)=3913 bits(N)=11635 range=True Q^3>=P=True p:True (F bits 3913, bases [2, 3, 2753]) N:True (F bits 3898, bases [2, 3, 5]) 16s
+n=1029 j=401 k=59872 p_n=8209 bits(p)=3914 bits(N)=11648 range=True Q^3>=P=True p:True (F bits 3914, bases [2, 3, 5, 2803]) N:True (F bits 3904, bases [2, 3]) 14s
+n=1030 j=401 k=4171 p_n=8219 bits(p)=3910 bits(N)=11661 range=True Q^3>=P=True p:True (F bits 3910, bases [2, 3]) N:True (F bits 3905, bases [2, 3]) 13s
+n=1031 j=401 k=3801 p_n=8221 bits(p)=3910 bits(N)=11674 range=True Q^3>=P=True p:True (F bits 3910, bases [2]) N:True (F bits 3905, bases [2, 3, 2777]) 27s
+n=1032 j=401 k=135134 p_n=8231 bits(p)=3915 bits(N)=11687 range=True Q^3>=P=True p:True (F bits 3899, bases [2, 3]) N:True (F bits 3911, bases [2, 3]) 13s
+records 29, all proved: True
+FIN

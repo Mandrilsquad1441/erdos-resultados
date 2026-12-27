@@ -1,0 +1,57 @@
+## controls779.py 3000000  (ejecutado en codigo/)
+eligible x 195577 primes among them 46793 A ok 46793 B ok 46789 A bad 0 B bad 0
+structured composites tested 7522 wrongly certified 0
+three-factor composites tested 895 wrongly certified 0
+primes not certified by B (bases exhausted): [19, 1441009, 1534609, 2093041]
+
+## ver779a.py sobre testigos publicados (jartox11 n=999,1000; Balsa n=1001-1003)
+999 389 328514 PASS ok ok bases_p [2, 3, 5] bases_N [2, 3] bits_p 3779 bits_N 11258
+1000 389 389862 PASS ok ok bases_p [2] bases_N [2, 3] bits_p 3780 bits_N 11271
+1001 390 408104 PASS ok ok bases_p [2, 2689] bases_N [2, 3] bits_p 3791 bits_N 11284
+1002 390 528497 PASS ok ok bases_p [2, 3] bases_N [2, 5] bits_p 3791 bits_N 11297
+1003 390 506833 PASS ok ok bases_p [2, 3] bases_N [2, 3] bits_p 3791 bits_N 11310
+records 5 failures 0
+
+## ver779b.py sobre los mismos
+999 389 328514 OK range ok ok
+1000 389 389862 OK range ok ok
+1001 390 408104 OK range ok ok
+1002 390 528497 OK range ok ok
+1003 390 506833 OK range ok ok
+checked 5 fails 0
+
+## registros alterados: 1000 389 389860 (k-2) y 1001 390 408106 (k+2)
+# ver779a.py:
+1000 389 389860 FAIL Pocklington bases not found Pocklington bases not found bases_p None bases_N None bits_p 3780 bits_N 11271
+1001 390 408106 FAIL Pocklington bases not found Pocklington bases not found bases_p None bases_N None bits_p 3791 bits_N 11284
+records 2 failures 2
+# ver779b.py:
+1000 389 389860 FAIL range Fermat fails (composite) Fermat fails (composite)
+1001 390 408106 FAIL range Fermat fails (composite) Fermat fails (composite)
+checked 2 fails 2
+
+## mrcheck (Miller-Rabin de s779c.c, bases 2753 2767 3 5) sobre p y N de esos 5 testigos; 0 = compuesto
+2 2 1 1
+2 1 2 1
+1 2 1 1
+1 1 2 1
+2 2 1 1
+2 1 2 1
+1 2 2 1
+1 1 1 1
+1 2 2 1
+1 1 1 1
+
+## control 4: j=30 fijo
+plist: C 14752 Python 14752 identical True
+nsearch: identical True records 31
+# nsearch de 2 en 2 (criba 2^20) = filas alternas de 1 en 1:
+identico
+# nsearch de 3 en 3 (criba 2^24) = filas de 1 en 1 cada 3:
+identico
+# joint (n=40,47,55,63,70, k<=200000) = nsearch:
+identico
+
+## test_sqr.c
+squaring tests 1460 mismatches 0
+11.6k-bit MR (sqr) 0.496 s

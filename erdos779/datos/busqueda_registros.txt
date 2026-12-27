@@ -1,0 +1,115 @@
+# Registros de la búsqueda (s779c, 26/27-12-2026, máquina compartida, nice 15). j = 401 en todo.
+
+## Fase 1: listas de k (plist), por tramos
+# pl401_a:
+plist j=401 bitsQ=3898 k in [1,120000] survivors=49222
+  k=48628 tested=20000 found=243 t=548
+  k=97521 tested=40000 found=485 t=1092
+done tested=49222 found=590 t=1349
+# primos probables encontrados:      590
+# pl401_b:
+plist j=401 bitsQ=3898 k in [120001,240000] survivors=48747
+  k=169388 tested=20000 found=232 t=547
+  k=218620 tested=40000 found=496 t=1092
+done tested=48747 found=614 t=1339
+# primos probables encontrados:      614
+# pl401_c:
+plist j=401 bitsQ=3898 k in [240001,330000] survivors=36660
+  k=289025 tested=20000 found=246 t=447
+done tested=36660 found=452 t=812
+# primos probables encontrados:      452
+# pl401_d:
+plist j=401 bitsQ=3898 k in [330001,420000] survivors=36904
+  k=378719 tested=20000 found=252 t=385
+done tested=36904 found=449 t=731
+# primos probables encontrados:      449
+
+## Fase 2 (lista k <= 240000), inicio: Sun Dec 27 00:13:14 CET 2026
+# n pares 1004..1032:
+nsearch j=401 bitsQ=3898 plist=1204 (kmax 239922)
+n=1004 hit k=177100 idx=861 Ntests=392 surv=555 sieve=0s test=211s
+n=1006 NONE Ntests=540 surv=540
+n=1008 hit k=60208 idx=311 Ntests=137 surv=564 sieve=0s test=77s
+n=1010 hit k=50264 idx=251 Ntests=107 surv=567 sieve=0s test=60s
+n=1012 hit k=70051 idx=345 Ntests=157 surv=555 sieve=0s test=84s
+n=1014 hit k=93709 idx=466 Ntests=219 surv=532 sieve=0s test=108s
+n=1016 NONE Ntests=522 surv=522
+n=1018 hit k=196498 idx=965 Ntests=451 surv=550 sieve=0s test=222s
+n=1020 hit k=94019 idx=469 Ntests=226 surv=559 sieve=0s test=116s
+n=1022 hit k=15034 idx=70 Ntests=38 surv=577 sieve=0s test=22s
+n=1024 hit k=35773 idx=177 Ntests=80 surv=550 sieve=0s test=43s
+n=1026 hit k=3173 idx=12 Ntests=8 surv=563 sieve=0s test=5s
+n=1028 hit k=33816 idx=160 Ntests=73 surv=560 sieve=0s test=41s
+n=1030 hit k=4171 idx=18 Ntests=12 surv=567 sieve=0s test=7s
+n=1032 hit k=135134 idx=656 Ntests=287 surv=542 sieve=0s test=154s
+# salida:
+1004 401 177100
+1006 401 NONE
+1008 401 60208
+1010 401 50264
+1012 401 70051
+1014 401 93709
+1016 401 NONE
+1018 401 196498
+1020 401 94019
+1022 401 15034
+1024 401 35773
+1026 401 3173
+1028 401 33816
+1030 401 4171
+1032 401 135134
+# n impares 1005..1031:
+nsearch j=401 bitsQ=3898 plist=1204 (kmax 239922)
+n=1005 hit k=81098 idx=408 Ntests=210 surv=570 sieve=0s test=116s
+n=1007 hit k=97509 idx=484 Ntests=217 surv=534 sieve=0s test=117s
+n=1009 hit k=45311 idx=226 Ntests=117 surv=551 sieve=0s test=63s
+n=1011 NONE Ntests=572 surv=572
+n=1013 hit k=104717 idx=527 Ntests=261 surv=596 sieve=0s test=139s
+n=1015 hit k=9983 idx=49 Ntests=25 surv=563 sieve=0s test=13s
+n=1017 hit k=28851 idx=144 Ntests=74 surv=536 sieve=0s test=36s
+n=1019 hit k=123303 idx=601 Ntests=278 surv=564 sieve=0s test=136s
+n=1021 NONE Ntests=568 surv=568
+n=1023 hit k=106931 idx=539 Ntests=251 surv=556 sieve=0s test=125s
+n=1025 hit k=149167 idx=724 Ntests=335 surv=557 sieve=0s test=183s
+n=1027 NONE Ntests=548 surv=548
+n=1029 hit k=59872 idx=310 Ntests=161 surv=545 sieve=0s test=82s
+n=1031 hit k=3801 idx=15 Ntests=8 surv=576 sieve=0s test=5s
+# salida:
+1005 401 81098
+1007 401 97509
+1009 401 45311
+1011 401 NONE
+1013 401 104717
+1015 401 9983
+1017 401 28851
+1019 401 123303
+1021 401 NONE
+1023 401 106931
+1025 401 149167
+1027 401 NONE
+1029 401 59872
+1031 401 3801
+
+## Reintentos
+# n=1006 con el tramo (240000,330000]:
+nsearch j=401 bitsQ=3898 plist=452 (kmax 329709)
+n=1006 hit k=325648 idx=431 Ntests=203 surv=215 sieve=0s test=95s
+1006 401 325648
+# n=1011,1016,1021 con los tramos (240000,420000]:
+nsearch j=401 bitsQ=3898 plist=901 (kmax 419908)
+n=1011 hit k=244063 idx=18 Ntests=12 surv=422 sieve=0s test=7s
+n=1016 hit k=265513 idx=138 Ntests=74 surv=443 sieve=0s test=37s
+n=1021 hit k=248464 idx=49 Ntests=30 surv=416 sieve=0s test=15s
+1011 401 244063
+1016 401 265513
+1021 401 248464
+# n=1027 con los tramos (240000,420000]:
+nsearch j=401 bitsQ=3898 plist=901 (kmax 419908)
+n=1027 NONE Ntests=418 surv=418
+1027 401 NONE
+# n=1027, modo joint en (420000,1200000]:
+joint n=1027 j=401 k in [420001,1200000] survivors=148412
+n=1027 hit k=437279 ptests=3340 Ntests=45 t=86s
+1027 401 437279
+# (un segundo proceso joint en (1200000,2000000] se paró a mano al aparecer el testigo; no dio resultado)
+joint n=1027 j=401 k in [1200001,2000000] survivors=152329
