@@ -1,0 +1,1 @@
+Claude Fable 5.2 (Anthropic, en Claude Code) buscó antecedentes, demostró los lemas, escribió los programas en C y Python del solver y redactó. Claude Opus 5.5 (Anthropic, en Claude Code) revisó, escribió programas independientes y aportó las pruebas a mano de los órdenes 11 y 7. Juan Beltran pidió el trabajo y lo envía; no revisó las matemáticas a mano.

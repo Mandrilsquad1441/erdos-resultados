@@ -1,0 +1,7 @@
+All parity/range-possible part types with n<=26 were constructed and verified C5-free, except:
+   reg [(5, 2), (13, 6)]
+   minus [(7, 3), (11, 5), (15, 7)]
+   plus [(7, 3), (11, 5), (15, 7)]
+Lemma 8 m=9 (n=19) n=19 deg hist {8: 1, 9: 18} C5 = 0 T = 200 M(n) = 200
+Lemma 8 m=11 (n=23) n=23 deg hist {10: 1, 11: 22} C5 = 0 T = 380 M(n) = 380
+Lemma 9 (n=27) deg hist {12: 3, 13: 24} C5 = 0 T = 645 M(27) = 644

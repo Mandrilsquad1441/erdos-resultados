@@ -1,0 +1,10 @@
+RESULT NV=27 D=13 h=2 notwin=0 partitions=13 nodes=13 rows=0 solutions=0 real 0.01 
+RESULT NV=27 D=13 h=3 notwin=1 partitions=61 nodes=245 rows=35 solutions=0 real 0.00 
+RESULT NV=27 D=13 h=4 notwin=1 partitions=150 nodes=1950 rows=358 solutions=0 real 0.00 
+RESULT NV=27 D=13 h=5 notwin=1 partitions=255 nodes=8969 rows=1472 solutions=0 real 0.00 
+RESULT NV=27 D=13 h=6 notwin=1 partitions=331 nodes=38758 rows=5454 solutions=0 real 0.00 
+RESULT NV=27 D=13 h=7 notwin=1 partitions=364 nodes=189441 rows=22835 solutions=0 real 0.00 
+RESULT NV=27 D=13 h=8 notwin=1 partitions=352 nodes=978204 rows=94731 solutions=0 real 0.01 
+RESULT NV=27 D=13 h=9 notwin=1 partitions=318 nodes=6580128 rows=504947 solutions=0 real 0.08 
+RESULT NV=27 D=13 h=10 notwin=1 partitions=267 nodes=51175419 rows=3074235 solutions=0 real 0.70 
+RESULT NV=27 D=13 h=11 notwin=1 partitions=219 nodes=477302902 rows=21493695 solutions=0 real 7.47 

@@ -1,0 +1,4 @@
+RESULT p=11 a=2 f=5 N=27 D=13 D0=12 dev=1 vars=41 nodes=2033 solutions=0 status=EXHAUSTED
+RESULT p=7 a=3 f=6 N=27 D=13 D0=12 dev=1 vars=63 nodes=477 solutions=0 status=EXHAUSTED
+RESULT p=5 a=5 f=2 N=27 D=13 D0=12 dev=1 vars=71 nodes=39 solutions=0 status=EXHAUSTED
+RESULT p=5 a=4 f=7 N=27 D=13 D0=12 dev=1 vars=87 nodes=188861483 solutions=0 status=EXHAUSTED

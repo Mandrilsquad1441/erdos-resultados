@@ -1,0 +1,16 @@
+RESULT NV=19 D=9 h=2 notwin=0 partitions=9 nodes=9 rows=0 solutions=0
+RESULT NV=19 D=9 h=3 notwin=1 partitions=30 nodes=126 rows=18 solutions=0
+RESULT NV=19 D=9 h=4 notwin=1 partitions=54 nodes=710 rows=126 solutions=0
+RESULT NV=19 D=9 h=5 notwin=1 partitions=70 nodes=2460 rows=371 solutions=0
+RESULT NV=19 D=9 h=6 notwin=1 partitions=71 nodes=8194 rows=1048 solutions=0
+RESULT NV=19 D=9 h=7 notwin=1 partitions=65 nodes=30133 rows=3204 solutions=0
+RESULT NV=19 D=9 h=8 notwin=1 partitions=52 nodes=124734 rows=10341 solutions=0
+RESULT NV=19 D=9 h=9 notwin=1 partitions=41 nodes=643307 rows=43087 solutions=1
+RESULT NV=23 D=11 h=2 notwin=0 partitions=11 nodes=11 rows=0 solutions=0
+RESULT NV=23 D=11 h=3 notwin=1 partitions=44 nodes=180 rows=26 solutions=0
+RESULT NV=23 D=11 h=4 notwin=1 partitions=94 nodes=1230 rows=222 solutions=0
+RESULT NV=23 D=11 h=5 notwin=1 partitions=141 nodes=4931 rows=777 solutions=0
+RESULT NV=23 D=11 h=6 notwin=1 partitions=163 nodes=18535 rows=2488 solutions=0
+RESULT NV=23 D=11 h=7 notwin=1 partitions=164 nodes=79350 rows=9076 solutions=0
+RESULT NV=23 D=11 h=8 notwin=1 partitions=146 nodes=370291 rows=33233 solutions=0
+RESULT NV=23 D=11 h=9 notwin=1 partitions=123 nodes=2179110 rows=154827 solutions=7

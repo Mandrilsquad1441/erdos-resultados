@@ -1,0 +1,12 @@
+N=27 k=4: full leaves=0 classes=0 | presym leaves=0 classes=0 equal=True | twinfree classes=0 expected=0 equal=True | both leaves=0 classes=0 equal=True
+N=27 k=5: full leaves=98 classes=26 | presym leaves=38 classes=26 equal=True | twinfree classes=26 expected=26 equal=True | both leaves=38 classes=26 equal=True
+N=27 k=6: full leaves=684 classes=179 | presym leaves=296 classes=179 equal=True | twinfree classes=13 expected=13 equal=True | both leaves=34 classes=13 equal=True
+N=27 k=7: full leaves=7939 classes=1168 | presym leaves=2098 classes=1168 equal=True | twinfree classes=409 expected=409 equal=True | both leaves=845 classes=409 equal=True
+N=19 k=5: full leaves=38 classes=8 | presym leaves=11 classes=8 equal=True | twinfree classes=8 expected=8 equal=True | both leaves=11 classes=8 equal=True
+N=19 k=6: full leaves=270 classes=45 | presym leaves=86 classes=45 equal=True | twinfree classes=6 expected=6 equal=True | both leaves=17 classes=6 equal=True
+N=23 k=6: full leaves=362 classes=85 | presym leaves=128 classes=85 equal=True | twinfree classes=7 expected=7 equal=True | both leaves=13 classes=7 equal=True
+N=23 k=7: full leaves=3812 classes=488 | presym leaves=831 classes=488 equal=True | twinfree classes=168 expected=168 equal=True | both leaves=330 classes=168 equal=True
+N=21 k=6: full leaves=152 classes=26 | presym leaves=56 classes=26 equal=True | twinfree classes=0 expected=0 equal=True | both leaves=0 classes=0 equal=True
+N=25 k=6: full leaves=340 classes=68 | presym leaves=161 classes=68 equal=True | twinfree classes=0 expected=0 equal=True | both leaves=0 classes=0 equal=True
+N=15 k=6: full leaves=114 classes=15 | presym leaves=28 classes=15 equal=True | twinfree classes=2 expected=2 equal=True | both leaves=4 classes=2 equal=True
+N=13 k=7: full leaves=252 classes=14 | presym leaves=24 classes=14 equal=True | twinfree classes=8 expected=8 equal=True | both leaves=10 classes=8 equal=True

@@ -1,0 +1,5 @@
+h=5 all: solutions=34  twinfree: solutions=34
+h=6 all: solutions=274  twinfree: solutions=34
+h=7 all: solutions=2574  twinfree: solutions=1004
+h=8 all: solutions=35098  twinfree: solutions=15656
+h=9 all: solutions=882134  twinfree: solutions=503136

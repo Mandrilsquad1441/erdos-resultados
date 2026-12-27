@@ -1,0 +1,8 @@
+N=27 k=2 partitions=13 nodes=13 | labelled: degfeas=0 c5freeQ=0 partsexist=0 SOLUTIONS=0 | sortedreps: degfeas=0 c5freeQ=0 partsexist=0 sol=0 | cum degfeas=0 cum sol=0
+N=27 k=3 partitions=61 nodes=175 | labelled: degfeas=0 c5freeQ=0 partsexist=0 SOLUTIONS=0 | sortedreps: degfeas=0 c5freeQ=0 partsexist=0 sol=0 | cum degfeas=0 cum sol=0
+N=27 k=4 partitions=150 nodes=1506 | labelled: degfeas=0 c5freeQ=0 partsexist=0 SOLUTIONS=0 | sortedreps: degfeas=0 c5freeQ=0 partsexist=0 sol=0 | cum degfeas=0 cum sol=0
+N=27 k=5 partitions=255 nodes=8225 | labelled: degfeas=2760 c5freeQ=0 partsexist=1920 SOLUTIONS=0 | sortedreps: degfeas=98 c5freeQ=0 partsexist=70 sol=0 | cum degfeas=2760 cum sol=0
+N=27 k=6 partitions=331 nodes=56716 | labelled: degfeas=108000 c5freeQ=0 partsexist=83880 SOLUTIONS=0 | sortedreps: degfeas=684 c5freeQ=0 partsexist=570 sol=0 | cum degfeas=110760 cum sol=0
+N=27 k=7 partitions=364 nodes=558795 | labelled: degfeas=4602990 c5freeQ=0 partsexist=3544590 SOLUTIONS=0 | sortedreps: degfeas=7939 c5freeQ=0 partsexist=6581 sol=0 | cum degfeas=4713750 cum sol=0
+N=27 k=8 partitions=352 nodes=9375790 | labelled: degfeas=287610960 c5freeQ=0 partsexist=215144160 SOLUTIONS=0 | sortedreps: degfeas=159864 c5freeQ=0 partsexist=133600 sol=0 | cum degfeas=292324710 cum sol=0
+N=27 k=9 partitions=318 nodes=277208831 | labelled: degfeas=29187889416 c5freeQ=0 partsexist=22221833256 SOLUTIONS=0 | sortedreps: degfeas=6559505 c5freeQ=0 partsexist=5719667 sol=0 | cum degfeas=29480214126 cum sol=0
