@@ -1,0 +1,2 @@
+c=1/1 X=1 need(X)=1 deadlines: 1 2 9 28 65 126 217 344 513 730 1001 1332 1729
+SHARD c=1/1 X=1 K=19 depth=0 shard=0/1 prefixes_total=0 done=0 nodes=225443840 TIMEOUT 1505.8s

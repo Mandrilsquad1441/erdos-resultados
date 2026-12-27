@@ -1,0 +1,15 @@
+CENSUS1 c=108/100 X=2 need(X)=2 maxlen=38
+len 1 deadline 2 count 1
+len 2 deadline 2 count 1
+len 3 deadline 7 count 3
+len 4 deadline 22 count 21
+len 5 deadline 51 count 203
+len 6 deadline 100 count 2162
+len 7 deadline 172 count 19436
+len 8 deadline 273 count 106569
+len 9 deadline 407 count 282581
+len 10 deadline 579 count 280895
+len 11 deadline 794 count 82729
+len 12 deadline 1057 count 7727
+len 13 deadline 1372 count 163
+Kstar=13 next_deadline=1745 first: 1 2 5 14 33 81 123 262 407 568 763 1031 1352

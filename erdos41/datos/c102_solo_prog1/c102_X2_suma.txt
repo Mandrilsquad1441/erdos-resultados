@@ -1,0 +1,18 @@
+len 1 deadline 2 count 1
+len 2 deadline 2 count 1
+len 3 deadline 8 count 4
+len 4 deadline 26 count 41
+len 5 deadline 61 count 667
+len 6 deadline 118 count 12685
+len 7 deadline 204 count 237042
+len 8 deadline 324 count 3445294
+len 9 deadline 483 count 31650609
+len 10 deadline 687 count 153868982
+len 11 deadline 943 count 339454374
+len 12 deadline 1255 count 329538574
+len 13 deadline 1629 count 111033775
+len 14 deadline 2071 count 11206792
+len 15 deadline 2586 count 306907
+len 16 deadline 3181 count 1854
+len 17 deadline 3860 count 4
+Kstar=17 first: 1 2 5 17 38 64 155 252 388 663 869 1232 1496 1811 2549 3157 3825

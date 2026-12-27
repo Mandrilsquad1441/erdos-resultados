@@ -1,0 +1,8 @@
+c=5/4 X=2 Ymax=70 : brute-force Y* = 64  expected 64 OK
+c=6/5 X=2 Ymax=60 : brute-force Y* = >=60 (search cap)
+c=13/10 X=5 Ymax=40 : brute-force Y* = 12  expected 12 OK
+c=13/10 X=24 Ymax=62 : brute-force Y* = 56  expected 56 OK
+c=7/5 X=12 Ymax=40 : brute-force Y* = 23
+c=1/1 X=1 Ymax=40 : brute-force Y* = >=40 (search cap)
+c=5/4 X=5 Ymax=60 : brute-force Y* = >=60 (search cap)
+ALL OK

@@ -1,0 +1,20 @@
+CENSUS1 c=102/100 X=2 need(X)=2 maxlen=38
+shard depth=7 index=1 of 2
+len 1 deadline 2 count 1
+len 2 deadline 2 count 1
+len 3 deadline 8 count 4
+len 4 deadline 26 count 41
+len 5 deadline 61 count 667
+len 6 deadline 118 count 12685
+len 7 deadline 204 count 118521
+len 8 deadline 324 count 1722527
+len 9 deadline 483 count 15822340
+len 10 deadline 687 count 76916502
+len 11 deadline 943 count 169695351
+len 12 deadline 1255 count 164737166
+len 13 deadline 1629 count 55499172
+len 14 deadline 2071 count 5602230
+len 15 deadline 2586 count 153306
+len 16 deadline 3181 count 911
+len 17 deadline 3860 count 3
+Kstar=17 next_deadline=4630 first: 1 2 5 17 38 64 155 252 388 663 869 1232 1496 1811 2549 3157 3825
