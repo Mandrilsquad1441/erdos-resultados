@@ -29,6 +29,8 @@ Para $1\le j\le k$, $F_{j,k}(m)$ es el número de multiconjuntos de $j$ primos c
 
 **Lo nuevo es** el lema 1 (relleno), elemental, y con él el teorema 2: $\limsup F_k\ge2$ para $k=5,6,7,8$, con representaciones por primos distintos y un recuento $\gg_k X^{1/k}/\log X$; para $k=4$, una prueba elemental, sin Green–Tao–Ziegler, del $\limsup F_4\ge2$ de Wang y Zhang; y las identidades $(j,k)$ marcadas con * en la tabla del resultado 4. **Ya era público**: $\limsup F_4\ge2$ (Wang–Zhang, teorema 1.2); los casos $k=2,3$; la identidad $(2,4)$ $7^4+239^4=157^4+227^4$ (OEIS A338799); la identidad $(5,6)$, implícita en A374270; y las identidades con $j=k$ de A374270–A374272, Sponaugle y rolottr, que dan un solo $n$ cada una.
 
+- **Envío posterior** (revisados el 27-12-2026 hacia las 03:50 CET, antes de enviar; aparecieron en el sitio después de que escribiera esto): 9nmgm4 (Nicolas Fernando Martini, 25-12-2026) da un entero que es suma de cuatro potencias cuartas de primos de cinco maneras, con $10^{17}\le M_4(5)\le 4\,185\,906\,307\,332\,036\,004$. Trata sumas de cuatro potencias cuartas, que no están en mi tabla, y un solo entero; no toca el lema 1 ni el teorema 2. Tampoco el repositorio davidbp87-droid/erdos-979-k5-census (David Balsa, 26-12-2026): un censo de sumas de cinco potencias quintas de primos hasta $10^{13}$ (2092 enteros con dos representaciones y 2 con tres), finito, que no da el $\limsup$ y no trata sumas de cuatro potencias.
+
 ## 3. Resultados
 
 **Lema 1 (a), relleno.** Sea $1\le j<k$. Si algún $m$ cumple $F_{j,k}(m)\ge r$, entonces $F_k(n)\ge r$ para infinitos $n$. Además, $\#\{n\le X: F_k(n)\ge r\}\gg_{k,m} X^{1/k}/\log X$. Si las $r$ representaciones de $m$ usan primos distintos, las de $n$ también pueden tomarse con primos distintos.

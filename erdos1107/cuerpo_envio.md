@@ -30,6 +30,8 @@ $S_k$ es el conjunto de enteros $\ge0$ que son suma de a lo sumo $k$ números $r
 
 La API de arXiv no respondió el día de la búsqueda. Lo anterior es un informe de búsqueda; no prueba que no exista nada más.
 
+- **Envío posterior** (revisados el 27-12-2026 hacia las 03:50 CET, antes de enviar; aparecieron en el sitio después de que escribiera esto): uhjxux (Nicolas Fernando Martini, 26-12-2026) trata $r=7,8$ y $r=11,\dots,15$, y davidbp87-droid/erdos-1107-r11-r12-census-1e10 (David Balsa, 25-12-2026) trata $r=11,12$; ninguno trata $r=3,4$.
+
 ## 3. Resultados
 
 **Resultado 1 (d).** Los enteros $1\le n\le10^{13}$ que no son suma de a lo sumo cuatro números 3-llenos son exactamente los 45 de A392342:

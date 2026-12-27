@@ -16,6 +16,8 @@ $a_1=1$, $a_2=2$ y, para $k\ge3$, $a_k$ es el menor entero mayor que $a_{k-1}$ q
 
 **Lo nuevo es** la lista exacta de los 708 318 huecos del intervalo $[2^{42},2^{44})$, los valores $H(2^{42})=782\,897$ (faltaba decidir el propio $2^{42}$), $H(2^{43})=1\,079\,945$ y $H(2^{44})=1\,491\,215$, los términos exactos $a(5\cdot10^{12})$, $a(10^{13})$, $a(1{,}5\cdot10^{13})$ y $a(1{,}7\cdot10^{13})$, la prolongación de las estadísticas de 6anvxn a ese intervalo, la tabla de huecos adyacentes y de separaciones extremas hasta $2^{44}$, y el método de cálculo de la sección 5 (unas 60 veces menos operaciones que deslizar todos los bloques). **Ya era público** todo lo que queda por debajo de $2^{42}$: la lista, los $H(2^k)$ con $k\le41$, el recuento $<2^{42}$, los tipos de estadística y los lemas 1 y 3 (este último es un caso del lema del informe del sitio).
 
+- **Envío posterior** (revisados el 27-12-2026 hacia las 03:50 CET, antes de enviar; aparecieron en el sitio después de que escribiera esto): gb7cot (David Balsa, 25-12-2026) da el censo exacto hasta $2^{29}$; su repositorio aclara que no amplía la frontera de 6anvxn. No toca $[2^{42},2^{44})$.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): recuentos exactos

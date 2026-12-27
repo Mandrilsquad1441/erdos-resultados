@@ -1,4 +1,4 @@
-# Erdős #425: $F_3(n)$ exacto para $98\le n\le 120$ y $F_4(n)$ exacto para $90\le n\le 109$
+# Erdős #425: $F_3(n)$ exacto para $98\le n\le 120$ y $F_4(n)$ exacto para $98\le n\le 109$
 
 **Código y datos:** https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos425 (las rutas `codigo/…` y `datos/…` que cita este texto están en esa carpeta del repositorio).
 
@@ -17,6 +17,8 @@ Un conjunto $A\subseteq[n]=\{1,\dots,n\}$ es **$r$-bueno** si dos subconjuntos d
 - Para $r=3$, fq6are cita una cota $\pi(n)+O(n^{2/3})$ con prueba en Lean (nlopez7/erdos-425-triple-products). No la he comprobado; no afecta a los valores finitos.
 - **No encontré** ningún valor de $F_3(n)$ con $n\ge98$ ni de $F_4(n)$ con $n\ge90$. Busqué en la página del problema, el informe y los dos envíos de este sitio; en el repositorio de jartox11 (también sus cambios del 24-12) y en la cuenta de GitHub de Bitmatico (`bitmaticode`, sin nada sobre #425); en Zenodo (búsqueda de frases «Problem 425», «Erdős #425», «RProductsDistinct»: solo el registro de Bitmatico); en GitHub (repositorios «erdos 425»: theslyprofessor, nlopez7, thpvz1437, KitaKen1, vibemathing); en la wiki de plasma-ai/erdos (#425 abierto, sin reclamaciones); en los datos públicos de MathMining (solo fq6are y q7bsjv para #425); en OEIS (tramos de las dos tablas: sin resultados); y en Formal Conjectures (solo el enunciado).
 
+- **Después de escribir esto** (revisados el 27-12-2026 hacia las 03:50 CET, antes de enviar; aparecieron en el sitio después de que escribiera esto): usb2gm (thealex9817, 25-12-2026) publica $F_4(n)$ exacto para $84\le n\le97$, con los mismos valores que obtengo; por eso solo reclamo $F_4$ desde $n=98$. El repositorio osvo/erdos-425-factor-partitions (Juan Camilo Osorio Oviedo, 27-12-2026) trata la parte asintótica (ii) y no da valores exactos.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): $F_3(n)$, todos nuevos
@@ -34,20 +36,20 @@ Un conjunto $A\subseteq[n]=\{1,\dots,n\}$ es **$r$-bueno** si dos subconjuntos d
 
 ### Resultado 2 (d): $F_4(n)$
 
-Con * los nuevos, confirmados por A y B. Sin marca, ya públicos (registro de q7bsjv).
+Con * los nuevos, confirmados por A y B. Sin marca, ya públicos: hasta $n=89$ en el registro de q7bsjv y hasta $n=97$ en usb2gm (thealex9817), con los mismos valores.
 
 | $n$ | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| $F_4(n)$ | 32 | 32 | 32 | 32 | 32 | 33 | 33* | 33* | 33* | 33* | 33* | 33* | 33* |
+| $F_4(n)$ | 32 | 32 | 32 | 32 | 32 | 33 | 33 | 33 | 33 | 33 | 33 | 33 | 33 |
 | $F_4-\pi$ | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
 
 | $n$ | 97 | 98 | 99 | 100 | 101 | 102 | 103 | 104 | 105 | 106 | 107 | 108 | 109 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| $F_4(n)$ | 34* | 34* | 34* | 34* | 35* | 35* | 36* | 36* | 36* | 36* | 37* | 37* | 38* |
+| $F_4(n)$ | 34 | 34* | 34* | 34* | 35* | 35* | 36* | 36* | 36* | 36* | 37* | 37* | 38* |
 | $F_4-\pi$ | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 | 9 |
 
 
-**Lo nuevo es** el valor exacto de $F_3(n)$ para los 23 enteros $98\le n\le120$ y de $F_4(n)$ para los 20 enteros $90\le n\le 109$. Cada valor tiene un conjunto testigo comprobado desde la definición y una cota superior obtenida por dos programas de búsqueda distintos (A en cada $n$ compuesto, B en el último $n$ de cada meseta). También es nuevo el lema 4 (cocientes prohibidos), que da las cotas de A, y la parte (iv) del lema 3 en esa generalidad. **Ya era público**, y aquí solo se recalcula: $F_3(n)$ para $n\le97$ (fq6are); $F_4(n)$ para $n\le83$ (q7bsjv) y $F_4(84..89)$ (registro de q7bsjv); los lemas 1 y 2; las partes (i)-(iii) del lema 3; la idea de exigir $n\in A$ en los saltos (programa 1 de q7bsjv).
+**Lo nuevo es** el valor exacto de $F_3(n)$ para los 23 enteros $98\le n\le120$ y de $F_4(n)$ para los 12 enteros $98\le n\le 109$. Cada valor tiene un conjunto testigo comprobado desde la definición y una cota superior obtenida por dos programas de búsqueda distintos (A en cada $n$ compuesto, B en el último $n$ de cada meseta). También es nuevo el lema 4 (cocientes prohibidos), que da las cotas de A, y la parte (iv) del lema 3 en esa generalidad. **Ya era público**, y aquí solo se recalcula: $F_3(n)$ para $n\le97$ (fq6are); $F_4(n)$ para $n\le83$ (q7bsjv) y $F_4(84..89)$ (registro de q7bsjv); $F_4(n)$ para $84\le n\le97$ (usb2gm, de thealex9817, que vi después de calcularlo; coincide); los lemas 1 y 2; las partes (i)-(iii) del lema 3; la idea de exigir $n\in A$ en los saltos (programa 1 de q7bsjv).
 
 Observaciones (c, solo sobre estos datos): $F_3(n)-\pi(n)$ vale 12 para $95\le n\le114$ y 13 para $115\le n\le120$, tras el salto compuesto en $115=5\cdot23$ (entre los saltos compuestos anteriores están $55=5\cdot11$ y $95=5\cdot19$). $F_4(n)-\pi(n)=9$ para todo $84\le n\le109$: en ese tramo $F_4$ solo sube en los primos. Así sigue valiendo hasta $n=109$ la observación de q7bsjv, comprobada allí para $27\le n\le83$: $F_4(n)+1$ es el número de potencias de primo $p^k\le n$ ($k\ge1$). q7bsjv explica por qué falla para $n$ grande.
 
@@ -90,7 +92,7 @@ Comprobaciones:
 5. `brute.py` coincide con las dos tablas para $n\le30$.
 
 Límites: no hay certificados SAT; las cotas superiores dependen de ejecutar A y B. Los dos los escribió el mismo modelo y comparten los lemas 1-3 y 4(a)-(b) (B usa 4(b) con $k\le2$ o $k\le3$). C y `brute.py` no usan los lemas 1, 3 y 4.
-6. **Tercer programa** (`datos/tercero_salidas.txt`). En los pasos publicados (todos los $n$ compuestos con $12\le n\le97$ para $r=3$ y $12\le n\le89$ para $r=4$) da el mismo resultado que las tablas de fq6are y q7bsjv en los 125 casos. En el rango nuevo da `NONE` en todos los $n$ compuestos de $90\le n\le109$ para $r=4$ y de $98\le n\le120$ para $r=3$, salvo $n=115$, donde encuentra el salto. Junto con $F(n)\le F(n-1)+1$ y los saltos en los primos, esto confirma de forma independiente los 20 valores de $F_4$ y los 23 valores de $F_3$. El caso más largo, $r=3$, $n=119$, necesitó $1{,}17\cdot10^{10}$ nodos.
+6. **Tercer programa** (`datos/tercero_salidas.txt`). En los pasos publicados (todos los $n$ compuestos con $12\le n\le97$ para $r=3$ y $12\le n\le89$ para $r=4$) da el mismo resultado que las tablas de fq6are y q7bsjv en los 125 casos. En el rango nuevo da `NONE` en todos los $n$ compuestos de $90\le n\le109$ para $r=4$ y de $98\le n\le120$ para $r=3$, salvo $n=115$, donde encuentra el salto. Junto con $F(n)\le F(n-1)+1$ y los saltos en los primos, esto confirma de forma independiente los 20 valores de $F_4$ con $90\le n\le109$ (los 8 primeros ya están en usb2gm) y los 23 valores de $F_3$. El caso más largo, $r=3$, $n=119$, necesitó $1{,}17\cdot10^{10}$ nodos.
 
 ## 6. Qué queda abierto
 

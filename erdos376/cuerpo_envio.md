@@ -21,6 +21,8 @@ Erdős #376 (Graham): ¿hay infinitos $n$ con $\binom{2n}{n}$ coprimo con $105$?
 
 **Lo nuevo es** (i) el mapa de décadas para $287\le e<2000$: qué décadas contienen soluciones y la primera y la última solución de cada una (422 décadas habitadas nuevas); (ii) la lista completa de los desiertos cuyo extremo superior está entre $3^{600}$ y $10^{2000}$ (293 pares), entre ellos uno de cociente $2{,}65\cdot10^{31}$, mayor que el de $[3^{474},3^{530})$, que era el mayor conocido; (iii) la menor solución $\ge10^{k}$ para $k=2000,5000,10000$; (iv) la exclusión con el primo 11 hasta $10^{10000}$. **Ya era público** todo lo que queda por debajo de $3^{600}$: las 78 décadas habitadas con $e\le 285$, los 44 desiertos con $b<3^{600}$ (incluido el de $1{,}75\cdot10^{27}$), los recuentos $A(10^e)$ hasta $10^{250}$ y la solución de 1006 dígitos; aquí solo sirven de control.
 
+- **Envíos posteriores** (revisados el 27-12-2026 hacia las 03:50 CET, antes de enviar; aparecieron en el sitio después de que escribiera esto): m46mjk (David Balsa, 25-12-2026, censo hasta $10^{120}$) y wnkpal (Aleznox, 25-12-2026, $A(10^{150})=428\,799$). Los dos quedan por debajo de $3^{600}\approx10^{286}$, donde empieza lo que reclamo.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): mapa de décadas hasta $10^{2000}$

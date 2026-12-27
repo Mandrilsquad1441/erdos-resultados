@@ -34,6 +34,8 @@ $T^\infty(A,B,C)$ es $T(A,B,C)$ más un vértice $\infty$, con $\infty\to(i,0)$ 
   - GitHub, código: «bicirculant tournament S_4», sin resultados y sin errores 429.
   - Además: OEIS A362137, arXiv:2604.08790 (Jeffries) y la web.
 
+- **Envíos posteriores** (revisados el 27-12-2026 hacia las 03:50 CET, antes de enviar; aparecieron en el sitio después de que escribiera esto): 2fjndm (Jugosky, 25-12-2026) prueba que todo torneo de 53 vértices con $S_4$ tiene grado de entrada mínimo $\ge24$, y cita que Castro Puertas (Hexagon 2612.06504v1, 23-12-2026, sin arbitrar) informa de $f(4)\ge53$; z9wfbp (Tony Montero Canete, 26-12-2026) prueba $\liminf f(n)/(n2^n)\ge0{,}7723$ (y su repositorio mocca95/erdos-902-variance sigue con cotas asintóticas); yoyo123-lang/erdos-902-few-voters (25-12-2026) da torneos de mayoría con $S_4$ para pocos votantes, sin cambiar las cotas de $f(4)$. Ninguno trata automorfismos de tipo $(m,m)$ o $(m,m,1)$.
+
 ## 3. Resultados
 
 **Teorema 1 (d), con las reducciones (a) del apartado 4.** Sea $T$ un torneo con $S_4$ y $n\le66$ vértices. Ningún automorfismo de $T$ tiene tipo de ciclos $(n/2,n/2)$ ni $((n-1)/2,(n-1)/2,1)$. Por los lemas 1 y 2, esto equivale a lo siguiente:
@@ -61,7 +63,7 @@ Los filtros (lema 5) son estos. En $T$, el filtro 1 usa los 4-conjuntos de la ó
 - El tipo $(n)$, circulante, sale de $f(4)\ge52$ y de arhancanli para $\mathbb Z_{53},\dots,\mathbb Z_{65}$; los $n$ pares no admiten un ciclo de longitud $n$ (lema 1).
 - En el tipo $(n-1,1)$, el punto fijo vence a todos, y entonces $\{\infty\}$ no tiene dominador, o pierde con todos. En este segundo caso $T-\infty$ es un circulante de orden $n-1\le65$ con $S_4$ (como en el caso (iv) del lema 2), y eso también está excluido.
 
-**Lo nuevo es** el teorema 1. Excluye de forma exhaustiva los torneos con $S_4$ y a lo sumo 66 vértices que tienen un automorfismo de tipo $(m,m)$ o $(m,m,1)$, con dos programas independientes, y de ahí sale que en esa familia el orden mínimo con $S_4$ es exactamente 67. **Ya era público**, y no lo reclamo: que $52\le f(4)\le67$; que $P_{67}$ tiene $S_4$; que ningún circulante (Fisher, 1996) ni ningún torneo de Cayley (arhancanli, 2026) de orden menor que 67 tiene $S_4$; y que los automorfismos de un torneo tienen orden impar. El teorema 1 no se deduce de esas búsquedas. Los $T(A,B,C)$ tienen orden par y por tanto nunca son de Cayley, y los $T^\infty$ en general no son transitivos en vértices.
+**Lo nuevo es** el teorema 1. Excluye de forma exhaustiva los torneos con $S_4$ y a lo sumo 66 vértices que tienen un automorfismo de tipo $(m,m)$ o $(m,m,1)$, con dos programas independientes, y de ahí sale que en esa familia el orden mínimo con $S_4$ es exactamente 67. **Ya era público**, y no lo reclamo: que $52\le f(4)\le67$ ($f(4)\ge53$ según Castro Puertas, sin arbitrar); que $P_{67}$ tiene $S_4$; que ningún circulante (Fisher, 1996) ni ningún torneo de Cayley (arhancanli, 2026) de orden menor que 67 tiene $S_4$; y que los automorfismos de un torneo tienen orden impar. El teorema 1 no se deduce de esas búsquedas. Los $T(A,B,C)$ tienen orden par y por tanto nunca son de Cayley, y los $T^\infty$ en general no son transitivos en vértices.
 
 ## 4. Pruebas de las reducciones (a)
 

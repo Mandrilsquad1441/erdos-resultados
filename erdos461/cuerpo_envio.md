@@ -22,6 +22,8 @@ $s_t(m)=\prod_{p<t}p^{v_p(m)}$ es la parte $t$-lisa de $m$ y $f(n,t)$ es el núm
 
 **Lo nuevo es** el valor exacto de $m(t)$ para $t=65,\dots,69$: $m(65)=m(66)=m(67)=32$ y $m(68)=m(69)=33$ (resultados 1 y 2), con lo que la regla $m(t)=\lfloor(t-1)/2\rfloor$ falla en $t=67$ y $t=69$; y la confirmación con dos programas de los $t$ impares $55,\dots,63$, que quantavane había obtenido con uno solo y no daba por resultado (resultado 3). **Ya era público**: $m(t)$ para $t\le54$ y para los $t$ pares hasta $64$ (quantavane; Foundation-0 hasta $56$; backlands420 y el informe para $t$ pequeños), los valores de un programa en $t=55,\dots,63$ y las cotas superiores para $t$ grandes.
 
+- **Envíos posteriores** (revisados el 27-12-2026 hacia las 03:50 CET, antes de enviar; aparecieron en el sitio después de que escribiera esto): x28hda (thealex9817, 25-12-2026) reproduce los mínimos para $t=13,\dots,17$ y da valores alcanzados, no mínimos probados, para $t=18,\dots,22$; evg5zv (Nicolas Fernando Martini, 25-12-2026) da cotas superiores explícitas para $t$ grande ($t=500$ a $16\,000$), igual que davidbp87-droid/erdos-461-constant-0408 (David Balsa, 25-12-2026; $t=500,1000,2000$). Ninguno trata $55\le t\le69$, así que no cambian lo que reclamo.
+
 ## 3. Resultados
 
 ### Resultado 1 (d): $m(65)=32$, $m(66)=32$ y $m(68)=33$

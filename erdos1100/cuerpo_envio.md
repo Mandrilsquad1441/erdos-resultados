@@ -31,6 +31,8 @@ Uso la misma convención que la página del sitio (/problem/1100): se cuentan lo
 
 **Lo nuevo es** la tabla del §3: 4 vectores de pesos enteros, uno para cada $k\in\{14,15,16,17\}$, cuyo valor supera en cada caso al mejor valor publicado que encontré. **No es nuevo** el marco: la forma de pesos, el paso a primos por Bertrand (lema 2) y la idea de mover un peso cada vez ya están en los repositorios de farilyaz, Foundation-0 e iivvannn. Tampoco hay método nuevo: es una búsqueda local aleatoria, y la forma de encontrar los vectores no interviene en su comprobación.
 
+- **Envío posterior** (revisados el 27-12-2026 hacia las 03:50 CET, antes de enviar; aparecieron en el sitio después de que escribiera esto): lt7zod (David Balsa, 25-12-2026; repositorio davidbp87-droid/erdos-1100-gk-lower-bounds) da $g(9)\ge97$, $g(10)\ge155$, $g(11)\ge238$, $g(12)\ge378$, $g(13)\ge556$ y $g(14)\ge847$. Para $k=14$ mi cota ($1020$) es mayor; no trato $k\le13$.
+
 ## 3. Resultados (d)
 
 | $k$ | cota nueva $g(k)\ge$ | mejor publicado | mejora | certificado de pesos $w_1\dots w_k$ |
