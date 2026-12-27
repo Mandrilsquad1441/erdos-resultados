@@ -18,7 +18,6 @@ Author: Juan Beltran.
 | [#23](https://erdosproblemaday.com/problem/23) | [`erdos23/`](erdos23/) | queued | una familia explícita con $a(5m+2)\ge m^2+1$; los blow-ups de $C_5$ no son extremales para ningún $n\equiv 2 \pmod 5$, $n\ge 12$ |
 | [#33](https://erdosproblemaday.com/problem/33) | [`erdos33/`](erdos33/) | [b8n53t](https://erdosproblemaday.com/submission/b8n53t) | $a(28)=258$ y $a(29)=280$ exactos, es decir $q(N)$ exacto hasta $N=281$ (la tabla exacta pública llega a $N=258$) |
 | [#40](https://erdosproblemaday.com/problem/40) | [`erdos40/`](erdos40/) | [prbthd](https://erdosproblemaday.com/submission/prbthd) | ningún conjunto débilmente de Sidon de 121 términos cumple $a_k\le k^2$; por tanto $\psi(m)=4$ para $121\le m\le 481$ |
-| [#84](https://erdosproblemaday.com/problem/84) | [`erdos84/`](erdos84/) | queued | $f(19)\ge 40\,431$ y $f(20)\ge 76\,436$, con un grafo testigo explícito para cada conjunto |
 | [#104](https://erdosproblemaday.com/problem/104) | [`erdos104/`](erdos104/) | [72buc3](https://erdosproblemaday.com/submission/72buc3) | Erdős #104 (OEIS A003829): cotas inferiores explícitas y certificadas para $a(n)$, $35\le n\le 250$, que mejoran las publicadas |
 | [#112](https://erdosproblemaday.com/problem/112) | [`erdos112/`](erdos112/) | [by3tpa](https://erdosproblemaday.com/submission/by3tpa) | $k(11,3)\ge 79$ y los máximos exactos de los circulantes para $n=10$ y $n=11$ (67 y 78) |
 | [#124](https://erdosproblemaday.com/problem/124) | [`erdos124/`](erdos124/) | queued | Erdős #124 (forma de Burr–Erdős–Graham–Li, exponentes $\ge k$): umbrales exactos de los 91 conjuntos minimales de cuatro bases para $k=2$ y $k=3$, y clasificación con umbral uniforme óptimo de los 13 592 conjuntos minimales de cinco bases para $k=1$ y $k=2$ |
@@ -62,7 +61,7 @@ Author: Juan Beltran.
 | [#461](https://erdosproblemaday.com/problem/461) | [`erdos461/`](erdos461/) | queued | mínimo exacto de $f(n,t)$ para $65\le t\le69$ ($m=32,32,32,33,33$), más allá de la tabla publicada |
 | [#475](https://erdosproblemaday.com/problem/475) | [`erdos475/`](erdos475/) | [ycbhu4](https://erdosproblemaday.com/submission/ycbhu4) | la conjetura de reordenación de Graham es cierta para $p=61$ |
 | [#503](https://erdosproblemaday.com/problem/503) | [`erdos503/`](erdos503/) | [92zjhg](https://erdosproblemaday.com/submission/92zjhg) | $\mathrm{iso}(31)=497$ e $\mathrm{iso}(39)=781$; y $B_d+1\le\mathrm{iso}(d)\le B_d+2$ para $d=27,35,43$ |
-| [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | queued | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
+| [#531](https://erdosproblemaday.com/problem/531) | [`erdos531/`](erdos531/) | [bfj9af](https://erdosproblemaday.com/submission/bfj9af) | $F(4)\ge407$ y $F(5)\ge1519$ con 2-coloraciones explícitas |
 | [#536](https://erdosproblemaday.com/problem/536) | [`erdos536/`](erdos536/) | [u9ssx5](https://erdosproblemaday.com/submission/u9ssx5) | cota inferior $f(N)\gg N/(\log N)^{c}$ para todo $c>c^*=0{,}22282\ldots$ |
 | [#539](https://erdosproblemaday.com/problem/539) | [`erdos539/`](erdos539/) | [vgv34j](https://erdosproblemaday.com/submission/vgv34j) | $h(14)=11$ por búsqueda exhaustiva exacta, y los dos tipos de conjuntos de 13 elementos con 10 cocientes |
 | [#544](https://erdosproblemaday.com/problem/544) | [`erdos544/`](erdos544/) | queued | $R(3,k+5)-R(3,k)\ge 24$ para todo $k\ge 4$ |
@@ -112,6 +111,7 @@ Author: Juan Beltran.
 | [#979](https://erdosproblemaday.com/problem/979) | [`erdos979/`](erdos979/) | queued | $\limsup F_k(n)\ge 2$ para $k=4,5,6,7,8$ con un lema elemental de relleno (sin Green–Tao–Ziegler) |
 | [#1059](https://erdosproblemaday.com/problem/1059) | [`erdos1059/`](erdos1059/) | queued | recuento exacto de los primos de Erdős hasta $10^{11}$ y un primo de Erdős certificado en cada intervalo $(2\,m!,\,3\,m!]$ para $6\le m\le 319$ |
 | [#1061](https://erdosproblemaday.com/problem/1061) | [`erdos1061/`](erdos1061/) | queued | $S(x)$ exacto hasta $10^7$, recuentos por $n$ hasta $10^7$ y recuento de soluciones primitivas |
+| [#1063](https://erdosproblemaday.com/problem/1063) | [`erdos1063/`](erdos1063/) | queued | valores exactos nuevos de $n_k$ para $k=165$, $k=168$ y $170\le k\le188$ |
 | [#1065](https://erdosproblemaday.com/problem/1065) | [`erdos1065/`](erdos1065/) | [r27e2j](https://erdosproblemaday.com/submission/r27e2j) | recuentos exactos de $\mathcal A_1$ y $\mathcal A_2$ en seis ventanas $(10^k,\,10^k+10^9]$, $k=13,\dots,18$ |
 | [#1072](https://erdosproblemaday.com/problem/1072) | [`erdos1072/`](erdos1072/) | queued | $f(p)$ exacto para todo primo $p\le3\cdot10^7$ |
 | [#1085](https://erdosproblemaday.com/problem/1085) | [`erdos1085/`](erdos1085/) | queued | valores exactos $f_3(8)=18$, $f_3(9)=22$, $f_3(10)=27$ y $f_3(11)=31$ |

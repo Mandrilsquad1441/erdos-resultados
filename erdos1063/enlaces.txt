@@ -1,0 +1,16 @@
+https://github.com/Mandrilsquad1441/erdos-resultados/tree/main/erdos1063
+https://erdosproblemaday.com/problem/1063
+https://erdosproblemaday.com/day/1063-one-large-prime
+https://erdosproblemaday.com/submission/znddrn
+https://erdosproblemaday.com/submission/34cnrg
+https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1063.lean
+https://oeis.org/A389360
+https://oeis.org/A389360/b389360.txt
+https://github.com/Paulee314/erdos1063
+https://github.com/Paulee314/erdos1063/blob/main/data/primes_149_167.txt
+https://github.com/helguera13/erdos-1063
+https://github.com/rolottr/erdos-1063-minima-beyond-150
+https://github.com/TheAlex9817/erdos-mining/tree/master/erdos/1063
+https://github.com/ybkim95/world1-math-records-2026
+https://github.com/teorth/erdosproblems/issues/798
+https://github.com/plasma-ai/erdos

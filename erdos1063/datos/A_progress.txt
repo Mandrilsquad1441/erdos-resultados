@@ -1,0 +1,10 @@
+23:45:53 none k=173 below 2^74
+23:47:36 none k=174 below 2^84
+23:47:55 none k=174 below 2^86
+23:48:19 none k=174 below 2^88
+23:49:21 none k=175 below 2^84
+23:50:16 none k=176 below 2^84
+23:51:06 none k=177 below 2^84
+23:52:13 none k=178 below 2^84
+23:52:56 none k=178 below 2^86
+23:55:49 none k=179 below 2^74

@@ -1,0 +1,21 @@
+00:00:19 none k=181 below 2^76 secs=101
+00:03:19 none k=181 below 2^77 secs=180
+00:04:56 none k=182 below 2^86 secs=11
+00:05:10 none k=182 below 2^88 secs=14
+00:05:27 none k=182 below 2^90 secs=17
+00:06:20 none k=183 below 2^86 secs=29
+00:07:51 none k=184 below 2^86 secs=34
+00:09:15 none k=181 below 2^78
+00:09:53 none k=185 below 2^86 secs=42
+00:11:04 none k=185 below 2^88 secs=71
+00:13:40 none k=185 below 2^90 secs=156
+00:21:45 none k=186 below 2^86 secs=8
+00:25:24 none k=187 below 2^86 secs=210
+00:37:53 none k=188 below 2^86 secs=51
+00:40:05 none k=188 below 2^88 secs=132
+00:49:10 none k=189 below 2^86 secs=122
+00:55:09 none k=189 below 2^88 secs=359
+23:56:28 none k=180 below 2^86 secs=10
+23:56:44 none k=180 below 2^88 secs=16
+23:57:40 none k=181 below 2^74 secs=36
+23:58:38 none k=181 below 2^75 secs=58

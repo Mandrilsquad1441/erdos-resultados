@@ -1,0 +1,9 @@
+23:57:04 k=180 X=2^90 | literal: candidates=1 solutions=1 min=455789935455926236070400148 relabel=0 | B2 k=180 candidates=1 secs=20
+00:05:51 k=182 X=2^92 | literal: candidates=1 solutions=1 min=4404520261562357888004924531 relabel=0 | B2 k=182 candidates=1 secs=24
+00:07:17 k=183 X=2^88 | literal: candidates=3 solutions=3 min=103549577778961844778443650 relabel=0 | B2 k=183 candidates=3 secs=57
+00:09:11 k=184 X=2^88 | literal: candidates=1 solutions=1 min=192585917685760792862859282 relabel=0 | B2 k=184 candidates=1 secs=80
+00:20:48 k=181 X=2^79 | literal: candidates=3 solutions=3 min=378231559329723791731380 relabel=0 | B2 k=181 candidates=3 secs=693
+00:21:37 k=185 X=2^92 | literal: candidates=5 solutions=5 min=1414065634653065223466665784 relabel=0 | B2 k=185 candidates=5 secs=477
+00:21:54 k=186 X=2^88 | literal: candidates=1 solutions=1 min=139666591706267834557261160 relabel=0 | B2 k=186 candidates=1 secs=9
+00:37:02 k=187 X=2^88 | literal: candidates=1 solutions=1 min=295376928496328585128768536 relabel=0 | B2 k=187 candidates=1 secs=698
+00:47:08 k=188 X=2^90 | literal: candidates=3 solutions=3 min=310124186851689229853847057 relabel=0 | B2 k=188 candidates=3 secs=423
