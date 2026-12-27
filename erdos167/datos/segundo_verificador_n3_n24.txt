@@ -1,0 +1,23 @@
+n=3: 1 certificates valid, all 1 connection sets covered
+n=4: 3 certificates valid, all 3 connection sets covered
+n=5: 2 certificates valid, all 3 connection sets covered
+n=6: 7 certificates valid, all 7 connection sets covered
+n=7: 3 certificates valid, all 7 connection sets covered
+n=8: 11 certificates valid, all 15 connection sets covered
+n=9: 7 certificates valid, all 15 connection sets covered
+n=10: 19 certificates valid, all 31 connection sets covered
+n=11: 7 certificates valid, all 31 connection sets covered
+n=12: 47 certificates valid, all 63 connection sets covered
+n=13: 13 certificates valid, all 63 connection sets covered
+n=14: 47 certificates valid, all 127 connection sets covered
+n=15: 43 certificates valid, all 127 connection sets covered
+n=16: 87 certificates valid, all 255 connection sets covered
+n=17: 35 certificates valid, all 255 connection sets covered
+n=18: 191 certificates valid, all 511 connection sets covered
+n=19: 59 certificates valid, all 511 connection sets covered
+n=20: 335 certificates valid, all 1023 connection sets covered
+n=21: 199 certificates valid, all 1023 connection sets covered
+n=22: 415 certificates valid, all 2047 connection sets covered
+n=23: 187 certificates valid, all 2047 connection sets covered
+n=24: 1343 certificates valid, all 4095 connection sets covered
+PYTHON CHECK OK: 3061 certificates

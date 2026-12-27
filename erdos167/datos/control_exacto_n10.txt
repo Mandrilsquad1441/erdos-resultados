@@ -1,0 +1,2 @@
+control OK: n<=10, 82 connection sets, exact nu,tau computed, tau<=2nu always; certificates consistent
+canonical classes with tau=2nu (n,S,nu,tau): [(4, 3, 1, 2), (5, 3, 2, 4), (8, 10, 2, 4), (10, 10, 4, 8), (10, 26, 4, 8)]

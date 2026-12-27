@@ -1,0 +1,6 @@
+drop one cover edge                           -> exit 8  REJECT triangle survives n=12 S=9
+repeat a triangle                             -> exit 5  REJECT edge reused n=12 S=9
+replace a vertex of a triangle                -> exit 5  REJECT not a triangle n=12 S=9
+delete a certificate line                     -> exit 10  REJECT coverage: 2 connection sets not covered (n=12)
+remove a triangle from a tight certificate    -> exit 9  REJECT |C|>2|P| n=12 S=36
+ALL REJECTED
